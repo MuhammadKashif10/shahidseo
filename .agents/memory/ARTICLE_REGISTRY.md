@@ -1,6 +1,6 @@
 # Article Registry
 
-Last synchronized: **2026-11-27**
+Last synchronized: **2026-11-28**
 Canonical implementation: `data/blog.ts`
 
 |   # | Primary keyword                                                           | Intent                     | URL                                                                             | Published  | Status    |
@@ -228,10 +228,14 @@ Canonical implementation: `data/blog.ts`
 | 221 | `how to clear a villa basement in dubai`                                  | Informational              | `/blog/how-to-clear-a-villa-basement-dubai`                                     | 2026-11-27 | Published |
 | 222 | `how to clear out a home office in dubai`                                 | Informational              | `/blog/how-to-clear-out-a-home-office-dubai`                                    | 2026-11-27 | Published |
 | 223 | `appliance trade in options in dubai`                                     | Informational              | `/blog/appliance-trade-in-options-dubai`                                        | 2026-11-27 | Published |
+| 224 | `how to protect floors during furniture removal`                          | Informational              | `/blog/how-to-protect-floors-during-furniture-removal-dubai`                      | 2026-11-28 | Published |
+| 225 | `garden debris removal after a storm in dubai`                            | Informational              | `/blog/garden-debris-removal-after-a-storm-dubai`                                 | 2026-11-28 | Published |
+| 226 | `how to clear space at home before a new baby arrives`                    | Informational              | `/blog/how-to-clear-space-at-home-before-a-new-baby-arrives-dubai`                | 2026-11-28 | Published |
 
 ## Current counts
 
-- Published: **223**
+- Published: **226**
+- Published on 2026-11-28: **3**
 - Published on 2026-11-27: **3**
 - Published on 2026-11-26: **3**
 - Published on 2026-11-25: **3**
@@ -794,3 +798,10 @@ Canonical implementation: `data/blog.ts`
 - The home office clear-out guide (`/blog/how-to-clear-out-a-home-office-in-dubai`) owns residential study/remote-work decommissioning (employer asset check, drive wiping, cable bundling, shred-vs-clean paper and desk dismantling); `/blog/how-to-downsize-a-small-office-in-dubai` retains commercial suite downsizing, `/blog/how-to-dispose-of-old-computers-and-laptops-in-dubai` retains technical PC/laptop erasure, `/blog/how-to-dispose-of-old-documents-and-paperwork-dubai` retains confidential document destruction, and `/services/junk-removal-dubai` retains commercial booking intent.
 - The appliance trade-in options guide (`/blog/appliance-trade-in-options-dubai`) owns how Dubai retailer exchange promos and take-back offers work, eligibility/disconnection rules and fallback when an old unit is rejected; `/blog/where-to-donate-and-recycle-appliances-in-dubai` retains charity donation of working units, `/blog/where-to-recycle-and-dispose-appliances-in-dubai` retains non-working appliance disposal, `/blog/old-item-removal-on-new-furniture-delivery-day-dubai` retains general delivery-day removal, and `/services/appliance-removal-dubai` retains commercial booking intent.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused under the active service-support queue rule. See `docs/article-images-2026-11-27.md`.
+
+## Cannibalization notes for 2026-11-28 batch
+
+- The floor-protection guide (`/blog/how-to-protect-floors-during-furniture-removal-dubai`) owns surface-specific floor protection (marble, porcelain, engineered wood), threshold strips, clean trolley wheels, felt sliders and carry-route planning; `/blog/how-to-check-if-furniture-will-fit-through-doors-and-lifts-dubai` retains doorway/lift diagonal measurement, `/blog/how-to-dismantle-flat-pack-furniture-for-removal-dubai` retains disassembly mechanics, `/blog/bulky-item-removal-in-buildings-without-a-lift-dubai` retains walk-up stair carries, and `/services/furniture-removal-dubai` retains commercial booking intent.
+- The post-storm garden debris guide (`/blog/garden-debris-removal-after-a-storm-dubai`) owns post-storm hazard checks (downed garden lighting, pool cables, tensioned shades), clearing yard drains, separating torn shade fabric/waterlogged items from green waste and draining saturated pots; `/blog/how-to-dispose-of-garden-waste-in-dubai` retains routine green-waste routing, `/blog/how-to-dispose-of-a-dead-palm-tree-dubai` retains dead palm removal, `/blog/how-to-dispose-of-an-old-gazebo-and-sun-shade-in-dubai` retains planned shade-structure removal, and `/services/garden-waste-removal-dubai` retains commercial booking intent.
+- The pre-baby home clearance guide (`/blog/how-to-clear-space-at-home-before-a-new-baby-arrives-dubai`) owns preparing a spare room or study for a nursery before due date, clearing heavy items before painting/deep cleaning and freeing hallway pram space; `/blog/how-to-dispose-of-baby-and-childrens-items-in-dubai` retains disposing of outgrown baby gear, `/blog/how-to-clear-out-a-home-office-in-dubai` retains remote-work study decommissioning, `/blog/how-to-declutter-your-home-room-by-room-dubai` retains whole-home decluttering sequence, and `/services/house-clearance-dubai` retains commercial booking intent.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused under the active service-support queue rule. See `docs/article-images-2026-11-28.md`.

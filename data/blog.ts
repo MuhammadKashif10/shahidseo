@@ -51,6 +51,212 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-protect-floors-during-furniture-removal-dubai",
+    title: "How to Protect Floors During Furniture Removal in Dubai",
+    seoTitle: "How to Protect Floors During Furniture Removal in Dubai",
+    excerpt:
+      "How to protect floors during furniture removal in Dubai: guard marble, porcelain and wood floors with runners, clean trolley wheels, felt pads and smart route planning.",
+    category: "Guides",
+    tags: ["Floor Protection", "Furniture Removal", "Marble Floors", "Service Lift", "Dubai"],
+    coverImage: "/images/blog/safe-furniture-removal-service-lift-dubai.webp",
+    coverImageAlt:
+      "Two uniformed crew members in a Dubai apartment corridor, one measuring a doorway and the other pushing padded furniture panels on a trolley over protective floor runners toward a padded service lift",
+    publishedAt: "2026-11-28",
+    readingTime: "7 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Sweep or vacuum grit and sand off marble, porcelain and wood floors before laying runners—trapped sand grinds into the finish under a heavy trolley.",
+      "Match the floor protection to the surface: breathable rosin paper or padded runners for wood and parquet, rigid corrugated sheets or Masonite for marble under heavy wheels.",
+      "Never drag sofas, wardrobes or appliances across dry tiles—lift clear of the floor, use felt-backed sliders only on smooth level runs, and watch metal threshold strips.",
+      "Check trolley tyres for embedded stones or dried paint before rolling them inside, and clear the entire exit route before the first piece moves.",
+    ],
+    sections: [
+      {
+        heading: "How to protect floors during furniture removal",
+        content: [
+          "To protect floors during furniture removal, sweep away grit first, lay continuous floor runners or rigid protection boards along the carry path, and tape the seams directly to each other rather than onto delicate stone or lacquered wood. Lift heavy pieces clear of door thresholds, check trolley wheels for trapped pebbles, and dismantle oversized units in the room where they stand. Checked on 28/11/2026.",
+          "Across Dubai apartments and villas—from polished marble foyers in [Palm Jumeirah](/areas/palm-jumeirah) to porcelain tiles and engineered oak in [Dubai Marina](/areas/dubai-marina)—flooring repairs are one of the most expensive surprises at tenancy handover. A single dragged bed-frame leg or a pebble wedged in a castor wheel can leave a white gouge across dark stone or a deep dent in timber.",
+          "Before moving anything out, confirm the piece will actually clear every doorway and turn using our [furniture fit measurement guide](/blog/how-to-check-if-furniture-will-fit-through-doors-and-lifts-dubai) so nobody has to set a heavy cabinet down mid-corridor.",
+        ],
+        callout: {
+          title: "Sweep the route before laying anything down",
+          text: "Fine desert dust and grit sit on villa terraces and hallway tiles. If you lay a runner or cardboard sheet over grit and then roll a 90 kg wardrobe across it, the trapped sand acts like sandpaper underneath the protection.",
+        },
+      },
+      {
+        heading: "Match protection to marble, porcelain and wood floors",
+        content: [
+          "Different Dubai finishes fail in different ways. Polished marble and travertine scratch easily and etch if acidic tape adhesive sits on them in warm rooms; glazed porcelain chips at tile edges and grout joints when a hard metal leg drops; engineered wood and laminate dent under point loads like narrow trolley wheels.",
+          "If you are clearing a multi-storey villa or a low-rise walk-up, pair floor protection with the stair-carry checks in our [buildings without a lift guide](/blog/bulky-item-removal-in-buildings-without-a-lift-dubai) so stair nosings and landings are covered too.",
+        ],
+        listItems: [
+          "Polished marble and stone: lay clean felt-backed runners or Masonite boards over high-traffic turns and lift lobbies; tape seams edge-to-edge, never directly onto stone.",
+          "Porcelain and ceramic tiles: protect door thresholds and raised aluminium transition strips with doubled cardboard or rubber ramps so heavy wheels do not crack tile corners.",
+          "Engineered wood and parquet: use breathable protective paper or padded neoprene runners rather than plastic sheeting, which traps humidity and can mark oiled timber.",
+          "Rugs and carpets: roll loose rugs out of the path before work starts; for fitted bedroom carpet, use wide-wheel dollies or carry items clear so castor legs do not snag pile.",
+        ],
+        image: {
+          src: "/images/blog/bed-slats-frame-service-lift-transport-dubai.webp",
+          alt: "Two gloved crew members pushing a flatbed trolley loaded with wrapped wooden bed slats and a strapped moving blanket across a marble apartment corridor toward a padded service lift",
+        },
+      },
+      {
+        heading: "Sliders, trolleys and dismantling: what prevents scratches",
+        content: [
+          "Felt furniture sliders work well for nudging a sofa a few centimetres away from a wall on smooth tile, provided the felt pad is clean and dry. Hard-plastic sliders should never go on timber or soft stone, and no slider should ever be pushed over a raised brass or aluminium threshold strip.",
+          "Whenever a wardrobe, dining table or bed frame is too awkward to carry comfortably at waist height, break it down inside the room first. Our [flat-pack dismantling guide](/blog/how-to-dismantle-flat-pack-furniture-for-removal-dubai) explains how to keep panels flat and screws bagged so loose hinges or protruding dowels do not score a hallway wall or floor on the way out.",
+          "Inspect every hand truck or flatbed trolley before it crosses your threshold: wipe rubber tyres clean, confirm the bearings spin freely so a locked wheel cannot skid, and keep moving blankets wrapped around sharp metal bed-frame corners.",
+        ],
+      },
+      {
+        heading: "Plan the exit route and book a careful crew",
+        content: [
+          "Clear shoes, planters, umbrella stands and loose mats from the hallway before the first lift, and prop self-closing fire doors safely with wedges rather than resting a heavy cabinet against the door frame while someone fumbles for the handle.",
+          "Our [furniture removal team](/services/furniture-removal-dubai) and [bulky item removal service](/services/bulky-item-removal-dubai) bring clean-tyre dollies, moving blankets, corner guards and floor runners as standard, and dismantle oversized pieces inside the room before carrying them out.",
+          "[Send photos of the furniture and your flooring or corridor access](/contact) for a fixed upfront quote.",
+        ],
+      },
+    ],
+    relatedServices: ["furniture-removal-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["dubai-marina", "palm-jumeirah"],
+  },
+  {
+    slug: "garden-debris-removal-after-a-storm-dubai",
+    title: "Garden Debris Removal After a Storm in Dubai",
+    seoTitle: "Garden Debris Removal After a Storm in Dubai: Safe Steps",
+    excerpt:
+      "Garden debris removal after a storm in Dubai: check downed garden lights and glass first, separate fallen branches, torn shades and waterlogged items safely.",
+    category: "Moving & Clearance",
+    tags: ["Storm Debris", "Garden Waste", "Fallen Branches", "Villa Garden", "Dubai"],
+    coverImage: "/images/blog/garden-disposal-dubai-20260919-hero.webp",
+    coverImageAlt:
+      "Gloved clearance crew member lifting dried palm fronds beside cut green branches, filled green garden bags, stacked pots and soil on a tarp in a Dubai villa garden",
+    publishedAt: "2026-11-28",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Walk the garden in closed boots before lifting anything—look for snapped low-voltage garden lights, exposed irrigation wiring, pool pump cables and broken glass.",
+      "Do not mix torn shade sails, PVC pergola panels or soaked patio cushions into green-waste piles; wet non-organic debris blocks green-waste composting.",
+      "Clear storm leaves and silt away from villa yard drains and boundary-wall weep holes first so standing water can drain.",
+      "Let waterlogged planters, rugs and timber panels drain for a few hours where safe—wet material weighs far more and drips across clean indoor tiles if carried through the house.",
+    ],
+    sections: [
+      {
+        heading: "Garden debris removal after a storm in Dubai",
+        content: [
+          "For garden debris removal after a storm in Dubai, inspect the yard for snapped electrical cables, loose pergola frames and shattered glass before touching any branches. Clear leaves away from patio drains first, then separate clean green trimmings from torn shade fabric, broken pots and waterlogged outdoor furniture so each stream can be collected and routed properly. Checked on 28/11/2026.",
+          "High winds and sudden downpours hit landscaped villas in communities such as [Arabian Ranches](/areas/arabian-ranches) and [The Springs](/areas/the-springs) hard because shallow-rooted ornamental trees, tall palms and tensioned shade sails catch gusts across open desert plots.",
+          "If a whole palm or mature tree has come down or split at the crown, pair this cleanup with our [dead palm tree disposal guide](/blog/how-to-dispose-of-a-dead-palm-tree-dubai) before anyone climbs a ladder or starts a saw.",
+        ],
+        callout: {
+          title: "Check power, pool equipment and overhead tension first",
+          text: "If a fallen branch has pulled down garden spike lights, a boundary-wall lantern or a pool-pump cable, switch off the garden breaker at the distribution board before moving the branch. Never pull on a torn shade sail while a metal post or turnbuckle is still under tension.",
+        },
+      },
+      {
+        heading: "Separate green waste, torn shades and waterlogged junk",
+        content: [
+          "A storm turns a tidy patio into a mix of palm fronds, snapped bougainvillea, split terracotta pots, soaked sofa cushions and twisted aluminium umbrella frames. Keeping those streams apart from the start saves double-handling and keeps clean green waste recyclable.",
+          "For general green-waste rules and municipal routing, see our [garden waste disposal guide](/blog/how-to-dispose-of-garden-waste-in-dubai). If your gazebo or shade canopy tore in the wind, our [gazebo and sun-shade disposal guide](/blog/how-to-dispose-of-an-old-gazebo-and-sun-shade-in-dubai) covers releasing turnbuckles and unbolting bent uprights safely.",
+        ],
+        listItems: [
+          "Fallen branches and palm fronds: cut long limbs into manageable lengths, bundle thorny clippings separately, and keep soil out of green-waste bags.",
+          "Torn shade sails, canopies and tarps: roll damp HDPE or PVC fabric tight and tie it off so it does not catch the wind again while staged for pickup.",
+          "Waterlogged cushions, rugs and timber: prop soaked foam cushions on edge to drain before bagging; swollen particleboard outdoor cabinets should be kept out of green waste.",
+          "Broken pots, glass and metal frames: sweep shattered glass and terracotta into rigid tubs or double-lined sacks, and stack bent umbrella or pergola poles together.",
+        ],
+        image: {
+          src: "/images/blog/garden-streams-dubai-20260919-body.webp",
+          alt: "Separated garden waste bins filled with dry leaves and green trimmings alongside tied branch bundles, soil bin and stacked terracotta pots beside a Dubai villa gate",
+        },
+      },
+      {
+        heading: "Access, community rules and wet-load handling",
+        content: [
+          "Check your villa side gate width and community security rules before staging piles on the pavement. In gated developments, placing loose storm branches on common-area verges or blocking shared walkways can trigger community notices if left overnight.",
+          "Drain standing water out of plastic planter trays, kiddie pools and umbrella bases before loading, and never drag muddy, dripping branches through the villa living room when a side-gate path is available. If the only exit is through a townhouse corridor, lay tarps or floor runners first.",
+        ],
+      },
+      {
+        heading: "Book a fast post-storm garden clearance",
+        content: [
+          "When a storm leaves more branches, broken shades and soaked patio gear than household bins can take, our [garden waste removal team](/services/garden-waste-removal-dubai) and [same-day junk removal crew](/services/same-day-junk-removal-dubai) clear green waste, bent frames and waterlogged items in one side-gate visit.",
+          "[Send photos of the storm debris and your villa gate access](/contact), and we will reply with a fixed price.",
+        ],
+      },
+    ],
+    relatedServices: ["garden-waste-removal-dubai", "same-day-junk-removal-dubai"],
+    relatedAreas: ["arabian-ranches", "the-springs"],
+  },
+  {
+    slug: "how-to-clear-space-at-home-before-a-new-baby-arrives-dubai",
+    title: "How to Clear Space at Home Before a New Baby Arrives in Dubai",
+    seoTitle: "Clear Space at Home Before a New Baby Arrives in Dubai",
+    excerpt:
+      "How to clear space at home before a new baby arrives: convert a spare room or study into a nursery early, free hallway stroller space and clear bulky furniture safely.",
+    category: "Moving & Clearance",
+    tags: ["New Baby", "Nursery Prep", "Home Clearance", "Spare Room", "Dubai"],
+    coverImage: "/images/blog/room-by-room-decluttering-dubai-hero.webp",
+    coverImageAlt:
+      "Bright decluttered Dubai apartment living room with clear floor space, neatly organized built-in shelving with woven baskets, a sofa and a coffee table",
+    publishedAt: "2026-11-28",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Clear the future nursery—usually a spare bedroom, study or storage room—at least six to eight weeks before the due date so painting and deep cleaning finish well ahead of time.",
+      "Keep the clear-out practical: you need floor space for a cot, changing station and nursing chair, plus a dedicated spot near the entrance for a folded pram and car seat.",
+      "Do not try to lift heavy guest beds, desks or wardrobes yourself late in pregnancy—dismantle and book one collection instead.",
+      "Separate usable furniture and electronics for sale or donation early so unsold items do not stall nursery setup.",
+    ],
+    sections: [
+      {
+        heading: "How to clear space at home before a new baby arrives",
+        content: [
+          "To clear space at home before a new baby arrives, start by emptying the room becoming the nursery—often a guest bedroom, home study or box room—six to eight weeks before your due date. Remove bulky furniture you will not use for the next year, clear a dedicated entrance zone for a pram and nappy bag, and book one pickup for unwanted items before any painting or cot assembly begins. Checked on 28/11/2026.",
+          "In Dubai apartments and townhouses across [Jumeirah Village Circle](/areas/jumeirah-village-circle) and [Dubai Hills Estate](/areas/dubai-hills-estate), spare rooms tend to accumulate suitcases, drying racks, spare mattresses and remote-work desks. Clearing them early means you are not scrambling around boxes when the cot arrives or during the final weeks of pregnancy.",
+          "If the nursery is currently a remote-work room, our [home office clear-out guide](/blog/how-to-clear-out-a-home-office-in-dubai) covers wiping laptops, bundling cables and sorting paperwork before you move the desk out.",
+        ],
+        callout: {
+          title: "Finish heavy clearing before painting and deep cleaning",
+          text: "Moving a heavy wardrobe or dismantling a desk kicks up dust from behind skirting boards and scrapes fresh paint. Always clear the room completely before painters, AC duct cleaners or cot installers arrive.",
+        },
+      },
+      {
+        heading: "Convert a spare room or study without crowding the rest of the flat",
+        content: [
+          "The biggest mistake expectant parents make is shoving everything from the spare room into the living room or master bedroom closet. That simply moves the clutter to where you will spend late nights with a newborn.",
+          "Instead, audit every category in the room against what you will genuinely use in the next 12 months. For broader sorting across other rooms, pair this with our [room-by-room decluttering guide](/blog/how-to-declutter-your-home-room-by-room-dubai).",
+        ],
+        listItems: [
+          "Guest bed or sofa bed: if family will not stay inside the room once it becomes a nursery, sell, donate or remove the bed frame and mattress rather than propping it against another wall.",
+          "Built-in or loose wardrobes: keep one clear shelf for folded baby clothes and nappies, and box out-of-season adult coats into labelled top-shelf bins.",
+          "Entrance hallway and utility cupboard: clear shoes, golf bags or spare folding chairs near the front door so a folded stroller can park flat without blocking the exit.",
+          "Balcony and maid's room overflow: check that spare paint tins, cleaning chemicals and tools are stored high, sealed or removed safely.",
+        ],
+        image: {
+          src: "/images/blog/apartment-closet-storage-declutter-dubai.webp",
+          alt: "Resident sitting on a bench inside a Dubai walk-in closet sorting folded items into labelled Donate and Keep baskets with labelled clear storage bins on upper shelves",
+        },
+      },
+      {
+        heading: "Plan safe lifting, donation and future baby-gear turnover",
+        content: [
+          "Give marketplace listings a strict seven-day window. If a spare desk, bookshelf or armchair has not sold in a week, move it to charity donation or booked collection so the nursery timeline stays on track.",
+          "Once the baby grows out of newborn bassinets, bouncers and travel cots later on, our [baby and children's items disposal guide](/blog/how-to-dispose-of-baby-and-childrens-items-in-dubai) explains which items charities accept and what safety checks apply.",
+        ],
+      },
+      {
+        heading: "Book one calm clear-out before the nursery setup",
+        content: [
+          "You do not need to haul heavy guest-room furniture down service lifts yourself. Our [house clearance service](/services/house-clearance-dubai) and [furniture removal crew](/services/furniture-removal-dubai) dismantle spare beds, desks and shelving inside the room and clear everything in a single pre-booked slot.",
+          "[Message us photos of the room and items leaving](/contact) for a fixed upfront quote.",
+        ],
+      },
+    ],
+    relatedServices: ["house-clearance-dubai", "furniture-removal-dubai"],
+    relatedAreas: ["jumeirah-village-circle", "dubai-hills-estate"],
+  },
+  {
     slug: "how-to-clear-a-villa-basement-dubai",
     title: "How to Clear a Villa Basement in Dubai",
     seoTitle: "How to Clear a Villa Basement in Dubai: Safe Plan",

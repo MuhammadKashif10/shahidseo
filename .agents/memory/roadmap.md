@@ -230,12 +230,14 @@ _Objective: Support the homepage and every service page with long-tail informati
 
 ---
 
-## 4. Publication Progress (Updated 2026-11-26)
+## 4. Publication Progress (Updated 2026-11-28)
 
 - Published roadmap articles: **30 / 30 (complete)**
-- Published supplemental approved articles: **151**
-- Total published blog articles: **220**
-- Phase 7 service-support queue: **66 / 90 written**
+- Published supplemental approved articles: **157**
+- Total published blog articles: **226**
+- Phase 7 service-support queue: **72 / 90 written**
+- Published on 2026-11-28: **3**
+- Published on 2026-11-27: **3**
 - Published on 2026-11-26: **3**
 - Published on 2026-11-24: **3**
 - Published on 2026-11-23: **3**
@@ -274,7 +276,7 @@ _Objective: Support the homepage and every service page with long-tail informati
 - Phase 5 moving, tenancy and decluttering lifecycle: **8 / 8 complete (100%)**
 - Phase 6 PAA and question-based content: **7 / 7 complete (100%)**
 - Published today: **3**
-- Next approved priority: **Day 23 (27/11/2026): clearing a villa basement, clearing out a home office, and appliance trade-in options in Dubai.**
+- Next approved priority: **Day 25 (30/11/2026): what to clear out before a villa renovation, whether furniture stores in Dubai take away old furniture, and office reinstatement and make good.**
 
 | Roadmap item       | Primary keyword                                                           | Status    | Published  |
 | ------------------ | ------------------------------------------------------------------------- | --------- | ---------- |

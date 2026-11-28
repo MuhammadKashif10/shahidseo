@@ -1,6 +1,6 @@
 # Keyword Roadmap Status
 
-Last synchronized: **2026-11-27**
+Last synchronized: **2026-11-28**
 
 The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `keywords.md`; publication ownership is logged in `ARTICLE_REGISTRY.md`.
 
@@ -85,9 +85,9 @@ The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `
 |       68 |  23 | 27/11/2026   | `how to clear a villa basement in dubai`                            | `/blog/how-to-clear-a-villa-basement-dubai`                                 | `/services/villa-clearance-dubai`       | Damp, heavy items and limited stair access                                             | Written |
 |       69 |  23 | 27/11/2026   | `how to clear out a home office in dubai`                           | `/blog/how-to-clear-out-a-home-office-dubai`                                | `/services/junk-removal-dubai`          | After remote work ends: desks, cables, documents, monitors                             | Written |
 |       70 |  23 | 27/11/2026   | `appliance trade in options in dubai`                               | `/blog/appliance-trade-in-options-dubai`                                    | `/services/appliance-removal-dubai`     | How retailer trade-ins and take-back offers generally work                             | Written |
-|       71 |  24 | 28/11/2026   | `how to protect floors during furniture removal`                    | `/blog/how-to-protect-floors-during-furniture-removal-dubai`                | `/services/furniture-removal-dubai`     | Marble, porcelain and wood floors: boards, sliders, route planning                     | Planned |
-|       72 |  24 | 28/11/2026   | `garden debris removal after a storm in dubai`                      | `/blog/garden-debris-removal-after-a-storm-dubai`                           | `/services/garden-waste-removal-dubai`  | Fallen branches, damaged shades and waterlogged material                               | Planned |
-|       73 |  24 | 28/11/2026   | `how to clear space at home before a new baby arrives`              | `/blog/how-to-clear-space-at-home-before-a-new-baby-arrives-dubai`          | `/services/house-clearance-dubai`       | Turning a study or spare room into a nursery                                           | Planned |
+|       71 |  24 | 28/11/2026   | `how to protect floors during furniture removal`                    | `/blog/how-to-protect-floors-during-furniture-removal-dubai`                | `/services/furniture-removal-dubai`     | Marble, porcelain and wood floors: boards, sliders, route planning                     | Written |
+|       72 |  24 | 28/11/2026   | `garden debris removal after a storm in dubai`                      | `/blog/garden-debris-removal-after-a-storm-dubai`                           | `/services/garden-waste-removal-dubai`  | Fallen branches, damaged shades and waterlogged material                               | Written |
+|       73 |  24 | 28/11/2026   | `how to clear space at home before a new baby arrives`              | `/blog/how-to-clear-space-at-home-before-a-new-baby-arrives-dubai`          | `/services/house-clearance-dubai`       | Turning a study or spare room into a nursery                                           | Written |
 |       74 |  25 | 30/11/2026   | `what to clear out before a villa renovation`                       | `/blog/what-to-clear-out-before-a-villa-renovation-dubai`                   | `/services/villa-clearance-dubai`       | Pre-works clear-out so contractors can start on day one                                | Planned |
 |       75 |  25 | 30/11/2026   | `do furniture stores in dubai take away old furniture`              | `/blog/do-furniture-stores-take-away-old-furniture-dubai`                   | `/services/furniture-removal-dubai`     | How retailer take-back usually works and what to ask before buying                     | Planned |
 |       76 |  25 | 30/11/2026   | `office reinstatement and make good in dubai`                       | `/blog/office-reinstatement-and-make-good-dubai`                            | `/services/office-cleanout-dubai`       | What lease reinstatement usually requires and what must be removed                     | Planned |
@@ -112,9 +112,9 @@ The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `
 - Roadmap total: **30 articles**
 - Roadmap published: **30 (100%)**
 - Roadmap remaining: **0 (0%)**
-- Supplemental approved articles published: **154**
-- Total published articles: **223**
-- Service-support queue written: **69 / 90**
+- Supplemental approved articles published: **157**
+- Total published articles: **226**
+- Service-support queue written: **72 / 90**
 - Phase 3: **100% (6/6)**
 - Phase 4: **100% (9/9)**
 - Phase 5: **100% (8/8)**
