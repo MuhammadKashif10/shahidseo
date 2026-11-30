@@ -51,6 +51,40 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-dispose-of-an-old-fridge-in-dubai",
+    title: "How to Dispose of an Old Fridge in Dubai",
+    seoTitle: "How to Dispose of an Old Fridge in Dubai Safely",
+    excerpt: "Learn how to prepare an old fridge for collection in Dubai, protect floors, manage connected water lines and route the appliance through an appropriate recycling or disposal service.",
+    category: "Eco & Recycling",
+    tags: ["Fridge Disposal", "Appliance Removal", "E-Waste", "Dubai"],
+    coverImage: "/images/blog/fridge-removal-dubai-hero.webp",
+    coverImageAlt: "Refrigerator prepared for removal from a Dubai home",
+    publishedAt: "2026-11-29",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Empty and defrost the refrigerator before the collection slot, allowing meltwater to drain into towels or a shallow tray.",
+      "Disconnect water and power safely; use a qualified technician if the connection or built-in unit is unfamiliar.",
+      "Measure the appliance and route, including doors, corridor turns and service lift dimensions.",
+      "Use a collection service that can direct appliances to an appropriate recovery facility instead of leaving them beside communal bins.",
+    ],
+    sections: [
+      { heading: "Prepare the fridge before collection", content: [
+        "To dispose of an old fridge in Dubai, remove food, switch the appliance off, defrost it and dry the interior before the pickup. Secure loose shelves and drawers separately so they do not slide out during handling. Keep the doors secured for transport, but do not leave an unused refrigerator accessible to children.",
+        "If the fridge has a water dispenser or ice maker, close the supply valve and disconnect the line only if you can do so safely. A built-in unit or stubborn connection may need an appliance technician. Do not cut pipes or handle refrigerant components yourself.",
+      ], callout: { title: "Protect the route", text: "Put down a runner or protective board after sweeping away grit. Fridges are heavy, and a small stone trapped under a trolley wheel can scratch tile or stone." } },
+      { heading: "Measure access and plan the move", content: [
+        "Measure the appliance at its widest points, then check the kitchen exit, corridor turns, lift door and lift interior. Include handles and any protruding fittings. Send these measurements with photos when requesting a quote so the crew can plan the right equipment.",
+        "Our [appliance removal service](/services/appliance-removal-dubai) can collect the appliance from your home. For other unwanted household items, see our [appliance disposal guide](/blog/how-to-dispose-of-old-appliances-in-dubai).",
+      ], image: { src: "/images/blog/fridge-removal-preparation-dubai.webp", alt: "Refrigerator shelves and drawers removed while a technician closes its water valve" } },
+      { heading: "Choose a responsible collection route", content: [
+        "Ask the collector where the appliance will go and whether the price includes removal from inside the property. Refrigerators contain recoverable metals and components that should be handled through an appropriate facility. Avoid leaving a fridge in a hallway, beside a communal bin or on the pavement; it can obstruct access and may breach building or community rules.",
+        "Send photos of the fridge, stairs or lift, and the collection point through our [contact page](/contact) for an upfront quote.",
+      ] },
+    ],
+    relatedServices: ["appliance-removal-dubai", "junk-removal-dubai"],
+  },
+  {
     slug: "how-to-protect-floors-during-furniture-removal-dubai",
     title: "How to Protect Floors During Furniture Removal in Dubai",
     seoTitle: "How to Protect Floors During Furniture Removal in Dubai",
