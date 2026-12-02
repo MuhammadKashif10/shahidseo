@@ -51,6 +51,457 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "pre-ramadan-home-clear-out-dubai",
+    title: "Pre-Ramadan Home Clear Out in Dubai: Hosting Space and Timing",
+    seoTitle: "Pre Ramadan Home Clear Out in Dubai: Space & Timing Guide",
+    excerpt:
+      "Plan a pre Ramadan home clear out in Dubai before guests and iftar gatherings arrive. Clear living areas, kitchens and majlis seating on time.",
+    category: "Moving & Clearance",
+    tags: ["Ramadan", "Home Clear Out", "Majlis", "Hosting", "Dubai"],
+    coverImage: "/images/blog/room-by-room-decluttering-dubai-hero.webp",
+    coverImageAlt:
+      "Bright Dubai apartment living room with a cleared beige sofa, walnut coffee table and organized built-in shelves with woven storage baskets",
+    publishedAt: "2026-12-02",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Start your pre-Ramadan clear-out two to three weeks before the crescent sighting so charity donations and bulky pickups finish before schedules tighten.",
+      "Prioritise the rooms that carry the most hosting traffic: the majlis or main living room, dining area, kitchen pantry and guest bathroom.",
+      "Schedule bulky item collection for early morning or late evening if you wait until Ramadan itself, when midday heat and fasting hours slow DIY lifting.",
+      "Route usable furniture, small appliances and clean tableware to registered UAE charities early, as donation drop-offs surge in the final week before Ramadan.",
+    ],
+    sections: [
+      {
+        heading: "How to plan a pre Ramadan home clear out in Dubai",
+        content: [
+          "To complete a pre Ramadan home clear out in Dubai without last-minute stress, clear living rooms, dining spaces and kitchen storage two to three weeks before the month begins. Focus first on broken seating, surplus dining chairs, expired pantry stock and unused appliances so charity collections and bulky pickups finish well before iftar hosting starts. Checked on 02/12/2026.",
+          "Across villa communities such as [Arabian Ranches](/areas/arabian-ranches) and family apartments in [Jumeirah Village Circle](/areas/jumeirah-village-circle), households use the weeks before Ramadan to open up floor space for extended family dinners and late-evening suhoor gatherings. Leaving a clear-out until the final weekend before Ramadan usually means competing for service-lift slots and waiting on charity pickup queues.",
+        ],
+        callout: {
+          title: "Book charity pickups before the final week",
+          text: "Registered UAE charities experience a sharp spike in furniture and household goods donations right before Ramadan. If you want usable sofas, dining sets or kitchenware rehomed rather than discarded, send photos to charities at least ten days ahead.",
+        },
+      },
+      {
+        heading: "Clearing the majlis, living room and dining area",
+        content: [
+          "Hosting ten or fifteen guests for iftar changes how a living room functions. Oversized coffee tables, extra side chairs that nobody sits in, and stacked storage boxes along the wall eat into seating and prayer space. Walk through the main reception rooms and pull out anything worn, wobbly or purely decorative that blocks traffic between the kitchen and seating.",
+          "If you are replacing worn floor cushions or sofa-style seating before family arrives, our [old majlis seating disposal guide](/blog/how-to-dispose-of-old-majlis-seating-dubai) explains how foam, upholstery and timber frames are separated.",
+        ],
+        listItems: [
+          "Living room and majlis: remove sagging armchairs, damaged side tables, frayed rugs and unused exercise gear parked in the corner.",
+          "Dining area: clear cracked serving platters, mismatched folding chairs and old table linens to make room for extra place settings.",
+          "Entryway and shoe cabinets: pair up current footwear and remove outgrown shoes so guests have clear space at the door.",
+          "Guest washroom: clear empty bottles, rusted bins and stored cleaning buckets from under the sink.",
+        ],
+        image: {
+          src: "/images/blog/circular-furniture-reuse-charity-dubai.webp",
+          alt: "Coordinator and uniformed crew member inspecting tagged armchairs and wooden dining tables inside a UAE charity refurbishment workshop",
+        },
+      },
+      {
+        heading: "Kitchen pantry, fridges and surplus cookware",
+        content: [
+          "Ramadan cooking fills refrigerators and pantry shelves quickly. Before grocery shopping begins, empty dry-goods cupboards and deep freezers to clear expired spices, warped plastic containers and small appliances that have sat untouched since last year—faulty air fryers, spare blenders or cracked kettles.",
+          "Keep only the large pots and serving trays you actually use for group meals. Our guides on [disposing of old pots, pans and kitchenware](/blog/how-to-dispose-of-old-pots-pans-and-kitchenware-dubai) and [donating usable furniture in Dubai](/blog/where-to-donate-used-furniture-in-dubai) show which items local charities accept and which belong in metal or e-waste recycling.",
+        ],
+      },
+      {
+        heading: "Timing collections before and during Ramadan",
+        content: [
+          "If your clear-out runs into the first week of Ramadan, adjust how you schedule heavy lifting. Building management offices in many towers shorten move-in and service-lift hours during the month, and crews work best in morning slots before midday heat or in coordinated post-iftar windows where towers permit.",
+          "For households planning larger post-gathering resets as well, our [after-event home rubbish removal guide](/blog/rubbish-removal-after-a-party-or-event-at-home-dubai) covers quick next-morning clearing of packaging, cartons and rented items.",
+        ],
+      },
+      {
+        heading: "Book one pickup for everything that will not be kept",
+        content: [
+          "Once you have separated what stays and what goes to charity, our [junk removal service in Dubai](/services/junk-removal-dubai) clears the remaining worn furniture, boxed clutter and broken appliances in a single visit, while our [furniture removal team](/services/furniture-removal-dubai) handles heavy dining tables and majlis frames without marking walls or floors.",
+          "[Send us photos of the items you want cleared](/contact) with your community name for a fixed upfront quote.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "furniture-removal-dubai"],
+    relatedAreas: ["arabian-ranches", "jumeirah-village-circle"],
+  },
+  {
+    slug: "how-to-arrange-a-villa-clearance-while-you-are-abroad",
+    title: "How to Arrange a Villa Clearance While You Are Abroad in Dubai",
+    seoTitle: "Arrange a Villa Clearance While Abroad in Dubai | Remote Guide",
+    excerpt:
+      "How to arrange a villa clearance while you are abroad: key handover, community gate permits, live video walkthroughs, photo proof and remote sign-off.",
+    category: "Moving & Clearance",
+    tags: ["Villa Clearance", "Remote Handover", "Landlords", "Expats", "Dubai"],
+    coverImage: "/images/blog/rental-handover-dubai-20260919-hero.webp",
+    coverImageAlt:
+      "Property coordinator with a lanyard and tablet reviewing a clearance checklist with a homeowner beside packed moving boxes in a bright Dubai residence",
+    publishedAt: "2026-12-02",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Authorise a trusted keyholder—an agent, relative, neighbour or property manager—or arrange a lockbox code before booking a truck.",
+      "Apply for community security gate access and move-out permits 48 to 72 hours ahead, as gated Dubai villa compounds will turn away unapproved commercial vehicles.",
+      "Use a room-by-room video call or colour-coded stickers so the crew knows with certainty what is cleared and what stays behind.",
+      "Require timestamped before-and-after photos of every room, the garage and the garden, plus a final live video walkthrough before keys are locked up.",
+    ],
+    sections: [
+      {
+        heading: "How to arrange a villa clearance while you are abroad",
+        content: [
+          "To arrange a villa clearance while you are abroad, appoint a local keyholder or property agent, secure the community gate permit in advance, and run a live video walkthrough to mark every item that leaves versus stays. Require timestamped before-and-after photos of all rooms, the garage and external quarters before final payment and key return. Checked on 02/12/2026.",
+          "Many owners and tenants in [Palm Jumeirah](/areas/palm-jumeirah) and [Arabian Ranches](/areas/arabian-ranches) leave Dubai before the final lease date or manage a family villa from overseas. A remote clearance works smoothly when access, item boundaries and visual verification are locked down before the truck arrives at the security barrier.",
+        ],
+        callout: {
+          title: "Never leave personal documents to guesswork",
+          text: "If drawers, safes or filing cabinets still hold passports, tenancy contracts, Emirates ID copies or jewellery, ask your keyholder to check and bag them before the clearance crew enters the property.",
+        },
+      },
+      {
+        heading: "Keys, gate permits and community security sign-off",
+        content: [
+          "Gated villa communities in Dubai enforce strict entry rules for commercial trucks. Security will not accept a verbal phone call from an overseas number at the barrier unless the permit is already logged in the community portal under the unit number.",
+          "Ask your real estate agent, friend or property manager to submit the crew's vehicle plate and Emirates ID details through the developer or community portal two to three working days before the scheduled slot.",
+        ],
+        listItems: [
+          "Key handover: leave keys with your RERA-licensed agent, a trusted neighbour or a concierge lockbox, and share the exact collection contact.",
+          "Access permit: confirm whether the community restricts commercial vehicles on Sundays or after 5:00 PM.",
+          "Utilities check: ensure DEWA power and water remain active on clearance day if the property is dark or needs basic sweep-up afterward.",
+          "External rooms: remind your keyholder to unlock the maid's room, driver's room, garage side door and roof hatch.",
+        ],
+        image: {
+          src: "/images/blog/long-empty-villa-item-triage-dubai.webp",
+          alt: "Crew member in a high-visibility vest and gloves logging sorted household rugs, electronics and bagged garden cuttings on a covered Dubai villa terrace",
+        },
+      },
+      {
+        heading: "Marking what goes vs what stays without being on-site",
+        content: [
+          "The biggest risk in a remote job is clearing an item the owner meant to keep—or leaving landlord fixtures behind. Before the crew starts loading, conduct a five-minute WhatsApp video call where the team leader walks each room on camera while you confirm what is included.",
+          "If your keyholder visits the villa beforehand, have them place bright painter's tape on items that must remain (such as built-in appliances or curtains) and send clear wide-angle shots. Our [guide to taking photos for a junk removal quote](/blog/how-to-take-photos-for-a-junk-removal-quote-dubai) shows the exact angles that prevent miscommunication.",
+        ],
+      },
+      {
+        heading: "Photo proof, video sign-off and special villa scenarios",
+        content: [
+          "Once the truck is loaded, ask for wide photos of every cleared room, inside built-in wardrobes, the garage floor and the garden terrace, followed by a quick live video sweep while the doors are being locked. This gives you documented proof for a landlord deposit refund or buyer handover.",
+          "If the property has been shut up for a long stretch, check our [long-empty villa clearance guide](/blog/how-to-clear-a-villa-that-has-been-empty-for-months-dubai) for dust, pest and garden checks; if you are preparing for a sale completion, see our [vacant villa handover guide](/blog/how-to-clear-a-villa-for-vacant-handover-to-a-buyer-dubai) or our [landlord between-tenants clearance guide](/blog/junk-removal-for-landlords-between-tenants-dubai).",
+        ],
+      },
+      {
+        heading: "Coordinate a remote villa clearance with one point of contact",
+        content: [
+          "Our [villa clearance team in Dubai](/services/villa-clearance-dubai) regularly works with overseas owners, relocating expats and property managers, providing live WhatsApp video walkthroughs and full photo sign-off before locking up. For smaller partial loads, our [junk removal service](/services/junk-removal-dubai) handles single-room or garage pickups on the same basis.",
+          "[Message us with your villa community, keyholder contact and photos](/contact) to lock in a remote clearance slot.",
+        ],
+      },
+    ],
+    relatedServices: ["villa-clearance-dubai", "junk-removal-dubai"],
+    relatedAreas: ["palm-jumeirah", "arabian-ranches"],
+  },
+  {
+    slug: "how-to-clear-a-spare-room-for-a-relative-moving-in",
+    title: "How to Clear a Spare Room for a Relative Moving In in Dubai",
+    seoTitle: "Clear a Spare Room for a Relative Moving In | Dubai Guide",
+    excerpt:
+      "How to clear a spare room for a relative moving in: empty stored boxes, dismantle old desks or gym gear, free wardrobe space and prep the room fast.",
+    category: "Moving & Clearance",
+    tags: ["Spare Room", "Guest Room", "Home Clearance", "Storage", "Dubai"],
+    coverImage: "/images/blog/bed-frame-dismantling-bedroom-dubai-hero.webp",
+    coverImageAlt:
+      "Uniformed technician in work gloves dismantling a wooden bed frame with bundled slats and bagged hardware in a bright Dubai bedroom",
+    publishedAt: "2026-12-02",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Empty the entire room into a clear hallway staging zone first—sorting inside a packed spare room only shuffles clutter from one corner to another.",
+      "Clear at least half of the built-in wardrobe and drawer space; a relative staying for weeks or months needs proper hanging and shelf storage, not a suitcase on the floor.",
+      "Remove broken study desks, unused treadmills, drying racks and seasonal suitcases that have turned the spare room into a dump room.",
+      "Book bulky furniture removal before deep cleaning, AC servicing or painting so trades have bare floor and wall access.",
+    ],
+    sections: [
+      {
+        heading: "How to clear a spare room for a relative moving in",
+        content: [
+          "To clear a spare room for a relative moving in, empty every stored box, seasonal suitcase and piece of unused equipment into a staging area first, then decide what is genuinely worth keeping elsewhere in the home. Remove oversized desks, broken chairs or gym gear and clear at least half the built-in wardrobe before cleaning and setting up the bed. Checked on 02/12/2026.",
+          "In both apartments in [Dubai Marina](/areas/dubai-marina) and family homes in [Dubai Hills Estate](/areas/dubai-hills-estate), the spare bedroom almost always doubles as a storage room—holding spare luggage, old monitors, boxes from the last move and folded drying racks. Turning it back into a comfortable bedroom for a parent, sibling or in-law requires clearing volume out of the room rather than hiding it under the bed.",
+        ],
+        callout: {
+          title: "Clear the wardrobe before the bed arrives",
+          text: "Short-stay guests can live out of a suitcase, but a relative moving in for a month or longer needs hanging rails, empty drawers and bedside space. Pull out off-season coats, spare bedding and stored boxes first.",
+        },
+      },
+      {
+        heading: "Empty the dump-room clutter and sort by category",
+        content: [
+          "Start at the door and pull every loose item out of the room so you can see the floor and wardrobe walls clearly. Group items into four simple categories: relocate to another room, donate or sell, recycle, and remove.",
+          "If the room currently holds a remote-work setup that is no longer needed, our [home office clear-out guide](/blog/how-to-clear-out-a-home-office-in-dubai) covers wiping old monitors, bundling cables and clearing office chairs cleanly.",
+        ],
+        listItems: [
+          "Cardboard and moving boxes: flatten empty cartons and re-pack only what belongs in long-term storage.",
+          "Wardrobe shelves: clear outgrown clothes, spare hangers, broken shoe boxes and dusty luggage bags.",
+          "Corner clutter: pull out unused exercise bikes, spare fans, rolled carpets and old printers.",
+          "Bedding and linens: keep two fresh sheet sets for your guest and donate or recycle worn, stained duvets.",
+        ],
+        image: {
+          src: "/images/blog/apartment-closet-storage-declutter-dubai.webp",
+          alt: "Resident sitting on a wooden bench sorting clothes into labelled KEEP and DONATE fabric bins inside an organized built-in wardrobe",
+        },
+      },
+      {
+        heading: "Swapping out bulky furniture and old beds",
+        content: [
+          "Many spare rooms hold a sagging sofa bed, an oversized executive desk or a broken single frame that no longer suits an adult guest. Measure the doorway and lift route before dismantling anything—our [old bed frame disposal guide](/blog/how-to-dispose-of-an-old-bed-frame-in-dubai) explains how slats, headboards and hardware are packed for removal.",
+          "If you are converting a study into a nursery instead of an adult guest room, our [clearing space before a new baby arrives guide](/blog/how-to-clear-space-at-home-before-a-new-baby-arrives-dubai) covers paint timing and infant-safe prep. For whole-home momentum beyond the spare room, follow our [room-by-room decluttering sequence](/blog/how-to-declutter-your-home-room-by-room-dubai).",
+        ],
+      },
+      {
+        heading: "Final sequence before your relative arrives",
+        content: [
+          "Always remove unwanted furniture and bagged clutter before booking AC duct cleaning, mattress sanitising or a deep clean. Leaving a bulky desk or stack of boxes in the corner forces cleaners to work around dust traps and delays room setup.",
+          "If you are hosting an older parent or relative with mobility needs, keep floor space wide around the bed, remove loose rugs that curl at the edges, and ensure the path to the bathroom is completely clear.",
+        ],
+      },
+      {
+        heading: "Clear the spare room in one quick pickup",
+        content: [
+          "Our [house clearance team in Dubai](/services/house-clearance-dubai) clears packed spare rooms, old desks, boxes and unwanted storage in a single visit, while our [furniture removal service](/services/furniture-removal-dubai) dismantles and carries out heavy bed frames or wardrobes without scuffing hallways.",
+          "[Send a photo of the spare room](/contact) and your target arrival date for a fixed upfront quote.",
+        ],
+      },
+    ],
+    relatedServices: ["house-clearance-dubai", "furniture-removal-dubai"],
+    relatedAreas: ["dubai-hills-estate", "dubai-marina"],
+  },
+
+  {
+    slug: "end-of-school-term-clear-out-dubai",
+    title: "End of School Term Clear Out in Dubai: Uniforms, Books and Kit",
+    seoTitle: "End of School Term Clear Out in Dubai: Family Reset Guide",
+    excerpt:
+      "How to run an end of school term clear out in Dubai before the winter break: sort uniforms, textbooks, art projects and outgrown sports kit without chaos.",
+    category: "Moving & Clearance",
+    tags: ["School Term", "Uniforms", "Family Declutter", "Kids Rooms", "Dubai"],
+    coverImage: "/images/blog/decluttering-small-apartments-dubai-hero.webp",
+    coverImageAlt:
+      "Two uniformed crew members carrying a wooden table out of a bright Dubai Marina apartment while a resident sorts labelled storage bins of books, cables and stationery",
+    publishedAt: "2026-12-02",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Run the school-term clear-out during the final week of term or the first two days of the break—before holiday luggage and visitors arrive.",
+      "Separate clean, uncrested or current-logo school uniforms for parent swap groups or school second-hand shops; damaged or stained kit goes to textile recycling.",
+      "Photograph bulky cardboard art models and science projects before recycling them so children do not feel their work is being thrown away.",
+      "Check outgrown bikes, scooters, cricket bags and swim gear in the garage or hallway before buying next term's replacements.",
+    ],
+    sections: [
+      {
+        heading: "How to tackle an end of school term clear out in Dubai",
+        content: [
+          "To run a fast end of school term clear out in Dubai, empty school bags, study desks and hallway shoe racks on the last day of term, then sort items into four piles: return to school or library, pass on through parent uniform groups, recycle paper and textiles, and clear out broken or outgrown gear. Doing this before the winter break stops old workbooks, sports kit and bulky art projects from piling up behind next term's new supplies. Checked on 02/12/2026.",
+          "In family communities such as [The Springs](/areas/the-springs) and [Dubai Hills Estate](/areas/dubai-hills-estate), December is the busiest reset of the academic year: families are either flying out for the holidays or hosting relatives in the spare room. Clearing the study corner and hallway before suitcases come out takes two hours if you keep decisions simple and do not try to reorganize the entire house on the same afternoon.",
+          "If you have university students returning home or leaving shared accommodation at the end of semester, our [student end-of-semester clear-out guide](/blog/end-of-semester-clear-out-for-students-dubai) covers dorms, shared flats and short-lease deadlines.",
+        ],
+        callout: {
+          title: "Check school library books and loaned iPads first",
+          text: "Before bagging paper for recycling, pull out every school-owned reader, library barcode book, music folder and sports jersey. Replacing lost school-issued kit in January costs far more than ten minutes of checking on day one.",
+        },
+      },
+      {
+        heading: "Uniforms, PE kit and outgrown footwear",
+        content: [
+          "Dubai schools update logos and house shirts periodically, and children outgrow blazers, PE shorts and football boots faster than the fabric wears out. Wash everything first, then sort by condition while the size labels are still easy to read.",
+          "Most British, IB and American curriculum schools in Dubai run parent-association uniform sales or collection boxes at the start of term. Only clean, current-crest items without ink stains, missing zips or frayed collars belong in those bags.",
+        ],
+        listItems: [
+          "Current-logo uniforms in good condition: wash, fold by size and drop at the school PTA swap or list in your year-group WhatsApp chat.",
+          "Unbranded white shirts, socks and plain PE shorts: donate if intact, or route worn cottons into textile recycling bins.",
+          "Outgrown trainers, football boots and school shoes: pair them with laces tied; donate clean pairs with intact soles and discard split-sole footwear.",
+          "Broken backpacks and lunchboxes: empty crumbs, remove ice packs, and recycle hard plastic containers separately from torn fabric bags.",
+        ],
+        image: {
+          src: "/images/blog/apartment-vertical-storage-organization-dubai.webp",
+          alt: "Organized utility closet in a Dubai apartment with labelled clear storage bins on upper shelves, folded linens, hanging tools and a washing machine below",
+        },
+      },
+      {
+        heading: "Textbooks, worksheets and bulky school projects",
+        content: [
+          "By December, a single primary or secondary student easily accumulates two crates of loose worksheets, half-used exercise books, spiral-bound revision guides and poster-board models. Sit with your child for twenty minutes to pick a small keepsake folder—two or three favourite pieces per term—and recycle the rest.",
+          "For large 3D cardboard models, solar-system dioramas and DT woodwork projects, take three well-lit photos with your child holding the piece before breaking it down. Remove glue-gunned plastic bottles, foil or battery packs before placing clean paper and cardboard into the building recycling bin.",
+          "If younger siblings are also outgrowing cots, strollers or high chairs at the same time, our [baby and children's items disposal guide](/blog/how-to-dispose-of-baby-and-childrens-items-in-dubai) covers safety checks and donation rules for nursery gear.",
+        ],
+      },
+      {
+        heading: "Sports kit, desks and larger bedroom clutter",
+        content: [
+          "End-of-term clear-outs often reveal bigger items that no longer fit: a study desk that is too low, a wobbling swivel chair, a punctured pool inflatable or a rusted bicycle parked beside the villa door. Group all bulky items in the hallway or garage rather than stuffing them back into a cupboard for 'next holiday'.",
+          "When you want to keep momentum across the rest of the home without turning the break into a week of chores, our [room-by-room decluttering guide](/blog/how-to-declutter-your-home-room-by-room-dubai) lays out a simple sequence you can finish in short sessions.",
+        ],
+      },
+      {
+        heading: "Book a quick post-term pickup before the break",
+        content: [
+          "Our [junk removal team](/services/junk-removal-dubai) collects bagged clutter, broken desks, old study chairs, outgrown bikes and boxed books in a single fast slot, while our [house clearance service](/services/house-clearance-dubai) handles larger multi-room family resets before guests arrive.",
+          "[Send a photo of the piled items and your preferred pickup day](/contact) for a fixed upfront quote.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "house-clearance-dubai"],
+    relatedAreas: ["the-springs", "dubai-hills-estate"],
+  },
+  {
+    slug: "how-to-clear-a-terrace-or-balcony-garden-dubai",
+    title: "How to Clear a Terrace or Balcony Garden in Dubai",
+    seoTitle: "How to Clear a Terrace or Balcony Garden in Dubai Cleanly",
+    excerpt:
+      "How to clear a terrace or balcony garden in Dubai towers without spilling soil in lifts, blocking balcony floor drains or breaching building rules.",
+    category: "Moving & Clearance",
+    tags: ["Balcony Garden", "Terrace Clearance", "Planters", "Tower Rules", "Dubai"],
+    coverImage: "/images/blog/garden-disposal-dubai-20260919-hero.webp",
+    coverImageAlt:
+      "Gloved crew member sorting dried palm fronds beside green cuttings, filled garden bags, stacked pots and soil on a tarp while a resident inspects",
+    publishedAt: "2026-12-02",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Never wash potting soil, perlite or gravel down a balcony floor drain—tower scupper pipes clog easily and flood downstairs units.",
+      "Let watered planters dry for 48 hours before moving them; dry soil weighs half as much and will not drip muddy water across apartment wood floors or lift carpets.",
+      "Empty heavy terracotta and fibre-cement troughs on a tarp on the balcony into double-bagged sacks rather than carrying full 60 kg planters through the living room.",
+      "Confirm service-lift padding, move-out permits and prohibited balcony storage rules with building security before rolling soil bags through common corridors.",
+    ],
+    sections: [
+      {
+        heading: "How to clear a terrace or balcony garden in Dubai",
+        content: [
+          "To clear a terrace or balcony garden in Dubai without damaging apartment floors or breaching tower rules, stop watering planters two to three days ahead so soil dries out, lay a heavy tarp over the balcony tiles, and unpot plants directly into double-lined rubble sacks. Cut woody stems to fit into sealed bags, wipe empty pots clean, and never hose soil or gravel into balcony drains. Carry sealed bags and empty planters through the apartment on a lined trolley to the booked service lift. Checked on 02/12/2026.",
+          "Clearing greenery on a twentieth-floor balcony in [Dubai Marina](/areas/dubai-marina) or [Dubai Creek Harbour](/areas/dubai-creek-harbour) is completely different from clearing a villa lawn. Everything—soil, clay pebbles, broken pots and dead bougainvillea—has to cross your living room floor, pass concierge and travel down a shared service lift.",
+          "If your balcony also holds old patio chairs, sun loungers or heat-damaged storage boxes, our [apartment balcony junk clearance guide](/blog/how-to-clear-junk-from-a-apartment-balcony-dubai) covers the wider furniture and building-notice rules.",
+        ],
+        callout: {
+          title: "Protect the balcony floor drain first",
+          text: "Before lifting a single pot, place a fine mesh strainer or folded damp cloth over the balcony floor drain. One tipped bag of expanded clay balls or potting compost can block a vertical stack pipe for several floors.",
+        },
+      },
+      {
+        heading: "Unpotting, bagging soil and managing weight limits",
+        content: [
+          "A large fibreglass trough filled with wet potting mix and gravel easily weighs 50 to 80 kg—too heavy to lift safely over a glass sliding-door track without cracking the threshold or straining your back. Always empty oversized planters where they stand.",
+          "Keep sacks to 15–20 kg each and double-bag any gritty mix containing perlite or crushed stone so a sharp shard does not split the bag halfway down the hallway.",
+        ],
+        listItems: [
+          "Green cuttings and dead plants: snip thorny bougainvillea or yucca leaves with secateurs and pack inside thick woven bags so spines cannot snag lift blankets.",
+          "Potting soil and expanded clay (LECA): scoop into heavy-duty rubble sacks and tape the necks shut; keep separate from household rubbish.",
+          "Broken ceramic, terracotta and plastic pots: stack intact pots for reuse or neighbour giveaway; wrap cracked ceramic shards in cardboard before bagging.",
+          "Artificial turf offcuts and interlocking deck tiles: roll turf tight and bind with tape after shaking loose sand onto the tarp; stack timber or composite tiles in small strapped bundles.",
+        ],
+        image: {
+          src: "/images/blog/garden-streams-dubai-20260919-body.webp",
+          alt: "Separated garden bins filled with dried leaves and green cuttings, tied branch bundles and stacked terracotta pots lined up beside a gate being measured",
+        },
+      },
+      {
+        heading: "Disconnecting balcony drip lines and timers",
+        content: [
+          "Many Dubai podium terraces and large balconies have battery timers, splitter manifolds and thin micro-irrigation tubes clipped along planter rims or balcony railings. Switch off the balcony tap first, unclip the timer and coil the tubing cleanly so it does not drip leftover water onto your parquet floor.",
+          "Our [old irrigation pipes and drippers guide](/blog/how-to-dispose-of-old-irrigation-pipes-and-drippers-dubai) explains how to separate plastic tubing, brass valves and battery timers before disposal.",
+        ],
+      },
+      {
+        heading: "Tower service lifts, chutes and municipal rules",
+        content: [
+          "Never drop potting soil, branches or heavy pots down an apartment garbage chute—chutes block immediately on woody stems and heavy bags, and building management will trace CCTV to the floor. Likewise, communal basement bin rooms are for bagged domestic waste, not 300 kg of terrace soil and stone planters.",
+          "Book the service lift and obtain a move-out or bulky-item permit from your building management office 24 to 48 hours ahead. For wider green-waste sorting rules across the emirate, see our [Dubai garden waste disposal guide](/blog/how-to-dispose-of-garden-waste-in-dubai).",
+        ],
+      },
+      {
+        heading: "Book a clean terrace or balcony garden clearance",
+        content: [
+          "Our [garden waste removal crew](/services/garden-waste-removal-dubai) brings heavy tarps, floor runners, clean-wheel trolleys and thick sacks to clear balcony planters, soil, turf and green waste without leaving dust across your living room. For mixed terrace clutter alongside general household items, our [rubbish removal service](/services/rubbish-removal-dubai) clears everything in one lift window.",
+          "[Send photos of your terrace planters and tower access](/contact) for a fixed upfront quote.",
+        ],
+      },
+    ],
+    relatedServices: ["garden-waste-removal-dubai", "rubbish-removal-dubai"],
+    relatedAreas: ["dubai-marina", "dubai-creek-harbour"],
+  },
+  {
+    slug: "what-to-do-with-split-ac-units-when-moving-out-dubai",
+    title: "What to Do With Split AC Units When Moving Out in Dubai",
+    seoTitle: "What to Do With Split AC Units When Moving Out in Dubai",
+    excerpt:
+      "What to do with split AC units when moving out in Dubai: check lease ownership, hire a technician for refrigerant pump-down, patch walls and clear old units.",
+    category: "Eco & Recycling",
+    tags: ["Split AC", "Move Out", "Appliance Removal", "Refrigerant", "Dubai"],
+    coverImage: "/images/blog/old-appliance-disposal-routes-dubai-hero.webp",
+    coverImageAlt:
+      "Crew members in high-visibility vests inspecting and logging household appliances and electronics at a Dubai loading bay beside a collection truck",
+    publishedAt: "2026-12-02",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Check your Ejari, tenancy addendum and original handover photos before touching any wall-mounted split AC—many units belong to the landlord or were fitted under a restoration clause.",
+      "Never cut copper refrigerant pipes or vent gas into the air; an HVAC technician must pump down the refrigerant into the outdoor condenser before disconnecting.",
+      "Factor in wall patching, core-hole sealing, repainting and electrical isolation—taking an old split unit often costs more in reinstatement than it is worth.",
+      "Broken or unserviceable split AC units must go to an authorised appliance recovery route because of refrigerant gas, compressor oil and copper coils.",
+    ],
+    sections: [
+      {
+        heading: "What to do with split AC units when moving out in Dubai",
+        content: [
+          "Before moving out in Dubai, check your tenancy contract to confirm whether a split AC unit belongs to you or the landlord. If you installed it yourself for a maid's room, garage or garden office and must remove it—or if you own an old unit you are replacing—hire a qualified HVAC technician to pump down the refrigerant safely and isolate the power before unmounting the indoor fan coil and outdoor condenser. Never cut live copper lines yourself. Then patch and paint the wall brackets and core hole for handover, and send any unwanted unit through a licensed appliance recovery route. Checked on 02/12/2026.",
+          "Split AC questions come up constantly during move-outs in older villas across [Jumeirah](/areas/jumeirah) and townhouse extensions in [Arabian Ranches](/areas/arabian-ranches), where previous tenants often added a standalone 1.5-ton or 2-ton split unit to cool a converted store room, driver's room or glass pergola.",
+          "For the wider handover checklist covering curtains, wall brackets and tenant fixtures, see our [rental handover removal guide](/blog/what-to-remove-before-rental-handover-dubai).",
+        ],
+        callout: {
+          title: "Offer it to the landlord first",
+          text: "If you installed a working split AC in a maid's room or garage, ask the landlord in writing if they want to keep it at handover. Even giving the unit away for free can save you the cost of technician removal, wall plastering and repainting.",
+        },
+      },
+      {
+        heading: "Ownership, tenancy rules and when leaving it makes sense",
+        content: [
+          "Central chiller towers handle cooling through building FCU ducts, so split AC units usually appear only in villas, low-rise buildings, warehouses and converted outbuildings. Your starting point is always the move-in inventory and any written NOC you received when installing the unit.",
+          "If the unit is five or more years old, calculate the real cost of moving it: technician de-installation, transport, re-installation with fresh copper piping at the new property, plus patching the old wall. In many cases, the labour exceeds the second-hand value of an older non-inverter unit.",
+        ],
+        listItems: [
+          "Landlord-owned unit: leave it mounted, clean the washable filters and note any fault on the exit report—do not uninstall it.",
+          "Tenant-installed and landlord wants it removed: book an HVAC technician to decommission and cap the electrical spur, then arrange gypsum patching and matching paint.",
+          "Tenant-installed and landlord agrees to keep it: get a short WhatsApp or email confirmation stating no reinstatement charge applies for the brackets or core hole.",
+          "Broken unit you own: decommission safely and route both indoor and outdoor sections for certified refrigerant and metal recovery.",
+        ],
+        image: {
+          src: "/images/blog/separated-appliance-recycling-load-dubai.webp",
+          alt: "Crew members loading large appliances and sorted e-waste crates onto pallets and a tail-lift collection truck at a Dubai loading bay",
+        },
+      },
+      {
+        heading: "Why an HVAC technician must disconnect the unit first",
+        content: [
+          "Both the indoor evaporator and the outdoor condenser are linked by pressurised copper lines carrying refrigerant (commonly R410A or R32) and compressor oil, alongside a dedicated high-amperage isolator switch and condensate drain pipe.",
+          "Cutting those copper pipes with a hacksaw releases refrigerant gas—which is hazardous and environmentally damaging—and sprays compressor oil across exterior render or balcony tiles. A technician recovers or locks the refrigerant into the condenser, disconnects the power safely at the isolator, and unbolts the outdoor brackets without dropping a 35 kg condenser onto garden paving.",
+          "Once the technician has disconnected the unit, our [refrigerator and AC disposal guide](/blog/how-to-safely-dispose-of-refrigerators-ac-units-dubai) explains how sealed units are transported upright and processed for metal and refrigerant recovery.",
+        ],
+      },
+      {
+        heading: "Resale, trade-in or licensed disposal for old units",
+        content: [
+          "Working inverter split units that are under three years old can often be sold to used-appliance buyers or local villa maintenance contractors once properly pumped down. Older, noisy or corroded outdoor units rarely have resale value beyond scrap copper and steel.",
+          "If you are upgrading to a newer unit at your next villa, our [appliance trade-in options in Dubai guide](/blog/appliance-trade-in-options-dubai) explains what retailers will and will not take when installing a replacement.",
+        ],
+      },
+      {
+        heading: "Book collection for disconnected split AC units",
+        content: [
+          "Once your HVAC technician has pumped down and unmounted the indoor and outdoor units, our [appliance removal team](/services/appliance-removal-dubai) collects both sections cleanly from your villa or apartment and routes them through certified appliance recovery. Moving out of a full villa with appliances, furniture and garden items leaving together? Our [villa clearance service](/services/villa-clearance-dubai) handles the entire load in one booking.",
+          "[Send a photo of the disconnected AC units and access](/contact) for a fixed upfront quote.",
+        ],
+      },
+    ],
+    relatedServices: ["appliance-removal-dubai", "villa-clearance-dubai"],
+    relatedAreas: ["jumeirah", "arabian-ranches"],
+  },
+
+  {
     slug: "what-to-clear-out-before-a-villa-renovation-dubai",
     title: "What to Clear Out Before a Villa Renovation in Dubai",
     seoTitle: "What to Clear Out Before a Villa Renovation in Dubai",

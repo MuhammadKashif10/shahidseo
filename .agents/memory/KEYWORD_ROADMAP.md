@@ -1,6 +1,6 @@
 # Keyword Roadmap Status
 
-Last synchronized: **2026-12-01**
+Last synchronized: **2026-12-02**
 
 The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `keywords.md`; publication ownership is logged in `ARTICLE_REGISTRY.md`.
 
@@ -91,12 +91,12 @@ The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `
 |       74 |  25 | 30/11/2026   | `what to clear out before a villa renovation`                       | `/blog/what-to-clear-out-before-a-villa-renovation-dubai`                   | `/services/villa-clearance-dubai`       | Pre-works clear-out so contractors can start on day one                                | Written |
 |       75 |  25 | 30/11/2026   | `do furniture stores in dubai take away old furniture`              | `/blog/do-furniture-stores-take-away-old-furniture-dubai`                   | `/services/furniture-removal-dubai`     | How retailer take-back usually works and what to ask before buying                     | Written |
 |       76 |  25 | 30/11/2026   | `office reinstatement and make good in dubai`                       | `/blog/office-reinstatement-and-make-good-dubai`                            | `/services/office-cleanout-dubai`       | What lease reinstatement usually requires and what must be removed                     | Written |
-|       77 |  26 | 01/12/2026   | `end of school term clear out in dubai`                             | `/blog/end-of-school-term-clear-out-dubai`                                  | `/services/junk-removal-dubai`          | Uniforms, books, projects and outgrown kit before the winter break                     | Planned |
-|       78 |  26 | 01/12/2026   | `how to clear a terrace or balcony garden in dubai`                 | `/blog/how-to-clear-a-terrace-or-balcony-garden-dubai`                      | `/services/garden-waste-removal-dubai`  | Planters, soil and plants in towers without spilling or blocking drains                | Planned |
-|       79 |  26 | 01/12/2026   | `what to do with split ac units when moving out in dubai`           | `/blog/what-to-do-with-split-ac-units-when-moving-out-dubai`                | `/services/appliance-removal-dubai`     | Ownership, technician removal, refrigerant, wall repairs                               | Planned |
-|       80 |  27 | 02/12/2026   | `pre ramadan home clear out in dubai`                               | `/blog/pre-ramadan-home-clear-out-dubai`                                    | `/services/junk-removal-dubai`          | Clearing space before guests and iftar gatherings, timing during the month             | Planned |
-|       81 |  27 | 02/12/2026   | `how to arrange a villa clearance while you are abroad`             | `/blog/how-to-arrange-a-villa-clearance-while-you-are-abroad-dubai`         | `/services/villa-clearance-dubai`       | Remote access, keys, photo and video proof, sign-off                                   | Planned |
-|       82 |  27 | 02/12/2026   | `how to clear a spare room for a relative moving in`                | `/blog/how-to-clear-a-spare-room-for-a-relative-moving-in-dubai`            | `/services/house-clearance-dubai`       | Freeing space and storage for a long-stay family member                                | Planned |
+|       77 |  26 | 01/12/2026   | `end of school term clear out in dubai`                             | `/blog/end-of-school-term-clear-out-dubai`                                  | `/services/junk-removal-dubai`          | Uniforms, books, projects and outgrown kit before the winter break                     | Written |
+|       78 |  26 | 01/12/2026   | `how to clear a terrace or balcony garden in dubai`                 | `/blog/how-to-clear-a-terrace-or-balcony-garden-dubai`                      | `/services/garden-waste-removal-dubai`  | Planters, soil and plants in towers without spilling or blocking drains                | Written |
+|       79 |  26 | 01/12/2026   | `what to do with split ac units when moving out in dubai`           | `/blog/what-to-do-with-split-ac-units-when-moving-out-dubai`                | `/services/appliance-removal-dubai`     | Ownership, technician removal, refrigerant, wall repairs                               | Written |
+|       80 |  27 | 02/12/2026   | `pre ramadan home clear out in dubai`                               | `/blog/pre-ramadan-home-clear-out-dubai`                                    | `/services/junk-removal-dubai`          | Clearing space before guests and iftar gatherings, timing during the month             | Written |
+|       81 |  27 | 02/12/2026   | `how to arrange a villa clearance while you are abroad`             | `/blog/how-to-arrange-a-villa-clearance-while-you-are-abroad-dubai`         | `/services/villa-clearance-dubai`       | Remote access, keys, photo and video proof, sign-off                                   | Written |
+|       82 |  27 | 02/12/2026   | `how to clear a spare room for a relative moving in`                | `/blog/how-to-clear-a-spare-room-for-a-relative-moving-in-dubai`            | `/services/house-clearance-dubai`       | Freeing space and storage for a long-stay family member                                | Written |
 |       83 |  28 | 03/12/2026   | `how to clear a shared villa or co-living space in dubai`           | `/blog/how-to-clear-a-shared-villa-or-co-living-space-dubai`                | `/services/junk-removal-dubai`          | Multiple occupants, shared rooms, landlord rules                                       | Planned |
 |       84 |  28 | 03/12/2026   | `how to dispose of an old daybed and futon in dubai`                | `/blog/how-to-dispose-of-an-old-daybed-and-futon-dubai`                     | `/services/furniture-removal-dubai`     | Frames, mattresses and covers routed separately                                        | Planned |
 |       85 |  28 | 03/12/2026   | `school and nursery clear out in dubai`                             | `/blog/school-and-nursery-clear-out-dubai`                                  | `/services/office-cleanout-dubai`       | End-of-term furniture, equipment and records                                           | Planned |
@@ -113,8 +113,8 @@ The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `
 - Roadmap published: **30 (100%)**
 - Roadmap remaining: **0 (0%)**
 - Supplemental approved articles published: **157**
-- Total published articles: **230**
-- Service-support queue written: **75 / 90**
+- Total published articles: **236**
+- Service-support queue written: **81 / 90**
 - Phase 3: **100% (6/6)**
 - Phase 4: **100% (9/9)**
 - Phase 5: **100% (8/8)**
