@@ -51,10 +51,241 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "what-to-clear-out-before-a-villa-renovation-dubai",
+    title: "What to Clear Out Before a Villa Renovation in Dubai",
+    seoTitle: "What to Clear Out Before a Villa Renovation in Dubai",
+    excerpt:
+      "What to clear out before a villa renovation in Dubai so contractors can start on day one without billing delays, dust damage or mixed-waste surprises.",
+    category: "Moving & Clearance",
+    tags: ["Villa Renovation", "Villa Clearance", "Pre-Works", "Remodelling", "Dubai"],
+    coverImage: "/images/blog/long-empty-villa-clearance-dubai-hero.webp",
+    coverImageAlt:
+      "Two uniformed crew members in shoe covers and gloves inspecting dust-sheeted armchairs beside stacked boxes in a Dubai villa living room while a coordinator takes notes",
+    publishedAt: "2026-12-01",
+    readingTime: "7 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Empty every room in the work zone before day one—contractors charge day rates if their crew spends the first morning shifting old wardrobes and sofas.",
+      "Separate items you are keeping (packed and moved out or sealed in an untouched wing) from items leaving permanently before demolition begins.",
+      "Clear wall-mounted TVs, curtains, blinds, kitchen cabinetry contents and garden pots near external walls so trades can isolate power, water and plaster cleanly.",
+      "Keep pre-renovation household junk separate from contractor rubble so reusable furniture and appliances are not buried under gypsum and tile offcuts.",
+    ],
+    sections: [
+      {
+        heading: "What to clear out before a villa renovation",
+        content: [
+          "Before a villa renovation starts in Dubai, clear out all loose furniture, rugs, curtains, blinds, wall-mounted TVs, stored garage boxes and garden planters from every room and terrace included in the scope. Empty kitchen cupboards, bathroom vanities and built-in wardrobes completely, and disconnect appliances that are being replaced. Doing this before handover lets contractors erect dust barriers, isolate utilities and begin strip-out on day one without charging extra labour or risking damage to items you planned to keep. Checked on 01/12/2026.",
+          "Most villa owners focus on choosing tiles and signing off MEP drawings, then realise two days before the contractor arrives that the spare bedroom is still full of old mattresses and the maid's room holds six years of luggage and paint tins. In gated communities such as [Arabian Ranches](/areas/arabian-ranches) and [Emirates Hills](/areas/emirates-hills), security desks also require separate gate passes for your clearance crew and the fit-out contractor—trying to run both through the same morning window creates an immediate bottleneck.",
+          "If your project involves a full structural strip-out rather than a room-by-room refurbishment, our [villa demolition and rebuild clearance guide](/blog/how-to-clear-an-old-villa-before-demolition-or-rebuild-dubai) covers salvageable fixtures and contractor sequencing in more detail.",
+        ],
+        callout: {
+          title: "Do not leave household items for the demolition crew",
+          text: "Fit-out contractors rarely sort old sofas, fridges or clothes for donation or recycling. Anything left in the work zone usually goes straight into a mixed debris skip at your expense.",
+        },
+      },
+      {
+        heading: "Room-by-room pre-works clear-out checklist",
+        content: [
+          "Walk through the villa with the contractor's scope of works in hand and mark every room that trades will enter—not just the rooms being rebuilt, but the corridors, staircases and service entrances they will use to carry materials.",
+          "In kitchens and bathrooms, empty every drawer and under-sink cabinet, including cleaning chemicals and spare tiles from previous repairs. Plumbers cannot cap supply lines safely while boxes and detergent bottles are wedged under the trap. If old white goods are not being reused, have them disconnected and removed before the plumber and tiler arrive.",
+        ],
+        listItems: [
+          "Living and dining areas: remove sofas, dining tables, rugs, floor lamps, framed art and curtains; take down curtain tracks if walls are being skimmed or repainted.",
+          "Bedrooms and dressing rooms: strip beds, clear loose wardrobes and bedside tables, and empty built-in closets even if the carcass is staying—joinery dust works into every folded shirt.",
+          "Kitchen and utility room: empty pantry shelves, clear countertops, defrost and empty old fridges, and pull out freestanding washing machines or dishwashers marked for replacement.",
+          "Garage and external store: remove bicycles, shelving, old paint cans, spare tyres and stored boxes so the contractor has a dry staging area for new tiles and sanitary ware.",
+          "Garden and terrace: move patio furniture, pergolas, planters and irrigation timers clear of external walls where scaffolding, waterproofing or AC condenser work will happen.",
+        ],
+        image: {
+          src: "/images/blog/long-empty-villa-item-triage-dubai.webp",
+          alt: "Crew member in a high-visibility vest and gloves logging sorted piles of rolled rugs, curtains, electronics and garden fronds on a covered Dubai villa terrace",
+        },
+      },
+      {
+        heading: "What to do if you are living in part of the villa",
+        content: [
+          "When you are renovating only the kitchen, master suite or ground floor while staying in the house, the clear-out becomes a containment exercise. Everything coming out of the work zone must either leave the property for good or move to a sealed room that trades will not enter.",
+          "Do not stack kept furniture in the hallway or under the stairwell. Fine gypsum and marble-cutting dust travels under closed doors and ruins upholstery fabric and electronics. Either move kept pieces into a spare bedroom and tape the door perimeter once trades start, or arrange short-term storage before the first hammer swings.",
+          "Once the contractor begins breaking tiles or removing drywall, the material leaving the site changes category—our [construction and renovation waste guide](/blog/construction-and-renovation-waste-removal-dubai) explains how rubble, gypsum and timber offcuts are handled separately from household junk, and our [post-renovation cleanup guide](/blog/post-renovation-junk-and-debris-cleanup-guide-dubai) covers the final sweep before you move back in.",
+        ],
+      },
+      {
+        heading: "Sorting what stays, sells or leaves before trades arrive",
+        content: [
+          "Clearing a villa a week before works start gives you time to sell or donate usable pieces instead of paying to dump them. Kitchens, solid-wood dining sets, intact bathroom vanity mirrors and working split AC units often find buyers quickly when photographed in daylight before dust sheets go up.",
+          "Keep three clear zones on the terrace or driveway during triage: items moving to storage or another room, items confirmed for charity or buyer pickup with a fixed collection time, and everything else leaving on one clearance truck. If a buyer fails to show up 48 hours before the contractor's start date, move that item straight into the disposal load so it does not delay handover.",
+        ],
+      },
+      {
+        heading: "Book a pre-renovation villa clearance",
+        content: [
+          "Our [villa clearance team](/services/villa-clearance-dubai) clears unwanted furniture, appliances, garage clutter and garden items in a single scheduled slot so your contractor walks into a clean, empty work zone. For smaller single-room refreshes or a handful of bulky pieces, our [junk removal service](/services/junk-removal-dubai) handles targeted pickups without a full-house booking.",
+          "[Send photos of the rooms you are clearing and your target start date](/contact) for a fixed upfront quote.",
+        ],
+      },
+    ],
+    relatedServices: ["villa-clearance-dubai", "junk-removal-dubai"],
+    relatedAreas: ["arabian-ranches", "emirates-hills"],
+  },
+  {
+    slug: "do-furniture-stores-take-away-old-furniture-dubai",
+    title: "Do Furniture Stores in Dubai Take Away Old Furniture?",
+    seoTitle: "Do Furniture Stores in Dubai Take Away Old Furniture?",
+    excerpt:
+      "How furniture store take-away and trade-in offers work in Dubai, what retailers usually exclude at delivery, and how to clear your old piece on time.",
+    category: "Guides",
+    tags: ["Furniture Take-Back", "Old Furniture", "Delivery Day", "Retailer Policy", "Dubai"],
+    coverImage: "/images/blog/old-furniture-disposal-dubai-hero.webp",
+    coverImageAlt:
+      "Two uniformed crew members in green polo shirts and gloves pushing a shrink-wrapped wooden furniture stack on a four-wheel trolley into a padded Dubai apartment service lift",
+    publishedAt: "2026-12-01",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Most furniture stores in Dubai do not take away old furniture as standard; delivery crews are usually contracted only to bring in, assemble and remove new packaging.",
+      "A few mattress brands and select retailers run occasional buy-back or take-back promotions, almost always restricted to like-for-like items in clean, usable condition.",
+      "Retailer delivery teams rarely dismantle an old bed frame or wardrobe, and will usually refuse items with stains, pet damage, bed bugs or missing service-lift bookings.",
+      "Get any store take-back agreement in writing on your invoice before checkout—or book an independent removal slot for the morning before delivery.",
+    ],
+    sections: [
+      {
+        heading: "Do furniture stores in Dubai take away old furniture?",
+        content: [
+          "Most furniture stores in Dubai do not take away your old furniture when delivering a new order. Standard delivery teams are insured and scheduled only to unload, assemble and clear cardboard packaging from the new purchase. A small number of mattress retailers and seasonal store promotions offer like-for-like take-back or trade-in vouchers, usually for an extra fee and subject to condition checks, disassembly limits and advance booking. Checked on 01/12/2026.",
+          "Assuming the delivery van will simply load your old sofa on the return trip is one of the most common moving-day surprises in apartments across [Dubai Marina](/areas/dubai-marina) and [Jumeirah Village Circle](/areas/jumeirah-village-circle). Delivery drivers work on tight multi-drop routes with a truck already packed for the next six customers—they rarely have space, tools or authorisation to haul away a used sectional or king-size bed.",
+          "If you already have a delivery date locked in and need to time a separate crew around it, our [old item removal on new furniture delivery day guide](/blog/old-item-removal-on-new-furniture-delivery-day-dubai) walks through the exact slot sequencing.",
+        ],
+        callout: {
+          title: "Packaging removal is not furniture removal",
+          text: "When a showroom salesperson says 'our team clears everything after installation,' they almost always mean the cartons, foam corners and wrapping from the new piece—not your existing sofa or bed.",
+        },
+      },
+      {
+        heading: "When a Dubai retailer might offer take-back or trade-in",
+        content: [
+          "Occasional retailer schemes do exist, particularly during annual mattress campaigns, sofa trade-in events or sustainability drives. Even then, the rules are narrow and enforced by the driver at your door.",
+          "Before relying on a store promotion, ask the showroom for the written terms rather than a verbal assurance at the counter. If a driver rejects the old item on delivery morning, you are left with two sofas in a one-bedroom living room.",
+        ],
+        listItems: [
+          "Like-for-like rule: a mattress delivery may take one old mattress of the same size, but not a bed frame, headboard or extra side tables.",
+          "Cleanliness and hygiene: stained, torn, damp or pet-damaged upholstery is routinely refused on the spot, as are items with any sign of pests.",
+          "Already dismantled: store crews generally will not unbolt an old wardrobe or hydraulic storage bed—they expect the item to be flat, empty and ready near the door.",
+          "Separate fee or voucher cap: trade-in credits are often capped below the delivery and removal fee, and must be selected at checkout rather than requested on arrival.",
+          "Building access responsibility: you still need to book the tower service lift and security permit; drivers will not wait if the lift is unbooked.",
+        ],
+        image: {
+          src: "/images/blog/booked-sofa-removal-service-lift-dubai.webp",
+          alt: "Two uniformed crew members rolling a quilted and shrink-wrapped sofa on a flatbed trolley toward a padded Dubai apartment service lift while a security guard directs them",
+        },
+      },
+      {
+        heading: "What to ask at the showroom before you pay",
+        content: [
+          "Ask four direct questions before completing the order: Is old-item collection included on the invoice? Does it cover dismantling? What happens if the old piece does not fit in the lift assembled? And is the collection on the same vehicle or a separate booking?",
+          "If the salesperson hesitates or says 'just ask the driver when they arrive,' treat that as a no. Drivers in Dubai are measured on drop-off times and rarely have discretion to take unlogged cargo.",
+        ],
+      },
+      {
+        heading: "Better options when the store says no",
+        content: [
+          "If your old furniture is still solid, clean and odour-free, list it or arrange a charity handover a week before the new delivery. Our [where to donate used furniture in Dubai guide](/blog/where-to-donate-used-furniture-in-dubai) explains which organisations collect usable sofas, tables and wardrobes and how far ahead they book.",
+          "For worn, sagging, broken or oversized pieces that charities cannot accept, booking a dedicated pickup the day before—or an early morning slot ahead of a midday delivery—keeps the room clear for assembly. Our [large furniture disposal guide](/blog/how-to-dispose-of-large-furniture-in-dubai) covers the full set of legal routes across Dubai, including municipal limits and private collection.",
+        ],
+      },
+      {
+        heading: "Clear your old furniture before delivery arrives",
+        content: [
+          "Our [furniture removal team](/services/furniture-removal-dubai) dismantles old beds, wardrobes and sectional sofas inside the room, protects your floors and service lift, and clears everything in one visit. Need it gone before a delivery van arrives this afternoon? Ask about our [same-day junk removal slots](/services/same-day-junk-removal-dubai).",
+          "[Send a photo of the furniture you are replacing and your delivery date](/contact) for a fixed upfront quote.",
+        ],
+      },
+    ],
+    relatedServices: ["furniture-removal-dubai", "same-day-junk-removal-dubai"],
+    relatedAreas: ["dubai-marina", "jumeirah-village-circle"],
+  },
+  {
+    slug: "office-reinstatement-and-make-good-dubai",
+    title: "Office Reinstatement and Make Good in Dubai: What Must Go",
+    seoTitle: "Office Reinstatement and Make Good in Dubai: Clear-Out Guide",
+    excerpt:
+      "What office reinstatement and make good in Dubai usually requires at lease end, what must be removed before handover, and how to avoid deposit deductions.",
+    category: "Commercial & Office",
+    tags: ["Office Reinstatement", "Make Good", "Lease Handover", "Office Cleanout", "Dubai"],
+    coverImage: "/images/blog/occupied-office-clearance-dubai-20260919-hero.webp",
+    coverImageAlt:
+      "Two uniformed crew members moving a tall shelving unit through a bright Dubai high-rise office overlooking the skyline while staff work at desks nearby",
+    publishedAt: "2026-12-01",
+    readingTime: "7 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Read your tenancy contract's reinstatement clause and original handover condition report before moving a single desk—some landlords want bare shell, others want CAT-A.",
+      "Tenant additions—partitions, signage, reception desks, loose furniture, server racks and redundant cabling—almost always have to be removed unless agreed in writing.",
+      "Schedule furniture and IT clearance before the reinstatement contractor starts dismantling ceilings, flooring or drywall so usable assets are not damaged or mixed with rubble.",
+      "Book building management permits, loading-bay slots and out-of-hours lift access early—free zone and commercial towers enforce strict daytime movement bans.",
+    ],
+    sections: [
+      {
+        heading: "What office reinstatement and make good in Dubai requires",
+        content: [
+          "Office reinstatement—often called 'make good' in Dubai commercial leases—means returning a leased suite to the exact condition stated in your tenancy contract before the keys are handed back. Depending on whether you took a shell-and-core unit or a fitted CAT-A office, this usually requires removing all tenant furniture, IT hardware, signage, non-structural partitions, redundant data cabling and custom joinery, then repairing walls, ceilings and MEP connections to pass landlord inspection. Checked on 01/12/2026.",
+          "Across commercial hubs such as [Business Bay](/areas/business-bay) and [Dubai Internet City](/areas/dubai-internet-city), security deposits are frequently held back not because a tenant refused to clean, but because they left behind 'useful' workstations or glass partitions without a written waiver from the landlord. Unless the incoming tenant or building owner signs a retention letter, anything you installed or brought in counts as an unapproved leftover.",
+          "If your team is still working in the suite while you prepare for handover, our [clearing an occupied office guide](/blog/how-to-clear-an-office-while-staff-work-dubai) explains how to release zones in stages without halting operations.",
+        ],
+        callout: {
+          title: "Never assume the next tenant wants your fit-out",
+          text: "Even a pristine glass meeting room or bespoke reception counter will trigger a reinstatement charge if the landlord's dilapidation schedule requires an open floorplate. Always get retention agreements in writing.",
+        },
+      },
+      {
+        heading: "What you must remove vs what belongs to the landlord",
+        content: [
+          "Pull out your original lease handover photos and the landlord's exit inspection checklist. Separating tenant property from base-build infrastructure prevents accidentally stripping landlord equipment—or leaving tenant clutter behind.",
+          "For desks, chairs, filing cabinets and meeting tables that are still serviceable, our [old office furniture during relocation guide](/blog/what-to-do-with-old-office-furniture-during-relocation) covers resale, donation and material recovery routes before the strip-out team arrives.",
+        ],
+        listItems: [
+          "Must usually go: workstations, task chairs, reception counters, freestanding storage, breakroom appliances, branded wall logos, window frosting, whiteboards and TV brackets.",
+          "IT and cabling: server racks, UPS batteries, desk phones, routers, access-control readers you installed, and loose Cat6/fibre patch leads above ceiling tiles if required by the lease.",
+          "Tenant fit-out: drywall or demountable glass partitions, raised floor cutouts for extra floor boxes, custom feature lighting and acoustic wall panels.",
+          "Must usually stay: base-build fire sprinklers, smoke detectors, main HVAC grilles and diffusers, emergency exit signs, DB boards and landlord-supplied pantry or WC fixtures.",
+        ],
+        image: {
+          src: "/images/blog/office-zone-release-dubai-20260919-body.webp",
+          alt: "Uniformed crew member coiling desk cables beside a facility manager holding a tablet in a Dubai office overlooking the skyline, with a rolling cart holding a desktop tower and monitor",
+        },
+      },
+      {
+        heading: "Sequencing clearance before strip-out works",
+        content: [
+          "The cleanest make-good projects run in three distinct phases: IT and document decommissioning first, loose furniture and appliance clearance second, and contractor strip-out and repainting third. Running all three in the same week creates chaos in the loading bay and turns recoverable desks and electronics into damaged skip waste.",
+          "If you are moving to a smaller suite rather than closing altogether, our [downsizing a small office guide](/blog/how-to-downsize-a-small-office-in-dubai) covers how to audit what fits the new floorplan before clearing the surplus.",
+          "Keep e-waste and confidential paper archives out of general contractor skips. Drives, servers and archive boxes should be logged, cleared and routed separately before trades begin pulling down ceiling grids.",
+        ],
+      },
+      {
+        heading: "Building permits, NOCs and loading-bay timing",
+        content: [
+          "Commercial towers and free zone authorities in Dubai enforce tight logistics rules. Most Grade-A buildings restrict bulky furniture and debris movement to evenings or weekends, require a move-out permit or fit-out NOC, and ask for a refundable security deposit and third-party liability insurance from any contractor working on site.",
+          "Confirm whether the building requires a specific waste-transfer note or diversion record for commercial clearances, and verify the service-lift height and loading-bay vehicle clearance before booking a 3-ton truck. One missed permit can push your handover past the lease expiry date and trigger holdover rent.",
+        ],
+      },
+      {
+        heading: "Book a commercial office cleanout before handover",
+        content: [
+          "Our [office cleanout team](/services/office-cleanout-dubai) clears surplus desks, chairs, shelving, IT equipment and pantry appliances ahead of your reinstatement contractor, working cleanly within evening or weekend loading-bay windows. For mixed commercial clutter or urgent pre-inspection pickups, our [junk removal service](/services/junk-removal-dubai) handles fast, scheduled clearances.",
+          "[Send your floorplan, item list and handover deadline](/contact) for a fixed upfront quote.",
+        ],
+      },
+    ],
+    relatedServices: ["office-cleanout-dubai", "junk-removal-dubai"],
+    relatedAreas: ["business-bay", "dubai-internet-city"],
+  },
+
+  {
     slug: "how-to-dispose-of-an-old-fridge-in-dubai",
     title: "How to Dispose of an Old Fridge in Dubai",
     seoTitle: "How to Dispose of an Old Fridge in Dubai Safely",
-    excerpt: "Learn how to prepare an old fridge for collection in Dubai, protect floors, manage connected water lines and route the appliance through an appropriate recycling or disposal service.",
+    excerpt:
+      "Learn how to prepare an old fridge for collection in Dubai, protect floors, manage connected water lines and route the appliance through an appropriate recycling or disposal service.",
     category: "Eco & Recycling",
     tags: ["Fridge Disposal", "Appliance Removal", "E-Waste", "Dubai"],
     coverImage: "/images/blog/fridge-removal-dubai-hero.webp",
@@ -69,18 +300,35 @@ export const BLOG_POSTS: BlogPost[] = [
       "Use a collection service that can direct appliances to an appropriate recovery facility instead of leaving them beside communal bins.",
     ],
     sections: [
-      { heading: "Prepare the fridge before collection", content: [
-        "To dispose of an old fridge in Dubai, remove food, switch the appliance off, defrost it and dry the interior before the pickup. Secure loose shelves and drawers separately so they do not slide out during handling. Keep the doors secured for transport, but do not leave an unused refrigerator accessible to children.",
-        "If the fridge has a water dispenser or ice maker, close the supply valve and disconnect the line only if you can do so safely. A built-in unit or stubborn connection may need an appliance technician. Do not cut pipes or handle refrigerant components yourself.",
-      ], callout: { title: "Protect the route", text: "Put down a runner or protective board after sweeping away grit. Fridges are heavy, and a small stone trapped under a trolley wheel can scratch tile or stone." } },
-      { heading: "Measure access and plan the move", content: [
-        "Measure the appliance at its widest points, then check the kitchen exit, corridor turns, lift door and lift interior. Include handles and any protruding fittings. Send these measurements with photos when requesting a quote so the crew can plan the right equipment.",
-        "Our [appliance removal service](/services/appliance-removal-dubai) can collect the appliance from your home. For other unwanted household items, see our [appliance disposal guide](/blog/how-to-dispose-of-old-appliances-in-dubai).",
-      ], image: { src: "/images/blog/fridge-removal-preparation-dubai.webp", alt: "Refrigerator shelves and drawers removed while a technician closes its water valve" } },
-      { heading: "Choose a responsible collection route", content: [
-        "Ask the collector where the appliance will go and whether the price includes removal from inside the property. Refrigerators contain recoverable metals and components that should be handled through an appropriate facility. Avoid leaving a fridge in a hallway, beside a communal bin or on the pavement; it can obstruct access and may breach building or community rules.",
-        "Send photos of the fridge, stairs or lift, and the collection point through our [contact page](/contact) for an upfront quote.",
-      ] },
+      {
+        heading: "Prepare the fridge before collection",
+        content: [
+          "To dispose of an old fridge in Dubai, remove food, switch the appliance off, defrost it and dry the interior before the pickup. Secure loose shelves and drawers separately so they do not slide out during handling. Keep the doors secured for transport, but do not leave an unused refrigerator accessible to children.",
+          "If the fridge has a water dispenser or ice maker, close the supply valve and disconnect the line only if you can do so safely. A built-in unit or stubborn connection may need an appliance technician. Do not cut pipes or handle refrigerant components yourself.",
+        ],
+        callout: {
+          title: "Protect the route",
+          text: "Put down a runner or protective board after sweeping away grit. Fridges are heavy, and a small stone trapped under a trolley wheel can scratch tile or stone.",
+        },
+      },
+      {
+        heading: "Measure access and plan the move",
+        content: [
+          "Measure the appliance at its widest points, then check the kitchen exit, corridor turns, lift door and lift interior. Include handles and any protruding fittings. Send these measurements with photos when requesting a quote so the crew can plan the right equipment.",
+          "Our [appliance removal service](/services/appliance-removal-dubai) can collect the appliance from your home. For other unwanted household items, see our [appliance disposal guide](/blog/how-to-dispose-of-old-appliances-in-dubai).",
+        ],
+        image: {
+          src: "/images/blog/fridge-removal-preparation-dubai.webp",
+          alt: "Refrigerator shelves and drawers removed while a technician closes its water valve",
+        },
+      },
+      {
+        heading: "Choose a responsible collection route",
+        content: [
+          "Ask the collector where the appliance will go and whether the price includes removal from inside the property. Refrigerators contain recoverable metals and components that should be handled through an appropriate facility. Avoid leaving a fridge in a hallway, beside a communal bin or on the pavement; it can obstruct access and may breach building or community rules.",
+          "Send photos of the fridge, stairs or lift, and the collection point through our [contact page](/contact) for an upfront quote.",
+        ],
+      },
     ],
     relatedServices: ["appliance-removal-dubai", "junk-removal-dubai"],
   },

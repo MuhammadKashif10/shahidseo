@@ -230,12 +230,14 @@ _Objective: Support the homepage and every service page with long-tail informati
 
 ---
 
-## 4. Publication Progress (Updated 2026-11-28)
+## 4. Publication Progress (Updated 2026-12-01)
 
 - Published roadmap articles: **30 / 30 (complete)**
 - Published supplemental approved articles: **157**
-- Total published blog articles: **226**
-- Phase 7 service-support queue: **72 / 90 written**
+- Total published blog articles: **230**
+- Phase 7 service-support queue: **75 / 90 written**
+- Published on 2026-12-01: **3**
+- Published on 2026-11-29: **1**
 - Published on 2026-11-28: **3**
 - Published on 2026-11-27: **3**
 - Published on 2026-11-26: **3**
@@ -276,7 +278,7 @@ _Objective: Support the homepage and every service page with long-tail informati
 - Phase 5 moving, tenancy and decluttering lifecycle: **8 / 8 complete (100%)**
 - Phase 6 PAA and question-based content: **7 / 7 complete (100%)**
 - Published today: **3**
-- Next approved priority: **Day 25 (30/11/2026): what to clear out before a villa renovation, whether furniture stores in Dubai take away old furniture, and office reinstatement and make good.**
+- Next approved priority: **Day 26 (01/12/2026): end of school term clear out in Dubai, how to clear a terrace or balcony garden in Dubai, and what to do with split AC units when moving out in Dubai.**
 
 | Roadmap item       | Primary keyword                                                           | Status    | Published  |
 | ------------------ | ------------------------------------------------------------------------- | --------- | ---------- |
