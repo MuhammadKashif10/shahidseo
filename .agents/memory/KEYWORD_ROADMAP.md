@@ -1,6 +1,6 @@
 # Keyword Roadmap Status
 
-Last synchronized: **2026-12-02**
+Last synchronized: **2026-12-03**
 
 The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `keywords.md`; publication ownership is logged in `ARTICLE_REGISTRY.md`.
 
@@ -97,8 +97,8 @@ The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `
 |       80 |  27 | 02/12/2026   | `pre ramadan home clear out in dubai`                               | `/blog/pre-ramadan-home-clear-out-dubai`                                    | `/services/junk-removal-dubai`          | Clearing space before guests and iftar gatherings, timing during the month             | Written |
 |       81 |  27 | 02/12/2026   | `how to arrange a villa clearance while you are abroad`             | `/blog/how-to-arrange-a-villa-clearance-while-you-are-abroad-dubai`         | `/services/villa-clearance-dubai`       | Remote access, keys, photo and video proof, sign-off                                   | Written |
 |       82 |  27 | 02/12/2026   | `how to clear a spare room for a relative moving in`                | `/blog/how-to-clear-a-spare-room-for-a-relative-moving-in-dubai`            | `/services/house-clearance-dubai`       | Freeing space and storage for a long-stay family member                                | Written |
-|       83 |  28 | 03/12/2026   | `how to clear a shared villa or co-living space in dubai`           | `/blog/how-to-clear-a-shared-villa-or-co-living-space-dubai`                | `/services/junk-removal-dubai`          | Multiple occupants, shared rooms, landlord rules                                       | Planned |
-|       84 |  28 | 03/12/2026   | `how to dispose of an old daybed and futon in dubai`                | `/blog/how-to-dispose-of-an-old-daybed-and-futon-dubai`                     | `/services/furniture-removal-dubai`     | Frames, mattresses and covers routed separately                                        | Planned |
+|       83 |  28 | 03/12/2026   | `how to clear a shared villa or co-living space in dubai`           | `/blog/how-to-clear-a-shared-villa-or-co-living-space-dubai`                | `/services/junk-removal-dubai`          | Multiple occupants, shared rooms, landlord rules                                       | Written |
+|       84 |  28 | 03/12/2026   | `how to dispose of an old daybed and futon in dubai`                | `/blog/how-to-dispose-of-an-old-daybed-and-futon-dubai`                     | `/services/furniture-removal-dubai`     | Frames, mattresses and covers routed separately                                        | Written |
 |       85 |  28 | 03/12/2026   | `school and nursery clear out in dubai`                             | `/blog/school-and-nursery-clear-out-dubai`                                  | `/services/office-cleanout-dubai`       | End-of-term furniture, equipment and records                                           | Planned |
 |       86 |  29 | 04/12/2026   | `what to do with items the seller left in your new villa`           | `/blog/what-to-do-with-items-the-seller-left-in-your-new-villa-dubai`       | `/services/villa-clearance-dubai`       | Buyer taking possession: documenting, contacting the seller, clearing                  | Planned |
 |       87 |  29 | 04/12/2026   | `how to dispose of old bar stools and counter chairs in dubai`      | `/blog/how-to-dispose-of-old-bar-stools-and-counter-chairs-dubai`           | `/services/furniture-removal-dubai`     | Metal, timber and upholstered stools; sets vs singles                                  | Planned |
@@ -113,8 +113,8 @@ The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `
 - Roadmap published: **30 (100%)**
 - Roadmap remaining: **0 (0%)**
 - Supplemental approved articles published: **157**
-- Total published articles: **236**
-- Service-support queue written: **81 / 90**
+- Total published articles: **238**
+- Service-support queue written: **83 / 90**
 - Phase 3: **100% (6/6)**
 - Phase 4: **100% (9/9)**
 - Phase 5: **100% (8/8)**

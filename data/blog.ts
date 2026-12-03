@@ -51,6 +51,171 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-clear-a-shared-villa-or-co-living-space-dubai",
+    title: "How to Clear a Shared Villa or Co-Living Space in Dubai",
+    seoTitle: "Clear a Shared Villa or Co-Living Space in Dubai | Guide",
+    excerpt:
+      "How to clear a shared villa or co-living space in Dubai: map private rooms and common areas, check landlord and operator rules, and settle leftovers fairly.",
+    category: "Moving & Clearance",
+    tags: ["Shared Villa", "Co-Living", "Housemates", "Move-Out", "Dubai"],
+    coverImage: "/images/blog/move-out-junk-sorting-dubai.webp",
+    coverImageAlt:
+      "Labelled moving boxes, a dismantled wooden bed frame, plastic recycling crates and boxed monitors staged in the bright living room of a Dubai villa",
+    publishedAt: "2026-12-03",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Split the villa into three zones—private rooms, shared indoor spaces and outdoor or service areas—and give each zone one named person who signs off what leaves.",
+      "Check the landlord's or co-living operator's inventory before anything goes on the truck; beds, wardrobes and fridges in furnished rooms usually belong to them, not you.",
+      "Give departed housemates a written deadline, with photos, before their leftover belongings are cleared, and hand anything valuable or containing personal data to the landlord.",
+      "Clear private rooms as each person leaves, but leave the kitchen, lounge and garden until the last occupant is out or the handover date is fixed.",
+    ],
+    sections: [
+      {
+        heading: "How to clear a shared villa or co-living space in Dubai",
+        content: [
+          "To clear a shared villa or co-living space in Dubai, first confirm what belongs to the landlord or operator, then divide the property into private rooms, shared indoor areas and outdoor or service spaces. Each occupant clears their own room, one person coordinates the common areas, and everything is collected in a single booked visit. Checked on 03/12/2026.",
+          "Shared villas in older parts of [Jumeirah](/areas/jumeirah) and newer townhouse clusters in [Al Furjan](/areas/al-furjan) rarely empty out on one day. One housemate flies home in November, another moves to a studio in January, and the person who signed the lease is left with three broken desk chairs, a hallway sofa nobody claims and a garden store full of bikes from people who left two years ago. The clear-out stalls not because of volume, but because nobody is sure what they are allowed to throw away.",
+        ],
+        callout: {
+          title: "Find out whose furniture it actually is",
+          text: "Co-living operators and landlords who let furnished rooms usually supply the bed, mattress, wardrobe, desk and shared fridge. Removing those by mistake can cost a deposit. Pull out the room agreement or move-in inventory and mark landlord-owned items with tape before anyone starts packing.",
+        },
+      },
+      {
+        heading: "Draw a three-zone map before anyone starts bagging",
+        content: [
+          "A shared home has more grey areas than a family villa, so write the map down—a simple message in the house group chat is enough. Name each zone, list the bulky items in it and put one person's name next to it. That person decides what stays, what goes and who pays for it.",
+        ],
+        listItems: [
+          "Private rooms: each occupant empties their own bedroom and en-suite, including under-bed storage and the top of the wardrobe, before their own move-out date.",
+          "Shared indoor spaces: kitchen, lounge, dining area and laundry, where duplicate kettles, toasters, airers and mismatched chairs build up over several tenancies.",
+          "Outdoor and service areas: garden, roof terrace, driver's or maid's room, store cupboards and the parking bay, which often hold items from occupants who left long ago.",
+          "Landlord or operator items: anything on the inventory stays in place, even if it is worn, unless the landlord confirms in writing that it can be removed.",
+        ],
+      },
+      {
+        heading: "Landlord, operator and community rules that change the job",
+        content: [
+          "Before booking anything, ask the landlord or co-living operator three questions: which items are theirs, whether any added fixtures need reinstating, and who arranges the community gate pass. Many villa communities only issue contractor access through the registered tenant or owner, so the housemate whose name is on the tenancy contract usually has to request it.",
+          "If previous occupants added partition walls, extra locks, wall-mounted shelving or makeshift room dividers, do not let a clearance crew pull them out on the day without the landlord's written approval. Reinstating the original layout is a landlord and tenant decision, and partition work may need a fit-out or maintenance contractor rather than a junk removal team.",
+          "Money is usually the next sticking point. Our guide on [splitting junk removal costs with flatmates](/blog/how-to-split-junk-removal-costs-with-flatmates-dubai) covers fair formulas for personal versus shared items, so agree that before anyone books a truck.",
+        ],
+        image: {
+          src: "/images/blog/combined-item-truck-volume-quote-dubai.webp",
+          alt: "Crew member measuring a grey armchair with a tape and tablet while colleagues load boxes, timber bed rails and bags into a collection truck outside a Dubai residence",
+        },
+      },
+      {
+        heading: "What to do with things a former housemate left behind",
+        content: [
+          "Almost every shared villa has a room or cupboard full of belongings from someone who has already moved out. Photograph each item, post the photos in the group chat or send them directly, and give a clear written deadline for collection—two weeks is common and reasonable. Keep a screenshot of the message and any reply.",
+          "When the deadline passes, separate anything with obvious value or personal data—passports, documents, laptops, phones, jewellery, hard drives—and hand it to the landlord or keep it securely rather than putting it on the truck. Ordinary clutter such as worn bedding, broken fans and cheap furniture can then be cleared with the rest of the house.",
+          "If you are the incoming tenant and found the villa already full of someone else's things, that is a different situation; our guide on [items left behind by a previous tenant](/blog/what-to-do-with-items-left-by-previous-tenant-dubai) covers documenting and raising it with the landlord.",
+        ],
+      },
+      {
+        heading: "Clear the private rooms first and the common areas last",
+        content: [
+          "The order matters in a shared home. Each bedroom should be cleared as its occupant leaves, so the room can be cleaned and re-let or handed over. The kitchen, lounge and garden stay usable until the last person is out, then get cleared in one go a few days before the handover inspection.",
+          "When the shared areas are finally cleared, work from the back of the villa forward: garden store and roof first, then the [driver's room and outhouse](/blog/how-to-clear-a-villa-drivers-room-and-outhouse-dubai), then kitchen appliances and loose furniture. Empty the shared fridge and freezer at least a day before collection so it can be defrosted and wiped, and keep cleaning products in a separate box so they are not loaded by mistake.",
+          "If you are the landlord turning the villa around for the next group of tenants, our guide on [clearing junk between tenancies](/blog/junk-removal-for-landlords-between-tenants-dubai) covers inspection timing and re-letting.",
+        ],
+      },
+      {
+        heading: "Book one coordinated pickup for the whole house",
+        content: [
+          "Our [junk removal team](/services/junk-removal-dubai) clears shared rooms, abandoned belongings, broken appliances and garden clutter in a single visit, and our [villa clearance service](/services/villa-clearance-dubai) handles full handovers when the entire house is being emptied for the landlord.",
+          "[Send a photo of each zone and your handover date](/contact) for a fixed upfront quote that the house can split before the crew arrives.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "villa-clearance-dubai"],
+    relatedAreas: ["jumeirah", "al-furjan"],
+  },
+  {
+    slug: "how-to-dispose-of-an-old-daybed-and-futon-dubai",
+    title: "How to Dispose of an Old Daybed and Futon in Dubai",
+    seoTitle: "Dispose of an Old Daybed or Futon in Dubai: Split It Right",
+    excerpt:
+      "How to dispose of an old daybed and futon in Dubai: separate the frame, futon mattress, trundle and covers so each part goes to resale, recycling or disposal.",
+    category: "Guides",
+    tags: ["Daybed", "Futon", "Furniture Disposal", "Mattress", "Dubai"],
+    coverImage: "/images/blog/mattress-disposal-dubai-hero.webp",
+    coverImageAlt:
+      "Two uniformed crew members carrying a plastic-wrapped mattress along a marble hallway towards a tower service elevator in Dubai",
+    publishedAt: "2026-12-03",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Treat a daybed or futon as three separate items—frame, mattress and covers—because each part has a different route out of your home.",
+      "Lock a folding futon frame flat with straps or tape before lifting it; the hinge mechanism can snap shut on fingers mid-carry.",
+      "Used futon and trundle mattresses are rarely accepted by charities, so offer the frame and washed covers for reuse and route the mattress separately.",
+      "Pull the trundle out and dismantle the side rails before booking the service lift; most daybeds then fit in a standard lift car.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of an old daybed and futon in Dubai",
+        content: [
+          "To dispose of an old daybed and futon in Dubai, split it into parts: the frame (metal or timber), the mattress or futon pad, and the covers and cushions. Sell or donate the set whole only if the frame is sound and the mattress is clean; otherwise route the frame to metal or wood recycling, the mattress separately and the washed covers to textile reuse. Checked on 03/12/2026.",
+          "Daybeds and futons tend to live in rooms that do two jobs—a studio in [Jumeirah Village Circle](/areas/jumeirah-village-circle) where the futon is the sofa by day, a study that doubles as a guest room, or a converted maid's room in a [Dubai Marina](/areas/dubai-marina) apartment. That dual use is why they wear out unevenly: the frame often outlasts a flattened, sagging mattress by years.",
+        ],
+        callout: {
+          title: "Lock a futon frame flat before you lift it",
+          text: "Bi-fold and click-clack futon frames are spring- or hinge-loaded. Lay the frame flat, wrap a ratchet strap or several turns of packing tape around it, and only then carry it. An unsecured frame can fold in a corridor and trap fingers against the wall.",
+        },
+      },
+      {
+        heading: "Work out what kind of daybed or futon you have",
+        content: [
+          "The disposal route depends on construction more than on the label the shop used. Take two minutes to check the frame material and how the mattress sits on it.",
+        ],
+        listItems: [
+          "Metal daybed: a powder-coated steel frame with a link-spring or mesh deck; light, easy to dismantle and fully recyclable as scrap metal.",
+          "Timber daybed: solid wood or pine with slats; solid timber recycles well, while MDF or laminated particleboard versions usually cannot be reused once the joints loosen.",
+          "Daybed with a trundle: a second, lower bed on castors with its own thin mattress, which doubles the mattress count and must come out before the frame is moved.",
+          "Futon sofa frame: a bi-fold or tri-fold wooden or metal frame with a thick, heavy cotton or foam mattress that folds into a seat.",
+          "Floor futon: a Japanese-style mattress with no frame at all, which is handled like any other mattress.",
+        ],
+      },
+      {
+        heading: "Route the frame, mattress and covers separately",
+        content: [
+          "Metal frames go straight to scrap metal recovery, and solid timber frames can be reused or recycled as wood. Bag the bolts, Allen keys and castors together and tape the bag to a side rail so nothing scatters in the lift.",
+          "Futon mattresses are dense, layered and heavier than they look, and in Dubai apartments they absorb moisture from air conditioning and humid nights. Most charities will not take a used mattress for hygiene reasons, so plan to route it with other bedding waste—our [mattress disposal guide](/blog/how-to-dispose-of-an-old-mattress-in-dubai) explains the recycling options and how to wrap one for a tower pickup.",
+          "Removable futon covers and bolster cushions can often be washed and passed on. Intact covers suit donation; torn or faded ones belong in textile recycling, covered in our [clothes and textiles disposal guide](/blog/how-to-dispose-of-old-clothes-and-textiles-dubai).",
+        ],
+        image: {
+          src: "/images/blog/sofa-material-separation-dubai.webp",
+          alt: "Workers in hard hats separating an upholstered seat into timber frame pieces, steel springs, foam blocks and fabric covers in labelled bins at a Dubai recycling facility",
+        },
+      },
+      {
+        heading: "When the whole set is worth selling or donating",
+        content: [
+          "A sturdy metal or solid-wood daybed in good condition sells well on local marketplaces, especially in the run-up to school terms and when relatives visit in winter. Photograph the frame without the mattress, list the measurements, and say clearly whether the trundle is included—buyers often want the frame only and bring their own mattress.",
+          "For donation, send photos first and ask whether the organisation accepts the frame and mattress together or the frame alone. Our [furniture donation guide](/blog/where-to-donate-used-furniture-in-dubai) lists the kinds of organisations that collect in Dubai and what they usually turn away.",
+        ],
+      },
+      {
+        heading: "Getting a daybed or futon out of an apartment",
+        content: [
+          "Strip the bedding, roll the trundle out and lift its mattress off first. Most daybeds then come apart into a back panel, two end panels and the deck—our [bed frame dismantling guide](/blog/how-to-dispose-of-an-old-bed-frame-in-dubai) covers rusted bolts and glued joints. Futon frames usually separate at the seat and back hinges once the mattress is off.",
+          "Roll or fold the futon mattress and strap it so it does not flop open in the lift, and wrap it in plastic if it is going down a shared corridor. Book the service lift in advance; with the frame flat-packed, a daybed and futon together usually take one lift trip.",
+        ],
+      },
+      {
+        heading: "Clear an old daybed or futon in one visit",
+        content: [
+          "Our [furniture removal team](/services/furniture-removal-dubai) dismantles daybeds, futon frames and trundles and routes each part separately, and our [bulky item collection](/services/bulky-item-removal-dubai) can take the mattress alongside other large pieces in the same slot.",
+          "[Send a photo of the daybed or futon and your building's lift details](/contact) for a fixed upfront price.",
+        ],
+      },
+    ],
+    relatedServices: ["furniture-removal-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["jumeirah-village-circle", "dubai-marina"],
+  },
+  {
     slug: "pre-ramadan-home-clear-out-dubai",
     title: "Pre-Ramadan Home Clear Out in Dubai: Hosting Space and Timing",
     seoTitle: "Pre Ramadan Home Clear Out in Dubai: Space & Timing Guide",

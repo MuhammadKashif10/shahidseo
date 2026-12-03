@@ -230,12 +230,13 @@ _Objective: Support the homepage and every service page with long-tail informati
 
 ---
 
-## 4. Publication Progress (Updated 2026-12-02)
+## 4. Publication Progress (Updated 2026-12-03)
 
 - Published roadmap articles: **30 / 30 (complete)**
 - Published supplemental approved articles: **157**
-- Total published blog articles: **233**
-- Phase 7 service-support queue: **78 / 90 written**
+- Total published blog articles: **238**
+- Phase 7 service-support queue: **83 / 90 written**
+- Published on 2026-12-03: **2**
 - Published on 2026-12-02: **3**
 - Published on 2026-12-01: **3**
 - Published on 2026-11-29: **1**
@@ -278,8 +279,8 @@ _Objective: Support the homepage and every service page with long-tail informati
 - Phase 4 regulatory and recycling pillars: **9 / 9 complete**
 - Phase 5 moving, tenancy and decluttering lifecycle: **8 / 8 complete (100%)**
 - Phase 6 PAA and question-based content: **7 / 7 complete (100%)**
-- Published today: **3**
-- Next approved priority: **Day 27 (02/12/2026): pre-Ramadan home clear out in Dubai, how to arrange a villa clearance while you are abroad, and how to clear a spare room for a relative moving in.**
+- Published today: **2**
+- Next approved priority: **Day 28 (03/12/2026) remainder: school and nursery clear out in Dubai; then Day 29 (04/12/2026): what to do with items the seller left in your new villa, how to dispose of old bar stools and counter chairs, and what to do with a broken appliance under warranty.**
 
 | Roadmap item       | Primary keyword                                                           | Status    | Published  |
 | ------------------ | ------------------------------------------------------------------------- | --------- | ---------- |
