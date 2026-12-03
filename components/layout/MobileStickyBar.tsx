@@ -1,4 +1,5 @@
-import { Phone, MessageCircle } from "lucide-react";
+import { Phone } from "lucide-react";
+import { WhatsAppGlyph } from "./FloatingWhatsApp";
 import { telHref, waHref } from "@/data/contact";
 
 export function MobileStickyBar() {
@@ -14,9 +15,9 @@ export function MobileStickyBar() {
         href={waHref}
         target="_blank"
         rel="noreferrer"
-        className="flex items-center justify-center gap-2 bg-primary py-3 text-xs font-semibold text-primary-foreground sm:text-sm"
+        className="flex items-center justify-center gap-2 bg-[#25D366] py-3 text-xs font-semibold text-white sm:text-sm"
       >
-        <MessageCircle className="h-4 w-4" /> WhatsApp
+        <WhatsAppGlyph className="h-5 w-5" /> WhatsApp
       </a>
     </div>
   );
