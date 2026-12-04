@@ -51,6 +51,253 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "school-and-nursery-clear-out-dubai",
+    title: "School and Nursery Clear Out in Dubai: An End-of-Term Plan",
+    seoTitle: "School and Nursery Clear Out in Dubai | End-of-Term Plan",
+    excerpt:
+      "A school and nursery clear out in Dubai goes smoothly when furniture, play equipment, devices and records leave on separate routes, timed around term dates.",
+    category: "Commercial & Office",
+    tags: ["School Clear Out", "Nursery", "End of Term", "Records", "Dubai"],
+    coverImage: "/images/blog/occupied-office-clearance-dubai-20260919-hero.webp",
+    coverImageAlt:
+      "Two crew members moving an empty white shelving unit along an office corridor in Dubai while staff keep working at their desks",
+    publishedAt: "2026-12-04",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Audit every room before the last day of term, while teachers can still say which tables, mats and resources are finished.",
+      "Records and devices never travel with furniture: student files, assessments and staff paperwork follow your retention policy and are shredded with a certificate.",
+      "Offer sound furniture and resources to other schools or charities first, but do not donate cracked soft-play mats, wobbly chairs or anything recalled.",
+      "Book the collection for the first days of the break, before painters, carpet fitters and maintenance contractors need the rooms.",
+    ],
+    sections: [
+      {
+        heading: "How a school and nursery clear out in Dubai works",
+        content: [
+          "A school and nursery clear out in Dubai works best as three separate streams: furniture and equipment that can be reused, worn items that need recycling or disposal, and records or devices that hold children's data. Walk the building before term ends, tag each item, and book collection for the first days of the break, when no children are on site.",
+          "The winter break, which for most Dubai private schools covers roughly three weeks around the new year, is the tightest window. The summer break is longer but busier, because it is also when fit-out contractors, deep cleaners and new furniture deliveries are booked. Business managers who leave the clear-out until the break has started usually find the classroom they need to repaint still stacked with broken chairs.",
+        ],
+        callout: {
+          title: "Records are not junk",
+          text: "Pupil files, assessment papers, medical forms, safeguarding notes and staff records stay out of the clear-out entirely. Decide what your retention policy and regulator require you to keep, archive that, and send the rest for certified shredding as its own job.",
+        },
+      },
+      {
+        heading: "Audit every room before the last day of term",
+        content: [
+          "Ask each teacher or room leader to tag what is finished with coloured tape or a simple sticker while children are still in school. They know which tables wobble, which storage trolleys have lost their wheels and which resources have not left the cupboard in two years. Then collate the tags into one list by room, with a rough count, so the quote and the crew size are right first time.",
+        ],
+        listItems: [
+          "Classrooms: stacking chairs with cracked shells, tables with broken height adjusters, old whiteboards and pinboards, worn rugs and carpet tiles.",
+          "Nursery rooms: split soft-play mats, sleep mats, toy kitchens, plastic playhouses, low shelving and baby-room furniture that no longer meets your setting's needs.",
+          "Outdoor areas: sun-faded climbing frames, cracked ride-on toys, broken sandpit covers and shade structures that have reached the end of their life.",
+          "Staff and admin areas: old desks, filing cabinets, printers, laminators and the staffroom fridge nobody owns.",
+          "Store rooms: out-of-date textbooks and schemes of work, display boards, props and costumes from past productions, and boxes of donated items that were never sorted.",
+        ],
+      },
+      {
+        heading: "Decide what can be reused before anything is collected",
+        content: [
+          "A surprising share of school furniture is reusable. Sturdy timber tables, stacking chairs in good order, bookcases and storage units are welcomed by other schools, community groups and furniture charities, as long as they are clean and complete. Our guide to [charity furniture collection in Dubai](/blog/charity-furniture-collection-and-donation-dubai) explains what charities look for and how to arrange a handover.",
+          "Be stricter with anything children sit on, climb on or put in their mouths. Soft-play mats with split covers, chairs with cracked shells, cots with missing parts and toys covered by a product recall should go for recycling or disposal, not to another setting. Passing on unsafe equipment is not a kindness.",
+          "Books are another common question. Current reading books can go to other schools or libraries; superseded textbooks and workbooks with pupils' writing in them are better shredded or recycled as paper.",
+        ],
+        image: {
+          src: "/images/blog/circular-furniture-reuse-charity-dubai.webp",
+          alt: "Staff member with a clipboard and a man in a kandura reviewing tagged wooden desks, chairs and armchairs in a furniture refurbishment workshop for donation",
+        },
+      },
+      {
+        heading: "Records, devices and anything with children's data",
+        content: [
+          "Keep paperwork and electronics in a locked room until they are collected separately. Old pupil files, exam scripts and staff paperwork should go to a shredding provider that issues a certificate of destruction; our guide to [disposing of old documents in Dubai](/blog/how-to-dispose-of-old-documents-and-paperwork-dubai) covers the options.",
+          "Classroom tablets, old staff laptops, interactive whiteboard PCs and the admin office server can all hold photos and personal details of children. Have your IT lead wipe or remove the drives first, then send the hardware for e-waste recycling. The steps in our [computer and laptop disposal guide](/blog/how-to-dispose-of-old-computers-and-laptops-in-dubai) apply just as much to a classroom trolley of tablets.",
+        ],
+      },
+      {
+        heading: "Plan the collection around the school calendar",
+        content: [
+          "Schedule the collection for the first working days of the break, so maintenance and redecoration can follow straight after. If the admin office stays open over the holidays, the approach in our guide to [clearing an office while staff work](/blog/how-to-clear-an-office-while-staff-work-dubai) keeps reception and finance running while rooms are emptied around them.",
+          "Treat the crew like any other contractor on a school site: names shared in advance, sign-in at reception and a member of staff to unlock rooms. Use the bus bay or main drop-off for loading, since buses are not running. Many nurseries operate from converted villas in areas such as [Jumeirah](/areas/jumeirah) and [Umm Suqeim](/areas/umm-suqeim), where narrow staircases and garden play areas mean outdoor equipment usually needs dismantling before it leaves.",
+          "For parents sorting uniforms, textbooks and outgrown sports kit at home, our separate [end-of-term family clear-out guide](/blog/end-of-school-term-clear-out-dubai) covers that side of the break.",
+        ],
+      },
+      {
+        heading: "Book one clear-out for the whole campus",
+        content: [
+          "Our [commercial clear-out team](/services/office-cleanout-dubai) handles classroom furniture, play equipment, staffroom appliances and store-room backlogs in one booked visit, with reusable items set aside for donation. For a single item such as a piano or a heavy cabinet, our [furniture removal service](/services/furniture-removal-dubai) can collect it separately.",
+          "[Send us your room-by-room list and the dates of your break](/contact) for a fixed quote before term ends.",
+        ],
+      },
+    ],
+    relatedServices: ["office-cleanout-dubai", "furniture-removal-dubai"],
+    relatedAreas: ["jumeirah", "umm-suqeim"],
+  },
+  {
+    slug: "what-to-do-with-items-the-seller-left-in-your-new-villa-dubai",
+    title: "What to Do With Items the Seller Left in Your New Villa",
+    seoTitle: "Items the Seller Left in Your New Villa in Dubai? Do This",
+    excerpt:
+      "Found furniture or junk the seller left in your new villa? Document everything, check the sale terms, contact the seller through the agent, then clear it.",
+    category: "Moving & Clearance",
+    tags: ["Buying a Villa", "Property Handover", "Seller Items", "Villa Clearance", "Dubai"],
+    coverImage: "/images/blog/long-empty-villa-clearance-dubai-hero.webp",
+    coverImageAlt:
+      "Two crew members and a woman holding a clipboard inspecting a dust-sheeted armchair and coffee table in a villa living room, with dry leaves by the garden doors",
+    publishedAt: "2026-12-04",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Photograph and video every room, the garden and the store rooms on the day you get the keys, before you move anything.",
+      "Check the sale agreement and any agreed inventory: fitted items and listed furniture usually stay with the villa, loose belongings usually do not.",
+      "Contact the seller in writing through the agent with a photo list and a clear deadline, and keep valuables and personal documents aside to return.",
+      "Clear what is left before your own movers arrive, routing paint, gas cylinders and chemicals separately from furniture.",
+    ],
+    sections: [
+      {
+        heading: "What to do with items the seller left in your new villa",
+        content: [
+          "If you find items the seller left in your new villa, do not throw anything away on the first day. Photograph everything, check what your sale agreement included, then message the seller through the agent with a list and a written deadline to collect. Once that deadline passes or the seller confirms they do not want the items, clear them.",
+          "It happens more often than buyers expect. Transfer day goes smoothly, you collect the keys, and then you open the garage to find paint tins, a broken treadmill and a stack of boxes. The maid's room has a single bed, the roof has a dead satellite dish and the garden store is full of pots and old irrigation pipe. The seller may have run out of time, assumed you wanted things, or left the country before the movers finished.",
+        ],
+        callout: {
+          title: "Why you should wait before binning anything",
+          text: "Some items may have been agreed as part of the sale, some the seller may still want back, and a few may have real value. Your photos and messages are your record if anyone later disputes what was left, what condition it was in or who paid to remove it.",
+        },
+      },
+      {
+        heading: "Check what the sale actually included",
+        content: [
+          "Start with the paperwork. The memorandum of understanding signed with the seller, often called Form F in Dubai, and any inventory attached to it set out what transfers with the property. Fitted wardrobes, built-in kitchen appliances, split AC units and the water heater are usually part of the villa. Loose furniture, garden ornaments and personal belongings usually are not, unless they are listed.",
+          "Where something sits in between, such as a fridge in the garage, curtains, a garden shed or outdoor furniture, ask your agent what was agreed before deciding whether it is yours to keep or the seller's to collect. If the answer matters financially, check with your conveyancer.",
+        ],
+      },
+      {
+        heading: "Document everything before you touch it",
+        content: [
+          "Walk the whole property with your phone before your own boxes come through the door. A continuous video, room by room, followed by close-up photos of each item, is quick and hard to argue with later. Note anything that looks valuable or personal.",
+        ],
+        listItems: [
+          "Inside: every bedroom, wardrobes and drawers, the kitchen cupboards and the maid's or driver's room.",
+          "Service areas: garage, laundry, store rooms, under the stairs and any loft or roof access.",
+          "Outside: the garden store, side passages, pool equipment area and the roof terrace.",
+          "Personal items: passports, bank paperwork, photo albums, jewellery, laptops and hard drives go into one box, unopened, to return to the seller.",
+        ],
+        image: {
+          src: "/images/blog/long-empty-villa-item-triage-dubai.webp",
+          alt: "Crew member with a clipboard in a villa courtyard beside separate groups of rolled rugs and cushions, electronics, a clear box of files and a pile of dry garden cuttings",
+        },
+      },
+      {
+        heading: "Contact the seller through the agent and set a deadline",
+        content: [
+          "Send one written message, ideally through the agent who handled the sale, with the photos attached and three clear options: collect the items by a set date, confirm in writing that they are abandoned, or agree to cover the cost of clearing them. Two weeks is a fair deadline; a seller who has already left the UAE may prefer to confirm abandonment straight away.",
+          "Keep the reply. If the seller asks for a few items back, agree a pickup slot and stack them in the garage so their movers do not need to walk through the house. Return the box of personal documents and devices through the agent.",
+          "If you are on the other side of this, selling a villa and wondering what buyers expect, our guide to [clearing a villa for vacant handover to a buyer](/blog/how-to-clear-a-villa-for-vacant-handover-to-a-buyer-dubai) covers it. Tenants who move into a rental and find a previous occupant's things face a different process, set out in our guide to [items left by a previous tenant](/blog/what-to-do-with-items-left-by-previous-tenant-dubai).",
+        ],
+      },
+      {
+        heading: "Clear the villa before your own move-in",
+        content: [
+          "Once you have the seller's answer, sort the leftovers into what you will keep, what can be donated or sold, and what needs removing. Do this before your movers arrive. Unloading a container into rooms that still hold someone else's furniture turns one moving day into three.",
+          "Paint, solvents, pool chemicals and gas cylinders need their own route; our guides on [safely disposing of paint and hazardous liquids](/blog/how-to-safely-dispose-of-paint-and-hazardous-liquids-dubai) and [returning gas cylinders](/blog/how-to-dispose-of-gas-cylinders-in-dubai) explain how. An old fridge or freezer left in the garage should be emptied and left open for a day before collection.",
+          "As the new owner, you may also need to register with the community management before contractors are given gate access. In established communities such as [Arabian Ranches](/areas/arabian-ranches) and [Dubai Hills Estate](/areas/dubai-hills-estate), sort this early so the clear-out and your move-in are not held at the barrier.",
+        ],
+      },
+      {
+        heading: "Book one clearance before the movers arrive",
+        content: [
+          "Our [villa clearance team](/services/villa-clearance-dubai) removes everything the seller left behind, from the maid's room bed to the garden store, in one visit, and sets aside anything that can be donated. For a smaller load, such as a few boxes and a broken treadmill, our [junk collection service](/services/junk-removal-dubai) is quicker to book.",
+          "[Send us the photos you took on key day](/contact) and we will reply with a fixed price and the earliest slot before your move-in date.",
+        ],
+      },
+    ],
+    relatedServices: ["villa-clearance-dubai", "junk-removal-dubai"],
+    relatedAreas: ["arabian-ranches", "dubai-hills-estate"],
+  },
+  {
+    slug: "how-to-dispose-of-old-bar-stools-and-counter-chairs-dubai",
+    title: "How to Dispose of Old Bar Stools and Counter Chairs in Dubai",
+    seoTitle: "Dispose of Old Bar Stools and Counter Chairs in Dubai",
+    excerpt:
+      "How to dispose of old bar stools and counter chairs in Dubai: identify the frame, sell matching sets, keep gas-lift bases intact and route each material.",
+    category: "Guides",
+    tags: ["Bar Stools", "Counter Chairs", "Furniture Disposal", "Kitchen", "Dubai"],
+    coverImage: "/images/blog/dispose-old-furniture-dubai-hero.webp",
+    coverImageAlt:
+      "Crew member with a clipboard and a resident assessing a worn beige sofa, a glass-top side table, a broken cabinet and a damaged swivel office chair outside a Dubai building",
+    publishedAt: "2026-12-04",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Check what the stool is made of first: all-metal, timber, upholstered, moulded plastic and swivel gas-lift stools each have a different route.",
+      "Matching sets of three or four sell far more easily than single stools, so list them together with the seat height.",
+      "Never cut, drill or crush a gas-lift column; it is pressurised, so leave it intact for a recycler or collection crew.",
+      "Stools with peeling faux leather or cracked seats are rarely accepted by charities; strip the metal for recycling instead.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of old bar stools and counter chairs in Dubai",
+        content: [
+          "To dispose of old bar stools and counter chairs in Dubai, first sort them by material and condition. Sell or donate complete, stable sets; send all-metal frames for scrap recycling; separate upholstered seats from their bases; and leave gas-lift swivel stools intact for collection. Single broken stools usually go out with a wider furniture or junk pickup rather than on their own.",
+          "Stools are often replaced for a reason that has nothing to do with wear. A counter stool has a seat height of roughly 65 cm for a kitchen counter of about 90 cm; a bar stool sits nearer 75 cm for a bar-height counter of about 105 cm. Buyers who moved into a new apartment, or replaced a kitchen island during a renovation, often find their old stools are simply the wrong height. That makes them perfectly reusable for someone else.",
+        ],
+        callout: {
+          title: "Measure before you list",
+          text: "Put the seat height, the overall height and the number of stools in the first line of any listing. Most buyers are matching stools to a counter they have already measured, and a listing without heights gets questions instead of offers.",
+        },
+      },
+      {
+        heading: "Work out what your stools are made of",
+        content: [
+          "Turn one stool upside down. The underside usually tells you more than the seat does: welded steel, screwed timber, a plastic shell or a swivel plate on a gas column. That decides where each part goes.",
+        ],
+        listItems: [
+          "All-metal stools: steel, chrome or powder-coated frames with metal seats are scrap metal at the end of their life and recycle cleanly.",
+          "Timber stools: solid wood frames can often be repaired, refinished or reused; veneered chipboard seats on metal legs need splitting into parts.",
+          "Upholstered and faux-leather stools: peeling PU covers are common after a few years of air-conditioning and sun through a balcony window, and make a stool hard to sell or donate.",
+          "Swivel and gas-lift stools: the height-adjustable column is pressurised and should stay intact; the base and seat usually unbolt from it.",
+          "Moulded plastic and acrylic stools: lightweight and stackable, and resellable if they are not cracked or badly scratched.",
+          "Rattan and outdoor stools: woven seats on aluminium or steel frames, which usually split into a reusable or recyclable frame and a worn weave.",
+        ],
+      },
+      {
+        heading: "Sets sell, singles rarely do",
+        content: [
+          "Matching sets of three or four stools in good condition sell well online, especially when the photos show them at a counter so buyers can judge the height. A single stool, or a set of four with one broken, is much harder to move; offer the good ones as a set of three and recycle the broken one.",
+          "Clean, stable stools can also go to charities that furnish homes, but they will usually decline anything wobbly, stained or with split upholstery. If you are replacing dining chairs at the same time, our guide to [disposing of an old dining table and chairs](/blog/how-to-dispose-of-an-old-dining-table-and-chairs-in-dubai) covers matching sets and charity criteria for those.",
+        ],
+      },
+      {
+        heading: "Taking stools apart for collection",
+        content: [
+          "Most bar stools do not need dismantling at all; they fit easily in a service lift and stack seat-to-seat with a blanket between them. Dismantling is worth it when you have a large number to move, such as a café counter, or when the parts go to different recycling streams.",
+          "On a swivel stool, the seat is normally held to the mechanism by four bolts underneath. Removing them separates the upholstered seat from the metal base. Leave the gas-lift column in the base, as with an office chair; our guide to [disposing of old office chairs](/blog/how-to-dispose-of-old-office-chairs-in-dubai) explains why that column is handled whole. Bag the bolts and tape them to the base if the set is going for resale.",
+        ],
+        image: {
+          src: "/images/blog/furniture-material-route-sorting-dubai.webp",
+          alt: "Worker with a tablet in a Dubai furniture recovery warehouse beside stacked timber panels, a rack of metal furniture frames, a cage of fabric and foam and a rack of glass panels",
+        },
+      },
+      {
+        heading: "Clearing a kitchen island, breakfast bar or café counter",
+        content: [
+          "In apartments around [Dubai Marina](/areas/dubai-marina) and [Business Bay](/areas/business-bay), stools usually leave as part of a kitchen refit or a move. If the kitchen is being replaced, clear the stools along with everything else before the fitters arrive, using the order in our guide to [what to clear out before a renovation](/blog/what-to-clear-out-before-a-villa-renovation-dubai).",
+          "Cafés, restaurants and office pantries often have twenty or thirty identical stools. Commercial sets can be sold as one lot to another outlet; the rest of the fit-out is covered in our [restaurant closure clearance guide](/blog/restaurant-closure-clearance-dubai).",
+        ],
+      },
+      {
+        heading: "Book a pickup for the stools that are left",
+        content: [
+          "Our [furniture collection team](/services/furniture-removal-dubai) collects single stools, full sets and café lots, and separates metal frames for recycling and sound stools for reuse.",
+          "[Send a photo of the stools with the number you have](/contact) and we will reply with a fixed price, or add them to a larger pickup if you are clearing more of the home.",
+        ],
+      },
+    ],
+    relatedServices: ["furniture-removal-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["dubai-marina", "business-bay"],
+  },
+  {
     slug: "how-to-clear-a-shared-villa-or-co-living-space-dubai",
     title: "How to Clear a Shared Villa or Co-Living Space in Dubai",
     seoTitle: "Clear a Shared Villa or Co-Living Space in Dubai | Guide",
