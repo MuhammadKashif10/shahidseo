@@ -9,14 +9,14 @@ export function WhatsAppGlyph({ className }: { className?: string }) {
   );
 }
 
-/** Floating contact buttons: Call on the left, WhatsApp on the right (on mobile they sit above MobileStickyBar). */
+/** Floating contact buttons: Call on the left, WhatsApp on the right. Desktop only; mobile uses MobileStickyBar. */
 export function FloatingWhatsApp() {
   return (
     <>
       <a
         href={telHref}
         aria-label={`Call us on ${CONTACT.phoneDisplay}`}
-        className="group fixed bottom-20 left-4 z-30 flex items-center lg:bottom-6 lg:left-6"
+        className="group fixed bottom-20 left-4 z-30 hidden items-center lg:bottom-6 lg:left-6 lg:flex"
       >
         <span className="relative flex h-12 w-12 lg:h-14 lg:w-14 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-lg ring-4 ring-primary/15 transition duration-200 group-hover:scale-105 group-hover:shadow-xl">
           <span
@@ -35,7 +35,7 @@ export function FloatingWhatsApp() {
         target="_blank"
         rel="noreferrer"
         aria-label="Chat with us on WhatsApp"
-        className="group fixed bottom-20 right-4 z-30 flex flex-row-reverse items-center lg:bottom-6 lg:right-6"
+        className="group fixed bottom-20 right-4 z-30 hidden flex-row-reverse items-center lg:bottom-6 lg:right-6 lg:flex"
       >
         <span className="relative flex h-12 w-12 lg:h-14 lg:w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg ring-4 ring-[#25D366]/15 transition duration-200 group-hover:scale-105 group-hover:bg-[#1EBE5A] group-hover:shadow-xl">
           <span

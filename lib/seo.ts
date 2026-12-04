@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const siteConfig = {
   name: "EcoHaul Dubai",
   shortName: "EcoHaul",
-  url: "https://getjunkremovalsdubai.com",
+  url: "https://www.getjunkremovalsdubai.com",
   defaultTitle: "Junk Removal Dubai | Same-Day Pickup & Disposal | EcoHaul",
   defaultDescription:
     "Premium junk removal in Dubai for furniture, appliances, offices, garden waste, house clearance, and same-day pickup. 95%+ landfill diversion rate.",

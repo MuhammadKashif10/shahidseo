@@ -284,7 +284,7 @@ export function serviceSchema(service: Service, area?: Area) {
         },
       })),
     },
-    termsOfService: "https://getjunkremovalsdubai.com/faq",
+    termsOfService: `${siteConfig.url}/faq`,
   };
 }
 

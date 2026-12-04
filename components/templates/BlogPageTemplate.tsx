@@ -23,6 +23,7 @@ import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/sections/Breadcrumbs";
 import { BlogCard } from "@/components/sections/BlogCard";
 import { CTASection } from "@/components/sections/CTASection";
+import { siteConfig } from "@/lib/seo";
 
 interface BlogPageTemplateProps {
   post: BlogPost;
@@ -161,7 +162,7 @@ export function BlogPageTemplate({ post, recentPosts }: BlogPageTemplateProps) {
               <div className="flex items-center gap-2">
                 <a
                   href={`https://wa.me/?text=${encodeURIComponent(
-                    `Check out this article: ${post.title} - https://getjunkremovalsdubai.com/blog/${post.slug}`,
+                    `Check out this article: ${post.title} - ${siteConfig.url}/blog/${post.slug}`,
                   )}`}
                   target="_blank"
                   rel="noreferrer"
