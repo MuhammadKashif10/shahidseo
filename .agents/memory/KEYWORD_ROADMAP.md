@@ -1,6 +1,6 @@
 # Keyword Roadmap Status
 
-Last synchronized: **2026-12-04**
+Last synchronized: **2026-12-05**
 
 The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `keywords.md`; publication ownership is logged in `ARTICLE_REGISTRY.md`.
 
@@ -102,9 +102,9 @@ The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `
 |       85 |  28 | 03/12/2026   | `school and nursery clear out in dubai`                             | `/blog/school-and-nursery-clear-out-dubai`                                  | `/services/office-cleanout-dubai`       | End-of-term furniture, equipment and records                                           | Written |
 |       86 |  29 | 04/12/2026   | `what to do with items the seller left in your new villa`           | `/blog/what-to-do-with-items-the-seller-left-in-your-new-villa-dubai`       | `/services/villa-clearance-dubai`       | Buyer taking possession: documenting, contacting the seller, clearing                  | Written |
 |       87 |  29 | 04/12/2026   | `how to dispose of old bar stools and counter chairs in dubai`      | `/blog/how-to-dispose-of-old-bar-stools-and-counter-chairs-dubai`           | `/services/furniture-removal-dubai`     | Metal, timber and upholstered stools; sets vs singles                                  | Written |
-|       88 |  29 | 04/12/2026   | `what to do with a broken appliance under warranty in dubai`        | `/blog/what-to-do-with-a-broken-appliance-under-warranty-dubai`             | `/services/appliance-removal-dubai`     | Claim or repair first, then disposal                                                   | Planned |
-|       89 |  30 | 05/12/2026   | `how to clear junk before painting or deep cleaning a home`         | `/blog/how-to-clear-junk-before-painting-or-deep-cleaning-a-home-dubai`     | `/services/junk-removal-dubai`          | Order of work so painters and cleaners are not blocked                                 | Planned |
-|       90 |  30 | 05/12/2026   | `how to clear a villa in phases while still living there`           | `/blog/how-to-clear-a-villa-in-phases-while-still-living-there-dubai`       | `/services/villa-clearance-dubai`       | Room-by-room scheduling without disrupting the household                               | Planned |
+|       88 |  29 | 04/12/2026   | `what to do with a broken appliance under warranty in dubai`        | `/blog/what-to-do-with-a-broken-appliance-under-warranty-dubai`             | `/services/appliance-removal-dubai`     | Claim or repair first, then disposal                                                   | Written |
+|       89 |  30 | 05/12/2026   | `how to clear junk before painting or deep cleaning a home`         | `/blog/how-to-clear-junk-before-painting-or-deep-cleaning-a-home-dubai`     | `/services/junk-removal-dubai`          | Order of work so painters and cleaners are not blocked                                 | Written |
+|       90 |  30 | 05/12/2026   | `how to clear a villa in phases while still living there`           | `/blog/how-to-clear-a-villa-in-phases-while-still-living-there-dubai`       | `/services/villa-clearance-dubai`       | Room-by-room scheduling without disrupting the household                               | Written |
 |       91 |  30 | 05/12/2026   | `how to dispose of an old storage ottoman and bench in dubai`       | `/blog/how-to-dispose-of-an-old-storage-ottoman-and-bench-dubai`            | `/services/furniture-removal-dubai`     | Emptying, hinges, upholstery and frame routes                                          | Planned |
 
 ## Progress
@@ -113,8 +113,8 @@ The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `
 - Roadmap published: **30 (100%)**
 - Roadmap remaining: **0 (0%)**
 - Supplemental approved articles published: **157**
-- Total published articles: **241**
-- Service-support queue written: **86 / 90**
+- Total published articles: **244**
+- Service-support queue written: **89 / 90**
 - Phase 3: **100% (6/6)**
 - Phase 4: **100% (9/9)**
 - Phase 5: **100% (8/8)**

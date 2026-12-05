@@ -51,6 +51,246 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "what-to-do-with-a-broken-appliance-under-warranty-dubai",
+    title: "What to Do With a Broken Appliance Under Warranty in Dubai",
+    seoTitle: "Broken Appliance Under Warranty in Dubai? Claim, Then Dispose",
+    excerpt:
+      "A broken appliance under warranty in Dubai should be claimed or repaired before it is thrown away. Here is the order to follow, and when disposal makes sense.",
+    category: "Guides",
+    tags: ["Appliances", "Warranty", "Repairs", "Appliance Disposal", "Dubai"],
+    coverImage: "/images/blog/old-appliance-disposal-routes-dubai-hero.webp",
+    coverImageAlt:
+      "Two crew members in high-visibility vests checking a fridge, washing machine, microwave, television and small electricals sorted into crates outside a Dubai building",
+    publishedAt: "2026-12-05",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Do not throw away, strip or sell a faulty appliance while a warranty claim is open: the brand may need to inspect it, collect it or record its serial number.",
+      "Find the invoice, warranty card or extended-warranty certificate before calling anyone, and photograph the fault and the rating plate.",
+      "Ask in writing whether a replacement includes collection of the faulty unit; many do, and that saves you a disposal job.",
+      "Book removal only once the claim is closed, declined or turned into a written repair quote that costs more than the appliance is worth.",
+    ],
+    sections: [
+      {
+        heading: "Claim first, dispose second",
+        content: [
+          "If you have a broken appliance under warranty in Dubai, leave it where it is and start the claim before you think about removal. The retailer or brand service centre may want to inspect it, repair it at home, collect it, or note its serial number before approving a replacement. An appliance that has already gone to a recycler cannot be claimed for.",
+          "This sounds obvious, but we regularly arrive at flats where a resident has booked us to take away a two-year-old washing machine that stopped spinning, only to find the extended-warranty paperwork in a kitchen drawer on the way out. Ten minutes of checking can be the difference between a free repair and paying for a new machine.",
+        ],
+        callout: {
+          title: "Keep it intact until the claim closes",
+          text: "Do not remove parts, cut the plug or let anyone strip it for scrap. Many warranties exclude units that have been opened or modified by someone other than an authorised technician.",
+        },
+      },
+      {
+        heading: "Find out which warranty you actually have",
+        content: [
+          "Most large appliances bought new in the UAE come with a manufacturer warranty, and many buyers add an extended warranty at the till. They are often handled by different people, so it is worth knowing which one applies before you pick up the phone.",
+        ],
+        listItems: [
+          "Manufacturer warranty: usually claimed through the brand's authorised service centre or the retailer that sold it. Some brands give a longer period on the compressor or motor than on the rest of the appliance.",
+          "Extended warranty or protection plan: bought from the retailer or a third-party provider, with its own certificate, claim line and exclusions.",
+          "Developer or landlord appliances: if the fridge or cooker came with a rented flat, report the fault to your landlord or property manager; it is their asset and their claim.",
+          "Second-hand purchases: warranties are rarely transferable, so check the original terms before assuming you are covered.",
+        ],
+      },
+      {
+        heading: "Make the claim with the right evidence",
+        content: [
+          "Gather the tax invoice, the warranty card or certificate and the model and serial number from the rating plate, which is usually inside the door of a fridge or washing machine, or on the back panel. Photograph the fault: an error code on the display, a leak under the machine or a fridge that no longer holds temperature. A short video with sound helps for noisy motors and drums.",
+          "Raise the claim with the retailer or service centre and keep the reference number. If a technician visits, ask for the job sheet before they leave, because it records the diagnosis you may need later. If a supplier will not honour a valid warranty, Dubai's Department of Economy and Tourism runs a consumer complaints service you can escalate to.",
+        ],
+        image: {
+          src: "/images/blog/appliance-donation-condition-check-dubai.webp",
+          alt: "Woman photographing a front-loading washing machine with her phone while a technician kneels beside it with the inlet and drain hoses laid out on the floor",
+        },
+      },
+      {
+        heading: "When the outcome is a replacement",
+        content: [
+          "If the brand or retailer replaces the appliance, ask one question before the delivery is booked: will they take the faulty unit away? Many replacements include collection, because the supplier wants the old unit back. Get the answer in writing and make sure the faulty appliance is unplugged, emptied and defrosted or drained before delivery day, so the crew can swap the units in one visit.",
+          "If the old unit is not included, our guide to [appliance trade-in options in Dubai](/blog/appliance-trade-in-options-dubai) explains how retailer exchange offers work and what gets rejected at the door.",
+        ],
+      },
+      {
+        heading: "When the claim is declined or the warranty has run out",
+        content: [
+          "A declined claim usually means misuse, damage, a missing invoice or an expired cover period. At that point the decision is purely about money: get a written repair quote and compare it with the cost of a replacement and the appliance's age. A five-year-old fridge with a failed compressor is rarely worth rebuilding; a newer washing machine with a failed drain pump often is.",
+          "If it still works or is easily fixed, someone else may want it; our guide to [donating and recycling working appliances](/blog/where-to-donate-and-recycle-appliances-in-dubai) covers who takes what. If it is beyond repair, the [routes for non-working appliances](/blog/where-to-recycle-and-dispose-appliances-in-dubai) explain why fridges, freezers and air conditioners need a recycler that recovers refrigerant, rather than a general skip.",
+        ],
+      },
+      {
+        heading: "Arrange collection once the paperwork is done",
+        content: [
+          "Once the claim is closed, our [appliance collection team](/services/appliance-removal-dubai) can disconnect, carry and route the unit to recycling, including heavy fridge-freezers and washer-dryers from upper floors. If you are replacing several items at once, our [bulky item collection](/services/bulky-item-removal-dubai) can take the furniture and boxes in the same trip.",
+          "[Send us a photo of the appliance and your building details](/contact) for a fixed quote.",
+        ],
+      },
+    ],
+    relatedServices: ["appliance-removal-dubai", "bulky-item-removal-dubai"],
+  },
+  {
+    slug: "how-to-clear-junk-before-painting-or-deep-cleaning-a-home-dubai",
+    title: "How to Clear Junk Before Painting or Deep Cleaning a Home",
+    seoTitle: "Clear Junk Before Painting or Deep Cleaning a Home in Dubai",
+    excerpt:
+      "Clearing junk before painters or deep cleaners arrive saves time and money. Here is the right order of work, the gaps to leave and what to do with leftovers.",
+    category: "Guides",
+    tags: ["Painting", "Deep Cleaning", "Order of Work", "Junk Removal", "Dubai"],
+    coverImage: "/images/blog/declutter-before-moving-dubai-hero.webp",
+    coverImageAlt:
+      "Crew member carrying a black chair through a bright high-rise apartment while a colleague follows with a box and a vacuum cleaner past stacked labelled boxes",
+    publishedAt: "2026-12-05",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "The order is: decide, remove junk, paint, then deep clean. Swapping any two steps means paying someone to work around clutter or clean twice.",
+      "Book the junk collection at least a day before the painters, so walls, skirting and cupboards are free when they arrive.",
+      "Painters need about a metre clear along every wall; deep cleaners need empty cupboards, wardrobes and balconies.",
+      "Leftover paint, solvents and cleaning chemicals are hazardous waste and go out separately from furniture and bags.",
+    ],
+    sections: [
+      {
+        heading: "The right order: decide, clear, paint, clean",
+        content: [
+          "To clear junk before painting or deep cleaning a home, work in this order: decide what is leaving, have it collected, let the painters finish, then bring in the deep cleaners. Each step makes the next one faster. Painters who have to shuffle furniture around charge for the time, and a deep clean done before painting gets covered in dust and drips.",
+          "This matters most at the points when people usually book both trades: before handing back a rented flat, before moving into a new one, and before a family event or a new arrival. Those deadlines are fixed, so a day lost to clutter tends to push the cleaner into the moving van's slot.",
+        ],
+        callout: {
+          title: "Leave a buffer day",
+          text: "Book collection at least one day before the painters. If a lift booking or gate pass is refused, or an extra wardrobe turns up, you still have time to fix it without moving the painting crew.",
+        },
+      },
+      {
+        heading: "Decide what stays before anyone books a date",
+        content: [
+          "Walk each room and sort everything into three groups: staying in the room, staying but moving out of the way, and leaving for good. Be decisive with the third group. The broken shelf behind the door and the old mattress in the spare room will otherwise end up in the middle of the floor under a dust sheet, where painters and cleaners have to work around them.",
+          "Take photos of what is leaving as you go. The same pictures give you a fixed quote without a site visit; our guide to [taking photos for a junk removal quote](/blog/how-to-take-photos-for-a-junk-removal-quote-dubai) shows which angles help.",
+        ],
+      },
+      {
+        heading: "What painters and deep cleaners need cleared",
+        content: [
+          "Painting and deep cleaning need different kinds of space, so clear for both at the same time.",
+        ],
+        listItems: [
+          "For painters: around a metre of clear floor along every wall, nothing leaning against skirting, and pictures, mirrors, shelves and curtain rails taken down.",
+          "For painters: furniture that is staying grouped in the middle of the room so it can be covered in one dust sheet.",
+          "For deep cleaners: empty kitchen cupboards, wardrobes, bathroom cabinets and under-sink spaces, because they clean inside them.",
+          "For deep cleaners: a clear balcony and store room, including dead plants, old pots, broken outdoor chairs and the box of packaging kept just in case.",
+          "For both: no bags of rubbish waiting by the door; they block the route for ladders, buckets and machines.",
+        ],
+      },
+      {
+        heading: "Leftover paint and cleaning chemicals",
+        content: [
+          "Half-used paint tins, thinners, white spirit and old cleaning products are not ordinary junk. Keep them together in one spot away from the heat, lids sealed, and do not tip them down drains. The painters may want to keep a tin of the new colour for touch-ups, so label it before anything goes.",
+          "Our guide to [disposing of paint and hazardous liquids](/blog/how-to-safely-dispose-of-paint-and-hazardous-liquids-dubai) covers how to get rid of old tins safely, and the [household cleaning products guide](/blog/how-to-dispose-of-household-cleaning-products-dubai) explains what to do with the bottles from under the sink.",
+        ],
+        image: {
+          src: "/images/blog/paint-disposal-dubai-hero.webp",
+          alt: "Man in green gloves sorting full and part-used paint tins into a plastic containment tray, with empty rusted tins set aside on a mat in a villa garage",
+        },
+      },
+      {
+        heading: "Timing the trades in an apartment or villa",
+        content: [
+          "In apartment towers, the junk collection, the painters and the cleaners may each need a separate service lift booking or contractor permit from building management. Ask what the building requires as early as possible and book the slots in the same order as the work. In villa communities, check whether contractors need a gate pass and whether vans can park on the street during working hours.",
+          "If the painting is part of bigger works, such as new flooring or a kitchen refit, the scope is different: our guide on [what to clear out before a villa renovation](/blog/what-to-clear-out-before-a-villa-renovation-dubai) covers clearing for trades that stay for weeks.",
+        ],
+      },
+      {
+        heading: "Book the clear-out before the painters",
+        content: [
+          "Our [junk collection service](/services/junk-removal-dubai) can empty rooms, balconies and store rooms the day before your painters arrive, carrying everything down and sorting reusable items from waste. If you are clearing a whole home before handover, our [house clearance team](/services/house-clearance-dubai) handles the full property in one visit.",
+          "[Send us photos and your painting date](/contact) and we will give you a fixed price and a collection slot that fits around it.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "house-clearance-dubai"],
+  },
+  {
+    slug: "how-to-clear-a-villa-in-phases-while-still-living-there-dubai",
+    title: "How to Clear a Villa in Phases While Still Living There",
+    seoTitle: "How to Clear a Villa in Phases While Living There in Dubai",
+    excerpt:
+      "Clearing a villa in phases while you live there works when you start outside, keep a living kit and book short, regular collections. Here is how to plan it.",
+    category: "Moving & Clearance",
+    tags: ["Villa Clearance", "Phased Clearance", "Family Home", "Scheduling", "Dubai"],
+    coverImage: "/images/blog/household-junk-triage-sorting-dubai.webp",
+    coverImageAlt:
+      "Crew member with a clipboard checking boxes labelled donation, books and household, a stack of flattened cardboard, cans and a desk marked for hauler collection on a villa driveway",
+    publishedAt: "2026-12-05",
+    readingTime: "7 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Clear from the outside in: garden, roof, garage and store rooms first, then spare rooms, then the rooms you use every day.",
+      "Keep a written living kit of the beds, seating, kitchen items and work things the household needs until the last phase.",
+      "Mark one staging area, ideally the garage or driveway, so nothing waiting for collection sits in a hallway or child's room.",
+      "Book short, regular collections, early in the morning, instead of letting a growing pile take over the house.",
+    ],
+    sections: [
+      {
+        heading: "Why phasing works for a family villa",
+        content: [
+          "To clear a villa in phases while still living there, split the house into zones, start with the spaces nobody uses daily, and book a collection at the end of each phase rather than one big day at the end. The household keeps a working kitchen, beds and a place to sit throughout, and nobody has to step over piles for weeks.",
+          "Phasing suits families who are downsizing, preparing to sell, getting ready for a long-planned move abroad, or simply tackling ten years of storage. It also suits people who cannot take a week off work to sort everything at once. The trade-off is more visits, so the plan has to keep each visit efficient.",
+        ],
+        callout: {
+          title: "One rule for every phase",
+          text: "Nothing waiting for collection stays inside the living areas. If it is leaving, it goes to the staging area the same day it is sorted.",
+        },
+      },
+      {
+        heading: "Map the phases from the outside in",
+        content: [
+          "Most villas fall naturally into four or five phases. Start where clearing causes the least disruption and finish with the rooms the family relies on.",
+        ],
+        listItems: [
+          "Phase 1, outside: garden waste, broken outdoor furniture, roof clutter and the corner behind the pool pump room.",
+          "Phase 2, storage: the garage, under-stair cupboards, the maid's or driver's room if unused, and the boxes nobody has opened since the last move.",
+          "Phase 3, spare spaces: guest bedrooms, the study, the playroom children have outgrown.",
+          "Phase 4, shared rooms: the majlis or formal living room, dining room, and extra kitchen equipment.",
+          "Phase 5, daily rooms: bedrooms, the main kitchen and the family room, usually just before a move or handover.",
+        ],
+        image: {
+          src: "/images/blog/move-out-junk-sorting-dubai.webp",
+          alt: "Labelled moving boxes for the master bedroom, living room, kitchen and office stacked against a villa wall beside a dismantled bed frame, monitors and plastic recycling crates",
+        },
+      },
+      {
+        heading: "Keep a living kit until the last phase",
+        content: [
+          "Write down what the household needs until the end: a bed for everyone, enough seating to eat together, the cooker, fridge and washing machine, school and work equipment, and one wardrobe of clothes per person. Everything else is fair game for an earlier phase.",
+          "The list stops well-meaning mistakes. We have seen families clear the dining table in phase three because the move felt close, then spend a month eating on the sofa. If the villa is being sold, check the sale terms before removing anything fitted; our guide to [clearing a villa for vacant handover](/blog/how-to-clear-a-villa-for-vacant-handover-to-a-buyer-dubai) explains what must leave and what was agreed to stay.",
+        ],
+      },
+      {
+        heading: "Set up a staging area and a collection rhythm",
+        content: [
+          "Choose one place for everything that is leaving: the garage if the car can live outside for a few weeks, or a covered part of the driveway. Separate it into donation, recycling and disposal, and keep paint, gas cylinders and chemicals in their own corner. Our [villa garage clear-out guide](/blog/how-to-clear-out-a-villa-garage-dubai) shows how to zone that space.",
+          "Book a collection at the end of each phase, or every week or two on a fixed day. Early morning slots work best for most of the year, before the heat builds and before school runs block community roads. In gated communities such as [Arabian Ranches](/areas/arabian-ranches) and [The Springs](/areas/the-springs), confirm the crew's gate access for each visit rather than assuming the first pass still applies.",
+        ],
+      },
+      {
+        heading: "Keep the house liveable for children, pets and work",
+        content: [
+          "Phase the work around the household's week. Clear the playroom while children are at school, keep pets in a closed room when doors are open for carrying, and avoid crew visits during school runs or if someone works from home on calls. Agree a rule that anything sentimental found mid-phase goes into one labelled box for a family decision later, instead of stopping the job.",
+          "If the clear-out is leading to a smaller home, our guide to [downsizing from a villa to an apartment](/blog/downsizing-from-a-villa-to-an-apartment-dubai) helps decide what fits before you commit to clearing it.",
+        ],
+      },
+      {
+        heading: "Book each phase with one team",
+        content: [
+          "Our [villa clearance team](/services/villa-clearance-dubai) can collect phase by phase on a schedule you set, from the garden and garage first through to the final rooms before handover, with reusable items sent for donation. For a single heavy item in between phases, our [furniture collection service](/services/furniture-removal-dubai) can take it on its own.",
+          "[Send us your phase plan and preferred days](/contact) and we will quote each visit at a fixed price.",
+        ],
+      },
+    ],
+    relatedServices: ["villa-clearance-dubai", "furniture-removal-dubai"],
+    relatedAreas: ["arabian-ranches", "the-springs"],
+  },
+  {
     slug: "school-and-nursery-clear-out-dubai",
     title: "School and Nursery Clear Out in Dubai: An End-of-Term Plan",
     seoTitle: "School and Nursery Clear Out in Dubai | End-of-Term Plan",
