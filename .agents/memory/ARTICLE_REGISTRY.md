@@ -852,3 +852,17 @@ Canonical implementation: `data/blog.ts`
 - New `seoTitle`s for long or competing titles; new `metaDescription` for 37 articles whose excerpts exceeded 165 characters.
 - Broken body links fixed: decluttering-small-apartments (2 variants), old-appliances disposal; links to non-existent /areas/al-quoz and /areas/jebel-ali unlinked; invalid relatedAreas removed.
 - Cluster membership (pillar/angle) lives in `data/blog-clusters.ts`.
+
+## Cannibalization notes for 2026-12-07 batch (Day 31)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 245 | `how to dispose of an old storage ottoman and bench in dubai` | Informational | `/blog/how-to-dispose-of-an-old-storage-ottoman-and-bench-dubai` | 2026-12-07 | Published |
+| 246 | `how to clear a rented villa garden before moving out in dubai` | Informational | `/blog/how-to-clear-a-rented-villa-garden-before-moving-out-dubai` | 2026-12-07 | Published |
+| 247 | `how to clear out a home after a separation in dubai` | Informational | `/blog/how-to-clear-out-a-home-after-a-separation-dubai` | 2026-12-07 | Published |
+
+- The storage ottoman and bench guide owns free-standing storage seating: emptying and checking hidden contents, telling upholstered ottomans, blanket boxes, bed-end benches, shoe benches, fitted window seats and deck boxes apart, making lids, lid stays and gas struts safe, the reuse condition test, and fabric/foam/board versus solid-timber routes. `/blog/how-to-dispose-of-an-old-bed-frame-in-dubai` retains ottoman (gas-lift) bed bases; `/blog/how-to-dispose-of-outdoor-and-patio-furniture-dubai` retains outdoor deck boxes.
+- The rented villa garden guide owns the tenant's garden handover: move-in evidence as the standard, the tenancy maintenance clause, remove / stays / ask-first sorting, irrigation restoration and who controls the water after the DEWA account closes, and timing green-waste collection around the inspection. `/blog/what-to-remove-before-rental-handover-dubai` retains indoor fixture-versus-belonging decisions; `/blog/how-to-dispose-of-garden-waste-in-dubai` retains green-waste stream preparation; the overgrown-garden guide retains neglected plots. Added to the garden cluster in `data/blog-clusters.ts`.
+- The separation clear-out guide owns dividing and clearing a shared home: legal-process caution, securing documents and shared devices first, one written keep list with an undecided column, never disposing of the other person's belongings, and separate collection days. `/blog/what-to-do-with-your-belongings-when-leaving-for-good-dubai` retains the permanent-departure sequence; `/blog/how-to-clear-a-shared-villa-or-co-living-space-dubai` retains multi-occupant shared housing.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the bed-frame, rental-handover and leaving-Dubai guides.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused under the active rule. See `docs/article-images-2026-12-07.md`.

@@ -99,7 +99,9 @@ Ninety informational keywords planned in the `KEYWORD_ROADMAP.md` 30-day queue (
 | `what to do with a broken appliance under warranty in dubai`        | Informational | `/blog/what-to-do-with-a-broken-appliance-under-warranty-dubai`             | Blog Guide | `/services/appliance-removal-dubai`     | 04/12/2026 (Day 29) | Written |
 | `how to clear junk before painting or deep cleaning a home`         | Informational | `/blog/how-to-clear-junk-before-painting-or-deep-cleaning-a-home-dubai`     | Blog Guide | `/services/junk-removal-dubai`          | 05/12/2026 (Day 30) | Written |
 | `how to clear a villa in phases while still living there`           | Informational | `/blog/how-to-clear-a-villa-in-phases-while-still-living-there-dubai`       | Blog Guide | `/services/villa-clearance-dubai`       | 05/12/2026 (Day 30) | Written |
-| `how to dispose of an old storage ottoman and bench in dubai`       | Informational | `/blog/how-to-dispose-of-an-old-storage-ottoman-and-bench-dubai`            | Blog Guide | `/services/furniture-removal-dubai`     | 05/12/2026 (Day 30) | Planned |
+| `how to dispose of an old storage ottoman and bench in dubai`       | Informational | `/blog/how-to-dispose-of-an-old-storage-ottoman-and-bench-dubai`            | Blog Guide | `/services/furniture-removal-dubai`     | 07/12/2026 (Day 31) | Written |
+| `how to clear a rented villa garden before moving out in dubai`     | Informational | `/blog/how-to-clear-a-rented-villa-garden-before-moving-out-dubai`          | Blog Guide | `/services/garden-waste-removal-dubai`  | 07/12/2026 (Day 31) | Written |
+| `how to clear out a home after a separation in dubai`               | Informational | `/blog/how-to-clear-out-a-home-after-a-separation-dubai`                    | Blog Guide | `/services/junk-removal-dubai`          | 07/12/2026 (Day 31) | Written |
 
 Overlap rule: run the `content-rules.md` §16 check before each day's batch. If a planned keyword conflicts with an existing page, change the angle or URL here and in the `KEYWORD_ROADMAP.md` queue before writing.
 

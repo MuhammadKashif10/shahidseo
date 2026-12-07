@@ -50,6 +50,259 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-dispose-of-an-old-storage-ottoman-and-bench-dubai",
+    title: "How to Dispose of an Old Storage Ottoman and Bench in Dubai",
+    seoTitle: "Old Storage Ottoman or Bench in Dubai? How to Dispose of It",
+    metaDescription:
+      "How to dispose of an old storage ottoman or bench in Dubai: empty it, make the lid safe, test it for reuse, and route the fabric, foam and frame correctly.",
+    excerpt:
+      "Empty it twice, make the lid safe, test whether it can be reused, then route the fabric, foam and frame. How to dispose of an old storage ottoman or bench.",
+    category: "Guides",
+    tags: ["Storage Ottoman", "Storage Bench", "Furniture Disposal", "Upholstery", "Dubai"],
+    coverImage: "/images/blog/old-majlis-seating-removal-dubai-hero.webp",
+    coverImageAlt:
+      "Two crew members in green uniforms lifting a long carved timber seating base in a majlis room, with patterned floor cushions stacked on the rug beside them",
+    publishedAt: "2026-12-07",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Empty the ottoman or bench completely and check the corners and under any base board: documents, keys and remote controls hide in storage furniture.",
+      "Fix or remove the lid before lifting. Lid stays and gas struts can snap shut or spring open, so unscrew them whole rather than cutting them.",
+      "Solid-timber blanket boxes and benches are worth selling or donating; fabric ottomans with stains, a sagging top or a smell are not.",
+      "Built-in window seats and fitted benches in a rental usually belong to the landlord, so check before you remove one.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of an old storage ottoman or bench in Dubai",
+        content: [
+          "To dispose of an old storage ottoman or bench in Dubai, empty it completely, secure or remove the lid, and check the frame and fabric. A sound piece can be sold or donated; a worn upholstered ottoman usually goes as bulky furniture, collected with the rest of the room rather than on its own.",
+          "Storage seating is easy to overlook in a clear-out. It sits at the foot of a bed, in a hallway or under a window, it is rarely the item anyone plans around, and it is full. By the time the bed and wardrobe have gone, the ottoman is the last thing in the room, still packed with blankets and old chargers.",
+        ],
+        callout: {
+          title: "Check inside twice",
+          text: "Ottomans and blanket boxes are where passports, warranty cards, spare keys, children's school reports and cash end up. Empty it in daylight, run a hand along every corner, and lift any loose base board before the piece leaves the room.",
+        },
+      },
+      {
+        heading: "Work out which kind you have",
+        content: ["The type decides how it is handled and whether anyone will want it."],
+        listItems: [
+          "Upholstered storage ottoman: a chipboard or MDF box under foam and fabric, with a lift-off or hinged lid. The most common type, and the hardest to reuse once the fabric is marked.",
+          "Storage bench or blanket box: solid timber or veneered board, often heavy, sometimes with a padded seat. Good solid-wood pieces sell or donate easily.",
+          "Bed-end ottoman bench: sometimes bolted to the bed frame. Unbolt it before the bed is dismantled, using our [bed frame disposal guide](/blog/how-to-dispose-of-an-old-bed-frame-in-dubai) for the rest.",
+          "Hallway shoe bench: a seat with cubbies underneath, handled like a small cabinet once the shoes are out.",
+          "Built-in window seat or fitted bench: part of the property. In a rental it is usually the landlord's, so check the inventory before anything is unscrewed.",
+          "Outdoor storage bench or deck box: plastic or treated timber on a terrace, covered by our [outdoor and patio furniture guide](/blog/how-to-dispose-of-outdoor-and-patio-furniture-dubai).",
+        ],
+      },
+      {
+        heading: "Make the lid safe before anyone lifts it",
+        content: [
+          "With storage seating, the lid is usually the hazard, not the weight. A lid on a worn hinge can drop on fingers, and a lid held by a gas strut can spring open when the piece is tilted. Tape the lid shut with masking tape, or take it off: one person holds the lid open while the other unscrews the stay from the lid side first, then the hinges.",
+          "Gas struts are under pressure. Do not cut, crush or puncture them; unscrew each one whole and keep it with the hinges in a bag taped inside the box. Lift by the base frame, never by the lid or the padded top, which can tear away from the staples. A solid blanket box is a two-person carry, especially down a villa staircase.",
+        ],
+        image: {
+          src: "/images/blog/majlis-seating-material-separation-dubai.webp",
+          alt: "Worker in gloves checking a patterned cushion beside a stripped timber base frame, folded fabric covers, stacked foam blocks and trays of bolts and brackets on a villa terrace",
+        },
+      },
+      {
+        heading: "Can it be reused? A quick condition test",
+        content: [
+          "An ottoman or bench is worth passing on if the frame is firm, the lid sits square and opens smoothly, the fabric is clean with no lasting smell, and there is no sign of pests in the seams or the base. Solid-wood blanket boxes and benches in good order find buyers or charity homes readily; our guide to [arranging a charity furniture collection](/blog/charity-furniture-collection-and-donation-dubai) explains what charities check before they accept a piece.",
+          "Be realistic about mass-market fabric ottomans. Even in fair condition they resell for little, so a short listing or a donation offer is the right effort. If the top has sagged, the fabric is torn or stained, or the box smells damp from a storage cage, it is a disposal item. Anything that has been near bed bugs needs the extra steps in our [bed bug furniture disposal guide](/blog/how-to-dispose-of-furniture-with-bed-bugs-dubai) and should never be donated.",
+        ],
+      },
+      {
+        heading: "Where the materials go",
+        content: [
+          "An upholstered ottoman is fabric, foam, staples and board bonded together, which makes it slow to separate. In practice it travels as bulky furniture, with any metal hinges, lid stays and struts removed and recovered where possible. Clean solid timber has more options than chipboard, because it can be reused, repaired or sent for wood recycling.",
+          "Whatever its condition, do not leave it beside the building's bins in the hope it will disappear. Our explainer on [free versus paid bulky waste collection](/blog/free-vs-paid-bulky-waste-collection-in-dubai) sets out the official options and when a booked collection is quicker. For the wider decision across a whole room, see the [four responsible ways to dispose of old furniture](/blog/how-to-dispose-of-large-furniture-in-dubai).",
+        ],
+      },
+      {
+        heading: "Collect it with the rest of the room",
+        content: [
+          "A single ottoman is rarely worth its own trip. Most people clear it with the bed, mattress or wardrobe from the same room, which also means one service-lift booking. In towers in [Dubai Marina](/areas/dubai-marina) or [Jumeirah Lake Towers](/areas/jumeirah-lake-towers), long benches usually travel upright in the service lift, so measure the bench and the lift door before the collection day.",
+          "Our [furniture collection team](/services/furniture-removal-dubai) can take the ottoman or bench with the rest of the room, with reusable pieces set aside for donation. A heavy solid-wood blanket box on its own can go with our [bulky item collection](/services/bulky-item-removal-dubai) instead. [Send us a photo of it with the lid open](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["furniture-removal-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["dubai-marina", "jumeirah-lake-towers"],
+  },
+  {
+    slug: "how-to-clear-a-rented-villa-garden-before-moving-out-dubai",
+    title: "How to Clear a Rented Villa Garden Before Moving Out in Dubai",
+    seoTitle: "Clearing a Rented Villa Garden Before Moving Out in Dubai",
+    metaDescription:
+      "Clearing a rented villa garden before moving out in Dubai: what to remove, what stays with the landlord, the irrigation, and timing it around the inspection.",
+    excerpt:
+      "What you must remove, what stays with the landlord, how to leave the irrigation, and when to book the green-waste collection before the move-out inspection.",
+    category: "Moving & Clearance",
+    tags: ["Villa Garden", "Move-Out", "Tenancy Handover", "Garden Waste", "Dubai"],
+    coverImage: "/images/blog/garden-disposal-dubai-20260919-hero.webp",
+    coverImageAlt:
+      "Crew member carrying dry palm fronds past a pile of green cuttings while a woman points out filled garden bags, empty plant pots and a heap of soil in a villa garden",
+    publishedAt: "2026-12-07",
+    readingTime: "7 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "The garden is judged against your move-in photos and the tenancy contract, not against perfection.",
+      "Remove everything you brought: pots, garden furniture, play equipment, the BBQ and any artificial grass you laid. Leave in-ground trees, palms, the lawn and the landlord's irrigation.",
+      "Agree in writing who runs the irrigation timer after you hand back the keys, so the landlord's plants are not left without water.",
+      "Clear and collect green waste three to five days before the inspection, then do a final tidy and water the day before.",
+    ],
+    sections: [
+      {
+        heading: "How to clear a rented villa garden before moving out",
+        content: [
+          "To clear a rented villa garden before moving out in Dubai, compare it with your move-in photos and the tenancy contract, remove everything you brought, cut back and bag what has grown, and leave the landlord's trees, lawn and irrigation working. Book the green-waste collection a few days before the inspection so the garden is clear, watered and swept on the day.",
+          "Gardens cause more move-out disagreements than tenants expect, because they change more in a year than any room. Palms drop fronds, summer browns the lawn, pots multiply on the patio, and the children's trampoline has flattened a patch of grass. Most tenants leave the garden until the house is packed, which is exactly when there is no time left for it.",
+        ],
+        callout: {
+          title: "Your move-in photos are the standard",
+          text: "The landlord can reasonably expect the garden back in the state it was handed over, allowing for normal seasonal change. Find your move-in photos or the check-in report now, before you start clearing, so you know what was there.",
+        },
+      },
+      {
+        heading: "Check what your tenancy says about the garden",
+        content: [
+          "Read the maintenance clause and any addendum to your tenancy contract. Many villa contracts make the tenant responsible for routine garden upkeep, such as watering, mowing and trimming, and leave major items such as tree removal or irrigation replacement to the landlord. Some say nothing at all.",
+          "If the contract is silent or unclear, ask the landlord or agent in writing what they expect at handover: should the plants you put in the ground stay, should the lawn be cut, and do they want the irrigation left running? A short message answered now avoids a deposit argument later. If a deduction is disputed after you leave, the Rental Disputes Centre handles tenancy disputes in Dubai.",
+        ],
+      },
+      {
+        heading: "Sort the garden into what leaves and what stays",
+        content: [
+          "Walk the garden with your move-in photos and split everything into three groups.",
+        ],
+        listItems: [
+          "Leaves with you, or goes for collection: your pots and planters (our [plant pot disposal guide](/blog/how-to-dispose-of-old-plant-pots-and-planters-in-dubai) covers the heavy ones), garden furniture, the BBQ, trampolines and play equipment, compost bins, tools, and any shade sails or decorations you put up.",
+          "Artificial grass you laid yourself: lift it, unless the landlord has agreed in writing to keep it. The [artificial grass disposal guide](/blog/how-to-dispose-of-old-artificial-grass-in-dubai) explains how to roll it and what to do with the ground underneath.",
+          "Stays with the villa: trees, palms, hedges and the lawn, the landlord's irrigation system, fixed garden lighting, and any pergola or structure that was there when you moved in.",
+          "Ask first: plants you put in the ground yourself. Some landlords are glad to keep a mature bougainvillea; others want the original layout back.",
+        ],
+      },
+      {
+        heading: "Leave the irrigation and water as you found them",
+        content: [
+          "Test every irrigation zone before the inspection. If you moved drip lines to reach your pots, put them back or cap them neatly; if you added your own lines, timer or fittings, take them out using the steps in our [irrigation pipe and dripper guide](/blog/how-to-dispose-of-old-irrigation-pipes-and-drippers-dubai). Replace any emitters that were snapped during the clear-out.",
+          "Then agree who controls the water after you leave. Tenants normally close their DEWA account when they move out, and from that point the garden depends on the landlord. In the hotter months, young plants can suffer within days without water, so confirm in writing whether the timer stays on and when the landlord takes over.",
+        ],
+        image: {
+          src: "/images/blog/old-irrigation-pipes-drippers-dubai-hero.webp",
+          alt: "Gardener in gloves lifting a black drip-irrigation line from a planted border, with a coil of pipe, valves, fittings and a digital timer laid on a tarp on the lawn",
+        },
+      },
+      {
+        heading: "Cut back and bag the green waste",
+        content: [
+          "Trim growth that has spread over paths, walls and the neighbour's side, take out dead plants, pull weeds and gather fallen fronds. Bag leaves and clippings, bundle branches, and stack palm fronds flat in one place so they are easy to load. Keep soil and sand separate: they are too heavy for ordinary garden bags. The [garden waste sorting guide](/blog/how-to-dispose-of-garden-waste-in-dubai) explains how each stream is prepared for collection.",
+          "Do this before the final week if you can. Cut green waste dries quickly in Dubai heat, and a pile left on the driveway for days attracts pests and looks worse at the inspection than the overgrowth did.",
+        ],
+      },
+      {
+        heading: "Time the clear-out around the inspection",
+        content: [
+          "Work back from the inspection date. A week before, remove your own items and book the collection. Three to five days before, cut back, bag and have everything collected. The day before, sweep the patio, clear sand from paths, water the plants and take a full set of photos from the same angles as your move-in pictures.",
+          "In gated communities such as [The Meadows](/areas/the-meadows) and [Mudon](/areas/mudon), check the community's contractor access rules before booking a truck, and choose an early-morning slot for most of the year. For the house itself, use our [villa move-out clearance checklist](/blog/villa-move-out-clearance-checklist-dubai) and the guide to [what tenants must remove before handover](/blog/what-to-remove-before-rental-handover-dubai).",
+        ],
+      },
+      {
+        heading: "Book the garden with the rest of the move-out",
+        content: [
+          "Our [garden waste collection team](/services/garden-waste-removal-dubai) can take the bagged cuttings, fronds, pots and old garden furniture in one visit before your inspection. If the whole villa is being cleared, our [villa move-out clearance service](/services/villa-clearance-dubai) can do the house and garden together.",
+          "[Send us photos of the garden and your inspection date](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["garden-waste-removal-dubai", "villa-clearance-dubai"],
+    relatedAreas: ["the-meadows", "mudon"],
+  },
+  {
+    slug: "how-to-clear-out-a-home-after-a-separation-dubai",
+    title: "How to Clear Out a Home After a Separation in Dubai",
+    seoTitle: "Clearing Out a Home After a Separation in Dubai: A Calm Plan",
+    metaDescription:
+      "How to clear out a home after a separation in Dubai: secure documents first, agree a written list of who keeps what, and book separate, calm collections.",
+    excerpt:
+      "Secure documents and devices first, agree one written list of who keeps what, and clear the home in separate, scheduled collections instead of one tense day.",
+    category: "Moving & Clearance",
+    tags: ["Separation", "Shared Home", "Household Clearance", "Moving Out", "Dubai"],
+    coverImage: "/images/blog/leaving-dubai-belongings-sorting-hero.webp",
+    coverImageAlt:
+      "A man and a woman listening to a crew member with a clipboard in a bright apartment, beside suitcases, boxes and floor zones marked with house, aeroplane, people and truck signs",
+    publishedAt: "2026-12-07",
+    readingTime: "7 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "If there is a legal process, ask your lawyer before selling, giving away or disposing of anything that may be part of it.",
+      "Secure passports, Emirates IDs, children's documents, the tenancy contract and shared devices before anything else moves.",
+      "Keep one written list of who keeps what, with an 'undecided' column for items that stay put until you agree.",
+      "Never dispose of the other person's belongings: set them aside, list them and agree a collection date in writing.",
+    ],
+    sections: [
+      {
+        heading: "How to clear out a home after a separation in Dubai",
+        content: [
+          "To clear out a home after a separation in Dubai, secure documents and devices first, agree one written list of who keeps what, and then clear the home in separate, scheduled collections: one for each person's belongings and a final one for the shared items nobody wants. If there is a legal process, check with your lawyer before anything that may be part of it is sold or thrown away.",
+          "In Dubai the clear-out often runs against a deadline. Many couples rent, so it is tied to the end of a tenancy; sometimes one person is leaving the UAE while the other stays; and moving between flats in the same city still needs lift bookings and building permits. A clear plan does not make the situation easier, but it does stop the practical side from adding to it.",
+        ],
+        callout: {
+          title: "Hold, list and give notice",
+          text: "Even if the other person has already left, do not bin, sell or donate their belongings. Put them in one place, photograph them, and agree a written collection date. If they do not respond, take advice before deciding what happens next.",
+        },
+      },
+      {
+        heading: "Secure documents, valuables and devices first",
+        content: [
+          "Before any furniture moves, gather the papers that are hard to replace: passports, Emirates IDs, children's birth certificates and school records, the tenancy contract and Ejari certificate, vehicle papers, bank documents and warranty cards. Keep each person's documents with that person, and shared ones somewhere both can access, such as a trusted friend or a locked drawer.",
+          "Shared laptops, tablets and phones need the same care. Back up what each person needs, sign out of every account and cloud service, then wipe the device before it is passed on or sold; our [computer and laptop disposal guide](/blog/how-to-dispose-of-old-computers-and-laptops-in-dubai) has the steps. Old bills and statements with both names on them should be shredded rather than binned, as explained in our [guide to disposing of old documents](/blog/how-to-dispose-of-old-documents-and-paperwork-dubai).",
+        ],
+      },
+      {
+        heading: "Make one shared list of who keeps what",
+        content: [
+          "A single written list, shared between you, settles more than any conversation in a hallway. Go room by room and record each larger item, who keeps it, and what happens to the rest: sell, donate or collect. Photograph each room before anything moves so there is a record of what was there.",
+        ],
+        listItems: [
+          "Big shared purchases: the sofa, beds, dining set, appliances and the car seat or pram. Decide these first, because they decide what each new home needs.",
+          "Gifts and sentimental items: let the person they matter to take them, whoever paid.",
+          "Children's rooms: change as little as possible at once, and let children choose what comes with them to each home.",
+          "An 'undecided' column: anything you cannot agree on stays where it is, or goes into short-term storage, until it is settled. Nothing in this column is sold or thrown away.",
+        ],
+        image: {
+          src: "/images/blog/leaving-dubai-inventory-destination-sorting.webp",
+          alt: "Person photographing a living room on a phone, with a laptop, tablet, phone and clipboard on the table and boxes, suitcases and bags grouped under aeroplane, shopping cart, heart and recycling signs",
+        },
+      },
+      {
+        heading: "Sell, donate or store what neither of you wants",
+        content: [
+          "For jointly bought items, agree before listing anything how any money will be split, and who handles viewings. Pieces in good condition can go to charity instead, which is often quicker; our guide to [selling or donating used furniture](/blog/how-to-sell-or-donate-used-furniture-in-dubai) compares the two.",
+          "If one of you is leaving the UAE, their side of the list becomes a ship, carry, sell or donate decision with a flight date attached. Our guide to [what to do with your belongings when leaving Dubai for good](/blog/what-to-do-with-your-belongings-when-leaving-for-good-dubai) walks through that sequence.",
+        ],
+      },
+      {
+        heading: "Plan separate collection days",
+        content: [
+          "Schedule each person's belongings on a different day, so nobody has to supervise the other's move. The final clearance of unwanted items comes last, once both have taken what they are keeping. In towers in [Dubai Marina](/areas/dubai-marina) or [Jumeirah Village Circle](/areas/jumeirah-village-circle), each visit usually needs a service-lift booking, and building management often asks the tenant named on the contract to request the move-out permit, so agree who will do that.",
+          "If the tenancy is ending, the landlord's inspection sets the last date. The guide to [what to remove before a rental handover](/blog/what-to-remove-before-rental-handover-dubai) explains which items must go and which belong to the property.",
+        ],
+      },
+      {
+        heading: "Book the final clear-out",
+        content: [
+          "When you book, you do not need to explain why the home is being cleared. A list or a few photos and the access details are enough for a quote; our guide to [taking photos for a junk removal quote](/blog/how-to-take-photos-for-a-junk-removal-quote-dubai) shows what helps.",
+          "Our [household junk collection team](/services/junk-removal-dubai) can take the unwanted furniture, appliances and boxes in one visit after both of you have moved your belongings, with reusable items set aside for donation. If the whole home needs emptying, our [full house clearance service](/services/house-clearance-dubai) covers it. [Message us your list and preferred date](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "house-clearance-dubai"],
+    relatedAreas: ["dubai-marina", "jumeirah-village-circle"],
+  },
+  {
     slug: "what-to-do-with-a-broken-appliance-under-warranty-dubai",
     title: "What to Do With a Broken Appliance Under Warranty in Dubai",
     seoTitle: "Broken Appliance Under Warranty in Dubai? Claim, Then Dispose",
@@ -4686,7 +4939,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "Walk the home by room and record furniture, appliances, cartons and anything fixed to a wall. For each line, name the owner, intended destination, decision deadline and person responsible. Photograph serial numbers and existing damage for valuable equipment, but keep identity documents and account details out of shared quote photos.",
           "Measure the large pieces before paying to ship them. A sofa that suited a Dubai apartment may not pass through the destination doorway; a low-value flat-pack wardrobe can cost more to export than replace. Ask the mover what is excluded, how dismantling is treated and when the final packing list closes. For anything the surveyor rules out, the [plan for furniture your movers will not ship](/blog/what-to-do-with-furniture-your-movers-will-not-ship-abroad-dubai) sets a deadline and route for each piece.",
-          "Mark uncertain pieces with a deadline rather than leaving them in a permanent ‘maybe’ pile. If the sale has not completed by that date, it moves to donation; if donation is not confirmed by the next date, it moves to the final collection inventory. That rule keeps the departure from stalling around one cabinet or television.",
+          "Mark uncertain pieces with a deadline rather than leaving them in a permanent ‘maybe’ pile. If the sale has not completed by that date, it moves to donation; if donation is not confirmed by the next date, it moves to the final collection inventory. That rule keeps the departure from stalling around one cabinet or television. If you are dividing a shared home before one of you leaves, our guide to [clearing out a home after a separation](/blog/how-to-clear-out-a-home-after-a-separation-dubai) adds the steps for agreeing who keeps what.",
         ],
       },
       {
@@ -16331,7 +16584,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "Under [Article 21 of Dubai Law No. 26 of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007.html), the tenant must return the property in its received condition, except for ordinary wear and tear or damage beyond the tenant's control. Article 23 says leasehold improvements may not be removed on surrender unless the parties agree otherwise. Article 19 also addresses permission for alterations and works.",
           "These provisions make ownership and permission separate questions. Paying for an addition does not by itself settle whether it can be detached at handover. Check the relevant agreement before authorising work. This article is a practical preparation guide, not a determination of a tenancy dispute.",
-          "Do not classify a fitted cabinet, irrigation alteration or attached partition from appearance alone. Put it on the query list with the approval record. The collector needs an agreed instruction; it should not decide the legal status of something attached to the property.",
+          "Do not classify a fitted cabinet, irrigation alteration or attached partition from appearance alone. Put it on the query list with the approval record. The collector needs an agreed instruction; it should not decide the legal status of something attached to the property. Villa gardens follow the same logic outdoors; our guide to [clearing a rented villa garden before moving out](/blog/how-to-clear-a-rented-villa-garden-before-moving-out-dubai) covers pots, artificial grass, irrigation and plants you put in the ground.",
         ],
         image: {
           src: "/images/blog/rental-stay-remove-dubai-20260919-body.webp",
@@ -19151,7 +19404,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "Ottoman gas-lift frames store tremendous mechanical energy. The nitrogen-filled hydraulic struts are engineered to lift a heavy mattress effortlessly; when the mattress is removed, the bare metal platform can spring open violently if unlatched without care.",
           "Before loosening any bolts, raise the Ottoman platform to its highest locked position. Use a solid wooden block or prop to support the frame so it cannot accidentally drop on your hands while working underneath.",
-          "Unbolt the lower ball-joint bracket of each gas piston first, keeping your face clear of the pivot path. Never attempt to puncture, cut, compress, or heat a gas-lift strut, as internal pressures exceed 100 bar. Once the struts are unhooked, the steel mattress platform can be unbolted from the perimeter wooden carcass.",
+          "Unbolt the lower ball-joint bracket of each gas piston first, keeping your face clear of the pivot path. Never attempt to puncture, cut, compress, or heat a gas-lift strut, as internal pressures exceed 100 bar. Once the struts are unhooked, the steel mattress platform can be unbolted from the perimeter wooden carcass. A free-standing storage ottoman or bench at the foot of the bed is a separate item; our [storage ottoman and bench guide](/blog/how-to-dispose-of-an-old-storage-ottoman-and-bench-dubai) covers emptying it and making its lid safe.",
         ],
       },
       {

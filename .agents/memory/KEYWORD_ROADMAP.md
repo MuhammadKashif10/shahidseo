@@ -1,6 +1,6 @@
 # Keyword Roadmap Status
 
-Last synchronized: **2026-12-05**
+Last synchronized: **2026-12-07**
 
 The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `keywords.md`; publication ownership is logged in `ARTICLE_REGISTRY.md`.
 
@@ -105,16 +105,18 @@ The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `
 |       88 |  29 | 04/12/2026   | `what to do with a broken appliance under warranty in dubai`        | `/blog/what-to-do-with-a-broken-appliance-under-warranty-dubai`             | `/services/appliance-removal-dubai`     | Claim or repair first, then disposal                                                   | Written |
 |       89 |  30 | 05/12/2026   | `how to clear junk before painting or deep cleaning a home`         | `/blog/how-to-clear-junk-before-painting-or-deep-cleaning-a-home-dubai`     | `/services/junk-removal-dubai`          | Order of work so painters and cleaners are not blocked                                 | Written |
 |       90 |  30 | 05/12/2026   | `how to clear a villa in phases while still living there`           | `/blog/how-to-clear-a-villa-in-phases-while-still-living-there-dubai`       | `/services/villa-clearance-dubai`       | Room-by-room scheduling without disrupting the household                               | Written |
-|       91 |  30 | 05/12/2026   | `how to dispose of an old storage ottoman and bench in dubai`       | `/blog/how-to-dispose-of-an-old-storage-ottoman-and-bench-dubai`            | `/services/furniture-removal-dubai`     | Emptying, hinges, upholstery and frame routes                                          | Planned |
+|       91 |  30 | 05/12/2026   | `how to dispose of an old storage ottoman and bench in dubai`       | `/blog/how-to-dispose-of-an-old-storage-ottoman-and-bench-dubai`            | `/services/furniture-removal-dubai`     | Emptying, hinges, upholstery and frame routes                                          | Written |
+|       92 |  31 | 07/12/2026   | `how to clear a rented villa garden before moving out in dubai`     | `/blog/how-to-clear-a-rented-villa-garden-before-moving-out-dubai`          | `/services/garden-waste-removal-dubai`  | Tenant's garden handover: move-in evidence, remove vs stays, irrigation and water, timing | Written |
+|       93 |  31 | 07/12/2026   | `how to clear out a home after a separation in dubai`               | `/blog/how-to-clear-out-a-home-after-a-separation-dubai`                    | `/services/junk-removal-dubai`          | Documents first, one written keep list, separate collection days                       | Written |
 
 ## Progress
 
 - Roadmap total: **30 articles**
 - Roadmap published: **30 (100%)**
 - Roadmap remaining: **0 (0%)**
-- Supplemental approved articles published: **157**
-- Total published articles: **244**
-- Service-support queue written: **89 / 90**
+- Supplemental approved articles published: **160**
+- Total published articles: **247**
+- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions after the §16 overlap check)
 - Phase 3: **100% (6/6)**
 - Phase 4: **100% (9/9)**
 - Phase 5: **100% (8/8)**

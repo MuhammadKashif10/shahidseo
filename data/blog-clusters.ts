@@ -216,6 +216,10 @@ export const BLOG_CLUSTERS: BlogCluster[] = [
         slug: "how-to-remove-excess-soil-and-sand-from-a-villa-garden-dubai",
         angle: "Excess soil and sand",
       },
+      {
+        slug: "how-to-clear-a-rented-villa-garden-before-moving-out-dubai",
+        angle: "Clearing a rented villa garden before moving out",
+      },
     ],
   },
 ];

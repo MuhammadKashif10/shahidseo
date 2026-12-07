@@ -214,7 +214,9 @@ _Objective: Support the homepage and every service page with long-tail informati
 | 117 | `what-to-do-with-a-broken-appliance-under-warranty-dubai`             | `what to do with a broken appliance under warranty in dubai`        | `/services/appliance-removal-dubai`     | 04/12/2026 |
 | 118 | `how-to-clear-junk-before-painting-or-deep-cleaning-a-home-dubai`     | `how to clear junk before painting or deep cleaning a home`         | `/services/junk-removal-dubai`          | 05/12/2026 |
 | 119 | `how-to-clear-a-villa-in-phases-while-still-living-there-dubai`       | `how to clear a villa in phases while still living there`           | `/services/villa-clearance-dubai`       | 05/12/2026 |
-| 120 | `how-to-dispose-of-an-old-storage-ottoman-and-bench-dubai`            | `how to dispose of an old storage ottoman and bench in dubai`       | `/services/furniture-removal-dubai`     | 05/12/2026 |
+| 120 | `how-to-dispose-of-an-old-storage-ottoman-and-bench-dubai`            | `how to dispose of an old storage ottoman and bench in dubai`       | `/services/furniture-removal-dubai`     | 07/12/2026 |
+| 121 | `how-to-clear-a-rented-villa-garden-before-moving-out-dubai`          | `how to clear a rented villa garden before moving out in dubai`     | `/services/garden-waste-removal-dubai`  | 07/12/2026 |
+| 122 | `how-to-clear-out-a-home-after-a-separation-dubai`                   | `how to clear out a home after a separation in dubai`               | `/services/junk-removal-dubai`          | 07/12/2026 |
 
 ---
 
@@ -230,13 +232,14 @@ _Objective: Support the homepage and every service page with long-tail informati
 
 ---
 
-## 4. Publication Progress (Updated 2026-12-05)
+## 4. Publication Progress (Updated 2026-12-07)
 
 - Published roadmap articles: **30 / 30 (complete)**
-- Published supplemental approved articles: **157**
-- Total published blog articles: **244**
-- Phase 7 service-support queue: **89 / 90 written**
-- Published on 2026-12-05: **3**
+- Published supplemental approved articles: **160**
+- Total published blog articles: **247**
+- Phase 7 service-support queue: **90 / 90 written**, plus 2 Day 31 extensions
+- Published on 2026-12-07: **3**
+- Published on 2026-12-05: **2** (the planned third, row 120, moved to 2026-12-07)
 - Published on 2026-12-04: **3**
 - Published on 2026-12-03: **2**
 - Published on 2026-12-02: **3**
