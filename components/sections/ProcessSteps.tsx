@@ -1,10 +1,11 @@
 type Step = { title: string; description: string };
 
 export function ProcessSteps({ steps }: { steps: Step[] }) {
+  const cols = steps.length >= 4 ? "lg:grid-cols-4" : "lg:grid-cols-3";
   return (
     <div className="relative">
       <div className="absolute left-0 right-0 top-7 hidden h-px bg-primary lg:block" />
-      <ol className="relative grid gap-8 lg:grid-cols-3">
+      <ol className={`relative grid gap-8 ${cols}`}>
         {steps.map((s, i) => (
           <li key={s.title} className="text-center">
             <div className="relative mx-auto flex h-14 w-14 items-center justify-center rounded-xl border-2 border-primary bg-surface font-display text-lg font-bold text-ink">
@@ -21,15 +22,16 @@ export function ProcessSteps({ steps }: { steps: Step[] }) {
 
 export const DEFAULT_STEPS: Step[] = [
   {
-    title: "Instant Booking",
-    description: "Schedule your pickup online or via WhatsApp in under 2 minutes.",
+    title: "Send photos",
+    description: "Call or WhatsApp photos of the items, with the area, floor and lift details.",
   },
   {
-    title: "On-site Appraisal",
-    description: "Our team arrives, assesses the volume, and confirms a fixed price.",
+    title: "Confirm the price",
+    description: "We quote from the photos and confirm the price on arrival, before loading.",
   },
   {
-    title: "Swift Removal",
-    description: "White-glove handling as we remove items without a scratch to your walls.",
+    title: "Load and clear",
+    description:
+      "The crew carries everything out, loads it and sorts it for reuse, recycling or disposal.",
   },
 ];

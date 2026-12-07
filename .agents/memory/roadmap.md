@@ -430,3 +430,6 @@ _Objective: Support the homepage and every service page with long-tail informati
 | Service support    | `how to get rid of a tree stump in dubai`                                 | Published | 2026-11-05 |
 | Service support    | `how to get rid of junk without a car in dubai`                           | Published | 2026-11-05 |
 | Service support    | `shop clearance at the end of a retail lease in dubai`                    | Published | 2026-11-05 |
+
+## Update 2026-12-07
+See `docs/seo/CONTENT-AND-PUBLISHING-STANDARDS.md` (publishing checklist, future work: Arabic, industrial-area pages, case studies) and `docs/seo/CANNIBALIZATION.md` (cluster pillars). New topics must not duplicate an existing cluster intent.

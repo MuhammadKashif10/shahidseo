@@ -163,3 +163,8 @@ Before publishing any article, verify all 8 items:
 - [ ] **Alt Text Quality**: Both images feature descriptive, screen-reader friendly alt text with zero keyword stuffing.
 - [ ] **Performance**: Image 1 uses `priority`; Image 2 uses lazy loading with responsive `sizes`.
 - [ ] **Visual Consistency**: Both images feature rounded corners (`rounded-3xl` / `rounded-2xl`) and shadow styling consistent with the design system.
+
+## Site images (2026-12-07)
+- All former Unsplash hotlinks were self-hosted under `public/images/site/` and registered in `data/site-images.ts` (src, alt, width, height). No external image hosts remain; `next.config.ts` no longer allows remote images.
+- Default social image: `public/og/og-default.png` (1200×630). Icons: `public/icons/icon-180|192|512.png`. Header/footer logo: `public/images/site/logo-192.webp` (the 1024px PNG is kept at its old URL).
+- Stock images are illustrative: alt text describes the photo, never "our crew"/"our job".

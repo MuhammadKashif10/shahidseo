@@ -1,190 +1,226 @@
-"use client";
-
-import { useState } from "react";
-import { Search, BookOpen, Sparkles } from "lucide-react";
-import type { BlogPost } from "@/data/blog";
-import { blogCollectionPageSchema, breadcrumbSchema, webPageSchema } from "@/lib/schema";
+import Link from "next/link";
+import { BookOpen, ChevronLeft, ChevronRight } from "lucide-react";
+import type { BlogPage, BlogPost } from "@/data/blog";
+import { CATEGORY_SLUGS } from "@/data/blog";
+import { collectionPageSchema, breadcrumbSchema, itemListSchema } from "@/lib/schema";
 import { Seo } from "@/components/Seo";
 import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/sections/Breadcrumbs";
 import { BlogCard } from "@/components/sections/BlogCard";
 import { CTASection } from "@/components/sections/CTASection";
+import { BlogSearch } from "@/components/blog/BlogSearch";
 
-// Posts are filtered for scheduled publishing on the server (app/blog/page.tsx)
-// and passed in, so future-dated posts never reach the client.
-export function Blog({
-  posts,
-  categories,
+type Category = BlogPost["category"];
+
+export const CATEGORY_INTROS: Record<Category, string> = {
+  Guides:
+    "Practical how-to guides for getting rid of specific items in Dubai: what to prepare, which route suits each item and what a collection involves.",
+  "Eco & Recycling":
+    "Where things go after collection: recycling, donation and reuse routes for furniture, appliances, electronics and garden waste in Dubai.",
+  "Moving & Clearance":
+    "Planning a move, a tenancy handover or a full house or villa clearance in Dubai: checklists, timelines and what to clear first.",
+  "Commercial & Office":
+    "Clearing offices, shops, warehouses and other commercial spaces in Dubai, from relocations to lease-end handovers.",
+};
+
+/** Base path of a listing (all posts or one category). */
+export const listingBase = (category?: Category) =>
+  category ? `/blog/category/${CATEGORY_SLUGS[category]}` : "/blog";
+
+export const listingPath = (page: number, category?: Category) =>
+  page <= 1 ? listingBase(category) : `${listingBase(category)}/page/${page}`;
+
+function Pagination({
+  page,
+  totalPages,
+  category,
 }: {
-  posts: BlogPost[];
-  categories: BlogPost["category"][];
+  page: number;
+  totalPages: number;
+  category?: Category;
 }) {
-  const [selectedCategory, setSelectedCategory] = useState<string>("All");
-  const [searchQuery, setSearchQuery] = useState<string>("");
+  if (totalPages <= 1) return null;
+  const pages = Array.from({ length: totalPages }, (_, i) => i + 1);
+  return (
+    <nav aria-label="Blog pages" className="mt-12 flex flex-wrap items-center justify-center gap-2">
+      {page > 1 ? (
+        <Link
+          href={listingPath(page - 1, category)}
+          className="inline-flex items-center gap-1 rounded-full border border-border bg-surface px-4 py-2 text-sm font-semibold text-ink hover:bg-muted"
+        >
+          <ChevronLeft className="h-4 w-4" aria-hidden="true" /> Newer
+        </Link>
+      ) : null}
+      {pages.map((n) =>
+        n === page ? (
+          <span
+            key={n}
+            aria-current="page"
+            className="inline-flex h-10 min-w-10 items-center justify-center rounded-full bg-primary-strong px-3 text-sm font-bold text-white"
+          >
+            {n}
+          </span>
+        ) : (
+          <Link
+            key={n}
+            href={listingPath(n, category)}
+            aria-label={`Page ${n}`}
+            className="inline-flex h-10 min-w-10 items-center justify-center rounded-full border border-border bg-surface px-3 text-sm font-semibold text-ink hover:bg-muted"
+          >
+            {n}
+          </Link>
+        ),
+      )}
+      {page < totalPages ? (
+        <Link
+          href={listingPath(page + 1, category)}
+          className="inline-flex items-center gap-1 rounded-full border border-border bg-surface px-4 py-2 text-sm font-semibold text-ink hover:bg-muted"
+        >
+          Older <ChevronRight className="h-4 w-4" aria-hidden="true" />
+        </Link>
+      ) : null}
+    </nav>
+  );
+}
 
-  const allPosts = posts;
-  const featuredPost = allPosts[0];
-
-  const filteredPosts = allPosts.filter((post) => {
-    const matchesCategory = selectedCategory === "All" || post.category === selectedCategory;
-    const matchesSearch =
-      searchQuery.trim() === "" ||
-      post.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      post.excerpt.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      post.tags.some((t) => t.toLowerCase().includes(searchQuery.toLowerCase()));
-
-    return matchesCategory && matchesSearch;
-  });
-
+/**
+ * Server-rendered blog listing (PERF-01, PERF-02). Only card-level summaries
+ * are rendered; pagination and categories are plain crawlable links, and
+ * search is a small island that loads its index on first use.
+ */
+export function Blog({
+  data,
+  category,
+  categoryCounts,
+  totalAll,
+}: {
+  data: BlogPage;
+  category?: Category;
+  categoryCounts: { category: Category; count: number }[];
+  totalAll: number;
+}) {
+  const { posts, page, totalPages, totalPosts } = data;
+  const path = listingPath(page, category);
+  const title = category ? `${category} articles` : "Junk removal guides for Dubai";
   const breadcrumbs = [
     { name: "Home", path: "/" },
     { name: "Blog", path: "/blog" },
+    ...(category ? [{ name: category, path: listingBase(category) }] : []),
+    ...(page > 1 ? [{ name: `Page ${page}`, path }] : []),
   ];
+  const crumbItems = breadcrumbs.map((b, i) => ({
+    label: b.name,
+    href: i < breadcrumbs.length - 1 ? b.path : undefined,
+  }));
+
+  const showFeatured = !category && page === 1 && posts.length > 0;
+  const featured = showFeatured ? posts[0] : undefined;
+  const gridPosts = showFeatured ? posts.slice(1) : posts;
 
   return (
     <>
       <Seo
         jsonLd={[
-          blogCollectionPageSchema(breadcrumbs),
-          breadcrumbSchema(breadcrumbs),
-          webPageSchema({
-            title: "EcoHaul Dubai Blog | Sustainable Junk Removal Guides & Insights",
-            description:
-              "Expert guides, moving checklists, and sustainable waste disposal insights for Dubai residents and businesses.",
-            path: "/blog",
+          collectionPageSchema({
+            name: page > 1 ? `${title} (page ${page})` : title,
+            description: category
+              ? CATEGORY_INTROS[category]
+              : "Guides to junk removal, recycling and clearances in Dubai.",
+            path,
             breadcrumbs,
+          }),
+          breadcrumbSchema(breadcrumbs),
+          itemListSchema({
+            name: title,
+            path,
+            items: posts.map((p) => ({ name: p.title, path: `/blog/${p.slug}` })),
           }),
         ]}
       />
 
       <div className="pt-6">
         <Container>
-          <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Blog" }]} />
+          <Breadcrumbs items={crumbItems} />
         </Container>
       </div>
 
-      {/* Hero Header */}
       <section className="py-12 sm:py-16">
         <Container>
           <div className="max-w-3xl">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-primary-soft px-3.5 py-1 text-xs font-semibold text-accent-foreground">
-              <BookOpen className="h-3.5 w-3.5" /> Guides, Tips & Insights
+              <BookOpen className="h-3.5 w-3.5" aria-hidden="true" /> EcoHaul Dubai blog
             </span>
-            <h1 className="mt-4 text-4xl font-extrabold leading-tight text-ink sm:text-5xl lg:text-6xl">
-              The EcoHaul <span className="text-primary">Journal</span>
+            <h1 className="mt-4 text-4xl font-extrabold leading-tight text-ink sm:text-5xl">
+              {title}
+              {page > 1 ? <span className="text-muted-foreground"> · page {page}</span> : null}
             </h1>
             <p className="mt-4 text-base text-muted-foreground sm:text-lg">
-              Practical guides on waste reduction, property clearance checklists, Dubai municipal
-              regulations, and sustainable disposal practices.
+              {category
+                ? CATEGORY_INTROS[category]
+                : "Practical guides to getting rid of furniture, appliances, garden waste and clutter in Dubai: preparation, costs, recycling and donation routes, and what to expect on collection day."}
             </p>
           </div>
 
-          {/* Search & Category Filter */}
-          <div className="mt-10 space-y-4">
-            {/* Search Input */}
-            <div className="relative max-w-md">
-              <Search className="absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
-              <input
-                type="text"
-                placeholder="Search articles, guides, topics..."
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full rounded-full border border-border bg-surface py-3 pl-11 pr-4 text-sm text-ink placeholder:text-muted-foreground focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 shadow-soft"
-                aria-label="Search blog posts"
-              />
-            </div>
+          <div className="mt-10 space-y-5">
+            <BlogSearch />
 
-            {/* Category Pills */}
-            <div
-              className="flex flex-wrap items-center gap-2 pt-2"
-              role="tablist"
-              aria-label="Blog categories"
-            >
-              <button
-                type="button"
-                role="tab"
-                aria-selected={selectedCategory === "All"}
-                onClick={() => setSelectedCategory("All")}
+            <nav aria-label="Blog categories" className="flex flex-wrap items-center gap-2 pt-1">
+              <Link
+                href="/blog"
+                aria-current={!category ? "page" : undefined}
                 className={`rounded-full px-4 py-2 text-xs font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
-                  selectedCategory === "All"
-                    ? "bg-primary text-primary-foreground shadow-soft"
+                  !category
+                    ? "bg-primary-strong text-white"
                     : "border border-border bg-surface text-ink hover:bg-muted"
                 }`}
               >
-                All Articles ({allPosts.length})
-              </button>
-              {categories.map((cat) => {
-                const count = allPosts.filter((p) => p.category === cat).length;
-                return (
-                  <button
-                    key={cat}
-                    type="button"
-                    role="tab"
-                    aria-selected={selectedCategory === cat}
-                    onClick={() => setSelectedCategory(cat)}
-                    className={`rounded-full px-4 py-2 text-xs font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
-                      selectedCategory === cat
-                        ? "bg-primary text-primary-foreground shadow-soft"
-                        : "border border-border bg-surface text-ink hover:bg-muted"
-                    }`}
-                  >
-                    {cat} ({count})
-                  </button>
-                );
-              })}
-            </div>
+                All articles ({totalAll})
+              </Link>
+              {categoryCounts.map(({ category: cat, count }) => (
+                <Link
+                  key={cat}
+                  href={listingBase(cat)}
+                  aria-current={category === cat ? "page" : undefined}
+                  className={`rounded-full px-4 py-2 text-xs font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
+                    category === cat
+                      ? "bg-primary-strong text-white"
+                      : "border border-border bg-surface text-ink hover:bg-muted"
+                  }`}
+                >
+                  {cat} ({count})
+                </Link>
+              ))}
+            </nav>
           </div>
         </Container>
       </section>
 
-      {/* Featured Post Showcase (only shown when All or matching category, and no active search) */}
-      {selectedCategory === "All" && searchQuery.trim() === "" && featuredPost && (
-        <section className="pb-12">
+      {featured && (
+        <section className="pb-12" aria-label="Latest article">
           <Container>
-            <div className="mb-4 flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-primary">
-              <Sparkles className="h-4 w-4" /> Latest Feature
-            </div>
-            <BlogCard post={featuredPost} featured />
+            <BlogCard post={featured} featured headingLevel="h2" priority />
           </Container>
         </section>
       )}
 
-      {/* Main Articles Grid */}
-      <section className="pb-20">
+      <section className="pb-20" aria-labelledby="listing-heading">
         <Container>
           <div className="flex items-center justify-between border-b border-border/70 pb-4">
-            <h2 className="text-xl font-bold text-ink sm:text-2xl">
-              {selectedCategory === "All" ? "All Publications" : `${selectedCategory} Articles`}
+            <h2 id="listing-heading" className="text-xl font-bold text-ink sm:text-2xl">
+              {showFeatured ? "More articles" : "Articles"}
             </h2>
             <span className="text-xs font-medium text-muted-foreground">
-              Showing {filteredPosts.length} {filteredPosts.length === 1 ? "article" : "articles"}
+              Page {page} of {totalPages} · {totalPosts} articles
             </span>
           </div>
 
-          {filteredPosts.length === 0 ? (
-            <div className="mt-12 rounded-3xl border border-dashed border-border bg-surface-muted p-12 text-center">
-              <p className="text-base font-semibold text-ink">No articles found</p>
-              <p className="mt-2 text-sm text-muted-foreground">
-                Try adjusting your search keywords or switching category filters.
-              </p>
-              <button
-                type="button"
-                onClick={() => {
-                  setSelectedCategory("All");
-                  setSearchQuery("");
-                }}
-                className="mt-4 rounded-full bg-primary px-5 py-2 text-xs font-semibold text-primary-foreground hover:brightness-95"
-              >
-                Reset Filters
-              </button>
-            </div>
-          ) : (
-            <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {filteredPosts.map((post) => (
-                <BlogCard key={post.slug} post={post} />
-              ))}
-            </div>
-          )}
+          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {gridPosts.map((post, i) => (
+              <BlogCard key={post.slug} post={post} priority={!showFeatured && i === 0} />
+            ))}
+          </div>
+
+          <Pagination page={page} totalPages={totalPages} category={category} />
         </Container>
       </section>
 

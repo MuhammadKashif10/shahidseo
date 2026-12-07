@@ -1,364 +1,369 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Check, ShieldCheck, Clock, Truck, Sparkles, Camera, Calendar } from "lucide-react";
+import { Check, Camera, BadgeCheck, Truck, Recycle, Phone, MessageCircle } from "lucide-react";
 import { Seo } from "@/components/Seo";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { SERVICES } from "@/data/services";
-import { AREAS } from "@/data/areas";
-import { getRecentBlogPosts } from "@/data/blog";
+import { AREAS, getAreasByRegion } from "@/data/areas";
+import { getRecentBlogPosts, getSummariesBySlugs, toBlogSummary } from "@/data/blog";
+import { BLOG_CLUSTERS } from "@/data/blog-clusters";
+import { SITE_IMAGES } from "@/data/site-images";
 import { BlogCard } from "@/components/sections/BlogCard";
+import { FAQList } from "@/components/sections/FAQList";
 import { CTASection } from "@/components/sections/CTASection";
-import { telHref } from "@/data/contact";
-import { webSiteSchema, localBusinessSchema, webPageSchema } from "@/lib/schema";
+import { CONTACT, telHref, waHrefWithText } from "@/data/contact";
+import { webSiteSchema, organizationSchema, webPageSchema, faqSchema } from "@/lib/schema";
+import { siteConfig } from "@/lib/seo";
 
-const trustItems = [
-  { icon: Check, label: "Eco-Friendly Certified" },
-  { icon: ShieldCheck, label: "ISO 14001 Compliant" },
-  { icon: Truck, label: "Same Day Dubai Wide" },
-  { icon: Clock, label: "24/7 Priority Support" },
-];
-
-const stepIcons = [Camera, Calendar, Check];
 const steps = [
   {
-    title: "Snap & Send",
-    description: "WhatsApp us a photo of your items for an instant, no-obligation appraisal.",
+    icon: Camera,
+    title: "Send photos",
+    description: "WhatsApp photos of the items with your area, floor and lift details, or call us.",
   },
   {
-    title: "Scheduled Pick-Up",
+    icon: BadgeCheck,
+    title: "Price confirmed",
     description:
-      "Our uniformed team arrives in specialised eco-trucks at your preferred time slot.",
+      "We quote from the photos and confirm the price on arrival, before anything is loaded.",
   },
   {
-    title: "Zero-Waste Processing",
-    description: "We sort and transport items to specialised disposal facilities across Dubai.",
+    icon: Truck,
+    title: "We carry it out",
+    description:
+      "The crew does all the lifting and loading, then sweeps the area it was cleared from.",
+  },
+  {
+    icon: Recycle,
+    title: "Sorted after pickup",
+    description: "Reusable items, recyclable materials and residual waste go to separate routes.",
   },
 ];
 
-export default function Home() {
-  const featured = SERVICES[0];
-  const tiles = SERVICES.slice(1, 4);
-  const recentPosts = getRecentBlogPosts(3);
+const WE_TAKE = [
+  "Furniture and mattresses",
+  "Fridges, washers and other appliances",
+  "Electronics and e-waste",
+  "Boxes, packaging and bagged rubbish",
+  "Garden waste, soil and old pots",
+  "Gym equipment and other bulky items",
+  "Office furniture and IT equipment",
+  "Garage, storeroom and balcony clutter",
+];
 
-  const homeSchemas = [
-    webSiteSchema(),
-    localBusinessSchema(),
-    webPageSchema({
-      title: "Junk Removal Dubai | Same-Day Pickup & Disposal | EcoHaul",
-      description:
-        "Premium junk removal services in Dubai. Same-day pickup for furniture, appliances, garden waste, rubbish and house clearance. Call 055 154 7371 to book.",
-      path: "/",
-    }),
-  ];
+export const HOME_FAQS = [
+  {
+    q: "How much does junk removal cost in Dubai?",
+    a: "The price depends on how much space the load takes in the vehicle, the type of items, and access such as floor level and lift availability. Send photos for a quote; the price is confirmed before loading. Our [junk removal cost guide](/blog/how-much-does-junk-removal-cost-in-dubai) explains typical ranges.",
+  },
+  {
+    q: "Can you collect today?",
+    a: "Often, but it depends on crew availability that day. Call or WhatsApp early with photos and we will tell you straight away. See [same-day junk removal](/services/same-day-junk-removal-dubai).",
+  },
+  {
+    q: "What items can't you take?",
+    a: "Paint, solvents and other chemicals, gas cylinders, asbestos and medical waste. Gas appliances and split AC units must be disconnected by a technician before collection.",
+  },
+  {
+    q: "Do I need to carry anything downstairs?",
+    a: "No. The crew carries items out from where they are. Check whether your building needs the service lift booked or the contractor registered in advance.",
+  },
+  {
+    q: "What happens to my junk?",
+    a: "Usable furniture and appliances are kept apart for resale or donation where possible, metals and electronics go to recyclers, and the remainder goes to licensed disposal. Read [what happens to your junk after pickup](/blog/what-happens-to-your-junk-after-pickup-dubai).",
+  },
+];
+
+const HOME_TITLE = siteConfig.defaultTitle;
+
+export default function Home() {
+  const recentPosts = getRecentBlogPosts(3).map(toBlogSummary);
+  const pillars = getSummariesBySlugs(BLOG_CLUSTERS.map((c) => c.pillar.slug));
+  const regions = getAreasByRegion();
+  const hero = SITE_IMAGES.crewLoadingTruck;
+  const sorting = SITE_IMAGES.recyclingBinsSquare;
 
   return (
     <>
-      <Seo jsonLd={homeSchemas} />
+      <Seo
+        jsonLd={[
+          webSiteSchema(),
+          organizationSchema(),
+          webPageSchema({
+            title: HOME_TITLE,
+            description: siteConfig.defaultDescription,
+            path: "/",
+            primaryImage: hero.src,
+          }),
+          faqSchema(HOME_FAQS, "/"),
+        ]}
+      />
 
-      {/* Hero */}
+      {/* Hero: answer-first */}
       <section className="py-12 sm:py-16">
         <Container className="grid items-center gap-10 lg:grid-cols-2">
           <div>
-            <span className="inline-flex items-center rounded-full bg-primary-soft px-3 py-1 text-xs font-semibold text-accent-foreground">
-              Dubai's #1 Sustainable Junk Removal
-            </span>
-            <h1 className="mt-5 text-4xl font-extrabold leading-[1.05] text-ink sm:text-5xl lg:text-6xl">
-              Premium <span className="text-primary">Junk Removal</span> in Dubai, Redefined.
+            <h1 className="text-4xl font-extrabold leading-[1.05] text-ink sm:text-5xl lg:text-6xl">
+              <span className="text-primary-strong">Junk Removal</span> in Dubai
             </h1>
-            <p className="mt-5 max-w-lg text-base text-muted-foreground sm:text-lg">
-              White-glove junk removal services across Dubai for homes and businesses — from
-              furniture and appliances to full property clearances. Professional, eco-certified, and
-              same-day fast.
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
+              EcoHaul Dubai collects unwanted furniture, appliances, garden waste and general junk
+              from homes and offices across Dubai, and handles full house, villa and office
+              clearances. Send photos on WhatsApp, get the price confirmed before loading, and our
+              crew does all the carrying. Usable items are kept out of general waste where a reuse
+              or recycling route exists.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <a
                 href={telHref}
-                className="rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-soft hover:brightness-95"
+                className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-soft hover:brightness-95"
               >
-                Book Junk Pickup
+                <Phone className="h-4 w-4" aria-hidden="true" /> Call {CONTACT.phoneDisplay}
               </a>
-              <Link
-                href="/services"
-                className="rounded-full border border-border bg-surface px-6 py-3 text-sm font-semibold text-ink hover:bg-muted"
+              <a
+                href={waHrefWithText("Hi EcoHaul, I'd like a junk removal quote. Photos attached.")}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-6 py-3 text-sm font-semibold text-ink hover:bg-muted"
               >
-                View Services
-              </Link>
+                <MessageCircle className="h-4 w-4" aria-hidden="true" /> WhatsApp photos
+              </a>
             </div>
+            <p className="mt-4 text-sm text-muted-foreground">{CONTACT.hours}</p>
           </div>
-          <div className="relative">
-            <div className="overflow-hidden rounded-3xl shadow-card">
-              <Image
-                src="https://images.unsplash.com/photo-1776885008664-68b2988373e6?auto=format&fit=crop&w=1200&h=800&q=70"
-                alt="Dubai junk removal team loading furniture into an eco-friendly truck"
-                width={1200}
-                height={800}
-                priority
-                className="h-full w-full object-cover"
-              />
-            </div>
-            <div className="absolute -bottom-5 left-6 rounded-2xl border border-border bg-surface px-5 py-3 shadow-card">
-              <div className="text-xs font-semibold text-muted-foreground">30 Min Response</div>
-              <div className="text-sm font-bold text-ink">Emergency services</div>
-            </div>
-          </div>
-        </Container>
-      </section>
-
-      {/* Trust bar */}
-      <section className="border-y border-border bg-surface-muted py-6">
-        <Container className="grid grid-cols-2 gap-4 text-center sm:grid-cols-4">
-          {trustItems.map((t) => (
-            <div
-              key={t.label}
-              className="flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-wider text-muted-foreground"
-            >
-              <t.icon className="h-4 w-4 text-primary" /> {t.label}
-            </div>
-          ))}
-        </Container>
-      </section>
-
-      {/* Specialized Services */}
-      <section className="py-16 sm:py-20">
-        <Container>
-          <SectionHeading
-            title="Specialized Junk Removal Services"
-            description="Tailored waste, rubbish and furniture removal for Dubai's homes and businesses."
-          />
-          <div className="mt-10 grid gap-5 lg:grid-cols-3">
-            <Link
-              href={`/services/${featured.slug}`}
-              className="group relative col-span-1 row-span-2 block h-full min-h-[420px] overflow-hidden rounded-2xl shadow-card lg:col-span-2"
-            >
-              <Image
-                src={featured.heroImage}
-                alt={`${featured.title} service in Dubai`}
-                fill
-                sizes="(min-width: 1024px) 66vw, 100vw"
-                className="object-cover transition group-hover:scale-105"
-              />
-
-              <div className="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/40 to-transparent" />
-              <div className="absolute inset-x-0 bottom-0 p-8 text-white">
-                <span className="rounded-full bg-primary px-3 py-1 text-[10px] font-bold uppercase tracking-wider">
-                  Featured
-                </span>
-                <h3 className="mt-3 text-2xl font-bold text-white sm:text-3xl">{featured.title}</h3>
-                <p className="mt-2 max-w-md text-sm opacity-90">{featured.description}</p>
-              </div>
-            </Link>
-            {tiles.map((s) => (
-              <Link
-                key={s.slug}
-                href={`/services/${s.slug}`}
-                className="group rounded-2xl border border-border bg-surface p-6 shadow-soft hover:-translate-y-1 hover:shadow-card"
-              >
-                <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary-soft text-accent-foreground font-bold">
-                  {s.shortTitle.charAt(0)}
-                </div>
-                <h3 className="mt-5 text-base font-bold text-ink">{s.shortTitle}</h3>
-                <p className="mt-2 line-clamp-3 text-sm text-muted-foreground">{s.description}</p>
-                <span className="mt-4 inline-flex text-xs font-semibold text-primary">
-                  Learn more →
-                </span>
-              </Link>
-            ))}
-          </div>
-          <div className="mt-8 text-center">
-            <Link href="/services" className="text-sm font-semibold text-primary hover:underline">
-              View all services →
-            </Link>
-          </div>
-        </Container>
-      </section>
-
-      {/* Why Dubai chooses */}
-      <section className="bg-surface-muted py-16 sm:py-20">
-        <Container className="grid gap-10 lg:grid-cols-[1fr_1.3fr]">
-          <div>
-            <span className="text-xs font-semibold uppercase tracking-wider text-primary">
-              The EcoHaul Edge
-            </span>
-            <h2 className="mt-3 text-3xl font-extrabold text-ink sm:text-4xl">
-              Why Dubai Chooses Us
-            </h2>
-            <p className="mt-3 text-muted-foreground">
-              Setting the benchmark for transparent, responsible junk removal across Dubai.
-            </p>
-            <ul className="mt-6 space-y-5">
-              {[
-                {
-                  title: "Sustainability Reporting",
-                  description:
-                    "Every removal includes a digital certificate detailing your landfill diversion rate.",
-                },
-                {
-                  title: "Full Liability Insurance",
-                  description:
-                    "Your property is protected with our premium AED 10M comprehensive coverage.",
-                },
-                {
-                  title: "Transparent Pricing",
-                  description:
-                    "Instant fixed-fee prices with no hidden fuel or removal surcharges.",
-                },
-              ].map((f) => (
-                <li key={f.title} className="flex gap-3">
-                  <div className="mt-1 flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-primary-soft text-primary">
-                    <Sparkles className="h-4 w-4" />
-                  </div>
-                  <div>
-                    <h3 className="text-sm font-bold text-ink">{f.title}</h3>
-                    <p className="text-sm text-muted-foreground">{f.description}</p>
-                  </div>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div className="grid grid-cols-2 gap-4">
+          <div className="overflow-hidden rounded-3xl shadow-card">
             <Image
-              src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=600&h=600&q=80"
-              alt="Eco-friendly junk sorting, separation, and material diversion in Dubai"
-              width={600}
-              height={600}
-              className="h-full w-full rounded-2xl object-cover"
+              src={hero.src}
+              alt={hero.alt}
+              width={hero.width}
+              height={hero.height}
+              priority
+              sizes="(min-width: 1280px) 600px, (min-width: 1024px) 50vw, 100vw"
+              className="h-full w-full object-cover"
             />
-            <div className="flex flex-col justify-center rounded-2xl bg-primary p-6 text-primary-foreground">
-              <div className="text-5xl font-extrabold">98%</div>
-              <div className="mt-2 text-sm font-semibold uppercase tracking-wider">
-                Diversion from landfill
-              </div>
-            </div>
-            <div className="col-span-2 overflow-hidden rounded-2xl">
-              <Image
-                src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1200&h=500&q=80"
-                alt="Responsible waste management and recycling operations across Dubai"
-                width={1200}
-                height={500}
-                className="h-48 w-full object-cover"
-              />
-            </div>
           </div>
         </Container>
       </section>
 
-      {/* Process */}
+      {/* What we take */}
+      <section className="border-y border-border bg-surface-muted py-10" aria-labelledby="we-take">
+        <Container>
+          <h2 id="we-take" className="text-lg font-bold text-ink">
+            What we take away
+          </h2>
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {WE_TAKE.map((item) => (
+              <li key={item} className="flex items-start gap-2 text-sm text-ink">
+                <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary-strong" aria-hidden="true" />
+                {item}
+              </li>
+            ))}
+          </ul>
+        </Container>
+      </section>
+
+      {/* Services */}
       <section className="py-16 sm:py-20">
         <Container>
           <SectionHeading
-            align="center"
-            title="Effortless 3-Step Process"
-            description="From booking to clearance in as little as 30 minutes."
+            title="Junk removal services"
+            description="Choose the service that matches the job. Every one is booked the same way."
           />
-          <div className="mt-12 grid gap-10 md:grid-cols-3">
-            {steps.map((s, i) => {
-              const Icon = stepIcons[i];
-              return (
-                <div key={s.title} className="text-center">
-                  <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-xl border-2 border-primary bg-surface">
-                    <Icon className="h-5 w-5 text-primary" />
-                  </div>
-                  <h3 className="mt-5 text-base font-bold text-ink">
-                    {i + 1}. {s.title}
+          <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {SERVICES.map((s, i) => (
+              <li key={s.slug} className={i === 0 ? "sm:col-span-2 lg:col-span-1" : undefined}>
+                <Link
+                  href={`/services/${s.slug}`}
+                  className="group flex h-full flex-col rounded-2xl border border-border bg-surface p-6 shadow-soft transition hover:-translate-y-1 hover:shadow-card"
+                >
+                  <h3 className="text-base font-bold text-ink group-hover:text-primary-strong">
+                    {s.title}
                   </h3>
-                  <p className="mx-auto mt-2 max-w-xs text-sm text-muted-foreground">
-                    {s.description}
-                  </p>
-                </div>
-              );
-            })}
-          </div>
+                  <p className="mt-2 flex-1 text-sm text-muted-foreground">{s.description}</p>
+                  <span className="mt-4 text-sm font-semibold text-primary-strong">Details →</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </Container>
       </section>
 
-      {/* Areas teaser */}
-      <section className="bg-surface-muted py-16">
+      {/* How it works */}
+      <section className="bg-surface-muted py-16 sm:py-20">
         <Container>
-          <SectionHeading
-            title="Areas We Serve Across Dubai"
-            description="Dedicated junk pickup and collection teams in Dubai's leading residential and commercial communities."
-          />
-          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {AREAS.slice(0, 8).map((a) => (
-              <Link
-                key={a.slug}
-                href={`/areas/${a.slug}`}
-                className="group relative block h-48 overflow-hidden rounded-2xl"
-              >
-                <Image
-                  src={a.image}
-                  alt={`Junk removal services in ${a.name}, Dubai`}
-                  fill
-                  sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
-                  className="object-cover transition group-hover:scale-105"
-                />
-
-                <div className="absolute inset-0 bg-gradient-to-t from-ink/85 to-transparent" />
-                <div className="absolute inset-x-0 bottom-0 p-4 text-white">
-                  <h3 className="text-base font-bold text-white">{a.name}</h3>
+          <SectionHeading align="center" title="How junk removal works" />
+          <ol className="mt-12 grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+            {steps.map((s, i) => (
+              <li key={s.title} className="text-center">
+                <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-xl border-2 border-primary bg-surface">
+                  <s.icon className="h-5 w-5 text-primary-strong" aria-hidden="true" />
                 </div>
+                <h3 className="mt-5 text-base font-bold text-ink">
+                  {i + 1}. {s.title}
+                </h3>
+                <p className="mx-auto mt-2 max-w-xs text-sm text-muted-foreground">
+                  {s.description}
+                </p>
+              </li>
+            ))}
+          </ol>
+        </Container>
+      </section>
+
+      {/* Pricing + disposal */}
+      <section className="py-16 sm:py-20">
+        <Container className="grid items-center gap-10 lg:grid-cols-[1.3fr_1fr]">
+          <div>
+            <h2 className="text-3xl font-extrabold text-ink sm:text-4xl">How pricing works</h2>
+            <p className="mt-4 text-base leading-relaxed text-muted-foreground">
+              Junk removal is priced by the job, not by a fixed list. The quote depends on how much
+              space the items take in the vehicle, what they are (fridges, mattresses and
+              electronics need different disposal routes), and access: floor level, lift
+              availability and carrying distance. We price from your photos and confirm on arrival
+              before loading.
+            </p>
+            <p className="mt-4 text-base leading-relaxed text-muted-foreground">
+              Read{" "}
+              <Link
+                href="/blog/how-much-does-junk-removal-cost-in-dubai"
+                className="font-semibold text-primary-strong hover:underline"
+              >
+                how much junk removal costs in Dubai
+              </Link>{" "}
+              for typical ranges, or{" "}
+              <Link
+                href="/blog/what-factors-affect-junk-removal-prices-in-dubai"
+                className="font-semibold text-primary-strong hover:underline"
+              >
+                why quotes differ
               </Link>
+              .
+            </p>
+            <h2 className="mt-10 text-2xl font-extrabold text-ink sm:text-3xl">
+              Where your junk goes
+            </h2>
+            <p className="mt-4 text-base leading-relaxed text-muted-foreground">
+              Loads are sorted after collection. Furniture and appliances in working order can go to
+              resale or donation, metal and electronics to recyclers, clean green waste to
+              composting, and only the remainder to licensed disposal.
+            </p>
+          </div>
+          <Image
+            src={sorting.src}
+            alt={sorting.alt}
+            width={sorting.width}
+            height={sorting.height}
+            sizes="(min-width: 1024px) 40vw, 100vw"
+            className="h-full w-full rounded-2xl object-cover"
+          />
+        </Container>
+      </section>
+
+      {/* Areas by region */}
+      <section className="bg-surface-muted py-16" aria-labelledby="home-areas">
+        <Container>
+          <h2 id="home-areas" className="text-3xl font-extrabold text-ink sm:text-4xl">
+            Areas we cover in Dubai
+          </h2>
+          <p className="mt-3 max-w-2xl text-base text-muted-foreground">
+            We collect across Dubai. These community pages cover local access, building rules and
+            typical jobs.
+          </p>
+          <div className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+            {regions.map((g) => (
+              <div key={g.region}>
+                <h3 className="text-sm font-bold uppercase tracking-wider text-ink">{g.region}</h3>
+                <ul className="mt-3 space-y-1.5">
+                  {g.areas.map((a) => (
+                    <li key={a.slug}>
+                      <Link
+                        href={`/areas/${a.slug}`}
+                        className="text-sm text-muted-foreground hover:text-primary-strong hover:underline"
+                      >
+                        {a.name}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             ))}
           </div>
-          <div className="mt-8 text-center">
-            <Link href="/areas" className="text-sm font-semibold text-primary hover:underline">
-              View all {AREAS.length} areas →
+          <div className="mt-10">
+            <Link
+              href="/areas"
+              className="text-sm font-semibold text-primary-strong hover:underline"
+            >
+              All {AREAS.length} area pages →
             </Link>
           </div>
         </Container>
       </section>
 
-      {/* SEO copy */}
-      <section className="py-16">
-        <Container className="grid gap-8 lg:grid-cols-2">
+      {/* FAQ */}
+      <section className="py-16" aria-labelledby="home-faq">
+        <Container className="grid gap-10 lg:grid-cols-[1fr_1.5fr]">
           <div>
-            <h2 className="text-2xl font-extrabold text-ink">Professional Junk Removal in Dubai</h2>
-            <p className="mt-3 text-sm text-muted-foreground">
-              EcoHaul Dubai provides comprehensive junk removal services across Dubai — from
-              Downtown Dubai and Business Bay to Palm Jumeirah and Arabian Ranches. Our teams handle
-              furniture removal, appliance pickup, garden waste and full house clearance, sorting
-              every load for maximum reuse in line with Dubai's 2030 sustainability vision.
+            <h2
+              id="home-faq"
+              className="text-3xl font-extrabold leading-tight text-ink sm:text-4xl"
+            >
+              Junk removal questions
+            </h2>
+            <p className="mt-3 text-base text-muted-foreground">
+              More answers on our{" "}
+              <Link href="/faq" className="font-semibold text-primary-strong hover:underline">
+                FAQ page
+              </Link>
+              .
             </p>
           </div>
-          <div>
-            <p className="mt-9 text-sm text-muted-foreground">
-              Need same-day rubbish removal or a one-off junk pickup? From a single item to a
-              complete villa clearance, our eco-trucks cover{" "}
-              <strong>Dubai Marina, JLT, Emirates Hills and Arabian Ranches</strong>. Commercial
-              clients receive documented waste collection and disposal chains for compliance and
-              environmental audits — all backed by transparent, fixed pricing.
-            </p>
-          </div>
+          <FAQList faqs={HOME_FAQS} />
         </Container>
       </section>
 
-      {/* Recent Blogs */}
-      <section className="bg-surface-muted py-16 sm:py-20">
+      {/* Guides */}
+      <section className="bg-surface-muted py-16 sm:py-20" aria-labelledby="home-guides">
         <Container>
-          <SectionHeading
-            title="Latest from the EcoHaul Journal"
-            description="Practical guides on junk removal, sustainable disposal and property clearance across Dubai."
-          />
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <h2 id="home-guides" className="text-3xl font-extrabold text-ink sm:text-4xl">
+            Popular guides
+          </h2>
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {pillars.map((p) => (
+              <li key={p.slug}>
+                <Link
+                  href={`/blog/${p.slug}`}
+                  className="group block h-full rounded-2xl border border-border bg-surface p-5 shadow-soft transition hover:border-primary"
+                >
+                  <span className="block text-base font-bold text-ink group-hover:text-primary-strong">
+                    {p.title}
+                  </span>
+                  <span className="mt-1.5 line-clamp-2 block text-sm text-muted-foreground">
+                    {p.excerpt}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+
+          <h2 className="mt-16 text-2xl font-extrabold text-ink sm:text-3xl">Latest articles</h2>
+          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {recentPosts.map((post) => (
               <BlogCard key={post.slug} post={post} />
             ))}
           </div>
           <div className="mt-8 text-center">
-            <Link href="/blog" className="text-sm font-semibold text-primary hover:underline">
+            <Link
+              href="/blog"
+              className="text-sm font-semibold text-primary-strong hover:underline"
+            >
               View all articles →
             </Link>
           </div>
         </Container>
       </section>
 
-      <CTASection
-        title="Ready to clear your space?"
-        description="Book professional junk removal and rubbish collection across Dubai today."
-        primaryLabel="Book a Removal"
-        secondaryLabel="WhatsApp Us"
-      />
+      <CTASection title="Ready to clear the clutter?" primaryLabel="Call to book" />
     </>
   );
 }

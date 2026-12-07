@@ -1,83 +1,92 @@
 import type { MetadataRoute } from "next";
 import { AREAS } from "@/data/areas";
 import { SERVICES } from "@/data/services";
-import { getPublishedBlogPosts } from "@/data/blog";
-import { siteConfig } from "@/lib/seo";
+import {
+  BLOG_CATEGORIES,
+  CATEGORY_SLUGS,
+  BLOG_PAGE_SIZE,
+  getAllBlogPosts,
+  getPostModified,
+} from "@/data/blog";
+import { siteConfig, absoluteUrl } from "@/lib/seo";
 
 // ISR: daily fallback regeneration; the daily cron (/api/revalidate) refreshes it at Dubai midnight.
 export const revalidate = 86400;
 
+/**
+ * Sitemap (TECH-03). lastmod is the date of the last genuine content change of
+ * each URL, never the build time. priority and changefreq are omitted because
+ * Google ignores them. Image entries list each page's main local image.
+ */
+
+/** Date the static pages (about, contact, faq, hubs) were last rewritten. */
+const STATIC_PAGES_UPDATED = "2026-12-07";
+
+const maxDate = (...dates: (string | undefined)[]) =>
+  dates
+    .filter((d): d is string => Boolean(d))
+    .sort()
+    .at(-1) ?? STATIC_PAGES_UPDATED;
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+  const posts = getAllBlogPosts();
+  const latestPost = maxDate(...posts.map(getPostModified));
+  const url = (path: string) => (path === "/" ? siteConfig.url : `${siteConfig.url}${path}`);
 
-  // Root Homepage
-  const rootEntry: MetadataRoute.Sitemap[number] = {
-    url: siteConfig.url,
-    lastModified: now,
-    changeFrequency: "daily",
-    priority: 1.0,
+  const entries: MetadataRoute.Sitemap = [
+    // The homepage lists the latest articles, so it changes when a post is published.
+    { url: url("/"), lastModified: maxDate(STATIC_PAGES_UPDATED, latestPost) },
+    { url: url("/services"), lastModified: maxDate(...SERVICES.map((s) => s.updatedAt)) },
+    { url: url("/areas"), lastModified: maxDate(...AREAS.map((a) => a.updatedAt)) },
+    { url: url("/blog"), lastModified: latestPost },
+    { url: url("/about"), lastModified: STATIC_PAGES_UPDATED },
+    { url: url("/contact"), lastModified: STATIC_PAGES_UPDATED },
+    { url: url("/faq"), lastModified: STATIC_PAGES_UPDATED },
+  ];
+
+  for (const s of SERVICES) {
+    entries.push({
+      url: url(`/services/${s.slug}`),
+      lastModified: s.updatedAt,
+      images: [absoluteUrl(s.heroImage.src)],
+    });
+  }
+
+  for (const a of AREAS) {
+    entries.push({
+      url: url(`/areas/${a.slug}`),
+      lastModified: a.updatedAt,
+      images: [absoluteUrl(a.image.src)],
+    });
+  }
+
+  // Paginated listings (self-canonical, crawlable): /blog/page/N and category pages.
+  const listing = (base: string, list: typeof posts) => {
+    const pages = Math.max(1, Math.ceil(list.length / BLOG_PAGE_SIZE));
+    for (let n = 1; n <= pages; n++) {
+      if (base === "/blog" && n === 1) continue; // already listed above
+      const slice = list.slice((n - 1) * BLOG_PAGE_SIZE, n * BLOG_PAGE_SIZE);
+      entries.push({
+        url: url(n === 1 ? base : `${base}/page/${n}`),
+        lastModified: maxDate(...slice.map(getPostModified)),
+      });
+    }
   };
+  listing("/blog", posts);
+  for (const c of BLOG_CATEGORIES) {
+    listing(
+      `/blog/category/${CATEGORY_SLUGS[c]}`,
+      posts.filter((p) => p.category === c),
+    );
+  }
 
-  // Main Category Hubs
-  const hubEntries: MetadataRoute.Sitemap = [
-    {
-      url: `${siteConfig.url}/services`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${siteConfig.url}/areas`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${siteConfig.url}/blog`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.85,
-    },
-  ];
+  for (const p of posts) {
+    entries.push({
+      url: url(`/blog/${p.slug}`),
+      lastModified: getPostModified(p),
+      images: [absoluteUrl(p.coverImage)],
+    });
+  }
 
-  // Specific Service Pages
-  const serviceEntries: MetadataRoute.Sitemap = SERVICES.map((service) => ({
-    url: `${siteConfig.url}/services/${service.slug}`,
-    lastModified: now,
-    changeFrequency: "weekly",
-    priority: 0.85,
-  }));
-
-  // Specific Area Pages
-  const areaEntries: MetadataRoute.Sitemap = AREAS.map((area) => ({
-    url: `${siteConfig.url}/areas/${area.slug}`,
-    lastModified: now,
-    changeFrequency: "monthly",
-    priority: 0.8,
-  }));
-
-  // Specific Blog Articles
-  const blogEntries: MetadataRoute.Sitemap = getPublishedBlogPosts().map((post) => ({
-    url: `${siteConfig.url}/blog/${post.slug}`,
-    lastModified: new Date(post.updatedAt || post.publishedAt),
-    changeFrequency: "monthly",
-    priority: 0.75,
-  }));
-
-  // Standard Company & Information Pages
-  const infoEntries: MetadataRoute.Sitemap = ["/about", "/contact", "/faq"].map((route) => ({
-    url: `${siteConfig.url}${route}`,
-    lastModified: now,
-    changeFrequency: "monthly",
-    priority: 0.7,
-  }));
-
-  return [
-    rootEntry,
-    ...hubEntries,
-    ...serviceEntries,
-    ...areaEntries,
-    ...blogEntries,
-    ...infoEntries,
-  ];
+  return entries;
 }

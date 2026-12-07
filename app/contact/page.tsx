@@ -3,9 +3,9 @@ import Contact from "@/components/page-content/Contact";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createMetadata({
-  title: "Contact EcoHaul Dubai | Junk Removal Experts",
+  title: "Contact EcoHaul Dubai | Call or WhatsApp 055 154 7371",
   description:
-    "Get in touch for premium junk removal in Dubai. Call 055 154 7371, WhatsApp 24/7, or send a message to schedule a pickup.",
+    "Book junk removal in Dubai by phone or WhatsApp on 055 154 7371. Send photos of the items and we reply with a price, confirmed before loading.",
   path: "/contact",
 });
 

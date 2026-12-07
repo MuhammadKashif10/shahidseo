@@ -9,8 +9,8 @@ type Props = {
 };
 
 export function CTASection({
-  title = "Ready to clear your space the premium way?",
-  description = "Book a professional pickup today and receive a detailed environmental impact report for your household or business.",
+  title = "Ready to clear the clutter?",
+  description = "Send photos on WhatsApp or call 055 154 7371. We confirm the price before anything is loaded.",
   primaryLabel = "Book a Pickup",
   secondaryLabel = "WhatsApp Us",
 }: Props = {}) {

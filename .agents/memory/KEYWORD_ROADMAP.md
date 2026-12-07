@@ -119,3 +119,6 @@ The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `
 - Phase 4: **100% (9/9)**
 - Phase 5: **100% (8/8)**
 - Phase 6: **100% (7/7)**
+
+## Update 2026-12-07
+See `docs/seo/CONTENT-AND-PUBLISHING-STANDARDS.md` (publishing checklist, future work: Arabic, industrial-area pages, case studies) and `docs/seo/CANNIBALIZATION.md` (cluster pillars). New topics must not duplicate an existing cluster intent.

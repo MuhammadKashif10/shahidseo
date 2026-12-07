@@ -995,3 +995,8 @@ _Target: Relocation Lifecycle Guides & Move-Out Handover Pages_
 | `decluttering services dubai`        | Commercial    | `/services/junk-removal-dubai`                              | Service Page |       P2       |
 | `home decluttering dubai`            | Informational | `/blog/how-to-declutter-your-home-room-by-room-dubai`       | Blog Guide   |       P2       |
 | `spring cleaning junk removal dubai` | Commercial    | `/blog/spring-cleaning-junk-removal-checklist-dubai`        | Blog Guide   | P1 (Editorial) |
+
+## Keyword ownership update (2026-12-07, KW-01/KW-02)
+- `junk removal dubai` → `/` (homepage). `/services/junk-removal-dubai` → household / mixed-load junk removal.
+- `rubbish removal dubai` → bagged/excess waste; `same day junk removal dubai` → urgent intent.
+- Blog clusters with pillars and distinct angles: `data/blog-clusters.ts`; decisions and merge candidates: `docs/seo/CANNIBALIZATION.md`.

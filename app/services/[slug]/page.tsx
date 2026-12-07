@@ -8,6 +8,8 @@ type Props = {
   params: Promise<{ slug: string }>;
 };
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return SERVICES.map((service) => ({ slug: service.slug }));
 }
@@ -20,13 +22,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return createMetadata({
       title: "Service Not Found | EcoHaul Dubai",
       description: "The requested EcoHaul Dubai service could not be found.",
-      path: "/services",
+      path: `/services/${slug}`,
+      noIndex: true,
     });
   }
 
   return createMetadata({
-    title: `${service.title} | EcoHaul Dubai`,
-    description: service.description,
+    title: service.metaTitle,
+    description: service.metaDescription,
     path: `/services/${service.slug}`,
     image: service.heroImage,
   });

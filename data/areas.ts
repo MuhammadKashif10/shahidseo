@@ -1,690 +1,187 @@
-export type Area = {
-  slug: string;
-  name: string;
-  shortBlurb: string;
-  longBlurb: string;
-  image: string;
-  type: "Residential" | "Commercial" | "Mixed";
-  highlights: string[];
-  faqs: { q: string; a: string }[];
+import type { AreaContent } from "@/data/area-types";
+import { AREA_CONTENT_PART_1 } from "@/data/area-content/part-1";
+import { AREA_CONTENT_PART_2 } from "@/data/area-content/part-2";
+import { AREA_CONTENT_PART_3 } from "@/data/area-content/part-3";
+import { AREA_CONTENT_PART_4 } from "@/data/area-content/part-4";
+import { SITE_IMAGES, type SiteImage, type SiteImageKey } from "@/data/site-images";
+
+export type { AreaContent, AreaFaq } from "@/data/area-types";
+
+export type Area = AreaContent & {
+  image: SiteImage;
+  /** Last genuine content change (YYYY-MM-DD), used for sitemap lastmod. */
+  updatedAt: string;
 };
 
-const u = (id: string, w = 1200, h = 800) =>
-  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&h=${h}&q=80`;
+/** Date the individual area content was written (LOC-01 remediation). */
+const AREA_CONTENT_UPDATED = "2026-12-07";
 
-const defaultFaqs = (area: string) => [
-  {
-    q: `Do you offer same day junk removal in ${area}?`,
-    a: `Yes — just book now and our dedicated crews near ${area} typically arrive within 30 minutes.`,
-  },
-  {
-    q: `What junk removal services do you cover in ${area}?`,
-    a: `Furniture removal, appliance pickup, house and villa clearance, garden waste, office cleanouts and bulky items.`,
-  },
-  {
-    q: `How do I book a pickup in ${area}?`,
-    a: `Call us, WhatsApp, or use the contact form. We confirm pricing on-site before any work starts.`,
-  },
+/** Regions used to group the /areas index, in display order. */
+export const AREA_REGIONS = [
+  "Marina, JLT & the Palm",
+  "Emirates Living & Al Barsha",
+  "Jumeirah Coast",
+  "Central Dubai",
+  "JVC, Motor City & Sports City",
+  "Dubailand",
+  "Jebel Ali & Dubai South",
+  "Old Dubai & Deira",
+  "East Dubai",
+] as const;
+export type AreaRegion = (typeof AREA_REGIONS)[number];
+
+const REGION_BY_SLUG: Record<string, AreaRegion> = {
+  "dubai-marina": "Marina, JLT & the Palm",
+  "jumeirah-beach-residence": "Marina, JLT & the Palm",
+  "bluewaters-island": "Marina, JLT & the Palm",
+  "jumeirah-lake-towers": "Marina, JLT & the Palm",
+  "palm-jumeirah": "Marina, JLT & the Palm",
+  "dubai-internet-city": "Marina, JLT & the Palm",
+  "al-sufouh": "Marina, JLT & the Palm",
+  "the-springs": "Emirates Living & Al Barsha",
+  "the-meadows": "Emirates Living & Al Barsha",
+  "emirates-hills": "Emirates Living & Al Barsha",
+  "the-greens": "Emirates Living & Al Barsha",
+  "al-barsha": "Emirates Living & Al Barsha",
+  jumeirah: "Jumeirah Coast",
+  "jumeirah-1": "Jumeirah Coast",
+  "jumeirah-2": "Jumeirah Coast",
+  "umm-suqeim": "Jumeirah Coast",
+  "business-bay": "Central Dubai",
+  "downtown-dubai": "Central Dubai",
+  difc: "Central Dubai",
+  "dubai-design-district": "Central Dubai",
+  "dubai-creek-harbour": "Central Dubai",
+  meydan: "Central Dubai",
+  "nad-al-sheba": "Central Dubai",
+  "dubai-hills-estate": "Central Dubai",
+  "jumeirah-village-circle": "JVC, Motor City & Sports City",
+  "jumeirah-village-triangle": "JVC, Motor City & Sports City",
+  "dubai-motor-city": "JVC, Motor City & Sports City",
+  "dubai-sports-city": "JVC, Motor City & Sports City",
+  "dubai-production-city": "JVC, Motor City & Sports City",
+  "arabian-ranches": "Dubailand",
+  "arabian-ranches-2": "Dubailand",
+  "damac-hills": "Dubailand",
+  "damac-hills-2": "Dubailand",
+  mudon: "Dubailand",
+  "al-barari": "Dubailand",
+  "the-villa": "Dubailand",
+  "town-square": "Dubailand",
+  remraam: "Dubailand",
+  "al-furjan": "Jebel Ali & Dubai South",
+  "discovery-gardens": "Jebel Ali & Dubai South",
+  "jumeirah-golf-estates": "Jebel Ali & Dubai South",
+  "green-community-village": "Jebel Ali & Dubai South",
+  "dubai-investment-park": "Jebel Ali & Dubai South",
+  "dubai-south": "Jebel Ali & Dubai South",
+  deira: "Old Dubai & Deira",
+  "bur-dubai": "Old Dubai & Deira",
+  mirdif: "East Dubai",
+  "dubai-silicon-oasis": "East Dubai",
+  "international-city": "East Dubai",
+};
+
+/**
+ * Hero image per area, chosen to match the community's dominant property type
+ * (towers, villas, offices, apartments). These are illustrative stock images;
+ * the alt text describes the photo itself, not the community.
+ */
+const IMAGE_BY_SLUG: Record<string, SiteImageKey> = {
+  "dubai-marina": "dubaiMarinaTowers",
+  "jumeirah-beach-residence": "dubaiMarinaTowers",
+  "bluewaters-island": "burjAlArabAerial",
+  "jumeirah-lake-towers": "dubaiMarinaTowers",
+  "palm-jumeirah": "burjAlArabAerial",
+  "dubai-internet-city": "openPlanOffice",
+  "al-sufouh": "officeWorkstations",
+  "the-springs": "villaPoolTerrace",
+  "the-meadows": "modernVilla",
+  "emirates-hills": "modernVilla",
+  "the-greens": "apartmentLivingRoom",
+  "al-barsha": "furnishedLivingRoom",
+  jumeirah: "burjAlArabBeach",
+  "jumeirah-1": "burjAlArabBeach",
+  "jumeirah-2": "villaPoolTerrace",
+  "umm-suqeim": "burjAlArabBeach",
+  "business-bay": "businessBayCanal",
+  "downtown-dubai": "dubaiSkyline",
+  difc: "businessBayCanal",
+  "dubai-design-district": "openPlanOffice",
+  "dubai-creek-harbour": "dubaiSkyline",
+  meydan: "dubaiSkyline",
+  "nad-al-sheba": "modernVilla",
+  "dubai-hills-estate": "villaPoolTerrace",
+  "jumeirah-village-circle": "apartmentLivingRoom",
+  "jumeirah-village-triangle": "villaPoolTerrace",
+  "dubai-motor-city": "furnishedLivingRoom",
+  "dubai-sports-city": "apartmentLivingRoom",
+  "dubai-production-city": "officeWorkstations",
+  "arabian-ranches": "modernVilla",
+  "arabian-ranches-2": "villaPoolTerrace",
+  "damac-hills": "modernVilla",
+  "damac-hills-2": "villaPoolTerrace",
+  mudon: "villaPoolTerrace",
+  "al-barari": "gardenCuttings",
+  "the-villa": "modernVilla",
+  "town-square": "furnishedLivingRoom",
+  remraam: "apartmentLivingRoom",
+  "al-furjan": "villaPoolTerrace",
+  "discovery-gardens": "furnishedLivingRoom",
+  "jumeirah-golf-estates": "modernVilla",
+  "green-community-village": "gardenCuttings",
+  "dubai-investment-park": "boxTruck",
+  "dubai-south": "boxTruck",
+  deira: "moversHeavyFurniture",
+  "bur-dubai": "moversHeavyFurniture",
+  mirdif: "villaPoolTerrace",
+  "dubai-silicon-oasis": "apartmentLivingRoom",
+  "international-city": "furnishedLivingRoom",
+};
+
+const CONTENT: AreaContent[] = [
+  ...AREA_CONTENT_PART_1,
+  ...AREA_CONTENT_PART_2,
+  ...AREA_CONTENT_PART_3,
+  ...AREA_CONTENT_PART_4,
 ];
 
-const A = (
-  slug: string,
-  name: string,
-  shortBlurb: string,
-  longBlurb: string,
-  imageId: string,
-  type: Area["type"],
-  highlights: string[],
-  customFaqs?: { q: string; a: string }[],
-): Area => ({
-  slug,
-  name,
-  shortBlurb,
-  longBlurb,
-  image: u(imageId),
-  type,
-  highlights,
-  faqs: customFaqs && customFaqs.length > 0 ? customFaqs : defaultFaqs(name),
-});
-
-export const AREAS: Area[] = [
-  A(
-    "jumeirah-village-circle",
-    "Jumeirah Village Circle",
-    "Fast community cleanup and garden waste pickup.",
-    "Our dedicated JVC team handles villa and townhouse pickups, garden waste clearance and rapid same-day response across all districts of the community.",
-    "1546412414-e1885259563a",
-    "Residential",
-    ["Daily Service", "Bulk Removal", "Same-Day Slots"],
-  ),
-  A(
-    "dubai-marina",
-    "Dubai Marina",
-    "Dedicated high-rise junk removal for residential towers.",
-    "From penthouse furniture removal to full apartment clearances, our Dubai Marina team handles every tower in the community with service-lift expertise and after-hours scheduling.",
-    "1512453979798-5ea266f8880c",
-    "Residential",
-    ["High-Rise Specialists", "Service-Lift Trained", "Concierge Coordination"],
-  ),
-  A(
-    "business-bay",
-    "Business Bay",
-    "Corporate office clearance and document destruction.",
-    "Specialist commercial junk removal for Business Bay — office cleanouts, IT decommissioning and recurring rubbish collection for the district's leading firms.",
-    "1745750434535-5943ef2fd31a",
-    "Commercial",
-    ["E-Waste Certified", "Out-of-Hours", "Corporate Contracts"],
-  ),
-  A(
-    "palm-jumeirah",
-    "Palm Jumeirah",
-    "White-glove residential removal services.",
-    "Discreet, insured crews experienced with Palm Jumeirah's signature villas and apartments. We coordinate with community access and respect every property's standards.",
-    "1518684079-3c830dcef090",
-    "Residential",
-    ["NDA Available", "Insured Crews", "Discreet Vehicles"],
-  ),
-  A(
-    "dubai-hills-estate",
-    "Dubai Hills Estate",
-    "Family-villa clearance and garden waste pickup.",
-    "Trusted by Dubai Hills households for villa clearance, garden waste pickup and home refresh removals across the community's phases.",
-    "1571055107559-3e67626fa8be",
-    "Residential",
-    ["Villa Clearance", "Garden Waste", "Family Friendly"],
-  ),
-  A(
-    "arabian-ranches",
-    "Arabian Ranches",
-    "Premium villa removal across the community.",
-    "End-to-end villa clearance, garden waste and bulky item removal across Arabian Ranches. We know every gate and access route in the community.",
-    "1545079968-1feb95494244",
-    "Residential",
-    ["Multi-Phase Coverage", "Community Approved", "Same-Day Slots"],
-  ),
-  A(
-    "jumeirah",
-    "Jumeirah",
-    "Villa-friendly crews for coastal Jumeirah homes.",
-    "We serve every phase of Jumeirah with discreet villa clearance, garden waste pickup and white-glove furniture removal tailored to the area's premium homes.",
-    "1518684079-3c830dcef090",
-    "Residential",
-    ["Villa Specialists", "Garden Waste", "Donation Routing"],
-  ),
-  A(
-    "al-furjan",
-    "Al Furjan",
-    "Villa and apartment junk removal.",
-    "Crews experienced with Al Furjan's villa clusters and apartment blocks — same-day slots and clear, fixed pricing.",
-    "1546412414-e1885259563a",
-    "Mixed",
-    ["Villas & Apartments", "Fixed Pricing", "Same-Day Slots"],
-  ),
-  A(
-    "the-springs",
-    "The Springs",
-    "Townhouse junk and furniture removal.",
-    "Springs-focused crews with quick mobilisation for townhouse clearances, furniture removal and garden waste pickup.",
-    "1571055107559-3e67626fa8be",
-    "Residential",
-    ["Townhouse Specialists", "Quick Slots", "Recycle First"],
-  ),
-  A(
-    "emirates-hills",
-    "Emirates Hills",
-    "White-glove luxury villa clearance.",
-    "Confidential, insured villa clearance for Emirates Hills — multi-day coordination and concierge-style communication included.",
-    "1613490493576-7fde63acd811",
-    "Residential",
-    ["NDA Available", "Multi-Day Projects", "Concierge Updates"],
-  ),
-  A(
-    "dubai-investment-park",
-    "Dubai Investment Park",
-    "Warehouse, office and residential pickup.",
-    "Mixed-use junk removal for Dubai Investment Park — warehouse clearances, office cleanouts and residential furniture removal with bulk capacity on demand.",
-    "1497366216548-37526070297c",
-    "Mixed",
-    ["Warehouse Clearance", "Commercial Friendly", "Bulk Capacity"],
-  ),
-  A(
-    "dubai-motor-city",
-    "Dubai Motor City",
-    "Apartment and townhouse junk removal.",
-    "Service teams familiar with Motor City's apartment blocks and Green Community townhouses — same-day pickups available across the community.",
-    "1517512006864-7edc3b933137",
-    "Mixed",
-    ["Apartment Towers", "Townhouses", "Service Lift Trained"],
-  ),
-  A(
-    "dubai-south",
-    "Dubai South",
-    "Residential and commercial pickup.",
-    "Dubai South coverage for villas, apartments and Expo-area businesses — flexible scheduling and bulk capacity available.",
-    "1528702748617-c64d49f918af",
-    "Mixed",
-    ["Flexible Scheduling", "Bulk Capacity", "Commercial Friendly"],
-  ),
-  A(
-    "dubai-internet-city",
-    "Dubai Internet City",
-    "Office cleanouts and certified e-waste.",
-    "Specialist commercial junk removal for Dubai Internet City — office decommissioning, secure IT and e-waste handling, and out-of-hours scheduling.",
-    "1745750434535-5943ef2fd31a",
-    "Commercial",
-    ["E-Waste Certified", "Office Cleanouts", "Out-of-Hours"],
-  ),
-  A(
-    "the-greens",
-    "The Greens",
-    "Tower-friendly furniture and appliance removal.",
-    "Service-lift trained crews for The Greens and The Views — careful with finishes, fast with bookings.",
-    "1517512006864-7edc3b933137",
-    "Residential",
-    ["Service Lift", "Finish Protection", "Same-Day Slots"],
-  ),
-  A(
-    "damac-hills",
-    "Damac Hills",
-    "Premium villa clearance specialists.",
-    "Damac Hills villa clearance, garden waste and bulky item removal — community-approved crews and concierge communication.",
-    "1613490493576-7fde63acd811",
-    "Residential",
-    ["Villa Clearance", "Garden Waste", "Concierge"],
-  ),
-  A(
-    "mudon",
-    "Mudon",
-    "Family villa junk removal.",
-    "Mudon villa clearance, garden waste and bulky item removal with friendly, family-aware crews.",
-    "1571055107559-3e67626fa8be",
-    "Residential",
-    ["Family Friendly", "Garden Waste", "Same-Day Slots"],
-  ),
-  A(
-    "dubai-creek-harbour",
-    "Dubai Creek Harbour",
-    "High-rise apartment furniture and appliance removal.",
-    "Service-lift trained crews for Creek Harbour towers — perfect for furniture removal, appliance pickup and move-outs.",
-    "1512453979798-5ea266f8880c",
-    "Residential",
-    ["Tower Specialists", "Move-Out Friendly", "Same-Day Slots"],
-  ),
-  A(
-    "dubai-sports-city",
-    "Dubai Sports City",
-    "Reliable residential and gym-equipment pickup.",
-    "From apartment furniture to gym equipment and bulky items, our Sports City team has the gear and experience for every job.",
-    "1517512006864-7edc3b933137",
-    "Mixed",
-    ["Gym Equipment", "Bulky Items", "Same-Day Slots"],
-  ),
-  A(
-    "arabian-ranches-2",
-    "Arabian Ranches 2",
-    "Family-villa clearance and garden waste.",
-    "Dedicated crews for Arabian Ranches 2 villas — full clearances, garden waste pickup and bulky item removal with community-approved access.",
-    "1545079968-1feb95494244",
-    "Residential",
-    ["Villa Clearance", "Garden Waste", "Community Approved"],
-  ),
-  A(
-    "al-barari",
-    "Al Barari",
-    "Discreet luxury villa clearance and green waste.",
-    "White-glove, insured crews for Al Barari's botanical villas — careful handling, generous garden waste capacity and confidential service.",
-    "1613490493576-7fde63acd811",
-    "Residential",
-    ["Luxury Villas", "Garden Waste", "Discreet Crews"],
-  ),
-  A(
-    "damac-hills-2",
-    "Damac Hills 2",
-    "Townhouse and villa removal.",
-    "End-to-end townhouse clearance across Damac Hills 2 phases — same-day bulky item pickup also available.",
-    "1545079968-1feb95494244",
-    "Residential",
-    ["Townhouse Specialists", "Bulky Items", "Same-Day Slots"],
-  ),
-  A(
-    "jumeirah-2",
-    "Jumeirah 2",
-    "Coastal villa clearance and furniture removal.",
-    "Discreet villa clearance, garden waste pickup and white-glove furniture removal for the premium homes of Jumeirah 2.",
-    "1518684079-3c830dcef090",
-    "Residential",
-    ["Villa Specialists", "Garden Waste", "Donation Routing"],
-  ),
-  A(
-    "jumeirah-1",
-    "Jumeirah 1",
-    "Villa-friendly crews for Jumeirah 1 homes.",
-    "Reliable, insured crews for Jumeirah 1 — full villa clearances, furniture removal and garden waste handled with care for the coastal community.",
-    "1518684079-3c830dcef090",
-    "Residential",
-    ["Villa Specialists", "Coastal Crews", "Same-Day Slots"],
-  ),
-  A(
-    "dubai-design-district",
-    "Dubai Design District",
-    "Studio and office clearance with e-waste.",
-    "Commercial junk removal for d3 — studio and office cleanouts, fit-out debris removal and certified e-waste handling, scheduled around your hours.",
-    "1745750434535-5943ef2fd31a",
-    "Commercial",
-    ["Office Cleanouts", "E-Waste Certified", "Out-of-Hours"],
-  ),
-  A(
-    "jumeirah-golf-estates",
-    "Jumeirah Golf Estates",
-    "Premium villa clearance and garden waste.",
-    "Community-approved crews for Jumeirah Golf Estates — villa clearance, garden waste pickup and bulky item removal with concierge-style updates.",
-    "1613490493576-7fde63acd811",
-    "Residential",
-    ["Villa Clearance", "Garden Waste", "Concierge"],
-  ),
-  A(
-    "dubai-production-city",
-    "Dubai Production City",
-    "Office, warehouse and apartment pickup.",
-    "Mixed-use specialists for Dubai Production City (IMPZ) — office cleanouts, warehouse clearances and apartment furniture removal with bulk capacity.",
-    "1497366216548-37526070297c",
-    "Mixed",
-    ["Office Cleanouts", "Warehouse Clearance", "Bulk Capacity"],
-  ),
-  A(
-    "green-community-village",
-    "Green Community Village",
-    "Family villa clearance and garden waste.",
-    "Quiet, family-aware crews for Green Community Village — villa clearance, garden waste pickup and bulky item removal handled in one visit.",
-    "1571055107559-3e67626fa8be",
-    "Residential",
-    ["Family Friendly", "Garden Waste", "Quiet Operations"],
-  ),
-  A(
-    "the-villa",
-    "The Villa",
-    "Spacious villa clearance and garden waste.",
-    "The Villa-focused crews handling full villa clearances, garden waste and bulky item removal across the community's large family plots.",
-    "1571055107559-3e67626fa8be",
-    "Residential",
-    ["Villa Clearance", "Garden Waste", "Same-Day Slots"],
-  ),
-  A(
-    "bluewaters-island",
-    "Bluewaters Island",
-    "Island high-rise furniture and appliance removal.",
-    "Service-lift trained crews for Bluewaters Island residences and retail — coordinated island access, careful handling and same-day slots.",
-    "1512453979798-5ea266f8880c",
-    "Mixed",
-    ["Island Junk Experts", "Service-Lift Trained", "Concierge Coordination"],
-  ),
-  A(
-    "downtown-dubai",
-    "Downtown Dubai",
-    "24/7 priority service for the Burj area.",
-    "Priority response for Downtown Dubai apartments, offices and retail units — out-of-hours scheduling to keep your address running smoothly.",
-    "1528702748617-c64d49f918af",
-    "Mixed",
-    ["24/7 Response", "Out-of-Hours", "Building Coordination"],
-  ),
-  A(
-    "difc",
-    "DIFC",
-    "Corporate office clearance and certified e-waste.",
-    "Specialist commercial junk removal for DIFC — office decommissioning, secure IT and document destruction, and out-of-hours scheduling for the financial district.",
-    "1745750434535-5943ef2fd31a",
-    "Commercial",
-    ["E-Waste Certified", "Corporate Contracts", "Out-of-Hours"],
-  ),
-  A(
-    "jumeirah-beach-residence",
-    "Jumeirah Beach Residence",
-    "Beachfront high-rise junk removal.",
-    "Dedicated crews for JBR's beachfront towers — furniture removal, appliance pickup and full apartment clearances with service-lift expertise.",
-    "1512453979798-5ea266f8880c",
-    "Residential",
-    ["High-Rise Specialists", "Service-Lift Trained", "Beach Access"],
-  ),
-  A(
-    "meydan",
-    "Meydan",
-    "Villa and apartment junk removal.",
-    "Meydan coverage for villas and apartments — furniture removal, garden waste and bulky item pickup with flexible same-day scheduling.",
-    "1528702748617-c64d49f918af",
-    "Mixed",
-    ["Villa Clearance", "Apartment Pickup", "Same-Day Slots"],
-  ),
-  A(
-    "nad-al-sheba",
-    "Nad Al Sheba",
-    "Family villa clearance and garden waste.",
-    "Reliable crews for Nad Al Sheba villas — full clearances, garden waste pickup and bulky item removal with friendly, family-aware service.",
-    "1571055107559-3e67626fa8be",
-    "Residential",
-    ["Villa Clearance", "Garden Waste", "Family Friendly"],
-  ),
-  A(
-    "jumeirah-village-triangle",
-    "Jumeirah Village Triangle (JVT)",
-    "Townhouse and villa junk removal across JVT's 9 districts.",
-    "Dedicated JVT removal crews handling townhouse clearances, Mediterranean villa cleanouts, bulky furniture disposal, and green garden waste across JVT Districts 1 to 9. We coordinate community security passes and ensure quiet, fast pickup.",
-    "1546412414-e1885259563a",
-    "Residential",
-    ["Districts 1–9 Coverage", "Townhouse & Villa Specialists", "Gate Security Coordinated"],
-    [
-      {
-        q: "Do you coordinate security gate access for JVT townhouses?",
-        a: "Yes, our drivers and crews carry verified company identification and commercial clearance permits for seamless entry across all JVT district gates.",
-      },
-      {
-        q: "Can you collect garden trimmings and patio waste in JVT?",
-        a: "Absolutely. We bag, load, and haul away tree cuttings, palm leaves, broken planters, and lawn debris from JVT villas, recycling 100% of organic waste.",
-      },
-      {
-        q: "How quickly can a removal team arrive in JVT?",
-        a: "We have mobile teams stationed adjacent to Al Khail Road and Sheikh Mohammed Bin Zayed Road, allowing us to arrive at JVT homes within 30 to 45 minutes.",
-      },
-    ],
-  ),
-  A(
-    "the-meadows",
-    "The Meadows",
-    "Premium villa clearance and garden waste removal in The Meadows.",
-    "White-glove junk removal tailored for Emirates Living and The Meadows 1 through 9. We manage mature garden waste, swimming pool patio furniture disposal, full villa move-out clearances, and high-volume recycling.",
-    "1571055107559-3e67626fa8be",
-    "Residential",
-    ["Meadows 1–9 Coverage", "Mature Garden Waste", "Villa Move-Out Clearance"],
-    [
-      {
-        q: "Do you handle large villa cleanouts before tenancy handovers in The Meadows?",
-        a: "Yes, we provide complete move-out clearances for 3 to 6-bedroom Meadows villas, removing unwanted furniture, electronics, and garden clutter with a swept-clean guarantee.",
-      },
-      {
-        q: "Are your crews familiar with Emaar community rules in The Meadows?",
-        a: "Yes, our teams strictly adhere to designated work hours, noise limits, and community access rules throughout Meadows 1 through 9.",
-      },
-      {
-        q: "What happens to reusable furniture collected from Meadows homes?",
-        a: "High-quality reusable furniture, appliances, and fixtures are sorted and routed to local UAE registered charities and donation partners.",
-      },
-    ],
-  ),
-  A(
-    "al-barsha",
-    "Al Barsha",
-    "Same-day apartment, villa, and small-business pickup across Al Barsha.",
-    "Fast, reliable junk removal covering Al Barsha 1, 2, 3 and Al Barsha South. From mid-rise apartment furniture disposal and commercial office clearances near Mall of the Emirates to family villa cleanouts, our low-emission trucks arrive within 30 minutes.",
-    "1518684079-3c830dcef090",
-    "Mixed",
-    ["Al Barsha 1–3 & South", "Apartment & Villa Pickup", "Near MOE Commercial Clearance"],
-    [
-      {
-        q: "Do you service both residential apartments and commercial units in Al Barsha?",
-        a: "Yes, we operate in both residential sectors (Al Barsha 2, 3, South) and commercial hubs near Mall of the Emirates and Al Barsha 1.",
-      },
-      {
-        q: "Can you dismantle large wardrobes and bed frames in Al Barsha apartments?",
-        a: "Our crew arrives equipped with power tools to safely disassemble and carry bulky furniture down service elevators without damaging walls or doorways.",
-      },
-      {
-        q: "Is same-day pickup available on weekends in Al Barsha?",
-        a: "Yes, our Al Barsha dispatch runs 7 days a week, including Fridays and Sundays, for urgent move-outs and rubbish collection.",
-      },
-    ],
-  ),
-  A(
-    "discovery-gardens",
-    "Discovery Gardens",
-    "Apartment-friendly furniture, appliance, and clutter removal in Discovery Gardens.",
-    "Specialized apartment junk removal for Discovery Gardens across the Zen, Mediterranean, Contemporary, Cactus, Mogul, and Mesoamerican clusters. Our crews are trained for tight stairwells, designated building loading zones, and Nakheel community rules.",
-    "1517512006864-7edc3b933137",
-    "Residential",
-    ["All 6 Cluster Coverage", "Building Loading Bay Trained", "Appliance & Furniture Disposal"],
-    [
-      {
-        q: "How do you handle pickups in Discovery Gardens buildings without service elevators?",
-        a: "Our trained heavy-lifting teams handle stair carrying safely using padded straps and protective dollies without disrupting building residents.",
-      },
-      {
-        q: "Can you remove old appliances like washing machines and refrigerators in Discovery Gardens?",
-        a: "Yes, we disconnect, haul, and safely recycle old white goods and e-waste following Dubai Municipality environmental regulations.",
-      },
-      {
-        q: "What are the loading bay arrangements for Discovery Gardens?",
-        a: "We park only in designated Nakheel loading bays and quickly clear the area to maintain free access for residents.",
-      },
-    ],
-  ),
-  A(
-    "mirdif",
-    "Mirdif",
-    "Family-friendly villa junk removal and garden waste pickup in Mirdif.",
-    "Trusted residential junk removal across Uptown Mirdif, Shorooq, Ghoroob, and Mirdif Tulips. We handle compound villa cleanouts, kids play structure removals, patio furniture clearance, and garden trimmings with eco-certified recycling.",
-    "1571055107559-3e67626fa8be",
-    "Residential",
-    ["Shorooq & Ghoroob Coverage", "Uptown Mirdif Villas", "Garden & Compound Cleanouts"],
-    [
-      {
-        q: "Do you serve gated communities like Shorooq and Ghoroob in Mirdif?",
-        a: "Yes, we service Shorooq, Ghoroob, Uptown Mirdif, and private standalone villas throughout the entire Mirdif area.",
-      },
-      {
-        q: "Can you dismantle and haul away outdoor trampolines or shed structures in Mirdif?",
-        a: "Yes, we dismantle outdoor play equipment, gazebos, garden sheds, and rusted patio furniture quickly and cleanly.",
-      },
-      {
-        q: "Can I schedule an early morning or evening pickup in Mirdif?",
-        a: "Yes, we offer flexible time windows from 7:00 AM to 10:00 PM to accommodate your daily family routine.",
-      },
-    ],
-  ),
-  A(
-    "dubai-silicon-oasis",
-    "Dubai Silicon Oasis (DSO)",
-    "Tech park office cleanouts, certified e-waste, and apartment pickup in DSO.",
-    "Comprehensive junk removal across Dubai Silicon Oasis technology park, Cedre Villas, Semmer Villas, and high-density residential towers. We specialize in certified corporate IT decommissioning, data center e-waste disposal, and residential apartment clearances.",
-    "1497366216548-37526070297c",
-    "Mixed",
-    ["Tech Park & Cedre Villas", "Certified E-Waste Recycling", "Corporate Decommissioning"],
-    [
-      {
-        q: "Do you provide data destruction or e-waste certificates for DSO companies?",
-        a: "Yes, we provide certified electronic waste disposal and documented material recycling compliance for technology firms and corporate offices in DSO.",
-      },
-      {
-        q: "Can you collect furniture and appliances from DSO residential towers?",
-        a: "Yes, we service Silicon Heights, Axis Residences, Silicon Gates, and all surrounding residential buildings with elevator protection and prompt collection.",
-      },
-      {
-        q: "Do you handle villa clearances in Cedre and Semmer Villas?",
-        a: "Yes, our crews frequently handle full villa move-out clearances, garage cleanouts, and garden waste in Cedre and Semmer communities.",
-      },
-    ],
-  ),
-  A(
-    "international-city",
-    "International City",
-    "Affordable, fast junk removal across all International City country clusters.",
-    "Reliable, cost-effective junk and bulky waste collection across China, England, France, Spain, Greece, Italy, Emirates, Russia, Persia, and CBD clusters. We provide rapid same-day removal for studio and 1-bedroom apartments, commercial retail shops, and warehouses.",
-    "1517512006864-7edc3b933137",
-    "Mixed",
-    ["All Country Clusters & CBD", "Budget-Friendly Same-Day", "No Minimum Load Requirement"],
-    [
-      {
-        q: "Do you have a minimum load requirement for International City pickups?",
-        a: "No minimum load required. Whether you need a single mattress, a washing machine, or a full studio clearance hauled away, we provide transparent on-site pricing.",
-      },
-      {
-        q: "How quickly can you arrive in International City?",
-        a: "With dedicated transport vans operating around Warsan and Dragon Mart, our crews typically reach International City clusters within 30 minutes.",
-      },
-      {
-        q: "Can you clear commercial waste and retail shop junk in International City?",
-        a: "Yes, we clear packaging waste, pallets, retail stockroom clutter, and obsolete shop furnishings across CBD and commercial zones.",
-      },
-    ],
-  ),
-  A(
-    "deira",
-    "Deira",
-    "Commercial shopfront cleanouts, hotel logistics, and residential pickup in Deira.",
-    "Historic district waste clearance specialists covering Al Rigga, Al Muraqqabat, Port Saeed, Naif, and Al Garhoud. Our experienced teams navigate traditional narrow streets, busy commercial wholesale corridors, and older residential buildings with zero disruption.",
-    "1512453979798-5ea266f8880c",
-    "Mixed",
-    ["Al Rigga & Port Saeed", "Wholesale & Shop Clearance", "Tight Street Logistics"],
-    [
-      {
-        q: "How do you manage parking and loading in congested Deira areas like Naif or Al Rigga?",
-        a: "Our drivers use agile, compact low-emission haulers and schedule early-morning or late-night pickup windows to avoid peak market congestion.",
-      },
-      {
-        q: "Do you offer regular commercial rubbish collection contracts for Deira businesses?",
-        a: "Yes, we offer recurring scheduled junk collection and carton/packaging clearance for traders, hotels, and retail stores across Deira.",
-      },
-      {
-        q: "Can you clear bulk furniture and appliances from older Deira apartment buildings?",
-        a: "Yes, our heavy lifting teams handle multi-story stair carries and apartment cleanouts safely and swiftly.",
-      },
-    ],
-  ),
-  A(
-    "bur-dubai",
-    "Bur Dubai",
-    "Heritage area apartment, embassy, and commercial office junk removal.",
-    "Trusted property clearance services across Al Mankhool, Al Karama, Oud Metha, Al Fahidi, and Meena Bazaar. We provide discreet, eco-certified removals for residential apartments, medical clinics, consulates, and commercial offices with meticulous floor and wall protection.",
-    "1518684079-3c830dcef090",
-    "Mixed",
-    ["Al Mankhool & Karama", "Embassy & Clinic Cleanouts", "Careful Floor Protection"],
-    [
-      {
-        q: "Do you service medical facilities, consulates, and offices in Bur Dubai?",
-        a: "Yes, we provide non-hazardous office clearance, archive document destruction, and commercial decommissioning for consulates, clinics, and law firms in Bur Dubai.",
-      },
-      {
-        q: "Can you remove heavy old wooden wardrobes and furniture in Al Mankhool?",
-        a: "Yes, our crew brings dismantling tools to take down bulky antique or modular furniture and safely move it through vintage building corridors.",
-      },
-      {
-        q: "Are same-day emergency slots available in Bur Dubai?",
-        a: "Yes, we offer urgent 30-minute response times for tenancy end-of-lease handovers across Bur Dubai and Karama.",
-      },
-    ],
-  ),
-  A(
-    "town-square",
-    "Town Square",
-    "Modern townhouse and apartment junk removal in Nshama Town Square.",
-    "Complete junk and rubbish clearance for Nshama Town Square communities including Zahra, Hayat, Noor, Safi, Warda, and Jenna. We handle townhouse backyard garden clearances, balcony furniture, moving box disposal, and full tenancy handover preparation.",
-    "1546412414-e1885259563a",
-    "Residential",
-    ["Zahra, Hayat & Noor", "Townhouse Garden Waste", "End-of-Tenancy Handover"],
-    [
-      {
-        q: "Do you service both apartments (Zahra/Jenna) and townhouses (Noor/Hayat) in Town Square?",
-        a: "Yes, we service all apartment buildings and townhouse phases throughout Nshama Town Square with tailored equipment for each property style.",
-      },
-      {
-        q: "Can you clear accumulated garden debris and outdoor BBQ sets in Town Square townhouses?",
-        a: "Yes, we haul away overgrown vegetation, soil sacks, damaged patio furniture, umbrellas, and BBQ fixtures in a single visit.",
-      },
-      {
-        q: "Do you recycle the items collected from Town Square?",
-        a: "Yes, all collected items are sorted at our eco-facility where metals, cardboard, plastics, and reusable furniture are diverted from landfills.",
-      },
-    ],
-  ),
-  A(
-    "remraam",
-    "Remraam",
-    "Affordable apartment junk and terrace furniture removal in Remraam.",
-    "Dedicated residential junk removal across Al Ramth and Al Thamam clusters in Remraam. We specialize in podium-level apartment clearances, bulky mattress and sofa disposal, balcony clutter clearing, and family move-out waste.",
-    "1517512006864-7edc3b933137",
-    "Residential",
-    ["Al Ramth & Al Thamam", "Podium & Terrace Clearances", "Affordable Same-Day Slots"],
-    [
-      {
-        q: "Do you service both Al Ramth and Al Thamam clusters in Remraam?",
-        a: "Yes, our mobile crews operate across both Al Ramth and Al Thamam residential sectors with full community gate access.",
-      },
-      {
-        q: "Can you remove heavy items from upper-floor apartments in Remraam?",
-        a: "Yes, our team handles elevator transport and stair carries with full padding to ensure no marks on walls or building lobbies.",
-      },
-      {
-        q: "Can you haul away old barbecue sets and outdoor furniture from Remraam terraces?",
-        a: "Yes, we clear terrace furniture, planters, broken parasols, and outdoor storage units with responsible recycling.",
-      },
-    ],
-  ),
-  A(
-    "jumeirah-lake-towers",
-    "Jumeirah Lake Towers (JLT)",
-    "High-rise apartment, DMCC office cleanouts, and e-waste pickup in JLT.",
-    "Specialized high-rise junk removal across all 26 clusters (A to Z) in Jumeirah Lake Towers. We handle corporate DMCC office cleanouts, IT server decommissioning, retail cafe junk clearance, and residential high-rise furniture removals with service lift coordination.",
-    "1512453979798-5ea266f8880c",
-    "Mixed",
-    ["Clusters A–Z & DMCC", "Service-Lift Coordinated", "Corporate IT & E-Waste"],
-    [
-      {
-        q: "Do you coordinate service lift bookings with building security in JLT?",
-        a: "Yes, we coordinate directly with JLT tower management and building security to ensure loading bay permits and service elevator padding.",
-      },
-      {
-        q: "Do you handle out-of-hours office cleanouts in DMCC towers?",
-        a: "Yes, we offer after-hours (evenings and weekends) commercial removals to avoid disruption to your office workforce.",
-      },
-      {
-        q: "Can you dispose of old office electronics, printers, and monitors from JLT offices?",
-        a: "Yes, we provide certified electronic waste disposal with documented landfill diversion for all IT hardware.",
-      },
-    ],
-  ),
-  A(
-    "umm-suqeim",
-    "Umm Suqeim",
-    "Coastal luxury villa clearance and garden waste removal in Umm Suqeim.",
-    "White-glove junk removal for luxury villas and private residences across Umm Suqeim 1, 2, 3, Madinat Jumeirah Living, and Kite Beach. We manage full villa estate cleanouts, mature garden landscaping debris, pool deck furniture disposal, and respectful donation sorting.",
-    "1518684079-3c830dcef090",
-    "Residential",
-    ["Umm Suqeim 1, 2, 3 & MJL", "Coastal Villa Specialists", "Discreet & Insured Handling"],
-    [
-      {
-        q: "Do you provide private, discreet villa clearances in Umm Suqeim?",
-        a: "Yes, our uniformed crews operate with unmarked or discreet low-emission vehicles and respect privacy standards for prestigious coastal villas.",
-      },
-      {
-        q: "Can you collect bulky garden trimmings and palm tree waste in Umm Suqeim?",
-        a: "Yes, we have high-capacity green waste trucks to haul away large volumes of palm fronds, branches, and garden landscaping clutter.",
-      },
-      {
-        q: "Do you service Madinat Jumeirah Living (MJL) apartments?",
-        a: "Yes, we service MJL residences with elevator protection, parking coordination, and same-day furniture pickup.",
-      },
-    ],
-  ),
-  A(
-    "al-sufouh",
-    "Al Sufouh",
-    "Villa clearances, Knowledge Park, and Media City commercial cleanouts.",
-    "Versatile junk removal serving Al Sufouh 1, Al Sufouh 2, Dubai Knowledge Park, and Dubai Media City. We provide specialized clearances for media production studios, educational institutions, university campuses, and beachside residential villas.",
-    "1745750434535-5943ef2fd31a",
-    "Mixed",
-    ["Al Sufouh 1 & 2", "Media City & Knowledge Park", "Studio & Commercial Clearances"],
-    [
-      {
-        q: "Do you handle media studio, stage prop, and fit-out waste in Al Sufouh?",
-        a: "Yes, we clear temporary exhibition structures, media sets, broken audio-visual gear, and studio props across Dubai Media City and Al Sufouh.",
-      },
-      {
-        q: "Can you clear university and school campus surplus furniture in Knowledge Park?",
-        a: "Yes, we provide bulk removal of classroom desks, chairs, library shelving, and administrative office furnishings with full recycling receipts.",
-      },
-      {
-        q: "Is same-day villa pickup available in Al Sufouh 1 and 2?",
-        a: "Yes, our local dispatch units cover Al Sufouh residential streets with same-day response times within 30 to 45 minutes.",
-      },
-    ],
-  ),
-];
+export const AREAS: Area[] = CONTENT.map((c) => ({
+  ...c,
+  region: REGION_BY_SLUG[c.slug] ?? c.region,
+  image: SITE_IMAGES[IMAGE_BY_SLUG[c.slug] ?? "dubaiSkyline"],
+  updatedAt: AREA_CONTENT_UPDATED,
+}));
 
 export const getArea = (slug: string) => AREAS.find((a) => a.slug === slug) ?? null;
+
+/**
+ * Nearby communities: the area's own editorial list first, then communities
+ * that list this area as nearby (so the relationship works in both directions
+ * and no area is left without a nearby link pointing to it).
+ */
+export function getNearbyAreas(area: Area, limit = 6): Area[] {
+  const forward = area.nearby.map((s) => getArea(s)).filter((a): a is Area => a !== null);
+  const reverse = AREAS.filter((a) => a.nearby.includes(area.slug));
+  const seen = new Set<string>([area.slug]);
+  return [...forward, ...reverse]
+    .filter((a) => !seen.has(a.slug) && seen.add(a.slug))
+    .slice(0, limit);
+}
+
+/** Areas whose recommended services include the given service slug (most relevant first). */
+export function getAreasForService(serviceSlug: string, limit = 12): Area[] {
+  return AREAS.map((a) => ({ a, rank: a.services.indexOf(serviceSlug) }))
+    .filter((x) => x.rank >= 0)
+    .sort((x, y) => x.rank - y.rank)
+    .slice(0, limit)
+    .map((x) => x.a);
+}
+
+/** Areas grouped by region for the /areas index. */
+export function getAreasByRegion(): { region: AreaRegion; areas: Area[] }[] {
+  return AREA_REGIONS.map((region) => ({
+    region,
+    areas: AREAS.filter((a) => a.region === region),
+  })).filter((g) => g.areas.length > 0);
+}

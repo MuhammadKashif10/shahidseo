@@ -1,95 +1,124 @@
-import { siteConfig } from "@/lib/seo";
-import { CONTACT } from "@/data/contact";
-import { SERVICES, type Service } from "@/data/services";
-import { type Area } from "@/data/areas";
-
-const ORG_ID = `${siteConfig.url}/#organization`;
-const WEBSITE_ID = `${siteConfig.url}/#website`;
+import { siteConfig, absoluteUrl } from "@/lib/seo";
+import { BUSINESS } from "@/data/business";
+import { DEFAULT_OG_IMAGE } from "@/data/site-images";
+import { getPublicLicence } from "@/lib/licence";
 
 /**
- * Global Organization and LocalBusiness schema for EcoHaul Dubai.
- * Can be parameterized with a specific community/area for localized business schema.
+ * JSON-LD entity graph.
+ *
+ * One business entity with a stable absolute @id (SD-02). Area and service
+ * pages describe a Service provided by that entity; they no longer declare
+ * their own LocalBusiness. Only verified business facts from data/business.ts
+ * are emitted, and empty values are left out.
  */
-export function organizationSchema(area?: Area) {
-  const isAreaSpecific = Boolean(area);
-  const areaName = area ? area.name : "Dubai";
-  const businessName = isAreaSpecific ? `${siteConfig.name} — ${areaName}` : siteConfig.name;
-  const description = isAreaSpecific
-    ? `Professional, eco-friendly junk removal and rubbish collection in ${areaName}, Dubai. Same-day pickup for furniture, appliances, and house clearance.`
-    : "Dubai's premier sustainable junk removal and property clearance service. Same-day pickup with over 95% landfill diversion rate.";
+export const ORG_ID = `${siteConfig.url}/#organization`;
+export const WEBSITE_ID = `${siteConfig.url}/#website`;
 
+type Crumb = { name: string; path: string };
+
+const clean = <T extends Record<string, unknown>>(o: T): T =>
+  Object.fromEntries(
+    Object.entries(o).filter(
+      ([, v]) => v !== undefined && v !== null && !(Array.isArray(v) && v.length === 0),
+    ),
+  ) as T;
+
+function toCanonicalUrl(path: string): string {
+  if (!path || path === "/") return siteConfig.url;
+  return `${siteConfig.url}${path.startsWith("/") ? path : `/${path}`}`;
+}
+
+const DUBAI = { "@type": "City", name: "Dubai", addressCountry: "AE" } as const;
+
+function postalAddress() {
+  const a = BUSINESS.address;
+  return clean({
+    "@type": "PostalAddress",
+    // Street-level details are only emitted once the owner has verified them.
+    streetAddress: a.verified ? a.streetAddress : undefined,
+    addressLocality: a.verified ? a.locality : "Dubai",
+    addressRegion: a.region,
+    addressCountry: a.country,
+  });
+}
+
+/** Compact reference used wherever the business appears as provider/publisher. */
+export function organizationRef() {
   return {
-    "@context": "https://schema.org",
-    "@type": ["LocalBusiness", "ProfessionalService"],
-    "@id": isAreaSpecific ? `${siteConfig.url}/areas/${area?.slug}#localbusiness` : ORG_ID,
-    name: businessName,
-    alternateName: "EcoHaul Dubai Junk Removal",
-    legalName: "EcoHaul Dubai LLC",
-    description,
-    url: isAreaSpecific ? `${siteConfig.url}/areas/${area?.slug}` : siteConfig.url,
-    logo: `${siteConfig.url}/dubai-junk-removal-logo.png`,
-    image: `${siteConfig.url}/dubai-junk-removal-logo.png`,
-    telephone: `+${CONTACT.phoneIntl}`,
-    priceRange: "AED $$",
-    currenciesAccepted: "AED",
-    paymentAccepted: "Cash, Credit Card, Bank Transfer",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: CONTACT.office,
-      addressLocality: isAreaSpecific ? areaName : "Business Bay",
-      addressRegion: "Dubai",
-      postalCode: "00000",
-      addressCountry: "AE",
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: 25.1872,
-      longitude: 55.2678,
-    },
-    openingHoursSpecification: [
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-        opens: "00:00",
-        closes: "23:59",
-      },
-    ],
-    areaServed: isAreaSpecific
-      ? {
-          "@type": "AdministrativeArea",
-          name: areaName,
-          containedInPlace: {
-            "@type": "City",
-            name: "Dubai",
-            addressCountry: "AE",
-          },
-        }
-      : {
-          "@type": "City",
-          name: "Dubai",
-          addressCountry: "AE",
-        },
-    hasOfferCatalog: {
-      "@type": "OfferCatalog",
-      name: "Junk Removal & Waste Clearance Services",
-      itemListElement: SERVICES.map((service) => ({
-        "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: service.title,
-          url: `${siteConfig.url}/services/${service.slug}`,
-          description: service.description,
-        },
-      })),
-    },
+    "@type": "HomeAndConstructionBusiness",
+    "@id": ORG_ID,
+    name: BUSINESS.name,
+    url: siteConfig.url,
+    telephone: BUSINESS.phone.e164,
   };
 }
 
+/** Full business entity. Output on the homepage, About and Contact pages. */
+export function organizationSchema() {
+  const licence = getPublicLicence();
+  const sameAs = [...BUSINESS.sameAs];
+  return clean({
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "@id": ORG_ID,
+    name: BUSINESS.name,
+    alternateName: BUSINESS.alternateName,
+    // Legal entity and trade licence: only once the operating relationship is
+    // confirmed and while the licence is current (lib/licence.ts).
+    legalName: licence?.legalName,
+    identifier: licence
+      ? {
+          "@type": "PropertyValue",
+          propertyID: "Dubai Trade Licence Number",
+          name: `Trade licence issued by ${licence.issuingAuthority}`,
+          value: licence.tradeLicenceNumber,
+        }
+      : undefined,
+    description:
+      "Junk removal and clearance service in Dubai: furniture, appliances, garden waste, bulky items, offices and full house or villa clearances.",
+    url: siteConfig.url,
+    logo: { "@type": "ImageObject", url: absoluteUrl(BUSINESS.logo), width: 512, height: 512 },
+    image: absoluteUrl(DEFAULT_OG_IMAGE.src),
+    telephone: BUSINESS.phone.e164,
+    address: postalAddress(),
+    geo:
+      BUSINESS.address.verified && BUSINESS.address.geo
+        ? { "@type": "GeoCoordinates", ...BUSINESS.address.geo }
+        : undefined,
+    areaServed: DUBAI,
+    openingHoursSpecification: BUSINESS.openingHours24x7
+      ? [
+          {
+            "@type": "OpeningHoursSpecification",
+            dayOfWeek: [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday",
+            ],
+            opens: "00:00",
+            closes: "23:59",
+          },
+        ]
+      : undefined,
+    contactPoint: {
+      "@type": "ContactPoint",
+      telephone: BUSINESS.phone.e164,
+      contactType: "customer service",
+      areaServed: "AE",
+    },
+    currenciesAccepted: BUSINESS.currenciesAccepted,
+    paymentAccepted: BUSINESS.paymentAccepted.join(", "),
+    sameAs,
+  });
+}
+
+/** Kept for existing imports. */
 export const localBusinessSchema = organizationSchema;
 
-/**
- * WebSite schema linking to publisher Organization
- */
 export function webSiteSchema() {
   return {
     "@context": "https://schema.org",
@@ -97,28 +126,13 @@ export function webSiteSchema() {
     "@id": WEBSITE_ID,
     url: siteConfig.url,
     name: siteConfig.name,
-    alternateName: "EcoHaul Dubai",
-    description: "Premium sustainable junk removal and property clearance in Dubai.",
-    publisher: {
-      "@id": ORG_ID,
-    },
+    publisher: { "@id": ORG_ID },
     inLanguage: "en-AE",
   };
 }
 
-function toCanonicalUrl(path: string): string {
-  if (!path || path === "/") return siteConfig.url;
-  const cleanPath = path.startsWith("/") ? path : `/${path}`;
-  return `${siteConfig.url}${cleanPath}`;
-}
-
-/**
- * Structured BreadcrumbList schema
- */
-export function breadcrumbSchema(items: { name: string; path: string }[]) {
-  const currentPath = items[items.length - 1]?.path || "/";
-  const canonicalUrl = toCanonicalUrl(currentPath);
-
+export function breadcrumbSchema(items: Crumb[]) {
+  const canonicalUrl = toCanonicalUrl(items[items.length - 1]?.path || "/");
   return {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -132,94 +146,64 @@ export function breadcrumbSchema(items: { name: string; path: string }[]) {
   };
 }
 
-/**
- * Generic WebPage schema linked to WebSite, Organization, and BreadcrumbList
- */
+type PageType = "WebPage" | "AboutPage" | "ContactPage" | "CollectionPage" | "FAQPage";
+
 export function webPageSchema({
   title,
   description,
   path,
   breadcrumbs,
+  type = "WebPage",
+  dateModified,
+  primaryImage,
 }: {
   title: string;
   description: string;
   path: string;
-  breadcrumbs?: { name: string; path: string }[];
+  breadcrumbs?: Crumb[];
+  type?: Exclude<PageType, "FAQPage">;
+  dateModified?: string;
+  primaryImage?: string;
 }) {
   const canonicalUrl = toCanonicalUrl(path);
-
-  return {
+  return clean({
     "@context": "https://schema.org",
-    "@type": "WebPage",
+    "@type": type,
     "@id": `${canonicalUrl}#webpage`,
     url: canonicalUrl,
     name: title,
     description,
-    isPartOf: {
-      "@id": WEBSITE_ID,
-    },
-    breadcrumb: breadcrumbs
-      ? {
-          "@id": `${canonicalUrl}#breadcrumb`,
-        }
+    isPartOf: { "@id": WEBSITE_ID },
+    about: type === "AboutPage" || type === "ContactPage" ? { "@id": ORG_ID } : undefined,
+    breadcrumb: breadcrumbs ? { "@id": `${canonicalUrl}#breadcrumb` } : undefined,
+    primaryImageOfPage: primaryImage
+      ? { "@type": "ImageObject", url: absoluteUrl(primaryImage) }
       : undefined,
+    dateModified,
     inLanguage: "en-AE",
-  };
+  });
 }
 
-/**
- * AboutPage schema
- */
-export function aboutPageSchema(breadcrumbs?: { name: string; path: string }[]) {
-  const canonicalUrl = `${siteConfig.url}/about`;
-
-  return {
-    "@context": "https://schema.org",
-    "@type": "AboutPage",
-    "@id": `${canonicalUrl}#aboutpage`,
-    url: canonicalUrl,
-    name: "About EcoHaul Dubai | Sustainable Junk Removal",
-    description:
-      "Founded in 2018, EcoHaul Dubai leads premium, sustainable junk removal across Dubai with certified disposal partners.",
-    isPartOf: {
-      "@id": WEBSITE_ID,
-    },
-    mainEntity: {
-      "@id": ORG_ID,
-    },
-    breadcrumb: breadcrumbs ? { "@id": `${canonicalUrl}#breadcrumb` } : undefined,
-    inLanguage: "en-AE",
-  };
+export function aboutPageSchema(breadcrumbs?: Crumb[]) {
+  return webPageSchema({
+    title: "About EcoHaul Dubai",
+    description: "Who we are, what we collect and how we handle what we take away in Dubai.",
+    path: "/about",
+    breadcrumbs,
+    type: "AboutPage",
+  });
 }
 
-/**
- * ContactPage schema
- */
-export function contactPageSchema(breadcrumbs?: { name: string; path: string }[]) {
-  const canonicalUrl = `${siteConfig.url}/contact`;
-
-  return {
-    "@context": "https://schema.org",
-    "@type": "ContactPage",
-    "@id": `${canonicalUrl}#contactpage`,
-    url: canonicalUrl,
-    name: "Contact EcoHaul Dubai | 24/7 Junk Removal Concierge",
-    description:
-      "Get in touch for same-day junk removal in Dubai. Available 24/7 via call or WhatsApp.",
-    isPartOf: {
-      "@id": WEBSITE_ID,
-    },
-    mainEntity: {
-      "@id": ORG_ID,
-    },
-    breadcrumb: breadcrumbs ? { "@id": `${canonicalUrl}#breadcrumb` } : undefined,
-    inLanguage: "en-AE",
-  };
+export function contactPageSchema(breadcrumbs?: Crumb[]) {
+  return webPageSchema({
+    title: "Contact EcoHaul Dubai",
+    description: "Call or WhatsApp EcoHaul Dubai to book a junk collection.",
+    path: "/contact",
+    breadcrumbs,
+    type: "ContactPage",
+  });
 }
 
-/**
- * CollectionPage schema for Services index and Areas index
- */
 export function collectionPageSchema({
   name,
   description,
@@ -229,86 +213,141 @@ export function collectionPageSchema({
   name: string;
   description: string;
   path: string;
-  breadcrumbs?: { name: string; path: string }[];
+  breadcrumbs?: Crumb[];
 }) {
-  const canonicalUrl = toCanonicalUrl(path);
+  return webPageSchema({ title: name, description, path, breadcrumbs, type: "CollectionPage" });
+}
 
+/** ItemList of links, used on hub pages (services, areas, blog listings). */
+export function itemListSchema({
+  name,
+  path,
+  items,
+}: {
+  name: string;
+  path: string;
+  items: { name: string; path: string }[];
+}) {
   return {
     "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "@id": `${canonicalUrl}#collectionpage`,
-    url: canonicalUrl,
+    "@type": "ItemList",
+    "@id": `${toCanonicalUrl(path)}#itemlist`,
     name,
-    description,
-    isPartOf: {
-      "@id": WEBSITE_ID,
-    },
-    breadcrumb: breadcrumbs ? { "@id": `${canonicalUrl}#breadcrumb` } : undefined,
-    inLanguage: "en-AE",
-  };
-}
-
-/**
- * Service schema with provider and area links
- */
-export function serviceSchema(service: Service, area?: Area) {
-  const areaName = area ? area.name : "Dubai";
-  const serviceUrl = `${siteConfig.url}/services/${service.slug}`;
-
-  return {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "@id": `${serviceUrl}#service`,
-    name: `${service.title} in ${areaName}`,
-    serviceType: service.title,
-    description: service.description,
-    provider: {
-      "@id": ORG_ID,
-    },
-    url: serviceUrl,
-    image: service.heroImage,
-    areaServed: {
-      "@type": area ? "AdministrativeArea" : "City",
-      name: areaName,
-      addressCountry: "AE",
-    },
-    hasOfferCatalog: {
-      "@type": "OfferCatalog",
-      name: `${service.title} Features`,
-      itemListElement: service.included.map((inc) => ({
-        "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: inc.title,
-          description: inc.description,
-        },
-      })),
-    },
-    termsOfService: `${siteConfig.url}/faq`,
-  };
-}
-
-/**
- * FAQPage schema
- */
-export function faqSchema(faqs: { q: string; a: string }[]) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqs.map((f) => ({
-      "@type": "Question",
-      name: f.q,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: f.a,
-      },
+    numberOfItems: items.length,
+    itemListElement: items.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.name,
+      url: toCanonicalUrl(item.path),
     })),
   };
 }
 
+/** Service offered city-wide (service pages). */
+export function serviceSchema({
+  slug,
+  name,
+  serviceType,
+  description,
+  image,
+}: {
+  slug: string;
+  name: string;
+  serviceType: string;
+  description: string;
+  image?: string;
+}) {
+  const url = `${siteConfig.url}/services/${slug}`;
+  return clean({
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${url}#service`,
+    name,
+    serviceType,
+    description,
+    url,
+    image: image ? absoluteUrl(image) : undefined,
+    provider: organizationRef(),
+    areaServed: DUBAI,
+  });
+}
+
+/** Service delivered in one community (area pages). */
+export function areaServiceSchema({
+  slug,
+  areaName,
+  description,
+  services,
+}: {
+  slug: string;
+  areaName: string;
+  description: string;
+  services: { name: string; slug: string }[];
+}) {
+  const url = `${siteConfig.url}/areas/${slug}`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${url}#service`,
+    name: `Junk removal in ${areaName}`,
+    serviceType: "Junk removal",
+    description,
+    url,
+    provider: organizationRef(),
+    areaServed: {
+      "@type": "Place",
+      name: `${areaName}, Dubai`,
+      containedInPlace: DUBAI,
+    },
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: `Services available in ${areaName}`,
+      itemListElement: services.map((s) => ({
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: s.name,
+          url: `${siteConfig.url}/services/${s.slug}`,
+        },
+      })),
+    },
+  };
+}
+
 /**
- * Structured BlogPosting / Article schema for blog posts
+ * FAQPage markup. Only used where every answer is rendered in the page HTML
+ * (SD-01). Google limits FAQ rich results to authoritative health and
+ * government sites, so this is descriptive markup, not a rich-result play.
  */
+export function faqSchema(faqs: { q: string; a: string }[], path?: string) {
+  return clean({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": path ? `${toCanonicalUrl(path)}#faq` : undefined,
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1") },
+    })),
+  });
+}
+
+/** Map a byline to a schema author: the business itself, another organisation, or a named person. */
+function authorEntity(name: string, role?: string) {
+  if (name === "EcoHaul Dubai Team" || name === BUSINESS.name) {
+    return {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": ORG_ID,
+      name: BUSINESS.name,
+      url: siteConfig.url,
+    };
+  }
+  if (/\b(agency|ltd|llc|company|team)\b/i.test(name)) {
+    return { "@type": "Organization", name };
+  }
+  return clean({ "@type": "Person", name, jobTitle: role });
+}
+
 export function blogPostingSchema({
   title,
   description,
@@ -316,8 +355,10 @@ export function blogPostingSchema({
   image,
   datePublished,
   dateModified,
-  authorName = "The Bukhari Agency",
+  authorName,
   authorRole,
+  section,
+  keywords,
   breadcrumbs,
 }: {
   title: string;
@@ -326,65 +367,38 @@ export function blogPostingSchema({
   image?: string;
   datePublished: string;
   dateModified?: string;
-  authorName?: string;
+  authorName: string;
   authorRole?: string;
-  breadcrumbs?: { name: string; path: string }[];
+  section?: string;
+  keywords?: string[];
+  breadcrumbs?: Crumb[];
 }) {
   const canonicalUrl = toCanonicalUrl(path);
-
-  return {
+  return clean({
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     "@id": `${canonicalUrl}#article`,
     headline: title,
     description,
     url: canonicalUrl,
-    image: image ?? siteConfig.defaultImage,
+    image: absoluteUrl(image ?? siteConfig.defaultImage),
     datePublished,
     dateModified: dateModified ?? datePublished,
-    author: {
-      "@type": "Person",
-      name: authorName,
-      jobTitle: authorRole,
-      worksFor: {
-        "@id": ORG_ID,
-      },
-    },
+    author: authorEntity(authorName, authorRole),
+    // Same type as the full entity so one @id never carries two types (SD-02).
     publisher: {
+      "@type": "HomeAndConstructionBusiness",
       "@id": ORG_ID,
+      name: BUSINESS.name,
+      logo: { "@type": "ImageObject", url: absoluteUrl(BUSINESS.logo) },
     },
-    mainEntityOfPage: {
-      "@type": "WebPage",
-      "@id": `${canonicalUrl}#webpage`,
-    },
-    isPartOf: {
-      "@id": WEBSITE_ID,
-    },
+    mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
+    isPartOf: { "@id": WEBSITE_ID },
+    articleSection: section,
+    keywords: keywords?.join(", "),
     breadcrumb: breadcrumbs ? { "@id": `${canonicalUrl}#breadcrumb` } : undefined,
     inLanguage: "en-AE",
-  };
+  });
 }
 
 export const articleSchema = blogPostingSchema;
-
-/**
- * Blog CollectionPage schema for /blog index
- */
-export function blogCollectionPageSchema(breadcrumbs?: { name: string; path: string }[]) {
-  const canonicalUrl = `${siteConfig.url}/blog`;
-
-  return {
-    "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "@id": `${canonicalUrl}#collectionpage`,
-    url: canonicalUrl,
-    name: "EcoHaul Dubai Blog | Sustainable Junk Removal Guides & Insights",
-    description:
-      "Expert guides, moving checklists, and sustainable waste disposal insights for Dubai residents and businesses.",
-    isPartOf: {
-      "@id": WEBSITE_ID,
-    },
-    breadcrumb: breadcrumbs ? { "@id": `${canonicalUrl}#breadcrumb` } : undefined,
-    inLanguage: "en-AE",
-  };
-}

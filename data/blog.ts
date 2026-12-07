@@ -24,6 +24,8 @@ export type BlogPost = {
   slug: string;
   title: string;
   seoTitle?: string;
+  /** Optional meta description (≈120–160 chars). Falls back to the excerpt. */
+  metaDescription?: string;
   excerpt: string;
   category: "Guides" | "Eco & Recycling" | "Moving & Clearance" | "Commercial & Office";
   tags: string[];
@@ -38,9 +40,6 @@ export type BlogPost = {
   relatedServices?: string[]; // service slugs
   relatedAreas?: string[]; // area slugs
 };
-
-const u = (id: string, w = 1200, h = 800) =>
-  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&h=${h}&q=80`;
 
 export const BLOG_CATEGORIES: BlogPost["category"][] = [
   "Guides",
@@ -1386,7 +1385,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "how-to-dispose-of-an-old-fridge-in-dubai",
     title: "How to Dispose of an Old Fridge in Dubai",
-    seoTitle: "How to Dispose of an Old Fridge in Dubai Safely",
+    seoTitle: "Old Fridge Disposal in Dubai: Water Lines, Floors & Route",
+    metaDescription:
+      "How to dispose of an old fridge in Dubai: disconnect water lines, protect floors on the way out and choose a recycling route that recovers the refrigerant.",
     excerpt:
       "Learn how to prepare an old fridge for collection in Dubai, protect floors, manage connected water lines and route the appliance through an appropriate recycling or disposal service.",
     category: "Eco & Recycling",
@@ -1418,7 +1419,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Measure access and plan the move",
         content: [
           "Measure the appliance at its widest points, then check the kitchen exit, corridor turns, lift door and lift interior. Include handles and any protruding fittings. Send these measurements with photos when requesting a quote so the crew can plan the right equipment.",
-          "Our [appliance removal service](/services/appliance-removal-dubai) can collect the appliance from your home. For other unwanted household items, see our [appliance disposal guide](/blog/how-to-dispose-of-old-appliances-in-dubai).",
+          "Our [appliance removal service](/services/appliance-removal-dubai) can collect the appliance from your home. For other unwanted household items, see our [appliance disposal guide](/blog/where-to-recycle-and-dispose-appliances-in-dubai).",
         ],
         image: {
           src: "/images/blog/fridge-removal-preparation-dubai.webp",
@@ -1439,6 +1440,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "how-to-protect-floors-during-furniture-removal-dubai",
     title: "How to Protect Floors During Furniture Removal in Dubai",
     seoTitle: "How to Protect Floors During Furniture Removal in Dubai",
+    metaDescription:
+      "Protect marble, porcelain and wood floors during furniture removal in Dubai with runners, clean trolley wheels, felt pads and a planned route out.",
     excerpt:
       "How to protect floors during furniture removal in Dubai: guard marble, porcelain and wood floors with runners, clean trolley wheels, felt pads and smart route planning.",
     category: "Guides",
@@ -1577,6 +1580,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "how-to-clear-space-at-home-before-a-new-baby-arrives-dubai",
     title: "How to Clear Space at Home Before a New Baby Arrives in Dubai",
     seoTitle: "Clear Space at Home Before a New Baby Arrives in Dubai",
+    metaDescription:
+      "Clearing space before a new baby arrives in Dubai: turn a spare room into a nursery early, free hallway space for a stroller and remove bulky furniture.",
     excerpt:
       "How to clear space at home before a new baby arrives: convert a spare room or study into a nursery early, free hallway stroller space and clear bulky furniture safely.",
     category: "Moving & Clearance",
@@ -5106,7 +5111,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "To clear a maid's room in a Dubai apartment, first identify the occupant's belongings and give that person control over what is packed, retained or released. Move passports, papers, valuables and medicine to a protected keep zone. Then sort the household's overflow—boxes, luggage, cleaning supplies, small appliances and spare furniture—by owner and destination, photograph the approved removal group, and confirm lift access before collection. Checked on 11/11/2026.",
           "In many apartments, the smallest bedroom gradually becomes both living space and household store. Shelves fill with delivery cartons, spare bedding, suitcases and cleaning products until nobody can tell which items belong to the occupant and which belong to the home.",
-          "This guide owns the one-room ownership and removal workflow. The [room-by-room decluttering guide](/blog/how-to-declutter-your-home-room-by-room-dubai) retains whole-home organisation, while the [small-apartment guide](/blog/decluttering-tips-for-small-apartments-dubai) retains long-term space planning.",
+          "This guide owns the one-room ownership and removal workflow. The [room-by-room decluttering guide](/blog/how-to-declutter-your-home-room-by-room-dubai) retains whole-home organisation, while the [small-apartment guide](/blog/decluttering-tips-for-small-apartments-in-dubai) retains long-term space planning.",
         ],
         callout: {
           title: "Clear with the occupant, not around them",
@@ -7207,7 +7212,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "fridge-removal-dubai-preparation-guide",
     title: "Fridge Removal in Dubai: What to Prepare Before Collection",
-    seoTitle: "Fridge Removal Dubai: Collection-Day Preparation Guide",
+    seoTitle: "Fridge Removal Dubai: Collection-Day Preparation Checklist",
     excerpt:
       "Prepare for fridge removal in Dubai by emptying and defrosting the appliance, isolating its water supply, measuring access, and protecting the floor.",
     category: "Guides",
@@ -8922,6 +8927,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "how-to-dispose-of-an-old-air-fryer-and-kitchen-appliances-in-dubai",
     title: "How to Dispose of an Old Air Fryer and Kitchen Appliances in Dubai",
     seoTitle: "Old Air Fryer Disposal in Dubai: Kitchen Gadgets & E-Waste",
+    metaDescription:
+      "How to dispose of an old air fryer and small kitchen appliances in Dubai: clean the baskets, separate non-stick parts and recycle the rest as e-waste.",
     excerpt:
       "How to dispose of an old air fryer in Dubai: degrease fry baskets, isolate non-stick Teflon trays, separate heating elements and fan motors, and recycle kitchen appliances as e-waste.",
     category: "Guides",
@@ -9010,7 +9017,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "how-to-dispose-of-an-old-shoe-rack-and-shoe-cabinet-in-dubai",
     title: "How to Dispose of an Old Shoe Rack and Shoe Cabinet in Dubai",
-    seoTitle: "Old Shoe Rack Disposal in Dubai: Cabinets, Wall Anchors & Recycling",
+    seoTitle: "Old Shoe Rack & Shoe Cabinet Disposal in Dubai",
+    metaDescription:
+      "How to get rid of an old shoe rack or shoe cabinet in Dubai: clear the corridor, unbolt wall anchors, patch the wall and recycle wire, timber or composite units.",
     excerpt:
       "How to dispose of an old shoe rack and shoe cabinet in Dubai: comply with corridor fire regulations, unbolt wall-anchored safety brackets, repair drywall, and recycle wire, timber and composite units.",
     category: "Guides",
@@ -9100,7 +9109,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "how-to-dispose-of-an-old-coffee-table-and-side-tables-in-dubai",
     title: "How to Dispose of an Old Coffee Table and Side Tables in Dubai",
-    seoTitle: "Old Coffee Table Disposal in Dubai: Glass, Marble & Wood Recycling",
+    seoTitle: "Old Coffee Table Disposal in Dubai: Glass, Marble & Wood",
+    metaDescription:
+      "How to dispose of coffee and side tables in Dubai: lift off heavy marble tops, protect tempered glass, unbolt metal legs and recycle or donate what you can.",
     excerpt:
       "How to dispose of an old coffee table and side tables in Dubai: remove heavy marble tops, protect tempered glass, unbolt metal hairpin legs, and recycle living room furniture responsibly.",
     category: "Guides",
@@ -9190,6 +9201,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "how-to-dispose-of-an-old-patio-heater-in-dubai",
     title: "How to Dispose of an Old Patio Heater in Dubai",
     seoTitle: "Old Patio Heater Disposal in Dubai: Gas, Electric & Metal Scrap",
+    metaDescription:
+      "How to dispose of an old patio heater in Dubai: remove the gas bottle, empty the weighted base, dismantle the reflector and recycle the steel and elements.",
     excerpt:
       "How to dispose of an old patio heater in Dubai: isolate LPG gas lines, empty weighted sand bases, dismantle aluminium reflector domes and recycle steel and quartz elements.",
     category: "Guides",
@@ -9279,7 +9292,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "how-to-dispose-of-old-musical-instruments-in-dubai",
     title: "How to Dispose of Old Musical Instruments in Dubai",
-    seoTitle: "Old Musical Instrument Disposal in Dubai: Guitars, Drums & E-Waste",
+    seoTitle: "Old Musical Instrument Disposal in Dubai",
+    metaDescription:
+      "What to do with old guitars, drum kits and keyboards in Dubai: test them for resale or school donation, strip hardware and recycle amps as e-waste.",
     excerpt:
       "How to dispose of old musical instruments in Dubai: test guitars, drum kits and keyboards for school donation, unfasten metal hardware and recycle electronic pickups and amplifiers.",
     category: "Guides",
@@ -9370,7 +9385,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "how-to-dispose-of-an-old-garment-steamer-and-ironing-board-in-dubai",
     title: "How to Dispose of an Old Garment Steamer and Ironing Board in Dubai",
-    seoTitle: "Old Garment Steamer & Ironing Board Disposal in Dubai: Scrap & E-Waste",
+    seoTitle: "Garment Steamer & Ironing Board Disposal in Dubai",
+    metaDescription:
+      "How to dispose of a garment steamer or ironing board in Dubai: drain the reservoir, remove the cover, fold the frame and recycle the heating parts as e-waste.",
     excerpt:
       "How to dispose of an old garment steamer and ironing board in Dubai: drain boiler reservoirs, remove fabric covers, collapse steel frames and recycle heating elements as e-waste.",
     category: "Guides",
@@ -9430,7 +9447,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "In modern Dubai high-rise apartments across [Downtown Dubai](/areas/downtown-dubai) and [Business Bay](/areas/business-bay), laundry rooms and utility alcoves are frequently designed with tight floor plans. Storing full-height ironing boards and upright steamers alongside washing machines and water heaters creates cluttered, hard-to-access cupboards.",
           "During end-of-tenancy move-out inspections under Ejari contracts, landlords and property handover inspectors inspect utility areas closely. Leaving behind calcified, non-functional garment steamers or bent ironing boards in storage closets often leads to deductions from the tenant's security deposit for clearance and cleaning fees.",
-          "When clearing out laundry utility cupboards alongside other small appliances, refer to our [small apartment decluttering guide](/blog/how-to-declutter-a-small-apartment-in-dubai) and [vacuum cleaner disposal guide](/blog/how-to-dispose-of-an-old-vacuum-cleaner-in-dubai) for advice on coordinating single-trip removals with building management security desks.",
+          "When clearing out laundry utility cupboards alongside other small appliances, refer to our [small apartment decluttering guide](/blog/decluttering-tips-for-small-apartments-in-dubai) and [vacuum cleaner disposal guide](/blog/how-to-dispose-of-an-old-vacuum-cleaner-in-dubai) for advice on coordinating single-trip removals with building management security desks.",
         ],
       },
       {
@@ -9462,6 +9479,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "how-to-dispose-of-an-old-pressure-washer-in-dubai",
     title: "How to Dispose of an Old Pressure Washer in Dubai",
     seoTitle: "Old Pressure Washer Disposal in Dubai: Motors, Pumps & Scrap",
+    metaDescription:
+      "How to dispose of an old pressure washer in Dubai: disconnect the water feed, drain the pump oil, remove the hoses and recycle the motor and metal parts.",
     excerpt:
       "How to dispose of an old pressure washer in Dubai: disconnect water feeds, safely drain pump crankcase oil, detach high-pressure hoses and recycle copper motors and brass pump heads.",
     category: "Guides",
@@ -9545,7 +9564,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "how-to-dispose-of-old-sound-systems-and-speakers-in-dubai",
     title: "How to Dispose of Old Sound Systems and Speakers in Dubai",
-    seoTitle: "Old Sound System & Speaker Disposal in Dubai: Magnets, AV & E-Waste",
+    seoTitle: "Old Speaker & Sound System Disposal in Dubai",
+    metaDescription:
+      "How to dispose of old speakers, AV receivers and sound systems in Dubai: unplug safely, separate the magnets and recycle the electronics as e-waste.",
     excerpt:
       "How to dispose of old sound systems and speakers in Dubai: safely unplug AV receivers, discharge transformer capacitors, isolate speaker magnets and recycle copper voice coils and electronics.",
     category: "Eco & Recycling",
@@ -9629,7 +9650,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "how-to-dispose-of-an-old-gazebo-and-sun-shade-in-dubai",
     title: "How to Dispose of an Old Gazebo and Sun Shade in Dubai",
-    seoTitle: "Old Gazebo & Sun Shade Disposal in Dubai: Dismantle, Frames & Fabric",
+    seoTitle: "Old Gazebo & Sun Shade Disposal in Dubai",
+    metaDescription:
+      "How to take down and dispose of an old gazebo or shade sail in Dubai: release the tension, unbolt the frame and leave the villa patio ready for handover.",
     excerpt:
       "How to dispose of an old gazebo or sun shade in Dubai: loosen tension turnbuckles, safely take down UV-damaged shade sails, unbolt metal frames and restore villa patio masonry before handover.",
     category: "Moving & Clearance",
@@ -9713,7 +9736,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "how-to-dispose-of-an-old-standing-fan-and-air-cooler-in-dubai",
     title: "How to Dispose of an Old Standing Fan and Air Cooler in Dubai",
-    seoTitle: "Old Standing Fan & Air Cooler Disposal in Dubai: Motors, Pads & E-Waste",
+    seoTitle: "Old Standing Fan & Air Cooler Disposal in Dubai",
+    metaDescription:
+      "How to dispose of an old standing fan or air cooler in Dubai: drain the water tank, remove the grilles and pads, and recycle the motor as e-waste.",
     excerpt:
       "How to dispose of an old standing fan or evaporative air cooler in Dubai: drain water basins, safely unclip blade grilles, recycle copper-wound motors and dispose of spent honeycomb pads.",
     category: "Guides",
@@ -9796,7 +9821,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "how-to-dispose-of-an-old-coffee-machine-in-dubai",
     title: "How to Dispose of an Old Coffee Machine in Dubai",
-    seoTitle: "Old Coffee Machine Disposal in Dubai: Descale, Brass Boilers & E-Waste",
+    seoTitle: "Old Coffee Machine Disposal in Dubai",
+    metaDescription:
+      "How to dispose of an old coffee machine in Dubai: drain the boiler, empty capsules and grounds, remove the glass carafe and recycle the rest as e-waste.",
     excerpt:
       "How to dispose of an old coffee machine in Dubai: drain internal water boilers, eject used capsules and coffee grinds, detach glass carafes and recycle copper heating thermoblocks.",
     category: "Guides",
@@ -9879,7 +9906,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "how-to-dispose-of-old-power-tools-in-dubai",
     title: "How to Dispose of Old Power Tools in Dubai",
-    seoTitle: "Old Power Tool Disposal in Dubai: Lithium Batteries, Blades & Scrap",
+    seoTitle: "Old Power Tool Disposal in Dubai: Batteries & Blades",
+    metaDescription:
+      "How to dispose of old power tools in Dubai: remove lithium-ion battery packs, take off blades and bits safely, and recycle the motors and casings.",
     excerpt:
       "How to dispose of old power tools in Dubai: unclip lithium-ion battery packs, safely remove sharp circular blades and drill bits, and recycle copper-wound motors and steel casings.",
     category: "Guides",
@@ -10046,6 +10075,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "how-to-dispose-of-an-old-vacuum-cleaner-in-dubai",
     title: "How to Dispose of an Old Vacuum Cleaner in Dubai",
     seoTitle: "Old Vacuum Cleaner Disposal in Dubai: Batteries, Motors & E-Waste",
+    metaDescription:
+      "How to dispose of an old vacuum cleaner in Dubai: remove batteries from cordless and robot models, empty the dust safely and recycle the motor.",
     excerpt:
       "How to dispose of an old vacuum cleaner in Dubai: isolate lithium batteries from cordless and robotic models, empty desert dust safely, and recycle copper motor coils.",
     category: "Guides",
@@ -10127,7 +10158,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "how-to-dispose-of-an-old-air-purifier-and-dehumidifier-in-dubai",
     title: "How to Dispose of an Old Air Purifier and Dehumidifier in Dubai",
-    seoTitle: "Air Purifier & Dehumidifier Disposal in Dubai: Filters, Gas & E-Waste",
+    seoTitle: "Air Purifier & Dehumidifier Disposal in Dubai",
+    metaDescription:
+      "How to dispose of an air purifier or dehumidifier in Dubai: drain the tank, bag used filters and send units with refrigerant to an e-waste recycler.",
     excerpt:
       "How to dispose of an old air purifier or dehumidifier in Dubai: drain condensate tanks, recover compressor refrigerants, bag spent HEPA filters and recycle fan motors.",
     category: "Eco & Recycling",
@@ -10292,7 +10325,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "how-to-dispose-of-old-swimming-pool-equipment-in-dubai",
     title: "How to Dispose of Old Swimming Pool Equipment in Dubai",
-    seoTitle: "Old Swimming Pool Equipment Disposal in Dubai: Pumps, Filters, Chillers",
+    seoTitle: "Old Pool Equipment Disposal in Dubai: Pumps & Filters",
     excerpt:
       "How to dispose of old swimming pool equipment in Dubai: drain pumps, empty sand filters, recover chiller refrigerants and separate titanium cells from bulky scrap.",
     category: "Guides",
@@ -10459,6 +10492,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "how-to-dispose-of-an-old-water-dispenser-in-dubai",
     title: "How to Dispose of an Old Water Dispenser in Dubai",
     seoTitle: "Old Water Dispenser Disposal in Dubai: Drain, Return, Recycle",
+    metaDescription:
+      "How to dispose of a water dispenser in Dubai: check whether the supplier owns it, return bottles for the deposit, drain the tanks and recycle the unit.",
     excerpt:
       "How to dispose of an old water dispenser in Dubai: check if the supplier owns it, return the bottles for your deposit, drain the tanks and route it as a cooling appliance.",
     category: "Guides",
@@ -10542,6 +10577,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "how-to-dispose-of-an-old-kayak-and-paddleboard-in-dubai",
     title: "How to Dispose of an Old Kayak and Paddleboard in Dubai",
     seoTitle: "Old Kayak and Paddleboard Disposal in Dubai: What Works",
+    metaDescription:
+      "How to get rid of an old kayak or paddleboard in Dubai: decide whether it can be sold, identify the hull material and plan how to move it out.",
     excerpt:
       "How to dispose of an old kayak or paddleboard in Dubai: judge if it can be sold, identify the hull material, deal with the length in towers and split the gear by route.",
     category: "Guides",
@@ -11260,12 +11297,13 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "villa-move-out-clearance-checklist-dubai",
     title: "The Ultimate Villa Move-Out Clearance Checklist for Dubai Residents",
+    seoTitle: "Villa Move-Out Clearance Checklist for Dubai",
     excerpt:
       "A step-by-step checklist to ensure a stress-free villa handover in Dubai, covering garden debris, garage junk, bulky item clearing, and security deposit protection.",
     category: "Moving & Clearance",
     tags: ["Villa Clearance", "Tenancy Handover", "Checklist", "Garden Waste"],
-    coverImage: u("1545079968-1feb95494244"),
-    coverImageAlt: "Spacious luxury villa in Dubai prepared for move-out clearance",
+    coverImage: "/images/site/contemporary-villa-pool-terrace.webp",
+    coverImageAlt: "Contemporary villa with a pool terrace",
     publishedAt: "2026-08-25",
     updatedAt: "2026-08-29",
     readingTime: "6 min read",
@@ -11316,13 +11354,13 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "junk-removal-vs-skip-hire-in-dubai",
     title: "Junk Removal vs Skip Hire in Dubai: Which Should You Choose?",
+    seoTitle: "Junk Removal vs Skip Hire in Dubai: Which Is Better?",
     excerpt:
       "Comparing junk removal and skip hire in Dubai — permits, gated-community rules, heat, cost and effort — so you can pick the right option for your clear-out.",
     category: "Guides",
     tags: ["Skip Hire", "Comparison", "Permits", "Cost"],
-    coverImage: u("1528702748617-c64d49f918af"),
-    coverImageAlt:
-      "Loaded junk removal truck parked outside a Dubai villa during a garage and garden clear-out",
+    coverImage: "/images/site/renovation-tile-and-mortar-debris.webp",
+    coverImageAlt: "Broken tiles and mortar left after renovation work",
     publishedAt: "2026-08-27",
     readingTime: "7 min read",
     author: {
@@ -11406,13 +11444,13 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "junk-removal-vs-man-and-van-dubai",
     title: "Junk Removal vs Man and Van in Dubai: What's the Real Difference?",
+    seoTitle: "Junk Removal vs Man and Van in Dubai: Which to Book?",
     excerpt:
       "A practical comparison of hiring a junk removal company versus a man and van in Dubai — pricing, insurance, building access and where your junk really ends up.",
     category: "Guides",
     tags: ["Man and Van", "Comparison", "Insurance", "Building Access"],
-    coverImage: u("1517512006864-7edc3b933137"),
-    coverImageAlt:
-      "Marked junk removal crew loading furniture into a truck outside a Dubai apartment tower",
+    coverImage: "/images/site/box-truck-on-city-street.webp",
+    coverImageAlt: "Box truck parked on a city street",
     publishedAt: "2026-08-29",
     readingTime: "7 min read",
     author: {
@@ -11489,13 +11527,13 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "how-to-choose-the-best-junk-removal-company-in-dubai",
     title: "How to Choose the Best Junk Removal Company in Dubai",
+    seoTitle: "How to Choose a Junk Removal Company in Dubai",
     excerpt:
       "What to check before booking a junk removal company in Dubai: trade licence, insurance, fixed pricing, building paperwork and where your waste ends up.",
     category: "Guides",
     tags: ["Hiring Guide", "Licensed", "Insured", "Checklist"],
-    coverImage: u("1497366216548-37526070297c"),
-    coverImageAlt:
-      "Uniformed junk removal crew reviewing a job checklist beside their truck in Dubai",
+    coverImage: "/images/site/crew-loading-furniture-into-truck.webp",
+    coverImageAlt: "Removal crew loading furniture and boxes into the back of a truck",
     publishedAt: "2026-08-31",
     readingTime: "8 min read",
     author: {
@@ -11581,13 +11619,13 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "how-much-does-junk-removal-cost-in-dubai",
     title: "How Much Does Junk Removal Cost in Dubai? 2026 Pricing Guide",
+    seoTitle: "How Much Does Junk Removal Cost in Dubai? (2026)",
     excerpt:
       "A realistic breakdown of junk removal costs in Dubai: volume-based truck pricing, single-item rates, what is included in the fee, and how to avoid surprise charges.",
     category: "Guides",
     tags: ["Cost Guide", "Pricing Breakdown", "Truck Load Rates", "Disposal Fees"],
-    coverImage: u("1584622650111-993a426fbf0a"),
-    coverImageAlt:
-      "EcoHaul junk removal crew loading bulky household items and furniture into an open-bed collection truck in Dubai",
+    coverImage: "/images/site/old-recliner-armchairs-for-disposal.webp",
+    coverImageAlt: "Worn recliner armchairs and a sofa set aside for disposal",
     publishedAt: "2026-09-01",
     readingTime: "8 min read",
     author: {
@@ -11634,7 +11672,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "Tipping and gate fees at registered Dubai Municipality waste facilities or recycling hubs.",
         ],
         image: {
-          src: u("1532996122724-e3c354a0b15b"),
+          src: "/images/site/colour-coded-recycling-bins.webp",
           alt: "Organized residential junk pickup and waste sorting process outside a Dubai residential apartment complex",
         },
       },
@@ -11670,13 +11708,13 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "furniture-removal-cost-breakdown-dubai",
     title: "Furniture Removal Cost in Dubai: Item-by-Item Price Breakdown",
+    seoTitle: "Furniture Removal Cost in Dubai: Item-by-Item Guide",
     excerpt:
       "Detailed item-by-item pricing for furniture removal in Dubai: sofas, mattresses, wardrobes, dining sets, and what disassembly or high-rise access adds to the cost.",
     category: "Guides",
     tags: ["Furniture Removal", "Itemized Cost", "Sofa Disposal", "Mattress Removal"],
-    coverImage: u("1555041469-a586c61ea9bc"),
-    coverImageAlt:
-      "EcoHaul crew disassembling and preparing a large modular sectional sofa for removal in a Dubai living room",
+    coverImage: "/images/site/green-fabric-sofa.webp",
+    coverImageAlt: "Green fabric three-seater sofa",
     publishedAt: "2026-09-01",
     readingTime: "7 min read",
     author: {
@@ -11722,8 +11760,8 @@ export const BLOG_POSTS: BlogPost[] = [
           "3. Material recycling and disposal routes: Solid wood and metal bedframes are routed directly to licensed Dubai recycling centres, while contaminated upholstery or worn foam mattresses require specialised handling at municipal facilities.",
         ],
         image: {
-          src: u("1586023492125-27b2c045efd7"),
-          alt: "Old mattress and disassembled bedroom furniture loaded carefully for sustainable recycling in Dubai",
+          src: "/images/site/armchair-living-room-interior.webp",
+          alt: "Living room with an armchair, side table and floor lamp",
         },
       },
       {
@@ -11761,13 +11799,13 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "house-and-villa-clearance-cost-guide-dubai",
     title: "House & Villa Clearance Cost Guide in Dubai: What to Expect",
+    seoTitle: "House & Villa Clearance Cost in Dubai: 2026 Guide",
     excerpt:
       "Planning a full property clearance in Dubai? Explore realistic cost benchmarks for apartments and villas, move-out handover standards, and garden/garage clearouts.",
     category: "Guides",
     tags: ["House Clearance", "Villa Clearance", "Move-Out Cost", "Tenancy Handover"],
-    coverImage: u("1613490493576-7fde63acd811"),
-    coverImageAlt:
-      "Large contemporary villa in a Dubai gated community undergoing complete interior and exterior move-out clearance",
+    coverImage: "/images/site/modern-villa-swimming-pool.webp",
+    coverImageAlt: "Modern two-storey villa with a swimming pool",
     publishedAt: "2026-09-01",
     readingTime: "8 min read",
     author: {
@@ -11808,8 +11846,8 @@ export const BLOG_POSTS: BlogPost[] = [
           "Service quarters and annexes: Separate driver and maid quarters, rooftop utility areas, and external storage sheds must all be cleared to satisfy handover inspectors.",
         ],
         image: {
-          src: u("1600596542815-ffad4c1539a9"),
-          alt: "EcoHaul clearance team systematically emptying a spacious Dubai residence for landlord tenancy handover",
+          src: "/images/site/furnished-living-room.webp",
+          alt: "Furnished living room with a sofa, side tables and lamps",
         },
       },
       {
@@ -11850,6 +11888,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "dubai-municipality-bulky-waste-collection-explained",
     title: "Dubai Municipality Bulky Waste Collection: Rules, Eligibility & Booking",
     seoTitle: "Dubai Municipality Bulky Waste Collection Explained (2026)",
+    metaDescription:
+      "How Dubai Municipality bulky waste collection works: who is eligible, how to request it, typical waits and alternatives for private communities.",
     excerpt:
       "Everything you need to know about Dubai Municipality bulky waste collection: who is eligible, how to book via WhatsApp/800900, response times, and alternatives for private communities.",
     category: "Guides",
@@ -11860,9 +11900,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Free Collection",
       "Furniture Pickup",
     ],
-    coverImage: u("1532996122724-e3c354a0b15b"),
-    coverImageAlt:
-      "Municipal waste collection vehicle and organized household bulky waste pickup in Dubai residential area",
+    coverImage: "/images/site/colour-coded-recycling-bins.webp",
+    coverImageAlt: "Row of colour-coded recycling bins",
     publishedAt: "2026-09-03",
     readingTime: "8 min read",
     author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
@@ -11904,7 +11943,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "Dubai Municipality Smart App (DM App): Navigate to Waste Management Services, select 'Bulky Waste Collection Request', upload item photos, and pin your GPS location.",
         ],
         image: {
-          src: u("1584622650111-993a426fbf0a"),
+          src: "/images/site/old-recliner-armchairs-for-disposal.webp",
           alt: "Household furniture and bulky appliances staged safely for collection outside a residential property in Dubai",
         },
       },
@@ -11938,12 +11977,14 @@ export const BLOG_POSTS: BlogPost[] = [
       "furniture-removal-dubai",
       "appliance-removal-dubai",
     ],
-    relatedAreas: ["jumeirah-village-circle", "al-barsha", "mirdif", "al-quoz"],
+    relatedAreas: ["jumeirah-village-circle", "al-barsha", "mirdif"],
   },
   {
     slug: "complete-list-of-recycling-centers-in-dubai",
     title: "Complete List of Recycling Centers in Dubai: Locations, Drop-Offs & Rules",
     seoTitle: "Recycling Centers in Dubai: 2026 Public Drop-Off Directory",
+    metaDescription:
+      "Where to recycle in Dubai: recycling centres, drop-off points and community bins, plus how to sort paper, plastic, electronics and bulky items.",
     excerpt:
       "A comprehensive directory of Dubai recycling centers, 24/7 smart recycling hubs, community drop-off stations, and rules for sorting paper, plastic, electronics, and bulky items.",
     category: "Eco & Recycling",
@@ -11954,9 +11995,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Drop Off Kiosks",
       "Sustainability",
     ],
-    coverImage: u("1532996122724-e3c354a0b15b"),
-    coverImageAlt:
-      "Modern smart recycling station with segregated bins for plastics, paper, metals, and electronic waste in Dubai",
+    coverImage: "/images/site/colour-coded-recycling-bins.webp",
+    coverImageAlt: "Row of colour-coded recycling bins",
     publishedAt: "2026-09-03",
     readingTime: "9 min read",
     author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
@@ -12001,8 +12041,8 @@ export const BLOG_POSTS: BlogPost[] = [
           "Textile & Clothing Donation Banks: Managed by Beit Al Khair, Red Crescent, and Kiswa, located outside major mosques and community retail strips.",
         ],
         image: {
-          src: u("1581092160607-ee22621dd758"),
-          alt: "Automated conveyor sorting and segregated baling of plastic and paper recyclables at a Dubai facility",
+          src: "/images/site/colour-coded-recycling-bins-square.webp",
+          alt: "Row of colour-coded recycling bins",
         },
       },
       {
@@ -12042,6 +12082,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "how-to-safely-dispose-of-refrigerators-ac-units-dubai",
     title: "How to Safely Dispose of Old Refrigerators & AC Units in Dubai",
     seoTitle: "Fridge & AC Disposal Dubai: Safe Degassing & Recycling Guide",
+    metaDescription:
+      "How to dispose of old fridges, freezers and AC units in Dubai safely: why refrigerant needs recovering, disconnecting units and choosing a recycler.",
     excerpt:
       "A safety guide for disposing of old refrigerators, freezers, and air conditioners in Dubai — refrigerant gas recovery, electrical disconnects, and certified recycling.",
     category: "Eco & Recycling",
@@ -12052,9 +12094,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Refrigerant Recovery",
       "Eco Dubai",
     ],
-    coverImage: u("1584622650111-993a426fbf0a"),
-    coverImageAlt:
-      "Technicians carefully disconnecting and loading large commercial and domestic refrigerators for safe recycling in Dubai",
+    coverImage: "/images/site/old-washing-machines-and-appliances.webp",
+    coverImageAlt: "Old washing machines and appliances stacked for recycling",
     publishedAt: "2026-09-03",
     readingTime: "8 min read",
     author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
@@ -12097,8 +12138,8 @@ export const BLOG_POSTS: BlogPost[] = [
           "Secure the Doors: Use masking tape or a strap around the exterior so doors do not swing open in narrow stairwells.",
         ],
         image: {
-          src: u("1581092160607-ee22621dd758"),
-          alt: "Certified electronic and appliance metal recovery workstation stripping cooling components in Dubai",
+          src: "/images/site/old-washing-machines-and-appliances.webp",
+          alt: "Old washing machines and appliances stacked for recycling",
         },
       },
       {
@@ -12137,6 +12178,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "how-to-dispose-of-an-old-mattress-in-dubai",
     title: "How to Dispose of an Old Mattress in Dubai: The Complete Guide",
     seoTitle: "How to Dispose of a Mattress in Dubai: 4 Responsible Ways",
+    metaDescription:
+      "How to dispose of an old mattress in Dubai: getting it down a tower, municipal collection, what charities accept and where mattresses are recycled.",
     excerpt:
       "Learn how to dispose of an old mattress in Dubai legally and cleanly — covering high-rise building service lifts, municipality collection, charity criteria, and recycling.",
     category: "Guides",
@@ -12618,6 +12661,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "where-to-donate-used-furniture-in-dubai",
     title: "Where to Donate Used Furniture in Dubai: Charities & Free Pickups",
     seoTitle: "Where to Donate Used Furniture in Dubai: 2026 Charity Guide",
+    metaDescription:
+      "Where to donate used furniture in Dubai: charities that accept furniture, what condition they require, how pickups work and what to do if refused.",
     excerpt:
       "A complete guide on where to donate used furniture in Dubai — registered UAE charities, acceptance criteria, free pickup schedules, and eco-certified collection alternatives.",
     category: "Eco & Recycling",
@@ -12709,9 +12754,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Where to sell used furniture in Dubai, what buyers really pay for, how to price against the tenancy cycle, and when to switch to donation or removal.",
     category: "Eco & Recycling",
     tags: ["Sell Furniture", "Second Hand Dubai", "Reuse", "Move Out", "Resale Value"],
-    coverImage: u("1759691554705-8a791e8f0875"),
-    coverImageAlt:
-      "Modular sofa, armchairs and coffee table in a high-rise Dubai apartment being prepared for resale before a move",
+    coverImage: "/images/site/apartment-living-room-city-view.webp",
+    coverImageAlt: "Apartment living room with a city view",
     publishedAt: "2026-09-07",
     readingTime: "9 min read",
     author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
@@ -12756,8 +12800,8 @@ export const BLOG_POSTS: BlogPost[] = [
           "Set a realistic asking price, add a line saying the price is firm for the first week, then reduce once. Buyers here are experienced negotiators and a listing that has been up for a month with three price cuts signals that the seller is running out of time. If you would rather sell most of the household in one go, the [moving sale guide](/blog/how-to-hold-a-moving-sale-dubai) covers weekend pricing and visitor control.",
         ],
         image: {
-          src: u("1602770318920-7a02839e5c4d"),
-          alt: "Discarded armchair and sofa cushions left beside communal bins after a failed second-hand sale",
+          src: "/images/site/old-recliner-armchairs-for-disposal.webp",
+          alt: "Worn recliner armchairs and a sofa set aside for disposal",
         },
       },
       {
@@ -12806,9 +12850,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "E-Waste",
       "Commercial Clearance",
     ],
-    coverImage: u("1549637642-90187f64f420"),
-    coverImageAlt:
-      "Rows of workstations and task chairs on an empty Dubai office floor awaiting clearance before relocation",
+    coverImage: "/images/site/office-workstations-chairs.webp",
+    coverImageAlt: "Office workstations with chairs ready to be cleared",
     publishedAt: "2026-09-07",
     readingTime: "9 min read",
     author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
@@ -12843,8 +12886,8 @@ export const BLOG_POSTS: BlogPost[] = [
           "Donation has a narrower window than most people expect. Registered charities can take usable chairs, tables and storage, but they need lead time and they refuse damaged items on sight, which is the same constraint households run into when they [donate furniture in Dubai](/blog/where-to-donate-used-furniture-in-dubai). If your handover is three weeks away, start those conversations now or plan without them.",
         ],
         image: {
-          src: u("1577412647305-991150c7d163"),
-          alt: "Open-plan office with desks, screens and storage units being assessed for resale, donation and clearance",
+          src: "/images/site/open-plan-office-desks.webp",
+          alt: "Open-plan office with rows of desks and chairs",
         },
       },
       {
@@ -12897,9 +12940,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "A staged post renovation cleanup for Dubai homes: what your contractor’s scope really covers, what to do with leftovers, and why the dust clean comes second.",
     category: "Moving & Clearance",
     tags: ["Post Renovation", "Renovation Debris", "Dust Cleaning", "Snagging", "Dubai"],
-    coverImage: u("1618832515490-e181c4794a45"),
-    coverImageAlt:
-      "Finished kitchen still covered in protective sheeting and paper with a ladder and leftover materials in place",
+    coverImage: "/images/site/kitchen-under-renovation.webp",
+    coverImageAlt: "Kitchen being stripped out during a renovation",
     publishedAt: "2026-09-07",
     readingTime: "8 min read",
     author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
@@ -12939,8 +12981,8 @@ export const BLOG_POSTS: BlogPost[] = [
           "Recycle: clean cardboard, timber and metal offcuts — the routes are listed in our recycling centre guide.",
         ],
         image: {
-          src: u("1747729495628-e38c438f619b"),
-          alt: "Tiling tools, dried grout and leftover materials on a newly tiled floor after a renovation",
+          src: "/images/site/renovation-tile-and-mortar-debris.webp",
+          alt: "Broken tiles and mortar left after renovation work",
         },
       },
       {
@@ -12984,6 +13026,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "spring-cleaning-junk-removal-checklist-dubai",
     title: "Spring Cleaning Junk Removal Checklist for Dubai Homes",
     seoTitle: "Spring Cleaning Junk Removal Dubai: Practical Home Checklist",
+    metaDescription:
+      "A room-by-room spring cleaning checklist for Dubai villas and flats: balconies, garages and storerooms cleared before the summer heat arrives.",
     excerpt:
       "A room-by-room spring cleaning and junk removal checklist for Dubai villas and flats: clearing sun-damaged balconies, packed garages, and winter clutter before summer.",
     category: "Moving & Clearance",
@@ -13483,7 +13527,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "what-factors-affect-junk-removal-prices-in-dubai",
     title: "What Affects Junk Removal Price? Dubai Quote Factors",
-    seoTitle: "What Affects Junk Removal Price in Dubai? 7 Factors",
+    seoTitle: "Why Junk Removal Quotes Differ in Dubai: 7 Price Factors",
     excerpt:
       "See what affects junk removal price in Dubai, from truck space and material type to lift access, carrying distance, timing, and special handling.",
     category: "Guides",
@@ -13995,7 +14039,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "decluttering-tips-for-small-apartments-in-dubai",
     title: "Decluttering Tips for Small Apartments in Dubai: Studio & 1-Bed Guide",
-    seoTitle: "Decluttering Tips for Small Apartments in Dubai: Space-Saving Guide",
+    seoTitle: "Decluttering Tips for Small Apartments in Dubai",
     excerpt:
       "Practical decluttering strategies for compact Dubai Marina, JVC, and Downtown studios and one-bedroom flats without balconies or storage rooms.",
     category: "Moving & Clearance",
@@ -14182,6 +14226,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "how-to-dispose-of-junk-in-dubai-complete-guide",
     title: "How to Dispose of Junk in Dubai: The Complete Resident Guide",
     seoTitle: "How to Dispose of Junk in Dubai (2026 Legal Guide)",
+    metaDescription:
+      "How to dispose of junk in Dubai: compare municipal bulky waste pickup, private removal, recycling drop-offs and donation, and when each makes sense.",
     excerpt:
       "A complete guide on how to dispose of junk in Dubai: compare Dubai Municipality bulky waste pickups, licensed private removal crews, recycling drop-offs, and donation channels.",
     category: "Guides",
@@ -14317,7 +14363,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "Dubai's waste infrastructure is divided into specialized regional facilities engineered for specific waste streams. Understanding where different materials travel highlights why hiring a licensed hauler is so much simpler than navigating the system independently.",
           "The Al Qusais Waste Management Site is Dubai's primary solid municipal landfill, handling general non-hazardous residential waste, bulky furniture, and organic debris. Trucks queue at multi-lane weighbridges before discharging into designated active landfill cells.",
           "The Warsan Waste Management Centre houses one of the world's largest waste-to-energy facilities. High-calorific municipal solid waste is converted into clean electrical power that feeds into Dubai's grid, dramatically minimizing landfill dependence in line with the Dubai Clean Energy Strategy 2050.",
-          "For industrial, chemical, and hazardous materials, the [Jebel Ali](/areas/jebel-ali) Hazardous and Industrial Waste Treatment Facility provides specialized thermal oxidation, physical-chemical treatment, and secure containment cells. Routine household junk removal services operate strictly alongside these facilities through scheduled, licensed [rubbish removal in Dubai](/services/rubbish-removal-dubai).",
+          "For industrial, chemical, and hazardous materials, the Jebel Ali Hazardous and Industrial Waste Treatment Facility provides specialized thermal oxidation, physical-chemical treatment, and secure containment cells. Routine household junk removal services operate strictly alongside these facilities through scheduled, licensed [rubbish removal in Dubai](/services/rubbish-removal-dubai).",
           "Read our detailed guide on [Dubai Municipality waste disposal rules and regulations](/blog/dubai-municipality-waste-disposal-rules-and-regulations) to understand the full legal statutes governing municipal disposal facilities.",
         ],
       },
@@ -14339,7 +14385,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Neighborhood civic amenity centres: legal drop-offs for dry recyclables",
         content: [
           "While municipal landfills are restricted to heavy commercial fleets, residents can legally drop off smaller dry recyclable items at neighborhood civic amenity points throughout Dubai.",
-          "Dubai Municipality has deployed 'My Smart Waste' community centers and 24/7 solar-powered drop-off kiosks in residential suburbs and commercial zones like [Al Quoz](/areas/al-quoz) and [Business Bay](/areas/business-bay). These centers feature dedicated sorting compartments for corrugated cardboard, plastics, glass bottles, aluminum drink cans, clothing, and small electronic gadgets.",
+          "Dubai Municipality has deployed 'My Smart Waste' community centers and 24/7 solar-powered drop-off kiosks in residential suburbs and commercial zones like Al Quoz and [Business Bay](/areas/business-bay). These centers feature dedicated sorting compartments for corrugated cardboard, plastics, glass bottles, aluminum drink cans, clothing, and small electronic gadgets.",
           "For a complete list of locations and opening hours, consult our comprehensive directory of [recycling centers in Dubai](/blog/complete-list-of-recycling-centers-in-dubai).",
         ],
       },
@@ -14367,12 +14413,14 @@ export const BLOG_POSTS: BlogPost[] = [
       "bulky-item-removal-dubai",
       "office-cleanout-dubai",
     ],
-    relatedAreas: ["al-quoz", "jebel-ali", "business-bay", "dubai-hills-estate"],
+    relatedAreas: ["business-bay", "dubai-hills-estate"],
   },
   {
     slug: "free-vs-paid-bulky-waste-collection-in-dubai",
     title: "Free vs Paid Bulky Waste Collection in Dubai: Complete Comparison Guide",
     seoTitle: "Free vs Paid Bulky Waste Collection Dubai (2026 Comparison)",
+    metaDescription:
+      "Free municipal bulky waste collection vs paid junk removal in Dubai: eligibility, waiting times, item limits, labour and when paying is worth it.",
     excerpt:
       "Comparing free bulky waste collection in Dubai with paid private junk removal: assess municipal eligibility, wait times, item caps, labor, and hidden fly-tipping risks.",
     category: "Guides",
@@ -14661,7 +14709,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     relatedServices: ["office-cleanout-dubai", "house-clearance-dubai", "junk-removal-dubai"],
-    relatedAreas: ["business-bay", "difc", "downtown-dubai", "jebel-ali"],
+    relatedAreas: ["business-bay", "difc", "downtown-dubai"],
   },
   {
     slug: "how-long-does-a-typical-junk-removal-job-take",
@@ -15354,7 +15402,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "What the strategy means for residents and property managers",
         content: [
           "For a household, the strategy becomes practical at the bin room and collection booking. Follow the building's accepted-material list, keep food and liquids out of dry recycling, isolate batteries and electronics, and confirm bulky pickup before set-out. Do not assume a mixed bag will be perfectly separated later.",
-          "A property manager in [Business Bay](/areas/business-bay) should know the appointed collectors, container system, loading controls and evidence available for recurring waste streams. A logistics or industrial site in [Jebel Ali](/areas/jebel-ali) may need more detailed classification, contractor approvals and reporting. The citywide direction is shared, but the operational plan depends on the site and material.",
+          "A property manager in [Business Bay](/areas/business-bay) should know the appointed collectors, container system, loading controls and evidence available for recurring waste streams. A logistics or industrial site in Jebel Ali may need more detailed classification, contractor approvals and reporting. The citywide direction is shared, but the operational plan depends on the site and material.",
           "Commercial clearances should define reuse, recycling, controlled items and reporting before collection. An [office cleanout in Dubai](/services/office-cleanout-dubai) can then be planned around asset records, data security, access and downstream evidence rather than a single mixed load.",
         ],
       },
@@ -15374,12 +15422,12 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     relatedServices: ["office-cleanout-dubai", "junk-removal-dubai", "house-clearance-dubai"],
-    relatedAreas: ["business-bay", "jebel-ali", "dubai-marina", "al-quoz"],
+    relatedAreas: ["business-bay", "dubai-marina"],
   },
   {
     slug: "how-to-estimate-junk-removal-cost-in-dubai",
     title: "How to Estimate Junk Removal Cost in Dubai: 5 Steps",
-    seoTitle: "How to Estimate Junk Removal Cost in Dubai: 5 Steps",
+    seoTitle: "Estimate Your Junk Removal Cost in Dubai: 5-Step Worksheet",
     excerpt:
       "Learn how to estimate junk removal cost in Dubai using an item inventory, volume check, access review and three-scenario worksheet before requesting quotes.",
     category: "Guides",
@@ -15695,7 +15743,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "where-to-dispose-and-donate-old-furniture-dubai",
     title: "Where to Dispose Old Furniture in Dubai: Route Guide",
-    seoTitle: "Where to Dispose Old Furniture in Dubai: Route Guide",
+    seoTitle: "Where to Dispose Old Furniture in Dubai When Reuse Fails",
     excerpt:
       "Find where to dispose old furniture in Dubai when reuse fails, with condition, material and access checks for lawful collection and downstream routing.",
     category: "Eco & Recycling",
@@ -18953,6 +19001,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "how-to-dispose-of-an-old-dishwasher-in-dubai",
     title: "How to Dispose of an Old Dishwasher in Dubai Without a Flood",
     seoTitle: "Dishwasher Disposal Dubai: Drain, Disconnect & Recycle",
+    metaDescription:
+      "How to dispose of an old dishwasher in Dubai: check who owns it, disconnect the plumbing, drain the base and choose reuse or appliance recycling.",
     excerpt:
       "How to dispose of an old dishwasher in Dubai: verify ownership, isolate and disconnect the plumbing, drain the stagnant base pan, and choose reuse or appliance recycling.",
     category: "Guides",
@@ -19051,6 +19101,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "how-to-dispose-of-an-old-bed-frame-in-dubai",
     title: "How to Dispose of an Old Bed Frame in Dubai: Wood, Metal or Ottoman",
     seoTitle: "Bed Frame Disposal Dubai: Dismantle, Donate or Remove",
+    metaDescription:
+      "How to dispose of an old bed frame in Dubai: identify the construction, dismantle slats, joints or gas lifts safely and check it fits the lift.",
     excerpt:
       "How to dispose of an old bed frame in Dubai: identify frame construction, safely dismantle timber slats, metal joints or gas-lift pistons, and plan tower lift clearance.",
     category: "Guides",
@@ -19250,6 +19302,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "how-to-dispose-of-an-old-oven-in-dubai",
     title: "How to Dispose of an Old Oven or Cooker in Dubai Safely",
     seoTitle: "Old Oven Disposal Dubai: Disconnect, Donate or Scrap",
+    metaDescription:
+      "How to dispose of an old oven or cooker in Dubai: have gas and power disconnected safely, check it is not the landlord's, then reuse or recycle it.",
     excerpt:
       "How to dispose of an old oven or cooker in Dubai: isolate gas lines and 32A power safely, verify landlord tenancy fixtures, and choose reuse or white-goods scrap recycling.",
     category: "Guides",
@@ -19551,6 +19605,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "how-to-dispose-of-an-old-water-heater-in-dubai",
     title: "How to Dispose of an Old Water Heater in Dubai Safely",
     seoTitle: "Old Water Heater Disposal Dubai: Drain, Disconnect & Scrap",
+    metaDescription:
+      "How to dispose of an old water heater in Dubai: isolate power and water, drain the tank, lower it from the ceiling safely and recycle the cylinder.",
     excerpt:
       "How to dispose of an old water heater in Dubai: isolate 20A power and mains water, drain 50–100L of sediment safely, lower from ceiling hatches, and recycle scrap metal cylinders.",
     category: "Eco & Recycling",
@@ -19657,6 +19713,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "how-to-dispose-of-wood-waste-in-dubai",
     title: "How to Dispose of Wood Waste and Scrap Timber in Dubai",
     seoTitle: "Wood Waste Disposal Dubai: Scrap Timber, Pallets & MDF Guide",
+    metaDescription:
+      "How to dispose of wood waste in Dubai: separate untreated timber from MDF, remove nails, avoid burning and find a route for chipping or recycling.",
     excerpt:
       "How to dispose of wood waste in Dubai: sort untreated lumber from engineered MDF, de-nail planks, understand municipal burning bans, and arrange eco-friendly chipping.",
     category: "Commercial & Office",
@@ -19764,6 +19822,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "how-to-dispose-of-an-old-dining-table-and-chairs-in-dubai",
     title: "How to Dispose of an Old Dining Table and Chairs in Dubai",
     seoTitle: "Dining Table & Chairs Disposal Dubai: Donate, Dismantle or Scrap",
+    metaDescription:
+      "How to dispose of a dining table and chairs in Dubai: unbolt the legs, handle marble or glass tops safely, consider donation and plan the lift.",
     excerpt:
       "How to dispose of an old dining table and chairs in Dubai: unbolt table legs, handle heavy marble or glass tops safely, evaluate charity donation, and navigate tower freight lifts.",
     category: "Guides",
@@ -20030,6 +20090,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "how-to-dispose-of-old-bathroom-fixtures-in-dubai",
     title: "How to Dispose of Old Bathroom Fixtures in Dubai",
     seoTitle: "Bathroom Fixture Disposal Dubai: Toilets, Sinks & Tubs",
+    metaDescription:
+      "How to dispose of old toilets, sinks and tubs in Dubai: disconnect safely, prevent leaks, contain broken ceramics and route renovation waste correctly.",
     excerpt:
       "How to dispose of old bathroom fixtures in Dubai: disconnect toilets, sinks and tubs safely, prevent leaks, contain broken ceramic, and route renovation waste correctly.",
     category: "Guides",
@@ -20112,6 +20174,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "how-to-dispose-of-old-office-desks-in-dubai",
     title: "How to Dispose of Old Office Desks in Dubai",
     seoTitle: "Old Office Desk Disposal Dubai: Reuse or Recycle",
+    metaDescription:
+      "How to dispose of old office desks in Dubai: clear company data, dismantle workstations, separate materials and plan building access around staff.",
     excerpt:
       "How to dispose of old office desks in Dubai: protect company data, dismantle workstations safely, separate materials, and plan building access without disrupting staff.",
     category: "Commercial & Office",
@@ -20881,7 +20945,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "High-rise residential towers in [Jumeirah Village Circle](/areas/jumeirah-village-circle) and Downtown maintain strict waste segregation bylaws. Discarding any small electrical appliance in chute rooms or leaving it on corridor carpet violates building management policies and can incur building fines.",
           "Under Dubai Municipality waste management directives, domestic electronics must be diverted from municipal landfill pits to approved material recovery facilities. E-waste drop-off kiosks in select shopping malls accept small countertop electronics, but they cannot accommodate heavy integrated combination units or multi-appliance loads.",
-          "When scheduling a move-out collection, include all small electrical items together—such as kettles, toasters, and blenders—alongside larger white goods. If you are also clearing out beverage appliances, espresso machines, or countertop fryers, see our [air fryer and kitchen appliance disposal guide](/blog/how-to-dispose-of-an-old-air-fryer-and-kitchen-appliances-in-dubai) and our [coffee machine disposal guide](/blog/how-to-dispose-of-an-old-coffee-machine-in-dubai). Our [old appliance disposal guide](/blog/how-to-dispose-of-old-appliances-in-dubai) details how mixed electrical loads are sorted by weight and material grade.",
+          "When scheduling a move-out collection, include all small electrical items together—such as kettles, toasters, and blenders—alongside larger white goods. If you are also clearing out beverage appliances, espresso machines, or countertop fryers, see our [air fryer and kitchen appliance disposal guide](/blog/how-to-dispose-of-an-old-air-fryer-and-kitchen-appliances-in-dubai) and our [coffee machine disposal guide](/blog/how-to-dispose-of-an-old-coffee-machine-in-dubai). Our [old appliance disposal guide](/blog/where-to-recycle-and-dispose-appliances-in-dubai) details how mixed electrical loads are sorted by weight and material grade.",
         ],
       },
       {
@@ -20992,6 +21056,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "how-to-dispose-of-old-chandeliers-and-ceiling-lights-in-dubai",
     title: "How to Dispose of Old Chandeliers and Ceiling Lights in Dubai",
     seoTitle: "Old Chandelier & Ceiling Light Disposal: Dubai Guide",
+    metaDescription:
+      "How to dispose of a chandelier or ceiling light in Dubai: switch off at the board, take down crystals safely, make good the ceiling and recycle the metal.",
     excerpt:
       "How to dispose of old chandeliers and ceiling lights in Dubai: isolate distribution board power, dismantle crystal drops, reinstate ceiling roses, and recycle metal armatures.",
     category: "Guides",
@@ -21369,18 +21435,111 @@ export const getPublishedBlogPosts = (now: Date = new Date()): BlogPost[] =>
 export const getBlogPost = (slug: string): BlogPost | null =>
   getPublishedBlogPosts().find((p) => p.slug === slug) ?? null;
 
-export const getAllBlogPosts = (): BlogPost[] =>
-  getPublishedBlogPosts().sort(
-    (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime(),
-  );
+const byNewest = (a: BlogPost, b: BlogPost) =>
+  new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime() ||
+  a.slug.localeCompare(b.slug);
+
+export const getAllBlogPosts = (): BlogPost[] => getPublishedBlogPosts().sort(byNewest);
 
 export const getRecentBlogPosts = (limit = 3, excludeSlug?: string): BlogPost[] =>
   getPublishedBlogPosts()
     .filter((p) => p.slug !== excludeSlug)
-    .sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime())
+    .sort(byNewest)
     .slice(0, limit);
 
 export const getPostsByCategory = (category: string): BlogPost[] => {
   if (category === "All") return getAllBlogPosts();
-  return getPublishedBlogPosts().filter((p) => p.category === category);
+  return getAllBlogPosts().filter((p) => p.category === category);
 };
+
+/* ------------------------------------------------------------------ */
+/* Lightweight listing data (PERF-01)                                  */
+/* ------------------------------------------------------------------ */
+
+/**
+ * Card-level data for listings. Listing pages and any client component must
+ * use this shape, never the full BlogPost, so article bodies are not
+ * serialised into listing HTML or the RSC payload.
+ */
+export type BlogSummary = {
+  slug: string;
+  title: string;
+  excerpt: string;
+  category: BlogPost["category"];
+  coverImage: string;
+  coverImageAlt: string;
+  publishedAt: string;
+  updatedAt?: string;
+  readingTime: string;
+};
+
+export const toBlogSummary = (p: BlogPost): BlogSummary => ({
+  slug: p.slug,
+  title: p.title,
+  excerpt: p.excerpt,
+  category: p.category,
+  coverImage: p.coverImage,
+  coverImageAlt: p.coverImageAlt,
+  publishedAt: p.publishedAt,
+  updatedAt: p.updatedAt,
+  readingTime: p.readingTime,
+});
+
+export const BLOG_PAGE_SIZE = 24;
+
+export const CATEGORY_SLUGS: Record<BlogPost["category"], string> = {
+  Guides: "guides",
+  "Eco & Recycling": "eco-recycling",
+  "Moving & Clearance": "moving-clearance",
+  "Commercial & Office": "commercial-office",
+};
+
+export const getCategoryBySlug = (slug: string): BlogPost["category"] | null =>
+  (Object.entries(CATEGORY_SLUGS).find(([, s]) => s === slug)?.[0] as
+    | BlogPost["category"]
+    | undefined) ?? null;
+
+export type BlogPage = {
+  posts: BlogSummary[];
+  page: number;
+  totalPages: number;
+  totalPosts: number;
+};
+
+/** One page of published posts, newest first, optionally within a category. */
+export function getBlogPage(page: number, category?: BlogPost["category"]): BlogPage | null {
+  const all = (category ? getPostsByCategory(category) : getAllBlogPosts()).map(toBlogSummary);
+  const totalPages = Math.max(1, Math.ceil(all.length / BLOG_PAGE_SIZE));
+  if (!Number.isInteger(page) || page < 1 || page > totalPages) return null;
+  return {
+    posts: all.slice((page - 1) * BLOG_PAGE_SIZE, page * BLOG_PAGE_SIZE),
+    page,
+    totalPages,
+    totalPosts: all.length,
+  };
+}
+
+/** Published posts that name the service as related, newest first. */
+export const getPostsForService = (serviceSlug: string): BlogSummary[] =>
+  getAllBlogPosts()
+    .filter((p) => p.relatedServices?.includes(serviceSlug))
+    .map(toBlogSummary);
+
+/** Published posts that name the area as related, newest first. */
+export const getPostsForArea = (areaSlug: string): BlogSummary[] =>
+  getAllBlogPosts()
+    .filter((p) => p.relatedAreas?.includes(areaSlug))
+    .map(toBlogSummary);
+
+/** Published summaries for a list of slugs, in the given order (unpublished or unknown slugs are skipped). */
+export function getSummariesBySlugs(slugs: string[]): BlogSummary[] {
+  const published = new Map(getPublishedBlogPosts().map((p) => [p.slug, p]));
+  return slugs
+    .map((s) => published.get(s))
+    .filter((p): p is BlogPost => Boolean(p))
+    .map(toBlogSummary);
+}
+
+/** Last modification date of a post (genuine edits only). */
+export const getPostModified = (p: Pick<BlogPost, "publishedAt" | "updatedAt">) =>
+  p.updatedAt ?? p.publishedAt;

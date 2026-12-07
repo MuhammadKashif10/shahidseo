@@ -281,3 +281,10 @@ Run every article against this before it goes live. Any "no" blocks publication.
 ---
 
 _Keep this file and `keywords.md` open while writing. When in doubt, favour the reader — and run the overlap check._
+
+## SEO remediation rules (2026-12-07)
+- Follow `docs/seo/CONTENT-AND-PUBLISHING-STANDARDS.md`; `npm run seo:check` runs before every build and fails on broken internal links, unknown slugs, duplicate titles and unverified claims.
+- Unsupported claims (ISO, licence/insurance, diversion %, founding year, tonnage, tracking, 30-minute response) are banned until evidenced — see `docs/seo/OWNER-VERIFICATION-REQUIRED.md`.
+- Overlapping intents: check `data/blog-clusters.ts` and `docs/seo/CANNIBALIZATION.md` before choosing a new topic.
+- The homepage owns "junk removal dubai"; `/services/junk-removal-dubai` is household mixed loads.
+- Business facts and the approved licence wording are in `docs/seo/CONTENT-AND-PUBLISHING-STANDARDS.md` (section "Business facts"). Never write the legal company name, licence number or registration history into articles, titles or H1s; never invent credentials or statistics.

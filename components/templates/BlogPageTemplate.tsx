@@ -1,20 +1,9 @@
-"use client";
-
-import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import {
-  Clock,
-  User,
-  Share2,
-  Check,
-  ArrowLeft,
-  ArrowRight,
-  Sparkles,
-  MapPin,
-  Wrench,
-} from "lucide-react";
-import type { BlogPost } from "@/data/blog";
+import { Clock, ArrowLeft, ArrowRight, Sparkles, MapPin, Wrench, BookOpen } from "lucide-react";
+import type { BlogPost, BlogSummary } from "@/data/blog";
+import { getSummariesBySlugs, getPostModified, CATEGORY_SLUGS } from "@/data/blog";
+import { getClusterForPost } from "@/data/blog-clusters";
 import { SERVICES } from "@/data/services";
 import { AREAS } from "@/data/areas";
 import { blogPostingSchema, breadcrumbSchema, webPageSchema } from "@/lib/schema";
@@ -23,12 +12,13 @@ import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/sections/Breadcrumbs";
 import { BlogCard } from "@/components/sections/BlogCard";
 import { CTASection } from "@/components/sections/CTASection";
-import { siteConfig } from "@/lib/seo";
+import { ShareButtons } from "@/components/blog/ShareButtons";
+import { absoluteUrl } from "@/lib/seo";
 
 interface BlogPageTemplateProps {
   post: BlogPost;
-  /** Published-only related posts, computed on the server. */
-  recentPosts: BlogPost[];
+  /** Published-only related posts (card data only), computed on the server. */
+  recentPosts: BlogSummary[];
 }
 
 function RichParagraph({ text }: { text: string }) {
@@ -46,7 +36,7 @@ function RichParagraph({ text }: { text: string }) {
           <Link
             key={`${href}-${index}`}
             href={href}
-            className="font-medium text-primary underline decoration-primary/30 underline-offset-2 hover:decoration-primary"
+            className="font-medium text-primary-strong underline decoration-primary/40 underline-offset-2 hover:decoration-primary-strong"
             {...(external ? { target: "_blank", rel: "noreferrer" } : {})}
           >
             {label}
@@ -57,26 +47,36 @@ function RichParagraph({ text }: { text: string }) {
   );
 }
 
-export function BlogPageTemplate({ post, recentPosts }: BlogPageTemplateProps) {
-  const [copied, setCopied] = useState(false);
+const formatDate = (iso: string) =>
+  new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 
+export function BlogPageTemplate({ post, recentPosts }: BlogPageTemplateProps) {
+  const path = `/blog/${post.slug}`;
   const breadcrumbs = [
     { name: "Home", path: "/" },
     { name: "Blog", path: "/blog" },
-    { name: post.title, path: `/blog/${post.slug}` },
+    { name: post.category, path: `/blog/category/${CATEGORY_SLUGS[post.category]}` },
+    { name: post.title, path },
   ];
+  const modified = getPostModified(post);
+  const description = post.metaDescription ?? post.excerpt;
 
-  const handleCopyLink = () => {
-    if (typeof window !== "undefined") {
-      navigator.clipboard.writeText(window.location.href);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2500);
-    }
-  };
-
-  // Resolve related services and areas
   const relatedServicesData = SERVICES.filter((s) => post.relatedServices?.includes(s.slug));
   const relatedAreasData = AREAS.filter((a) => post.relatedAreas?.includes(a.slug));
+
+  // Topic cluster (KW-02): pillar + siblings with distinct-angle anchors.
+  const cluster = getClusterForPost(post.slug);
+  const clusterLinks = cluster
+    ? [cluster.pillar, ...cluster.members]
+        .filter((m) => m.slug !== post.slug)
+        .map((m) => ({ ...m, isPillar: m.slug === cluster.pillar.slug }))
+    : [];
+  const publishedClusterSlugs = new Set(
+    getSummariesBySlugs(clusterLinks.map((m) => m.slug)).map((s) => s.slug),
+  );
+  const clusterService = cluster?.service
+    ? SERVICES.find((s) => s.slug === cluster.service)
+    : undefined;
 
   return (
     <>
@@ -84,21 +84,25 @@ export function BlogPageTemplate({ post, recentPosts }: BlogPageTemplateProps) {
         jsonLd={[
           blogPostingSchema({
             title: post.title,
-            description: post.excerpt,
-            path: `/blog/${post.slug}`,
+            description,
+            path,
             image: post.coverImage,
             datePublished: post.publishedAt,
-            dateModified: post.updatedAt,
+            dateModified: modified,
             authorName: post.author.name,
             authorRole: post.author.role,
+            section: post.category,
+            keywords: post.tags,
             breadcrumbs,
           }),
           breadcrumbSchema(breadcrumbs),
           webPageSchema({
             title: post.title,
-            description: post.excerpt,
-            path: `/blog/${post.slug}`,
+            description,
+            path,
             breadcrumbs,
+            dateModified: modified,
+            primaryImage: post.coverImage,
           }),
         ]}
       />
@@ -109,6 +113,7 @@ export function BlogPageTemplate({ post, recentPosts }: BlogPageTemplateProps) {
             items={[
               { label: "Home", href: "/" },
               { label: "Blog", href: "/blog" },
+              { label: post.category, href: `/blog/category/${CATEGORY_SLUGS[post.category]}` },
               { label: post.title },
             ]}
           />
@@ -117,14 +122,16 @@ export function BlogPageTemplate({ post, recentPosts }: BlogPageTemplateProps) {
 
       <article className="py-10 sm:py-14">
         <Container className="max-w-4xl">
-          {/* Article Header */}
           <header className="text-center sm:text-left">
             <div className="flex flex-wrap items-center justify-center gap-2.5 sm:justify-start">
-              <span className="inline-flex items-center rounded-full bg-primary-soft px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-accent-foreground">
+              <Link
+                href={`/blog/category/${CATEGORY_SLUGS[post.category]}`}
+                className="inline-flex items-center rounded-full bg-primary-soft px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-accent-foreground hover:underline"
+              >
                 {post.category}
-              </span>
+              </Link>
               <span className="inline-flex items-center gap-1 text-xs text-muted-foreground">
-                <Clock className="h-3.5 w-3.5 text-primary" />
+                <Clock className="h-3.5 w-3.5 text-primary-strong" aria-hidden="true" />
                 {post.readingTime}
               </span>
             </div>
@@ -137,59 +144,30 @@ export function BlogPageTemplate({ post, recentPosts }: BlogPageTemplateProps) {
               {post.excerpt}
             </p>
 
-            {/* Author & Share Row */}
             <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-y border-border/70 py-4">
-              <div className="flex items-center gap-3">
-                <div className="flex h-11 w-11 items-center justify-center rounded-full bg-primary-soft text-primary font-bold">
-                  <User className="h-5 w-5" />
+              <div className="text-left text-xs text-muted-foreground">
+                <div className="text-sm font-bold text-ink">
+                  By {post.author.name}
+                  {post.author.role ? (
+                    <span className="font-normal text-muted-foreground"> · {post.author.role}</span>
+                  ) : null}
                 </div>
-                <div className="text-left">
-                  <div className="text-sm font-bold text-ink">{post.author.name}</div>
-                  <div className="flex items-center gap-2 text-xs text-muted-foreground">
-                    <span>{post.author.role}</span>
-                    <span>•</span>
-                    <time dateTime={post.publishedAt}>
-                      {new Date(post.publishedAt).toLocaleDateString("en-US", {
-                        month: "short",
-                        day: "numeric",
-                        year: "numeric",
-                      })}
-                    </time>
-                  </div>
+                <div className="mt-0.5">
+                  Published <time dateTime={post.publishedAt}>{formatDate(post.publishedAt)}</time>
+                  {post.updatedAt && post.updatedAt !== post.publishedAt ? (
+                    <>
+                      {" "}
+                      · Updated <time dateTime={post.updatedAt}>{formatDate(post.updatedAt)}</time>
+                    </>
+                  ) : null}
                 </div>
               </div>
 
-              <div className="flex items-center gap-2">
-                <a
-                  href={`https://wa.me/?text=${encodeURIComponent(
-                    `Check out this article: ${post.title} - ${siteConfig.url}/blog/${post.slug}`,
-                  )}`}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-full border border-border bg-surface px-4 py-2 text-xs font-semibold text-ink transition hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-                  aria-label="Share this article on WhatsApp"
-                >
-                  <Share2 className="h-3.5 w-3.5 text-primary" /> WhatsApp
-                </a>
-                <button
-                  type="button"
-                  onClick={handleCopyLink}
-                  className="inline-flex items-center gap-1.5 rounded-full border border-border bg-surface px-4 py-2 text-xs font-semibold text-ink transition hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-                  aria-label="Copy link to clipboard"
-                >
-                  {copied ? (
-                    <>
-                      <Check className="h-3.5 w-3.5 text-primary" /> Copied!
-                    </>
-                  ) : (
-                    "Copy Link"
-                  )}
-                </button>
-              </div>
+              <ShareButtons url={absoluteUrl(path)} title={post.title} />
             </div>
           </header>
 
-          {/* Featured Cover Image */}
+          {/* LCP image: eager + high priority, never lazy-loaded (PERF-03). */}
           <div className="mt-8 overflow-hidden rounded-3xl shadow-card">
             <Image
               src={post.coverImage}
@@ -197,23 +175,26 @@ export function BlogPageTemplate({ post, recentPosts }: BlogPageTemplateProps) {
               width={1200}
               height={800}
               priority
-              className="h-auto w-full object-cover max-h-[500px]"
+              sizes="(min-width: 1024px) 832px, 100vw"
+              className="h-auto max-h-[500px] w-full object-cover"
             />
           </div>
 
-          {/* Key Takeaways Box */}
           {post.takeaways && post.takeaways.length > 0 && (
             <div className="mt-10 rounded-2xl border border-primary/20 bg-primary-soft/50 p-6 sm:p-8">
-              <div className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-primary">
-                <Sparkles className="h-4 w-4" /> Key Takeaways
-              </div>
+              <h2 className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-primary-strong">
+                <Sparkles className="h-4 w-4" aria-hidden="true" /> Key takeaways
+              </h2>
               <ul className="mt-4 space-y-2.5">
                 {post.takeaways.map((item, idx) => (
                   <li
                     key={idx}
-                    className="flex items-start gap-2.5 text-sm text-ink leading-relaxed"
+                    className="flex items-start gap-2.5 text-sm leading-relaxed text-ink"
                   >
-                    <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
+                    <span
+                      className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-primary"
+                      aria-hidden="true"
+                    />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -221,7 +202,6 @@ export function BlogPageTemplate({ post, recentPosts }: BlogPageTemplateProps) {
             </div>
           )}
 
-          {/* Main Article Body */}
           <div className="prose prose-lg mt-10 max-w-none space-y-8 text-ink">
             {post.sections.map((section, idx) => (
               <section key={idx} className="space-y-4">
@@ -246,8 +226,8 @@ export function BlogPageTemplate({ post, recentPosts }: BlogPageTemplateProps) {
                       alt={section.image.alt}
                       width={1200}
                       height={800}
-                      sizes="(min-width: 1024px) 800px, 100vw"
-                      className="h-auto w-full object-cover max-h-[450px]"
+                      sizes="(min-width: 1024px) 832px, 100vw"
+                      className="h-auto max-h-[450px] w-full object-cover"
                     />
                   </div>
                 )}
@@ -266,7 +246,9 @@ export function BlogPageTemplate({ post, recentPosts }: BlogPageTemplateProps) {
                         key={liIdx}
                         className="flex items-start gap-2 text-sm text-ink sm:text-base"
                       >
-                        <span className="font-bold text-primary">•</span>
+                        <span className="font-bold text-primary-strong" aria-hidden="true">
+                          •
+                        </span>
                         <span>{li}</span>
                       </li>
                     ))}
@@ -276,7 +258,6 @@ export function BlogPageTemplate({ post, recentPosts }: BlogPageTemplateProps) {
             ))}
           </div>
 
-          {/* Tags */}
           {post.tags && post.tags.length > 0 && (
             <div className="mt-12 flex flex-wrap items-center gap-2 border-t border-border/70 pt-6">
               <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
@@ -287,24 +268,69 @@ export function BlogPageTemplate({ post, recentPosts }: BlogPageTemplateProps) {
                   key={tag}
                   className="rounded-full bg-surface-muted px-3 py-1 text-xs font-medium text-ink"
                 >
-                  #{tag}
+                  {tag}
                 </span>
               ))}
             </div>
           )}
 
-          {/* Internal Linking: Related Services & Areas */}
+          {cluster && clusterLinks.some((m) => publishedClusterSlugs.has(m.slug)) && (
+            <nav
+              aria-labelledby="cluster-heading"
+              className="mt-12 rounded-3xl border border-border bg-surface p-6 shadow-soft sm:p-8"
+            >
+              <h2
+                id="cluster-heading"
+                className="flex items-center gap-2 text-lg font-bold text-ink sm:text-xl"
+              >
+                <BookOpen className="h-5 w-5 text-primary-strong" aria-hidden="true" /> More on{" "}
+                {cluster.name.toLowerCase()}
+              </h2>
+              <ul className="mt-4 space-y-2">
+                {clusterLinks
+                  .filter((m) => publishedClusterSlugs.has(m.slug))
+                  .map((m) => (
+                    <li key={m.slug}>
+                      <Link
+                        href={`/blog/${m.slug}`}
+                        className="inline-flex items-start gap-2 text-sm font-medium text-primary-strong hover:underline sm:text-base"
+                      >
+                        <ArrowRight className="mt-1 h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                        <span>
+                          {m.angle}
+                          {m.isPillar ? (
+                            <span className="ml-1 text-xs font-semibold text-muted-foreground">
+                              (main guide)
+                            </span>
+                          ) : null}
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+              </ul>
+              {clusterService && (
+                <p className="mt-4 border-t border-border/70 pt-4 text-sm text-muted-foreground">
+                  Ready to book?{" "}
+                  <Link
+                    href={`/services/${clusterService.slug}`}
+                    className="font-semibold text-primary-strong hover:underline"
+                  >
+                    {clusterService.title}
+                  </Link>
+                </p>
+              )}
+            </nav>
+          )}
+
           {(relatedServicesData.length > 0 || relatedAreasData.length > 0) && (
             <div className="mt-12 space-y-6 rounded-3xl border border-border bg-surface-muted p-6 sm:p-8">
-              <h3 className="text-lg font-bold text-ink sm:text-xl">
-                Related Services & Coverage in Dubai
-              </h3>
+              <h2 className="text-lg font-bold text-ink sm:text-xl">Related services and areas</h2>
 
               {relatedServicesData.length > 0 && (
                 <div>
-                  <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary">
-                    <Wrench className="h-3.5 w-3.5" /> Bookable Services
-                  </div>
+                  <h3 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary-strong">
+                    <Wrench className="h-3.5 w-3.5" aria-hidden="true" /> Services
+                  </h3>
                   <div className="mt-3 grid gap-3 sm:grid-cols-2">
                     {relatedServicesData.map((s) => (
                       <Link
@@ -312,10 +338,13 @@ export function BlogPageTemplate({ post, recentPosts }: BlogPageTemplateProps) {
                         href={`/services/${s.slug}`}
                         className="group flex items-center justify-between rounded-xl border border-border bg-surface p-3.5 transition hover:border-primary hover:shadow-soft"
                       >
-                        <span className="text-sm font-semibold text-ink group-hover:text-primary">
+                        <span className="text-sm font-semibold text-ink group-hover:text-primary-strong">
                           {s.title}
                         </span>
-                        <ArrowRight className="h-4 w-4 text-muted-foreground transition group-hover:translate-x-1 group-hover:text-primary" />
+                        <ArrowRight
+                          className="h-4 w-4 text-muted-foreground transition group-hover:translate-x-1 group-hover:text-primary-strong"
+                          aria-hidden="true"
+                        />
                       </Link>
                     ))}
                   </div>
@@ -324,17 +353,17 @@ export function BlogPageTemplate({ post, recentPosts }: BlogPageTemplateProps) {
 
               {relatedAreasData.length > 0 && (
                 <div className="border-t border-border/70 pt-4">
-                  <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary">
-                    <MapPin className="h-3.5 w-3.5" /> Featured Communities
-                  </div>
+                  <h3 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary-strong">
+                    <MapPin className="h-3.5 w-3.5" aria-hidden="true" /> Areas
+                  </h3>
                   <div className="mt-3 flex flex-wrap gap-2">
                     {relatedAreasData.map((a) => (
                       <Link
                         key={a.slug}
                         href={`/areas/${a.slug}`}
-                        className="rounded-full border border-border bg-surface px-3.5 py-1.5 text-xs font-medium text-ink transition hover:border-primary hover:text-primary"
+                        className="rounded-full border border-border bg-surface px-3.5 py-1.5 text-xs font-medium text-ink transition hover:border-primary hover:text-primary-strong"
                       >
-                        {a.name}
+                        Junk removal in {a.name}
                       </Link>
                     ))}
                   </div>
@@ -343,36 +372,32 @@ export function BlogPageTemplate({ post, recentPosts }: BlogPageTemplateProps) {
             </div>
           )}
 
-          {/* Back to Blog link */}
           <div className="mt-8 text-center sm:text-left">
             <Link
               href="/blog"
-              className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-primary-strong hover:underline"
             >
-              <ArrowLeft className="h-4 w-4" /> Back to all articles
+              <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Back to all articles
             </Link>
           </div>
         </Container>
       </article>
 
-      {/* More from the Blog Section */}
       {recentPosts.length > 0 && (
-        <section className="border-t border-border bg-surface-muted py-16">
+        <section
+          className="border-t border-border bg-surface-muted py-16"
+          aria-labelledby="more-heading"
+        >
           <Container>
             <div className="flex items-end justify-between">
-              <div>
-                <span className="text-xs font-semibold uppercase tracking-wider text-primary">
-                  Continue Reading
-                </span>
-                <h2 className="mt-2 text-2xl font-extrabold text-ink sm:text-3xl">
-                  More From the EcoHaul Blog
-                </h2>
-              </div>
+              <h2 id="more-heading" className="text-2xl font-extrabold text-ink sm:text-3xl">
+                Latest from the blog
+              </h2>
               <Link
                 href="/blog"
-                className="hidden text-sm font-semibold text-primary hover:underline sm:inline-flex items-center gap-1"
+                className="hidden items-center gap-1 text-sm font-semibold text-primary-strong hover:underline sm:inline-flex"
               >
-                View all articles <ArrowRight className="h-4 w-4" />
+                View all articles <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
 
@@ -385,7 +410,6 @@ export function BlogPageTemplate({ post, recentPosts }: BlogPageTemplateProps) {
         </section>
       )}
 
-      {/* High-Converting CTA */}
       <CTASection />
     </>
   );

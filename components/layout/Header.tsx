@@ -19,7 +19,8 @@ export function Header() {
       <Container className="flex h-16 items-center justify-between gap-6 lg:h-20">
         <Link href="/" className="flex items-center" onClick={() => setOpen(false)}>
           <Image
-            src="/dubai-junk-removal-logo.png"
+            src="/images/site/logo-192.webp"
+            unoptimized
             alt="EcoHaul Dubai"
             width={96}
             height={96}

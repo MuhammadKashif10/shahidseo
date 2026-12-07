@@ -36,13 +36,13 @@ export default function NotFound() {
             rel="noreferrer"
             className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-6 py-3 text-sm font-semibold text-ink shadow-soft hover:bg-muted"
           >
-            <MessageCircle className="h-4 w-4 text-primary" /> WhatsApp Concierge
+            <MessageCircle className="h-4 w-4 text-primary-strong" /> WhatsApp Concierge
           </a>
           <a
             href={telHref}
             className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-6 py-3 text-sm font-semibold text-ink shadow-soft hover:bg-muted"
           >
-            <Phone className="h-4 w-4 text-primary" /> Call {CONTACT.phoneDisplay}
+            <Phone className="h-4 w-4 text-primary-strong" /> Call {CONTACT.phoneDisplay}
           </a>
         </div>
 
@@ -56,7 +56,7 @@ export default function NotFound() {
                 <li key={service.slug}>
                   <Link
                     href={`/services/${service.slug}`}
-                    className="group flex items-center justify-between text-muted-foreground hover:text-primary"
+                    className="group flex items-center justify-between text-muted-foreground hover:text-primary-strong"
                   >
                     <span>{service.title}</span>
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -65,7 +65,10 @@ export default function NotFound() {
               ))}
             </ul>
             <div className="mt-5 border-t border-border pt-3">
-              <Link href="/services" className="text-xs font-semibold text-primary hover:underline">
+              <Link
+                href="/services"
+                className="text-xs font-semibold text-primary-strong hover:underline"
+              >
                 View all services →
               </Link>
             </div>
@@ -87,7 +90,10 @@ export default function NotFound() {
               ))}
             </ul>
             <div className="mt-5 border-t border-border pt-3">
-              <Link href="/areas" className="text-xs font-semibold text-primary hover:underline">
+              <Link
+                href="/areas"
+                className="text-xs font-semibold text-primary-strong hover:underline"
+              >
                 View all {AREAS.length} service communities →
               </Link>
             </div>

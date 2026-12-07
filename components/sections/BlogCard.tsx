@@ -1,16 +1,32 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Clock, Calendar, ArrowRight, User } from "lucide-react";
-import type { BlogPost } from "@/data/blog";
+import { Clock, Calendar, ArrowRight } from "lucide-react";
+import type { BlogSummary } from "@/data/blog";
 import { cn } from "@/lib/utils";
 
 interface BlogCardProps {
-  post: BlogPost;
+  /** Card-level data only (never the full article). */
+  post: BlogSummary;
   className?: string;
   featured?: boolean;
+  /** Heading level for the card title, so cards fit the page's heading outline. */
+  headingLevel?: "h2" | "h3";
+  /** Mark the image as the page's LCP candidate (above the fold only). */
+  priority?: boolean;
 }
 
-export function BlogCard({ post, className, featured = false }: BlogCardProps) {
+const formatDate = (iso: string) =>
+  new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+
+export function BlogCard({
+  post,
+  className,
+  featured = false,
+  headingLevel = "h3",
+  priority = false,
+}: BlogCardProps) {
+  const Heading = headingLevel;
+
   if (featured) {
     return (
       <article
@@ -19,17 +35,17 @@ export function BlogCard({ post, className, featured = false }: BlogCardProps) {
           className,
         )}
       >
-        <div className="relative h-64 w-full overflow-hidden sm:h-80 lg:col-span-7 lg:h-full min-h-[300px]">
+        <div className="relative h-64 min-h-[300px] w-full overflow-hidden sm:h-80 lg:col-span-7 lg:h-full">
           <Image
             src={post.coverImage}
             alt={post.coverImageAlt}
             fill
-            sizes="(min-width: 1024px) 60vw, 100vw"
-            priority
+            sizes="(min-width: 1280px) 700px, (min-width: 1024px) 58vw, 100vw"
+            priority={priority}
             className="object-cover transition duration-500 group-hover:scale-105"
           />
-          <div className="absolute left-4 top-4 rounded-full bg-primary px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-primary-foreground shadow-card">
-            Featured • {post.category}
+          <div className="absolute left-4 top-4 rounded-full bg-primary-strong px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-white shadow-card">
+            Latest • {post.category}
           </div>
         </div>
 
@@ -37,52 +53,36 @@ export function BlogCard({ post, className, featured = false }: BlogCardProps) {
           <div>
             <div className="flex items-center gap-4 text-xs text-muted-foreground">
               <span className="inline-flex items-center gap-1.5">
-                <Calendar className="h-3.5 w-3.5 text-primary" />
-                <time dateTime={post.publishedAt}>
-                  {new Date(post.publishedAt).toLocaleDateString("en-US", {
-                    month: "short",
-                    day: "numeric",
-                    year: "numeric",
-                  })}
-                </time>
+                <Calendar className="h-3.5 w-3.5 text-primary-strong" aria-hidden="true" />
+                <time dateTime={post.publishedAt}>{formatDate(post.publishedAt)}</time>
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <Clock className="h-3.5 w-3.5 text-primary" />
+                <Clock className="h-3.5 w-3.5 text-primary-strong" aria-hidden="true" />
                 {post.readingTime}
               </span>
             </div>
 
-            <h2 className="mt-4 text-2xl font-extrabold leading-tight text-ink transition group-hover:text-primary sm:text-3xl">
+            <Heading className="mt-4 text-2xl font-extrabold leading-tight text-ink transition group-hover:text-primary-strong sm:text-3xl">
               <Link
                 href={`/blog/${post.slug}`}
-                className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-lg"
+                className="rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               >
                 {post.title}
               </Link>
-            </h2>
+            </Heading>
 
             <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
               {post.excerpt}
             </p>
           </div>
 
-          <div className="mt-6 flex items-center justify-between border-t border-border/70 pt-6">
-            <div className="flex items-center gap-2.5">
-              <div className="flex h-9 w-9 items-center justify-center rounded-full bg-primary-soft text-primary">
-                <User className="h-4 w-4" />
-              </div>
-              <div>
-                <div className="text-xs font-bold text-ink">{post.author.name}</div>
-                <div className="text-[11px] text-muted-foreground">{post.author.role}</div>
-              </div>
-            </div>
-
+          <div className="mt-6 border-t border-border/70 pt-6">
             <Link
               href={`/blog/${post.slug}`}
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary transition group-hover:translate-x-1"
-              aria-label={`Read full article: ${post.title}`}
+              className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary-strong transition group-hover:translate-x-1"
+              aria-label={`Read the article: ${post.title}`}
             >
-              Read Article <ArrowRight className="h-4 w-4" />
+              Read the article <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
         </div>
@@ -102,10 +102,11 @@ export function BlogCard({ post, className, featured = false }: BlogCardProps) {
           src={post.coverImage}
           alt={post.coverImageAlt}
           fill
-          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+          sizes="(min-width: 1280px) 384px, (min-width: 1024px) 30vw, (min-width: 640px) 50vw, 100vw"
+          priority={priority}
           className="object-cover transition duration-500 group-hover:scale-105"
         />
-        <div className="absolute left-3 top-3 rounded-full bg-surface/95 px-3 py-0.5 text-xs font-semibold text-ink backdrop-blur shadow-card">
+        <div className="absolute left-3 top-3 rounded-full bg-surface/95 px-3 py-0.5 text-xs font-semibold text-ink shadow-card backdrop-blur">
           {post.category}
         </div>
       </div>
@@ -114,40 +115,27 @@ export function BlogCard({ post, className, featured = false }: BlogCardProps) {
         <div>
           <div className="flex items-center gap-3 text-xs text-muted-foreground">
             <span className="inline-flex items-center gap-1">
-              <Calendar className="h-3 w-3 text-primary" />
-              <time dateTime={post.publishedAt}>
-                {new Date(post.publishedAt).toLocaleDateString("en-US", {
-                  month: "short",
-                  day: "numeric",
-                  year: "numeric",
-                })}
-              </time>
+              <Calendar className="h-3 w-3 text-primary-strong" aria-hidden="true" />
+              <time dateTime={post.publishedAt}>{formatDate(post.publishedAt)}</time>
             </span>
             <span className="inline-flex items-center gap-1">
-              <Clock className="h-3 w-3 text-primary" />
+              <Clock className="h-3 w-3 text-primary-strong" aria-hidden="true" />
               {post.readingTime}
             </span>
           </div>
 
-          <h3 className="mt-3 text-lg font-bold leading-snug text-ink transition group-hover:text-primary">
+          <Heading className="mt-3 text-lg font-bold leading-snug text-ink transition group-hover:text-primary-strong">
             <Link
               href={`/blog/${post.slug}`}
-              className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-md"
+              className="rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
             >
               {post.title}
             </Link>
-          </h3>
+          </Heading>
 
-          <p className="mt-2.5 line-clamp-2 text-xs leading-relaxed text-muted-foreground sm:text-sm">
+          <p className="mt-2.5 line-clamp-2 text-sm leading-relaxed text-muted-foreground">
             {post.excerpt}
           </p>
-        </div>
-
-        <div className="mt-5 flex items-center justify-between border-t border-border/60 pt-4">
-          <span className="text-xs font-medium text-muted-foreground">By {post.author.name}</span>
-          <span className="inline-flex items-center gap-1 text-xs font-bold text-primary group-hover:underline">
-            Read <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
-          </span>
         </div>
       </div>
     </article>

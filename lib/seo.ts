@@ -1,29 +1,54 @@
 import type { Metadata } from "next";
+import { BUSINESS } from "@/data/business";
+import { DEFAULT_OG_IMAGE } from "@/data/site-images";
 
 export const siteConfig = {
-  name: "EcoHaul Dubai",
+  name: BUSINESS.name,
   shortName: "EcoHaul",
-  url: "https://www.getjunkremovalsdubai.com",
+  url: BUSINESS.url,
   defaultTitle: "Junk Removal Dubai | Same-Day Pickup & Disposal | EcoHaul",
   defaultDescription:
-    "Premium junk removal in Dubai for furniture, appliances, offices, garden waste, house clearance, and same-day pickup. 95%+ landfill diversion rate.",
-  defaultImage:
-    "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&h=800&q=80",
+    "Junk removal across Dubai for furniture, appliances, garden waste, offices and full house or villa clearances. Call or WhatsApp 055 154 7371 for a quote.",
+  defaultImage: DEFAULT_OG_IMAGE.src,
   locale: "en_AE",
   themeColor: "#1f9d4d",
 };
+
+export type SeoImage = { src: string; width?: number; height?: number; alt?: string };
 
 export type SeoInput = {
   title: string;
   description: string;
   path: string;
-  image?: string;
+  /** Local path or absolute URL. Pass dimensions only when they are known to be exact. */
+  image?: string | SeoImage;
   type?: "website" | "article";
-  keywords?: string[];
   noIndex?: boolean;
   publishedTime?: string;
   modifiedTime?: string;
+  section?: string;
+  tags?: string[];
+  /** Author names for article:author (organisations or real people only). */
+  authors?: string[];
 };
+
+/** Absolute URL on the canonical host for a local path or pass-through for absolute URLs. */
+export function absoluteUrl(pathOrUrl: string): string {
+  return new URL(pathOrUrl, siteConfig.url).toString();
+}
+
+/** Local blog and site images are all exported at 1200×800 (verified when they were added). */
+function knownDimensions(src: string): { width: number; height: number } | null {
+  if (src === DEFAULT_OG_IMAGE.src)
+    return { width: DEFAULT_OG_IMAGE.width, height: DEFAULT_OG_IMAGE.height };
+  if (
+    /^\/images\/(blog|site)\/[^/]+\.webp$/.test(src) &&
+    !/-(wide|square|portrait)\.webp$/.test(src)
+  ) {
+    return { width: 1200, height: 800 };
+  }
+  return null;
+}
 
 export function createMetadata({
   title,
@@ -31,38 +56,31 @@ export function createMetadata({
   path,
   image,
   type = "website",
-  keywords,
   noIndex = false,
   publishedTime,
   modifiedTime,
+  section,
+  tags,
+  authors,
 }: SeoInput): Metadata {
   const url = new URL(path, siteConfig.url);
-  const resolvedImage = image ?? siteConfig.defaultImage;
+  const img: SeoImage = typeof image === "string" ? { src: image } : (image ?? DEFAULT_OG_IMAGE);
+  const dims =
+    img.width && img.height ? { width: img.width, height: img.height } : knownDimensions(img.src);
+  const ogImage = {
+    url: absoluteUrl(img.src),
+    ...(dims ?? {}),
+    alt: img.alt ?? title,
+  };
 
   return {
     title,
     description,
-    keywords: keywords ?? [
-      "junk removal dubai",
-      "same day junk removal dubai",
-      "furniture removal dubai",
-      "appliance disposal dubai",
-      "house clearance dubai",
-      "office waste clearance dubai",
-      "rubbish collection dubai",
-      "waste management dubai",
-    ],
-    authors: [{ name: siteConfig.name, url: siteConfig.url }],
-    creator: siteConfig.name,
-    publisher: siteConfig.name,
     alternates: {
       canonical: url.pathname === "/" ? "/" : url.pathname,
     },
     robots: noIndex
-      ? {
-          index: false,
-          follow: false,
-        }
+      ? { index: false, follow: true }
       : {
           index: true,
           follow: true,
@@ -79,30 +97,24 @@ export function createMetadata({
       description,
       url: url.toString(),
       siteName: siteConfig.name,
-      images: [
-        {
-          url: resolvedImage,
-          width: 1200,
-          height: 800,
-          alt: title,
-        },
-      ],
+      images: [ogImage],
       locale: siteConfig.locale,
-      type: type as "website" | "article",
-      ...(type === "article" && publishedTime
+      ...(type === "article"
         ? {
+            type: "article",
             publishedTime,
             modifiedTime: modifiedTime ?? publishedTime,
-            authors: [siteConfig.name],
+            authors,
+            section,
+            tags,
           }
-        : {}),
+        : { type: "website" }),
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: [resolvedImage],
-      creator: "@EcoHaulDubai",
+      images: [ogImage.url],
     },
   };
 }
