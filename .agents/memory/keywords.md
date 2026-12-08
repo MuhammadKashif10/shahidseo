@@ -102,6 +102,9 @@ Ninety informational keywords planned in the `KEYWORD_ROADMAP.md` 30-day queue (
 | `how to dispose of an old storage ottoman and bench in dubai`       | Informational | `/blog/how-to-dispose-of-an-old-storage-ottoman-and-bench-dubai`            | Blog Guide | `/services/furniture-removal-dubai`     | 07/12/2026 (Day 31) | Written |
 | `how to clear a rented villa garden before moving out in dubai`     | Informational | `/blog/how-to-clear-a-rented-villa-garden-before-moving-out-dubai`          | Blog Guide | `/services/garden-waste-removal-dubai`  | 07/12/2026 (Day 31) | Written |
 | `how to clear out a home after a separation in dubai`               | Informational | `/blog/how-to-clear-out-a-home-after-a-separation-dubai`                    | Blog Guide | `/services/junk-removal-dubai`          | 07/12/2026 (Day 31) | Written |
+| `how to clear clutter before pest control treatment in dubai`       | Informational | `/blog/how-to-clear-clutter-before-pest-control-treatment-dubai`            | Blog Guide | `/services/junk-removal-dubai`          | 08/12/2026 (Day 32) | Written |
+| `how to clear out an office when a company closes in dubai`         | Informational | `/blog/how-to-clear-out-an-office-when-a-company-closes-dubai`              | Blog Guide | `/services/office-cleanout-dubai`       | 08/12/2026 (Day 32) | Written |
+| `how to dispose of an old bunk bed in dubai`                        | Informational | `/blog/how-to-dispose-of-an-old-bunk-bed-dubai`                             | Blog Guide | `/services/furniture-removal-dubai`     | 08/12/2026 (Day 32) | Written |
 
 Overlap rule: run the `content-rules.md` §16 check before each day's batch. If a planned keyword conflicts with an existing page, change the angle or URL here and in the `KEYWORD_ROADMAP.md` queue before writing.
 

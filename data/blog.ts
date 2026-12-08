@@ -50,6 +50,254 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-clear-clutter-before-pest-control-treatment-dubai",
+    title: "How to Clear Clutter Before Pest Control Treatment in Dubai",
+    seoTitle: "Clearing Clutter Before Pest Control Treatment in Dubai",
+    metaDescription:
+      "How to clear clutter before pest control treatment in Dubai: what to throw out, what to bag and keep, and how to empty cupboards so the treatment reaches pests.",
+    excerpt:
+      "Throw out the cardboard, empty the cupboards, pull furniture off the walls and get rid of what pests are living in. How to clear a home before pest control.",
+    category: "Guides",
+    tags: ["Pest Control", "Decluttering", "Cockroaches", "Apartments", "Dubai"],
+    coverImage: "/images/blog/household-junk-triage-sorting-dubai.webp",
+    coverImageAlt:
+      "Worker with a clipboard on a villa driveway beside boxes labelled donation, books and household, a stack of flattened cardboard, cans and wire, a dismantled desk and a red e-waste bin",
+    publishedAt: "2026-12-08",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Clear the clutter a few days before the treatment, not the night before, so the pest-control team can reach skirting boards, cupboards and the gaps behind appliances.",
+      "Old cardboard boxes, paper piles and bags of fabric are where cockroaches hide and breed. They should leave the home, not move to another room.",
+      "Bag what you are keeping in sealed bags or plastic boxes, and inspect anything that came from an infested cupboard before it goes back.",
+      "Ask the pest-control company for its own preparation sheet and follow it: chemicals, re-entry times and what to empty differ by treatment.",
+    ],
+    sections: [
+      {
+        heading: "How to clear clutter before pest control treatment in Dubai",
+        content: [
+          "To clear clutter before pest control treatment in Dubai, start three to five days ahead: throw out cardboard, paper piles and anything already damaged by pests, empty the kitchen and bathroom cupboards, pull furniture a short distance away from the walls, and pack what you are keeping into sealed bags or plastic boxes. Then follow the pest-control company's own preparation instructions for the day itself.",
+          "The reason is simple. A spray, gel or dust only works where it lands. Cockroaches and other pests live in the dark gaps behind a cluttered cupboard, under a pile of shoe boxes or inside the carton the TV came in two years ago. If the technician cannot reach those places, the treatment works around them, and the problem returns a few weeks later.",
+        ],
+        callout: {
+          title: "Ask for the preparation sheet first",
+          text: "Pest-control companies prepare homes differently depending on the pest and the treatment. Ask for their written instructions when you book, and use this guide for the clutter side of the job, not for the chemical side.",
+        },
+      },
+      {
+        heading: "What to throw out before the technician arrives",
+        content: [
+          "Some things are worth keeping through a treatment. Others are part of the reason it is needed. These are the ones to let go of:",
+        ],
+        listItems: [
+          "Cardboard: moving boxes, delivery cartons and appliance packaging. The corrugated layers and the glue in them make a warm, dark shelter, which is why stored boxes so often turn out to be the nest. Our guide to [moving boxes and packing waste](/blog/what-to-do-with-moving-boxes-and-packing-waste-dubai) explains where they can go.",
+          "Paper piles: old newspapers, magazines, catalogues and paper bags kept under the sink or on top of cupboards.",
+          "Food-damaged items: open packets, chewed or stained containers, and anything with droppings on it.",
+          "Fabric heaps: clothes, bedding and soft toys that have sat on the floor of a storeroom or maid's room for months. Wash what you keep on a hot cycle and bag the rest for textile collection or disposal.",
+          "Broken small appliances and old electronics stored in kitchen corners. Cockroaches shelter inside the warm housings of microwaves, toasters and routers, so a broken one is better out of the home.",
+        ],
+      },
+      {
+        heading: "Empty cupboards and pull furniture off the walls",
+        content: [
+          "Most treatments for cockroaches focus on the kitchen and bathrooms, so those cupboards usually need to be emptied completely. Put food in sealed containers or the fridge, move crockery and pans to a table and cover them, and keep the cupboard doors open if the technician asks for that. Under-sink cupboards collect old cleaning bottles and sponges; sort them as you go and use our guide to [disposing of household cleaning products](/blog/how-to-dispose-of-household-cleaning-products-dubai) for the bottles you no longer need.",
+          "In bedrooms and living rooms, the aim is access to skirting boards and corners. Move beds, sofas, shelving and the fridge a short distance from the wall where you safely can, and clear the floor of wardrobes. If a wardrobe is overflowing, this is a good moment to sort it into keep, donate and discard, rather than moving everything to the hallway and back again.",
+        ],
+        image: {
+          src: "/images/blog/apartment-closet-storage-declutter-dubai.webp",
+          alt: "Woman sitting on a small bench in a walk-in wardrobe folding clothes into a clear box labelled donate, with fabric bins marked donate and keep on the floor and labelled storage boxes on the shelves",
+        },
+      },
+      {
+        heading: "Bag and check what you are keeping",
+        content: [
+          "Anything that stays in the home during the treatment is safer in sealed bags or lidded plastic boxes than in open cardboard. Keep children's toys, pet items and food-contact things packed away until the re-entry time has passed and the surfaces have been wiped.",
+          "Before an item from an infested cupboard goes back, look at it closely. Shake out boxes, check hinges and seams, and wipe hard surfaces. If you are not prepared to check it, it probably does not need to come back. Bed bugs are a different problem with their own rules: infested mattresses and upholstery need wrapping and careful removal, as set out in our [bed bug furniture disposal guide](/blog/how-to-dispose-of-furniture-with-bed-bugs-dubai).",
+        ],
+      },
+      {
+        heading: "Timing the clear-out in an apartment or villa",
+        content: [
+          "Clear the clutter before the treatment, not straight afterwards. Moving heavy furniture and boxes after a residual treatment can disturb the areas that were treated, and the technician may ask you not to wipe or mop certain areas for a period. Plan the collection for the day before the treatment, or two days before if the building needs a service-lift booking.",
+          "In larger buildings in areas such as [International City](/areas/international-city) and [Al Barsha](/areas/al-barsha), building management sometimes runs pest control across a whole floor or block, with notice given to residents. If that is the case, check the date and any building instructions, and do not leave bags of rubbish or old boxes in the corridor while you wait; that moves the problem into the shared areas.",
+        ],
+      },
+      {
+        heading: "Have the clutter taken away in one visit",
+        content: [
+          "If the clear-out turns up more than a few bags, with old boxes, a broken microwave, a rug from the storeroom and a pile of fabric, it is usually quicker to have it all taken in one booking. Our [household junk collection team](/services/junk-removal-dubai) can take the cardboard, broken appliances and unwanted furniture before the treatment day, and if the treatment is booked at short notice, our [same-day collection](/services/same-day-junk-removal-dubai) may be available.",
+          "[Send us a few photos of the storeroom or cupboards and your treatment date](/contact) and we will confirm the price before anything is loaded. Our guide to [taking photos for a junk removal quote](/blog/how-to-take-photos-for-a-junk-removal-quote-dubai) shows which pictures help.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "same-day-junk-removal-dubai"],
+    relatedAreas: ["international-city", "al-barsha"],
+  },
+  {
+    slug: "how-to-clear-out-an-office-when-a-company-closes-dubai",
+    title: "How to Clear Out an Office When a Company Closes in Dubai",
+    seoTitle: "Clearing Out an Office When a Company Closes in Dubai",
+    metaDescription:
+      "How to clear out an office when a company closes in Dubai: freeze the asset list, protect records and data, return leased kit, then clear before the lease ends.",
+    excerpt:
+      "Freeze the asset list, protect the records and data, return what is leased, sell or donate what you can, then clear the office in time for the landlord's handover.",
+    category: "Commercial & Office",
+    tags: ["Office Clearance", "Company Closure", "Liquidation", "Office Furniture", "Dubai"],
+    coverImage: "/images/site/office-workstations-chairs.webp",
+    coverImageAlt:
+      "Two long rows of empty open-plan workstations with black office chairs and teal desk dividers leading to a window with towers outside",
+    publishedAt: "2026-12-08",
+    readingTime: "7 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "If a liquidator is appointed, or the company is being wound up, nothing is sold, given away or scrapped without their agreement.",
+      "Records and data come before furniture: ask your accountant or liquidator what must be kept and for how long, and wipe or remove drives before any computer leaves.",
+      "Leased printers, water dispensers, coffee machines and IT equipment go back to their owners, not into the clearance.",
+      "Work back from the lease end date and the landlord's reinstatement requirements, and leave the last week for the empty-office inspection.",
+    ],
+    sections: [
+      {
+        heading: "How to clear out an office when a company closes in Dubai",
+        content: [
+          "To clear out an office when a company closes in Dubai, first confirm who has authority over the company's assets, then make an asset list, secure the records and data, return leased equipment, and sell, donate or dispose of the rest before the lease end date. The last step is reinstating the unit to the condition the landlord's lease requires.",
+          "A closure is different from a move or a downsize because there is no new office for anything to go to. Every desk, chair, server and filing cabinet needs a destination, and the people who would normally make those decisions may be leaving at the same time. Doing things in the right order is what stops the last week turning into a scramble with a truck at the door and a key handover in the afternoon.",
+        ],
+        callout: {
+          title: "Check who can sign off first",
+          text: "When a company is being liquidated, the liquidator usually controls the company's assets. Selling furniture to a staff member or donating laptops can cause problems if it was not agreed. Get written confirmation of who approves the disposal of assets before you book anything.",
+        },
+      },
+      {
+        heading: "Freeze the asset list before anything moves",
+        content: [
+          "Walk the office and list everything of value: furniture, computers, phones, servers, printers, kitchen appliances, artwork and stock. Note whether each item is owned, leased or rented, and photograph the larger pieces. Once the list is made, nothing leaves without being ticked off against it, including the monitor someone wanted to take home.",
+          "The list does three jobs. It shows the liquidator or owners what there is to sell, it shows the leasing companies what they need to collect, and it gives the clearance company an accurate picture for a fixed quote. A copy of the office's floor plan with rooms numbered makes the collection day much faster.",
+        ],
+      },
+      {
+        heading: "Protect records and data before the computers go",
+        content: [
+          "Paper records are the easiest thing to throw away too early. UAE company and tax rules require businesses to keep accounting and tax records for a number of years, and that obligation does not end because the office does. Ask your accountant or liquidator which files must be kept, archive them in storage or in scanned form, and only then shred what is left. Our guide to [disposing of old documents and paperwork](/blog/how-to-dispose-of-old-documents-and-paperwork-dubai) covers secure shredding.",
+          "Computers, servers, phones and printers with internal storage hold client and staff data. Back up anything that has to be kept, sign out of company accounts, and wipe or physically remove the drives before any device is sold, donated or collected. Our [computer and laptop disposal guide](/blog/how-to-dispose-of-old-computers-and-laptops-in-dubai) explains the options, and [office printers and photocopiers](/blog/how-to-dispose-of-old-office-printers-and-photocopiers-in-dubai) have their own hard drives to deal with.",
+        ],
+        image: {
+          src: "/images/blog/secure-electronics-recycling-dubai.webp",
+          alt: "Gloved hands removing a hard drive from an open desktop computer tower beside a green bin and a grey recycling bin, in an office with city towers outside the window",
+        },
+      },
+      {
+        heading: "Return leased equipment and settle contracts",
+        content: [
+          "Many offices in Dubai lease more than they realise: multifunction printers, water dispensers, coffee machines, plants, security systems and sometimes the furniture itself. Find each contract, give notice, and book the supplier's collection before the clearance date. Leased items should be labelled and set aside in one room so they are not loaded by mistake.",
+          "At the same time, cancel or transfer the services tied to the unit: internet, telecoms, cleaning, pest control and the shared-waste arrangement if the building has one. Leaving these until after the keys are returned usually means another month's charge.",
+        ],
+      },
+      {
+        heading: "Sell, donate or clear the rest",
+        content: [
+          "With the liquidator's or owners' agreement, sell what has real value first. Good-quality ergonomic chairs, meeting tables and storage sell faster as a lot than piece by piece, and a used-furniture dealer will often collect. Our guide to [old office furniture during a relocation](/blog/what-to-do-with-old-office-furniture-during-relocation) compares the routes for each type of furniture, and most of them apply to a closure.",
+          "Whatever does not sell by an agreed deadline moves to donation or disposal. Set that deadline early. Waiting for one more buyer for the boardroom table is the commonest reason a closing office is still full a week before handover.",
+        ],
+      },
+      {
+        heading: "Clear and reinstate before the lease end date",
+        content: [
+          "Read the lease for reinstatement obligations. Many commercial leases require partitions, carpets, signage and cabling to be removed and the unit returned to shell and core or to the condition it was handed over in. Our guide to [office reinstatement and make good](/blog/office-reinstatement-and-make-good-dubai) explains what that usually involves and who does which part.",
+          "Work back from the handover date: the clearance should finish several days before it, leaving time for any fit-out contractor, a final clean and the landlord's inspection. In towers in [Business Bay](/areas/business-bay) and [Jumeirah Lake Towers](/areas/jumeirah-lake-towers), the building usually needs a work permit and loading bay booking for the clearance day, so ask the facility management team what they require in advance. A retail unit or restaurant has extra steps, covered in our guides to [shop clearance](/blog/shop-clearance-at-the-end-of-a-retail-lease-dubai) and [restaurant closure clearance](/blog/restaurant-closure-clearance-dubai).",
+        ],
+      },
+      {
+        heading: "Book the office clearance",
+        content: [
+          "Our [office clearance team](/services/office-cleanout-dubai) can clear the furniture, equipment and remaining stock in one or more visits around your handover date, with reusable furniture set aside for donation where possible. If you have a few heavy items left after a sale, such as a safe or a large reception desk, our [bulky item collection](/services/bulky-item-removal-dubai) can take them on their own.",
+          "[Send us the asset list or photos of each room and your lease end date](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["office-cleanout-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["business-bay", "jumeirah-lake-towers"],
+  },
+  {
+    slug: "how-to-dispose-of-an-old-bunk-bed-dubai",
+    title: "How to Dispose of an Old Bunk Bed in Dubai",
+    seoTitle: "Old Bunk Bed in Dubai? How to Take It Down and Dispose of It",
+    metaDescription:
+      "How to dispose of an old bunk bed in Dubai: take it down safely from the top, keep the fixings together, check it before donating, and plan the lift and stairs.",
+    excerpt:
+      "Take it down from the top, keep every bolt, check the rails before passing it on, and plan the lift or stairs. How to dispose of an old bunk bed or loft bed.",
+    category: "Guides",
+    tags: ["Bunk Bed", "Loft Bed", "Children's Furniture", "Furniture Disposal", "Dubai"],
+    coverImage: "/images/blog/bed-frame-dismantling-bedroom-dubai-hero.webp",
+    coverImageAlt:
+      "Man in work gloves kneeling to unscrew a timber bed frame in a bright apartment bedroom, with bundled bed slats and a bag of screws on the floor beside him",
+    publishedAt: "2026-12-08",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Dismantle a bunk bed from the top down, with two people, and never stand on the top bunk while you work on it.",
+      "Bag and tape every bolt, cam and bracket to the frame they came from; a bunk bed missing its fixings cannot safely be reused.",
+      "Only pass on a bunk bed with all its guard rails, a sound ladder and no cracks or bent tubes, and keep the mattresses separate.",
+      "Remove any wall anchor and fill the holes before a rental inspection.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of an old bunk bed in Dubai",
+        content: [
+          "To dispose of an old bunk bed in Dubai, strip the bedding and mattresses, take the frame down from the top with two people, keep all the fixings together, and decide whether it is sound enough to sell or donate. A complete, solid bunk bed can be passed on; a damaged or incomplete one goes as bulky furniture, with the mattresses handled separately.",
+          "Bunk beds usually go when children outgrow them or move into separate rooms, or at the end of a tenancy when the family is moving on. They are taller, heavier and more awkward than a normal bed frame. A timber bunk bed with a trundle and storage steps can weigh as much as a wardrobe, and an assembled one rarely fits through a bedroom door.",
+        ],
+        callout: {
+          title: "Check whether it is fixed to the wall",
+          text: "Many bunk and loft beds are anchored to the wall with a bracket at the top. Remove the anchor before you take the top rails off, not after, and keep the screws with the frame.",
+        },
+      },
+      {
+        heading: "Know which type you have",
+        content: ["The type changes how it comes apart and who might want it."],
+        listItems: [
+          "Timber bunk bed: solid wood or pine, held together with long bolts and barrel nuts. Heavy, but usually the easiest to sell or donate.",
+          "Metal bunk bed: steel tubes joined with bolts or push-fit sockets. Lighter, and it breaks down into long poles that travel easily; bent or rusted tubes mean it is time to scrap it.",
+          "Loft bed: a raised single bed with a desk, wardrobe or play space underneath. Treat it as a bed and a piece of furniture in one, with extra fixings.",
+          "Bunk bed with trundle or storage steps: the trundle and the steps are separate units. Empty the drawers and take them out first to reduce the weight.",
+          "Triple bunk or built-in bunks: built-in bunks in a rental villa often belong to the landlord. Check the inventory before anything is unscrewed.",
+        ],
+      },
+      {
+        heading: "Take it down safely, from the top",
+        content: [
+          "Remove the mattresses, bedding and anything stored underneath, then work from the top down. Take off the ladder and the top guard rails first, then the top slats or base board, then the top side rails. The upper frame should be lowered by two people rather than allowed to swing free. Only then separate the upper and lower bunks, if they stack on dowels or pins, and take the lower bunk apart like an ordinary bed frame, using the steps in our [bed frame disposal guide](/blog/how-to-dispose-of-an-old-bed-frame-in-dubai).",
+          "Never stand on the top bunk or lean a stepladder against it while you work; the frame becomes unstable as soon as the rails start coming off. Put every bolt, cam, bracket and dowel in a bag, tape it to one of the side rails and label it. Bundle the slats with tape or string so they travel as one piece.",
+        ],
+        image: {
+          src: "/images/blog/bed-slats-frame-service-lift-transport-dubai.webp",
+          alt: "Two workers pushing a flatbed trolley carrying strapped bundles of timber bed slats and a padded, blanket-wrapped bed panel towards an open service lift in a tower corridor",
+        },
+      },
+      {
+        heading: "Is it safe to pass on?",
+        content: [
+          "A bunk bed is safety furniture as much as it is a bed, so be strict. It is worth selling or donating only if it has all its guard rails, a firm ladder, no splits in the timber or bent or cracked tubes, and the full set of fixings. Look out for recalls on the brand and model, and include the assembly instructions if you still have them. Our guide to [arranging a charity furniture collection](/blog/charity-furniture-collection-and-donation-dubai) explains what charities usually check before accepting a piece.",
+          "Mattresses are a separate decision. Many charities and buyers will not take used children's mattresses, and a bunk mattress that has been wet or stained goes for disposal; our [mattress disposal guide](/blog/how-to-dispose-of-an-old-mattress-in-dubai) covers the options. For other outgrown children's furniture, such as cots and high chairs, see our guide to [baby and children's items](/blog/how-to-dispose-of-baby-and-childrens-items-in-dubai).",
+        ],
+      },
+      {
+        heading: "Plan the lift, the stairs and the rental inspection",
+        content: [
+          "Dismantled, a bunk bed is mostly long rails and flat panels. Measure the longest side rail and check it against the service lift and the turns on the stairs; our guide to [checking whether furniture fits through doors and lifts](/blog/how-to-check-if-furniture-will-fit-through-doors-and-lifts-dubai) shows how. In apartment towers in areas such as [Jumeirah Village Circle](/areas/jumeirah-village-circle), book the service lift for the collection day. In villas in communities such as [Arabian Ranches](/areas/arabian-ranches), the children's rooms are often upstairs, so leave the frame in sections rather than one large piece for the carry down.",
+          "In a rental, look at the wall behind the bed. Remove the anchor bracket and any wall plugs, fill the holes and touch up the paint before the move-out inspection, and check the floor for marks where the legs stood.",
+        ],
+      },
+      {
+        heading: "Have it collected with the rest of the room",
+        content: [
+          "Our [furniture collection team](/services/furniture-removal-dubai) can dismantle the bunk bed if needed and take it with the mattresses and any other children's furniture in one visit, with sound pieces set aside for donation. If the whole children's room or the house is being cleared, our [house clearance service](/services/house-clearance-dubai) can take everything together.",
+          "[Send us a photo of the bunk bed and tell us whether it is still assembled](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["furniture-removal-dubai", "house-clearance-dubai"],
+    relatedAreas: ["jumeirah-village-circle", "arabian-ranches"],
+  },
+  {
     slug: "how-to-dispose-of-an-old-storage-ottoman-and-bench-dubai",
     title: "How to Dispose of an Old Storage Ottoman and Bench in Dubai",
     seoTitle: "Old Storage Ottoman or Bench in Dubai? How to Dispose of It",
@@ -1612,7 +1860,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Sequencing clearance before strip-out works",
         content: [
           "The cleanest make-good projects run in three distinct phases: IT and document decommissioning first, loose furniture and appliance clearance second, and contractor strip-out and repainting third. Running all three in the same week creates chaos in the loading bay and turns recoverable desks and electronics into damaged skip waste.",
-          "If you are moving to a smaller suite rather than closing altogether, our [downsizing a small office guide](/blog/how-to-downsize-a-small-office-in-dubai) covers how to audit what fits the new floorplan before clearing the surplus.",
+          "If you are moving to a smaller suite rather than closing altogether, our [downsizing a small office guide](/blog/how-to-downsize-a-small-office-in-dubai) covers how to audit what fits the new floorplan before clearing the surplus. If the company is closing altogether, our guide to [clearing out an office when a company closes](/blog/how-to-clear-out-an-office-when-a-company-closes-dubai) covers asset lists, liquidator sign-off and leased equipment.",
           "Keep e-waste and confidential paper archives out of general contractor skips. Drives, servers and archive boxes should be logged, cleared and routed separately before trades begin pulling down ceiling grids.",
         ],
       },
@@ -6914,7 +7162,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "Ask the pest-control professional whether the item can be treated, should remain in place for treatment or must be removed. A sound bed frame or valuable sofa may not automatically be waste. Conversely, badly torn upholstery, inaccessible internal cavities or a resident's need for rapid replacement may make controlled disposal the practical choice.",
           "Do not carry furniture into another bedroom, balcony or store while deciding. Photograph the item where it stands, including its full dimensions and the route out, but avoid placing bags, tools or clean textiles on it. Keep the infested and treated-clean groups visibly separate.",
-          "The broader [mattress-disposal guide](/blog/how-to-dispose-of-an-old-mattress-in-dubai) covers ordinary condition and collection choices. This article owns the infestation route: pest-control coordination, containment, marking and a direct building exit.",
+          "The broader [mattress-disposal guide](/blog/how-to-dispose-of-an-old-mattress-in-dubai) covers ordinary condition and collection choices. This article owns the infestation route: pest-control coordination, containment, marking and a direct building exit. For cockroach and general pest treatments, where the job is clearing clutter so the treatment can reach, see our guide to [clearing clutter before pest control treatment](/blog/how-to-clear-clutter-before-pest-control-treatment-dubai).",
         ],
       },
       {
@@ -19413,7 +19661,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "Start by moving the mattress out of the work area; our [mattress disposal guide](/blog/how-to-dispose-of-an-old-mattress-in-dubai) details how to wrap and dispose of worn mattresses separately.",
           "Next, remove the wooden slats. Sprung curved slats pop out of plastic side cups, while pine roll-out slats unscrew from the side ledges. Stack the slats neatly and bind them in two bundles using cling wrap or parcel tape so they do not slide during transport.",
           "Remove the central metal longitudinal beam and its adjustable vertical support feet. Then, support one side rail with your foot while unbolting the corner brackets connecting it to the footboard and headboard. Repeat on the opposite side.",
-          "Put every single bolt, screw, washer, barrel nut, and wooden dowel into a clear ziplock freezer bag. Write the bed size and brand on the bag with a marker and tape it securely to the back of the headboard so it remains complete.",
+          "Put every single bolt, screw, washer, barrel nut, and wooden dowel into a clear ziplock freezer bag. Write the bed size and brand on the bag with a marker and tape it securely to the back of the headboard so it remains complete. Bunk and loft beds come apart in a different order, from the top down; our [bunk bed disposal guide](/blog/how-to-dispose-of-an-old-bunk-bed-dubai) covers the ladder, guard rails and wall anchor.",
         ],
         image: {
           src: "/images/blog/bed-slats-frame-service-lift-transport-dubai.webp",
