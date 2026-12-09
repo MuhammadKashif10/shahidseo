@@ -880,3 +880,17 @@ Canonical implementation: `data/blog.ts`
 - The bunk bed guide owns bunk, loft, trundle and built-in bunk beds: the wall anchor, top-down dismantling with two people, keeping fixings with the frame, a strict reuse safety test (guard rails, ladder, no cracks or bent tubes, recalls), mattresses as a separate decision, and filling anchor holes before a rental inspection. `/blog/how-to-dispose-of-an-old-bed-frame-in-dubai` retains standard and ottoman bed frames; `/blog/how-to-dispose-of-baby-and-childrens-items-in-dubai` retains cots and smaller children's items.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the bed bug furniture, office reinstatement and bed frame guides.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-08.md`.
+
+## Cannibalization notes for 2026-12-09 batch (Day 33)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 251 | `how to dispose of an old window ac unit in dubai` | Informational | `/blog/how-to-dispose-of-an-old-window-ac-unit-dubai` | 2026-12-09 | Published |
+| 252 | `how to dispose of an old garden fountain and water feature in dubai` | Informational | `/blog/how-to-dispose-of-an-old-garden-fountain-and-water-feature-dubai` | 2026-12-09 | Published |
+| 253 | `how to clear out children's rooms after they leave home in dubai` | Informational | `/blog/how-to-clear-out-childrens-rooms-after-they-leave-home-dubai` | 2026-12-09 | Published |
+
+- The window AC guide owns through-the-wall window units: landlord ownership, power and outside-access checks, sliding the chassis out from inside, leaving the sealed refrigerant circuit intact, closing the wall opening the same day, and limited reuse demand. Added to the fridge/AC cluster in `data/blog-clusters.ts`. `/blog/what-to-do-with-split-ac-units-when-moving-out-dubai` retains split systems and technician pump-down; the pillar `/blog/how-to-safely-dispose-of-refrigerators-ac-units-dubai` retains refrigerant recovery in general.
+- The garden fountain guide owns freestanding and built-in water features: pump and circuit isolation, draining (and mosquito breeding in disused features), routing pumps/lights/cables to e-waste, reusing pebbles, basin handling by material, and rental fixtures. `/blog/how-to-dispose-of-old-paving-and-garden-stones-dubai` retains the inert stone route; `/blog/how-to-dispose-of-an-old-hot-tub-and-jacuzzi-in-dubai` retains hot tubs; `/blog/how-to-dispose-of-an-old-aquarium-and-fish-tank-in-dubai` retains fish and tanks.
+- The children's rooms guide owns clearing rooms left by grown-up children: asking first with photos and a reply-by date, keeping certificates, transcripts and ID papers, one keepsake box per child, and choosing the room's new use before clearing. `/blog/what-to-do-with-sentimental-items-during-a-clear-out-dubai` retains the general keepsake method; `/blog/how-to-clear-a-spare-room-for-a-relative-moving-in` retains preparing a room for a relative; `/blog/end-of-school-term-clear-out-dubai` retains school-age children.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the split AC, paving and garden stones, and sentimental items guides.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-09.md`.

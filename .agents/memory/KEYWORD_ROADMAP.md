@@ -1,6 +1,6 @@
 # Keyword Roadmap Status
 
-Last synchronized: **2026-12-08**
+Last synchronized: **2026-12-09**
 
 The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `keywords.md`; publication ownership is logged in `ARTICLE_REGISTRY.md`.
 
@@ -111,15 +111,18 @@ The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `
 |       94 |  32 | 08/12/2026   | `how to clear clutter before pest control treatment in dubai`       | `/blog/how-to-clear-clutter-before-pest-control-treatment-dubai`            | `/services/junk-removal-dubai`          | What to throw out, emptying cupboards, bagging what stays, timing before the treatment | Written |
 |       95 |  32 | 08/12/2026   | `how to clear out an office when a company closes in dubai`         | `/blog/how-to-clear-out-an-office-when-a-company-closes-dubai`              | `/services/office-cleanout-dubai`       | Liquidator sign-off, asset list, records and data, leased kit, lease-end handover      | Written |
 |       96 |  32 | 08/12/2026   | `how to dispose of an old bunk bed in dubai`                        | `/blog/how-to-dispose-of-an-old-bunk-bed-dubai`                             | `/services/furniture-removal-dubai`     | Top-down dismantling, fixings, reuse safety test, lift/stairs and wall anchors         | Written |
+|       97 |  33 | 09/12/2026   | `how to dispose of an old window ac unit in dubai`                  | `/blog/how-to-dispose-of-an-old-window-ac-unit-dubai`                       | `/services/appliance-removal-dubai`     | Ownership, removal from inside, sealed refrigerant circuit, closing the opening        | Written |
+|       98 |  33 | 09/12/2026   | `how to dispose of an old garden fountain and water feature in dubai` | `/blog/how-to-dispose-of-an-old-garden-fountain-and-water-feature-dubai`  | `/services/garden-waste-removal-dubai`  | Pump isolation, draining and mosquitoes, e-waste vs stone vs basin, rental fixtures    | Written |
+|       99 |  33 | 09/12/2026   | `how to clear out children's rooms after they leave home in dubai`  | `/blog/how-to-clear-out-childrens-rooms-after-they-leave-home-dubai`        | `/services/house-clearance-dubai`       | Ask first with photos and a deadline, keep documents, one keepsake box, new room use   | Written |
 
 ## Progress
 
 - Roadmap total: **30 articles**
 - Roadmap published: **30 (100%)**
 - Roadmap remaining: **0 (0%)**
-- Supplemental approved articles published: **163**
-- Total published articles: **250**
-- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions and rows 94–96 added 2026-12-08 as Day 32 extensions, each after the §16 overlap check)
+- Supplemental approved articles published: **166**
+- Total published articles: **253**
+- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions rows 94–96 added 2026-12-08 as Day 32 extensions and rows 97–99 added 2026-12-09 as Day 33 extensions, each after the §16 overlap check)
 - Phase 3: **100% (6/6)**
 - Phase 4: **100% (9/9)**
 - Phase 5: **100% (8/8)**

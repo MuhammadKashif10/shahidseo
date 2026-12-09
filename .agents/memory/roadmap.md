@@ -220,6 +220,9 @@ _Objective: Support the homepage and every service page with long-tail informati
 | 123 | `how-to-clear-clutter-before-pest-control-treatment-dubai`            | `how to clear clutter before pest control treatment in dubai`       | `/services/junk-removal-dubai`          | 08/12/2026 |
 | 124 | `how-to-clear-out-an-office-when-a-company-closes-dubai`              | `how to clear out an office when a company closes in dubai`         | `/services/office-cleanout-dubai`       | 08/12/2026 |
 | 125 | `how-to-dispose-of-an-old-bunk-bed-dubai`                             | `how to dispose of an old bunk bed in dubai`                        | `/services/furniture-removal-dubai`     | 08/12/2026 |
+| 126 | `how-to-dispose-of-an-old-window-ac-unit-dubai`                       | `how to dispose of an old window ac unit in dubai`                  | `/services/appliance-removal-dubai`     | 09/12/2026 |
+| 127 | `how-to-dispose-of-an-old-garden-fountain-and-water-feature-dubai`    | `how to dispose of an old garden fountain and water feature in dubai` | `/services/garden-waste-removal-dubai` | 09/12/2026 |
+| 128 | `how-to-clear-out-childrens-rooms-after-they-leave-home-dubai`        | `how to clear out children's rooms after they leave home in dubai`  | `/services/house-clearance-dubai`       | 09/12/2026 |
 
 ---
 
@@ -235,12 +238,13 @@ _Objective: Support the homepage and every service page with long-tail informati
 
 ---
 
-## 4. Publication Progress (Updated 2026-12-08)
+## 4. Publication Progress (Updated 2026-12-09)
 
 - Published roadmap articles: **30 / 30 (complete)**
-- Published supplemental approved articles: **163**
-- Total published blog articles: **250**
-- Phase 7 service-support queue: **90 / 90 written**, plus 2 Day 31 and 3 Day 32 extensions
+- Published supplemental approved articles: **166**
+- Total published blog articles: **253**
+- Phase 7 service-support queue: **90 / 90 written**, plus 2 Day 31, 3 Day 32 and 3 Day 33 extensions
+- Published on 2026-12-09: **3**
 - Published on 2026-12-08: **3**
 - Published on 2026-12-07: **3**
 - Published on 2026-12-05: **2** (the planned third, row 120, moved to 2026-12-07)

@@ -50,6 +50,250 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-dispose-of-an-old-window-ac-unit-dubai",
+    title: "How to Dispose of an Old Window AC Unit in Dubai",
+    seoTitle: "Old Window AC Unit in Dubai? How to Remove and Dispose of It",
+    metaDescription:
+      "How to dispose of an old window AC unit in Dubai: check who owns it, isolate the power, slide it out from inside, close the opening and recycle it properly.",
+    excerpt:
+      "Check who owns it, isolate the power, take it out from inside with two people, close the wall opening, and send it where the refrigerant can be recovered.",
+    category: "Guides",
+    tags: ["Window AC", "Air Conditioner", "Appliance Disposal", "Refrigerant", "Dubai"],
+    coverImage: "/images/blog/old-appliance-disposal-routes-dubai-hero.webp",
+    coverImageAlt:
+      "Two workers in high-visibility vests sorting a fridge, washing machine, microwave, fan, television and small appliances into crates on a loading area, with a truck being loaded behind them",
+    publishedAt: "2026-12-09",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "In most rentals the window AC belongs to the landlord. Get written approval before anyone takes it out of the wall.",
+      "Always remove a window unit from inside the room. Never lean out of a window or work from a balcony edge to reach it.",
+      "Do not cut pipes or puncture anything: the refrigerant should be recovered at a recycling facility, not released.",
+      "The wall opening has to be closed with a panel or replacement unit the same day, or dust, heat and insects get in.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of an old window AC unit in Dubai",
+        content: [
+          "To dispose of an old window AC unit in Dubai, confirm that it is yours to remove, switch off and unplug or isolate it, and slide the chassis out of its wall sleeve from inside the room with two people. Keep it upright, close the opening in the wall, and send the unit to an appliance recycler where the refrigerant can be recovered, rather than leaving it in a bin area.",
+          "Window units are less common than split systems in newer Dubai buildings, but they are still found in some older villas and low-rise blocks, in staff rooms and in outbuildings. They usually come out when they stop cooling, when the landlord upgrades to split units, or when a tenant who installed one leaves. They are heavier than they look, and the compressor makes them back-heavy.",
+        ],
+        callout: {
+          title: "Check who owns it first",
+          text: "A window AC installed in the wall is normally treated as part of the property in a rental. If you are a tenant, ask the landlord or agent in writing before it is removed, even if it no longer works.",
+        },
+      },
+      {
+        heading: "Before anyone touches it",
+        content: ["A few checks decide whether this is a simple job or one for a technician."],
+        listItems: [
+          "Power: most units plug into a dedicated socket. If yours is wired into an isolator switch with no plug, have an electrician disconnect it.",
+          "Access: if the unit can only be reached or unbolted from outside the building, stop. That is technician work, not a DIY job.",
+          "Supports: look for an external bracket, frame screws through the sleeve, or sealant around the edges that will need cutting.",
+          "Water: the base pan collects condensate. Switch the unit off a day ahead so the coils dry out, and have towels ready.",
+          "Replacement: decide what fills the opening before the old unit comes out, whether that is a new unit, a blanking panel or masonry work.",
+        ],
+      },
+      {
+        heading: "Taking it out of the wall",
+        content: [
+          "Remove the front grille and filter, then the screws that hold the chassis in the sleeve. With one person on each side, slide the chassis towards you slowly, keeping it level so the remaining water stays in the base pan. Lower it onto a blanket on the floor rather than lifting it high. If the whole sleeve is coming out too, cut the sealant from the inside and check for screws into the frame first.",
+          "Do not cut the copper pipework, bend the fins or try to empty the refrigerant. The system is sealed, and the gas inside should be recovered with proper equipment at a recycling facility. Older units may use refrigerants that are being phased out, which is another reason to leave the sealed circuit alone. Our [guide to fridge and AC disposal](/blog/how-to-safely-dispose-of-refrigerators-ac-units-dubai) explains why refrigerant appliances are handled differently from ordinary scrap.",
+        ],
+        image: {
+          src: "/images/blog/separated-appliance-recycling-load-dubai.webp",
+          alt: "Worker steadying a strapped fridge upright on a hand truck at a building loading bay while colleagues move a washing machine and crates of screens and small appliances towards a truck",
+        },
+      },
+      {
+        heading: "Close the opening the same day",
+        content: [
+          "An empty window-unit opening lets in dust, heat, insects and rain, and on an upper floor it is a fall risk for children. Have the replacement unit fitted straight away, or have a contractor install a sealed blanking panel or brick up the opening, depending on what the landlord or owner wants long term.",
+          "If the old window unit is being replaced with a split system, the installer will usually deal with the opening as part of the job; ask them to confirm it in the quote. When you are moving out of a property with split units instead, our [guide to split AC units when moving out](/blog/what-to-do-with-split-ac-units-when-moving-out-dubai) covers the different questions they raise.",
+        ],
+      },
+      {
+        heading: "Reuse, trade-in or recycling",
+        content: [
+          "A working window unit can sometimes be sold or given away, but demand is limited because most buyers now want split units, and an old unit uses more electricity than a modern one. A short listing is worth a try if it cools well and is less than a few years old. Some retailers offer collection of the old appliance when you buy a new one; our guide to [appliance trade-in options](/blog/appliance-trade-in-options-dubai) explains what to ask.",
+          "A broken or very old unit should go to an appliance recycler, where the refrigerant is recovered and the copper, aluminium and steel are separated. Do not leave it beside the building's bins or on the street. For an overview of where different appliances go, see our guide on [where to recycle and dispose of appliances](/blog/where-to-recycle-and-dispose-appliances-in-dubai).",
+        ],
+      },
+      {
+        heading: "Getting it down and out of the building",
+        content: [
+          "Carry the unit upright, with the heavy compressor end low and close to the body, and use a hand truck if there is any distance to cover. In older villas and low-rise buildings in areas such as [Jumeirah 1](/areas/jumeirah-1) and [Deira](/areas/deira), there may be stairs and no service lift, so plan the route and keep the stairs clear before you start.",
+          "Our [appliance collection team](/services/appliance-removal-dubai) can take the window unit once it is out of the wall, together with any other old appliances, and route it to a recycler. If you are clearing an outbuilding or staff room at the same time, our [villa clearance service](/services/villa-clearance-dubai) can take everything in one visit. [Send us a photo of the unit and tell us whether it is still in the wall](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["appliance-removal-dubai", "villa-clearance-dubai"],
+    relatedAreas: ["jumeirah-1", "deira"],
+  },
+  {
+    slug: "how-to-dispose-of-an-old-garden-fountain-and-water-feature-dubai",
+    title: "How to Dispose of an Old Garden Fountain and Water Feature in Dubai",
+    seoTitle: "Old Garden Fountain or Water Feature in Dubai? What to Do",
+    metaDescription:
+      "How to dispose of an old garden fountain or water feature in Dubai: isolate the pump, drain it safely, separate the electrics and stones, and move the basin.",
+    excerpt:
+      "Switch off and isolate the pump, drain the water properly, strip out the electrics and stones, then plan how the basin leaves the garden. A practical guide.",
+    category: "Guides",
+    tags: ["Garden Fountain", "Water Feature", "Garden Waste", "Villa Garden", "Dubai"],
+    coverImage: "/images/site/contemporary-villa-pool-terrace.webp",
+    coverImageAlt:
+      "Modern white two-storey villa with a curved stainless-steel water spout over a mosaic-tiled pool edge and a wide paved terrace under a blue sky",
+    publishedAt: "2026-12-09",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Switch off and isolate the pump circuit before anyone puts a hand in the water. A hard-wired pump needs an electrician to disconnect it.",
+      "A disused fountain that still holds water can breed mosquitoes. Drain it fully, even if it is not leaving straight away.",
+      "Pumps, lights and cables go to e-waste, pebbles and stones are often reusable, and the basin goes by what it is made of.",
+      "A fountain fixed to a wall or built into the garden in a rental usually belongs to the landlord, so check before removing it.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of an old garden fountain or water feature in Dubai",
+        content: [
+          "To dispose of an old garden fountain or water feature in Dubai, switch off and isolate the pump, drain the water, take out the pump, lights, cables and decorative stones, and then move the basin according to its material and weight. Small resin or ceramic fountains can go with a garden collection; heavy stone or concrete pieces need planning for the lift, the route and sometimes breaking down.",
+          "Water features are often installed when a villa is new or a garden is landscaped, and then quietly fail. The pump clogs with sand and algae, the water evaporates quickly in summer, and the feature becomes a dry, stained basin on the patio. By the time it is removed, it is usually part of a wider garden clear-out.",
+        ],
+        callout: {
+          title: "Standing water breeds mosquitoes",
+          text: "A fountain that has stopped working but still holds water is an ideal place for mosquitoes to breed. If you cannot remove it this week, drain it completely or tip it so it cannot fill with irrigation water.",
+        },
+      },
+      {
+        heading: "Know what kind of water feature you have",
+        content: ["The type decides how much work is involved and who should do it."],
+        listItems: [
+          "Freestanding resin, fibreglass or plastic fountain: light enough for two people once empty, and usually plugs into an outdoor socket.",
+          "Ceramic or glazed pot fountain: moderate weight but fragile. Lift it whole if you want to reuse it, as it can crack along the glaze.",
+          "Cast stone or concrete tiered fountain: very heavy, built in sections that lift off each other. Each tier is a separate lift.",
+          "Wall-mounted spout or wall fountain: fixed to the boundary or villa wall, often with hidden pipework. Usually part of the property.",
+          "Built-in pond or rill with a liner: part of the landscaping. Removing it means lifting the liner and filling the hole, which is a bigger job.",
+        ],
+      },
+      {
+        heading: "Make the pump and electrics safe",
+        content: [
+          "Turn off the pump at its switch, then unplug it or isolate the circuit at the distribution board. Outdoor sockets in Dubai gardens take a lot of sun and irrigation spray, so check the plug and cable for damage before you touch them. If the pump is hard-wired into a junction box rather than plugged in, have an electrician disconnect it and make the cable end safe.",
+          "Once the power is off, lift out the submersible pump, any underwater lights and the cable. Keep them together in a bag. They are small electrical items, and they go to e-waste rather than general garden waste; our guide to [batteries and small electronics](/blog/how-to-dispose-of-batteries-and-small-electronics-dubai) explains where those go.",
+        ],
+        image: {
+          src: "/images/blog/hot-tub-material-sorting-dubai.webp",
+          alt: "Worker in green overalls kneeling to check a water pump beside a control box, coiled wiring, flexible white pipework and trays of metal fittings laid out in a workshop",
+        },
+      },
+      {
+        heading: "Drain it, then separate stones and basin",
+        content: [
+          "Drain the water onto planted beds or the lawn rather than into the street or a storm drain, unless it has been treated with an algaecide or other product, in which case follow the instructions on the label. Scoop out leaves and sludge with the green waste. If there are fish in a pond, rehome them through a pet shop or aquarium group; never release them into a community lake, as our [aquarium disposal guide](/blog/how-to-dispose-of-an-old-aquarium-and-fish-tank-in-dubai) explains.",
+          "Decorative pebbles, river stones and slate pieces are worth rinsing and keeping, or offering to a neighbour; they are heavy to dispose of and easy to reuse. Stone tiers, concrete basins and broken pieces are handled like other hard landscaping, as described in our guide to [disposing of paving and garden stones](/blog/how-to-dispose-of-old-paving-and-garden-stones-dubai). Resin and fibreglass basins are light but bulky, and go with the rest of the garden collection.",
+        ],
+      },
+      {
+        heading: "Rentals, community rules and the route out",
+        content: [
+          "In a rented villa, a fountain that was there when you moved in usually stays, even if it no longer works; report it to the landlord instead of removing it. A freestanding fountain you bought yourself is yours to take or dispose of before you move out. Our guide to [clearing a rented villa garden before moving out](/blog/how-to-clear-a-rented-villa-garden-before-moving-out-dubai) covers the rest of the garden handover.",
+          "Heavy stone fountains often have to cross a lawn, a few steps and a narrow side passage to reach the road. Lay boards over the grass, carry the tiers separately, and check the gate width before the day. In communities such as [Dubai Hills Estate](/areas/dubai-hills-estate) and [Jumeirah Golf Estates](/areas/jumeirah-golf-estates), confirm the contractor access rules for the vehicle before booking.",
+        ],
+      },
+      {
+        heading: "Have the fountain collected with the garden waste",
+        content: [
+          "Our [garden waste collection team](/services/garden-waste-removal-dubai) can take an emptied fountain, its stones and the green waste from around it in one visit. A large stone or concrete fountain on its own can go with our [bulky item collection](/services/bulky-item-removal-dubai), as the crew will need to carry it in sections.",
+          "[Send us a photo of the fountain, its approximate height and the route to the road](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["garden-waste-removal-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["dubai-hills-estate", "jumeirah-golf-estates"],
+  },
+  {
+    slug: "how-to-clear-out-childrens-rooms-after-they-leave-home-dubai",
+    title: "How to Clear Out Children's Rooms After They Leave Home in Dubai",
+    seoTitle: "Clearing Children's Rooms After They Leave Home in Dubai",
+    metaDescription:
+      "How to clear out children's rooms after they leave home in Dubai: ask them first, keep their documents safe, give each child a box, then reuse the room.",
+    excerpt:
+      "Ask them before anything goes, keep their certificates safe, give each child one keepsake box, then clear the outgrown furniture and give the room a new use.",
+    category: "Moving & Clearance",
+    tags: ["Empty Nest", "Children's Rooms", "Decluttering", "Household Clearance", "Dubai"],
+    coverImage: "/images/blog/declutter-before-moving-dubai-hero.webp",
+    coverImageAlt:
+      "Crew member in a green uniform carrying a dining chair through a bright apartment past a shelf marked decluttered and a green recycling bin, with boxes labelled bedroom, books and living room stacked by the wall",
+    publishedAt: "2026-12-09",
+    readingTime: "7 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Ask your children before anything goes, with photos and a clear reply-by date, especially if they are studying or working abroad.",
+      "Certificates, transcripts, passports and old ID papers stay with the family: they may be needed later for university applications, attestation or visas.",
+      "Give each child one labelled keepsake box. What does not fit in it is a decision for them, not a reason to keep everything.",
+      "Decide what the room will become first; that tells you which furniture stays and which leaves.",
+    ],
+    sections: [
+      {
+        heading: "How to clear out children's rooms after they leave home in Dubai",
+        content: [
+          "To clear out children's rooms after they leave home in Dubai, ask each child first what they want to keep, set aside their documents, and give them one keepsake box each. Then sell, donate or collect the outgrown furniture and everything they have said they do not want, and set the room up for its new use. Doing it with them, even by video call, avoids most of the arguments.",
+          "In Dubai, the moment often comes all at once. Many families see children leave for university abroad, or move to their own flat when they start working, and the bedroom stays exactly as it was for a year or two. It fills up with the gaming chair, the school projects, the clothes from Grade 10 and the single bed nobody sleeps in, while the rest of the house needs the space.",
+        ],
+        callout: {
+          title: "Their room, their decision",
+          text: "Adult children can be surprisingly attached to things they left behind. Never clear their belongings without asking, even if they have been gone for years. A short message with photos is enough to start.",
+        },
+      },
+      {
+        heading: "Ask first, with photos and a deadline",
+        content: [
+          "Photograph each part of the room, including the wardrobe, desk drawers, shelves and the space under the bed, and send the photos with a simple question: keep, ship, give away or bin? Set a reply-by date a few weeks ahead, and say clearly what will happen to anything they do not answer about. That one rule stops the clear-out from waiting indefinitely.",
+          "If they are coming home for the holidays, plan the clear-out around the visit so they can go through the room in person. Anything they want to take abroad becomes a packing or shipping question, and anything they want kept goes into their box.",
+        ],
+      },
+      {
+        heading: "Keep their documents and records safe",
+        content: [
+          "Before anything else leaves, collect the papers that are hard to replace: school certificates and transcripts, university letters, old passports, birth certificates, vaccination records and copies of Emirates ID and visa pages. School certificates and transcripts may be needed years later for university applications, equivalency or attestation, so keep the originals in one folder with the family's documents.",
+          "Old laptops, phones and tablets should be backed up and wiped by their owner, or with their permission, before being passed on; our [computer and laptop disposal guide](/blog/how-to-dispose-of-old-computers-and-laptops-in-dubai) has the steps. Bank letters and old forms with their details on can be shredded, using our [guide to disposing of old documents](/blog/how-to-dispose-of-old-documents-and-paperwork-dubai).",
+        ],
+      },
+      {
+        heading: "One keepsake box per child",
+        content: [
+          "Give each child one strong, labelled storage box for school reports, artwork, trophies, a favourite toy or two and the things they asked to keep. When the box is full, anything else needs a reason. Our guide to [sentimental items during a clear-out](/blog/what-to-do-with-sentimental-items-during-a-clear-out-dubai) has a simple method for the harder decisions.",
+          "Store the boxes somewhere dry and away from heat. In a Dubai villa, a hot garage or roof store can warp photographs and fade paper within a summer, so an indoor cupboard is the better place.",
+        ],
+        image: {
+          src: "/images/blog/decluttering-small-apartments-dubai-hero.webp",
+          alt: "Woman stacking clear storage boxes labelled books, cables, stationery and decor beside a TV unit while a crew member carries out a timber coffee table in an apartment overlooking a marina",
+        },
+      },
+      {
+        heading: "Decide what the room becomes, then clear it",
+        content: [
+          "A guest room, a study, a home gym or a room for a relative who is moving in each needs different furniture. Decide that first. A guest room may keep the bed and wardrobe; a study needs the desk but not the bunk bed; a gym needs an empty floor. If a relative is moving in, our guide to [clearing a spare room for a relative](/blog/how-to-clear-a-spare-room-for-a-relative-moving-in) covers the next steps.",
+        ],
+        listItems: [
+          "Outgrown furniture: single and bunk beds, small desks and gaming chairs. Sound pieces sell or donate easily; our [bunk bed disposal guide](/blog/how-to-dispose-of-an-old-bunk-bed-dubai) covers the tallest of them.",
+          "Clothes, shoes and sports kit: donate what is clean and wearable, and recycle the rest as textiles.",
+          "Books and school materials: textbooks date quickly, but younger families and school book swaps often want readers and revision guides.",
+          "Electronics: old consoles, monitors and chargers go to e-waste once they have been wiped.",
+        ],
+      },
+      {
+        heading: "Have the rest collected in one visit",
+        content: [
+          "Once your children have answered and their boxes are packed, the rest can go in one collection. In villa communities such as [The Springs](/areas/the-springs) and [Mirdif](/areas/mirdif), the bedrooms are often upstairs, so mention the stairs and any large pieces when you ask for a price.",
+          "Our [house clearance team](/services/house-clearance-dubai) can take the furniture, bags and boxes from one or several rooms, with reusable items set aside for donation. If it is only a bed and a desk, our [furniture collection service](/services/furniture-removal-dubai) is the simpler booking. [Send us photos of the room](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["house-clearance-dubai", "furniture-removal-dubai"],
+    relatedAreas: ["the-springs", "mirdif"],
+  },
+  {
     slug: "how-to-clear-clutter-before-pest-control-treatment-dubai",
     title: "How to Clear Clutter Before Pest Control Treatment in Dubai",
     seoTitle: "Clearing Clutter Before Pest Control Treatment in Dubai",
@@ -1602,7 +1846,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "Before moving out in Dubai, check your tenancy contract to confirm whether a split AC unit belongs to you or the landlord. If you installed it yourself for a maid's room, garage or garden office and must remove it—or if you own an old unit you are replacing—hire a qualified HVAC technician to pump down the refrigerant safely and isolate the power before unmounting the indoor fan coil and outdoor condenser. Never cut live copper lines yourself. Then patch and paint the wall brackets and core hole for handover, and send any unwanted unit through a licensed appliance recovery route. Checked on 02/12/2026.",
           "Split AC questions come up constantly during move-outs in older villas across [Jumeirah](/areas/jumeirah) and townhouse extensions in [Arabian Ranches](/areas/arabian-ranches), where previous tenants often added a standalone 1.5-ton or 2-ton split unit to cool a converted store room, driver's room or glass pergola.",
-          "For the wider handover checklist covering curtains, wall brackets and tenant fixtures, see our [rental handover removal guide](/blog/what-to-remove-before-rental-handover-dubai).",
+          "For the wider handover checklist covering curtains, wall brackets and tenant fixtures, see our [rental handover removal guide](/blog/what-to-remove-before-rental-handover-dubai). If the property has an older through-the-wall window unit instead, our [window AC disposal guide](/blog/how-to-dispose-of-an-old-window-ac-unit-dubai) covers removing it from inside and closing the opening.",
         ],
         callout: {
           title: "Offer it to the landlord first",
@@ -2660,7 +2904,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "During a clear-out, collect sentimental items into a separate, clearly marked zone on the first pass so the rest of the room keeps moving. Once the bulk junk is gone, give keepsakes a fixed container limit, keep the best representative pieces, photograph bulky items you cannot take, and put undecided things into a dated pause box. Checked on 25/11/2026.",
           "Most clear-outs do not fail because of heavy furniture. They stall at a shelf of school trophies, a drawer of birthday cards or three crates of inherited china that take forty minutes per item to debate while the handover date gets closer.",
-          "If you are helping an older relative, start with the [elderly parents decluttering guide](/blog/how-to-help-elderly-parents-declutter-dubai), which covers consent and pacing. If the clear-out follows a bereavement, read the [home clearance after a death guide](/blog/how-to-clear-a-loved-ones-home-after-a-death-dubai) first.",
+          "If you are helping an older relative, start with the [elderly parents decluttering guide](/blog/how-to-help-elderly-parents-declutter-dubai), which covers consent and pacing. If the keepsakes belong to grown-up children who have moved out, our guide to [clearing out children's rooms after they leave home](/blog/how-to-clear-out-childrens-rooms-after-they-leave-home-dubai) covers asking them first and the one-box rule. If the clear-out follows a bereavement, read the [home clearance after a death guide](/blog/how-to-clear-a-loved-ones-home-after-a-death-dubai) first.",
         ],
         callout: {
           title: "Never mix keepsakes into the removal zone",
@@ -5791,7 +6035,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Choose reuse before breaking intact paving",
         content: [
           "Offer clean, undamaged matching blocks to the property owner, landscaper or contractor first. They may be useful for extending a path, repairing areas opened for irrigation work or reinstating a future garden change. Count the pieces, record dimensions and stack them by type so the recipient can judge the usable quantity.",
-          "Decorative pebbles and gravel can often be screened and reused on site if they are not mixed with waste, chemicals or invasive roots. Keep a landscaping fabric beneath the sorting area so clean stone does not disappear into soil. Do not transfer plant pests or contaminated material to another garden in the name of reuse.",
+          "Decorative pebbles and gravel can often be screened and reused on site if they are not mixed with waste, chemicals or invasive roots. Stone and concrete fountain tiers follow the same route once the pump and electrics are out; our [garden fountain and water feature guide](/blog/how-to-dispose-of-an-old-garden-fountain-and-water-feature-dubai) covers draining and stripping them first. Keep a landscaping fabric beneath the sorting area so clean stone does not disappear into soil. Do not transfer plant pests or contaminated material to another garden in the name of reuse.",
           "If a recipient is collecting, agree the lifting method and deadline. A free listing is not a storage plan. Keep the material within the property boundary and move to the booked disposal route if the collection fails before the site deadline.",
         ],
         image: {
