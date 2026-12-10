@@ -894,3 +894,17 @@ Canonical implementation: `data/blog.ts`
 - The children's rooms guide owns clearing rooms left by grown-up children: asking first with photos and a reply-by date, keeping certificates, transcripts and ID papers, one keepsake box per child, and choosing the room's new use before clearing. `/blog/what-to-do-with-sentimental-items-during-a-clear-out-dubai` retains the general keepsake method; `/blog/how-to-clear-a-spare-room-for-a-relative-moving-in` retains preparing a room for a relative; `/blog/end-of-school-term-clear-out-dubai` retains school-age children.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the split AC, paving and garden stones, and sentimental items guides.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-09.md`.
+
+## Cannibalization notes for 2026-12-10 batch (Day 34)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 254 | `how to combine two households when moving in together in dubai` | Informational | `/blog/how-to-combine-two-households-when-moving-in-together-dubai` | 2026-12-10 | Published |
+| 255 | `how to dispose of an old artificial christmas tree and decorations in dubai` | Informational | `/blog/how-to-dispose-of-an-old-artificial-christmas-tree-and-decorations-dubai` | 2026-12-10 | Published |
+| 256 | `how to clear an office storeroom in dubai` | Informational | `/blog/how-to-clear-an-office-storeroom-dubai` | 2026-12-10 | Published |
+
+- The combining-households guide owns two homes becoming one: floor plan first, listing duplicates by category with one agreed choosing rule, who sells what and a sale deadline, and clearing each home before its own tenancy handover. `/blog/how-to-declutter-before-moving-in-dubai` retains the single-household fit test; `/blog/junk-removal-before-moving-house-in-dubai` retains the move-out booking timeline; `/blog/how-to-split-junk-removal-costs-with-flatmates-dubai` retains cost sharing.
+- The artificial Christmas tree guide owns festive tree and decoration disposal: rehoming complete trees before the season, lights and pre-lit wiring as e-waste, why whole trees are not household recycling, packaging and tinsel, and storing kept trees away from summer heat. `/blog/rubbish-removal-after-a-party-or-event-at-home-dubai` retains one-off event clean-ups; `/blog/how-to-dispose-of-batteries-and-small-electronics-dubai` and `/blog/how-to-dispose-of-mirrors-and-glass-in-dubai` retain those streams.
+- The office storeroom guide owns clearing a shared office store: claim deadlines per department, unclaimed boxes reviewed not binned, records retention checked with finance, data-bearing IT wiped first, sorting by route, and building permits and staging. `/blog/how-to-clear-an-office-while-staff-work-dubai` retains phased zone release; `/blog/how-to-clear-out-an-office-when-a-company-closes-dubai` retains full closures; item guides keep chairs, filing cabinets, printers and cartridges.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the party rubbish, declutter-before-moving and occupied-office guides.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-10.md`.

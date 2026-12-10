@@ -50,6 +50,243 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-combine-two-households-when-moving-in-together-dubai",
+    title: "How to Combine Two Households When Moving In Together in Dubai",
+    seoTitle: "Combining Two Households When Moving In Together in Dubai",
+    metaDescription:
+      "How to combine two households when moving in together in Dubai: measure the new home, choose one of each, sell the duplicates and clear the rest in one go.",
+    excerpt:
+      "Measure the new home, pick one of each duplicate, agree who sells what, and clear the surplus before the move so two flats of furniture do not end up in one.",
+    category: "Moving & Clearance",
+    tags: ["Moving In Together", "Duplicates", "Decluttering", "Moving", "Dubai"],
+    coverImage: "/images/blog/declutter-before-moving-dubai-fit-test-hero.webp",
+    coverImageAlt:
+      "A man measuring a sofa with a tape while a woman holds a tablet showing a floor plan, in an apartment with a second set of chairs, rugs, framed pictures and black bags gathered by the far window",
+    publishedAt: "2026-12-10",
+    readingTime: "7 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Measure the new home before deciding anything. The floor plan, not the nicer sofa, decides what fits.",
+      "List the duplicates side by side: two sofas, two beds, two fridges, two sets of kitchenware. Keep one of each and agree the rule for choosing.",
+      "Sell or donate the surplus before moving day, so you pay to move only what you will use.",
+      "Book one clear-out for what is left from both homes, timed before the last tenancy ends.",
+    ],
+    sections: [
+      {
+        heading: "How to combine two households when moving in together in Dubai",
+        content: [
+          "To combine two households when moving in together in Dubai, measure the new home first, list everything you both own that does the same job, keep one of each, and sell, donate or clear the rest before moving day. Move only the furniture that has a place on the floor plan, and book one collection for the surplus from both homes before the tenancies end.",
+          "Most couples and friends moving in together in Dubai are leaving two furnished flats for one, often while both tenancies overlap by only a few weeks. Each flat has a sofa, a bed, a dining table, a fridge and a full kitchen. Without a plan, both sets arrive at the new home and the spare room becomes a store for the losing sofa until someone finally pays to have it taken away.",
+        ],
+        callout: {
+          title: "Move it once, not twice",
+          text: "Every duplicate that travels to the new home costs you once to move and again to remove. Decide before the movers come, not after the boxes are unpacked.",
+        },
+      },
+      {
+        heading: "Start with the new home, not the furniture",
+        content: [
+          "Get the floor plan of the new place, or measure each room, the doorways and the lift. Mark where the sofa, bed, dining table and wardrobes will go. A three-seater that suited one living room may block a balcony door in the next, and a king bed may not leave space for both bedside tables.",
+          "Our guide to [checking whether furniture will fit through doors and lifts](/blog/how-to-check-if-furniture-will-fit-through-doors-and-lifts-dubai) shows how to measure the route as well as the room. If the new home is a furnished rental, check the landlord's inventory too: their furniture stays, and some of yours may have nowhere to go.",
+        ],
+      },
+      {
+        heading: "List the duplicates and choose one of each",
+        content: [
+          "Walk through both homes and write down everything that appears twice. Then agree one simple rule for choosing, such as newer wins, better condition wins, or whichever fits the floor plan, and apply it to every pair. A shared rule takes the personal edge out of the decision.",
+        ],
+        listItems: [
+          "Big furniture: sofas, beds and mattresses, dining tables, desks and wardrobes. These decide the rest, so settle them first.",
+          "Appliances: fridges, washing machines, microwaves, kettles and vacuum cleaners. Many rentals already include the large ones.",
+          "Kitchen: pans, crockery, cutlery and gadgets. Keep the best set and pass on the other whole, rather than mixing both.",
+          "Linen and towels: keep what fits the new beds, and donate the rest clean.",
+          "Small electronics: spare TVs, routers, speakers and chargers. Wipe and reset anything with personal data before it goes.",
+        ],
+        image: {
+          src: "/images/blog/new-home-furniture-fit-test-dubai.webp",
+          alt: "Woman photographing a living room on her phone while a man measures a doorway, with blue tape outlines marking furniture positions on the floor and packed boxes and suitcases around them",
+        },
+      },
+      {
+        heading: "Agree who sells what, and by when",
+        content: [
+          "Decide who owns each surplus item and who handles the listing, because money from jointly used items is easy to argue about later. Set a sale deadline two weeks before moving day. Anything unsold by then moves to donation, and anything a charity will not take goes on the clear-out list.",
+          "Selling works best for newer, popular pieces; older furniture often moves faster as a donation. Our guide to [selling or donating used furniture](/blog/how-to-sell-or-donate-used-furniture-in-dubai) compares the two, and if there is a lot to go, a [moving sale](/blog/how-to-hold-a-moving-sale-dubai) can clear it in one weekend. Working appliances can go to the routes in our guide to [donating and recycling appliances](/blog/where-to-donate-and-recycle-appliances-in-dubai).",
+        ],
+      },
+      {
+        heading: "Time the clear-out around two tenancies",
+        content: [
+          "When two leases end on different dates, clear each home before its own handover rather than waiting for the later one. Each flat needs to be empty for its inspection, and most towers in areas such as [Downtown Dubai](/areas/downtown-dubai) and [Dubai Creek Harbour](/areas/dubai-creek-harbour) need a move-out permit and a service-lift booking for every visit, so combining the moves and the clear-out into one booking per building saves time.",
+          "The usual order is: sell and donate first, then move what you are keeping, then clear what is left on the same day or the day after. Our guide to [clearing junk before moving house](/blog/junk-removal-before-moving-house-in-dubai) covers the wider move-out sequence.",
+        ],
+      },
+      {
+        heading: "Book one collection for both homes",
+        content: [
+          "Our [household junk collection team](/services/junk-removal-dubai) can take the surplus from one or both homes, with reusable pieces set aside for donation. If it is mainly a spare sofa, bed and wardrobe, our [furniture collection service](/services/furniture-removal-dubai) is the simpler booking.",
+          "[Send us photos of what is going from each home and both handover dates](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "furniture-removal-dubai"],
+    relatedAreas: ["downtown-dubai", "dubai-creek-harbour"],
+  },
+  {
+    slug: "how-to-dispose-of-an-old-artificial-christmas-tree-and-decorations-dubai",
+    title: "How to Dispose of an Old Artificial Christmas Tree and Decorations in Dubai",
+    seoTitle: "Old Artificial Christmas Tree in Dubai? How to Dispose of It",
+    metaDescription:
+      "How to dispose of an old artificial Christmas tree and decorations in Dubai: pass on what still works, separate the lights, and clear the rest in one go.",
+    excerpt:
+      "Pass on a tree that still stands, separate the lights and electricals, sort the decorations, and clear the packaging and broken pieces in one collection.",
+    category: "Guides",
+    tags: ["Christmas Tree", "Decorations", "Festive Season", "Bulky Items", "Dubai"],
+    coverImage: "/images/blog/source-separated-recyclables-dubai-apartment.webp",
+    coverImageAlt:
+      "A man sorting flattened cardboard and a woman placing a plastic bottle into separate bins for cans, bottles, electronics and textiles in a tower corridor with city views behind them",
+    publishedAt: "2026-12-10",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "An artificial tree that stands straight and is complete is worth giving away. Schools, churches, offices and community groups often ask for them before the season.",
+      "Pre-lit trees and string lights are electrical items: cut nothing, and send the lights to e-waste rather than the general bin.",
+      "Most artificial trees are mixed plastic on a metal frame and are not accepted in household recycling. Do not push one into the building's recycling bins.",
+      "Store the tree you keep somewhere cool. Plastic needles become brittle in a hot storeroom or garage over a Dubai summer.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of an old artificial Christmas tree and decorations in Dubai",
+        content: [
+          "To dispose of an old artificial Christmas tree in Dubai, first decide whether someone else can use it. If it is complete and stands straight, give it away or sell it. If it is broken, take off any lights, fold or separate the branches, and have it collected as a bulky item with the rest of the festive clear-out. Decorations are sorted into reuse, e-waste, glass and general waste.",
+          "Early January is when most of these decisions happen. The tree comes down, the box it came in has split, the lights only half work and the storeroom is already full. Making the decision while the tree is still up, rather than after it has been forced back into a broken box, is far easier.",
+        ],
+        callout: {
+          title: "Check the box before it goes back in",
+          text: "If you are keeping the tree, check that the stand, every branch section and the instructions are in the box. An incomplete tree is much harder to pass on next year.",
+        },
+      },
+      {
+        heading: "Can someone else use it?",
+        content: [
+          "A complete artificial tree in good condition is easy to rehome. Offer it in your community or building group, to a school, nursery, church, office or care setting, or list it for a small price. Do this in November or early December, when people are looking; a tree offered in January often waits a year.",
+          "Be honest about the condition: missing branches, a wobbly stand, flattened needles or lights that do not work all matter to the next owner. Decorations in good order, such as wreaths, tree skirts, ornaments and figures, can go with the tree or to charity shops that accept household goods. Our guide to [donating used items](/blog/where-to-donate-used-furniture-in-dubai) lists the main donation routes in Dubai.",
+        ],
+      },
+      {
+        heading: "Separate the lights and electricals",
+        content: [
+          "String lights, light-up figures and battery-powered decorations are electrical items. Unplug everything and take out the batteries first. On a pre-lit tree, unclip the light strings from the branches where you can; if the wiring is woven through, keep the tree whole and tell the collector it is pre-lit rather than cutting the wires.",
+          "Lights and small electrical decorations go to e-waste, and batteries go to a battery collection point; our guide to [disposing of batteries and small electronics](/blog/how-to-dispose-of-batteries-and-small-electronics-dubai) explains where. Broken glass baubles should be wrapped in newspaper and labelled before they go in a bag, as explained in our guide to [disposing of mirrors and glass](/blog/how-to-dispose-of-mirrors-and-glass-in-dubai).",
+        ],
+        image: {
+          src: "/images/blog/dubai-apartment-recycling-route.webp",
+          alt: "Woman posting a plastic bottle into a row of green, blue, yellow and grey recycling bins in a building waste room, holding flattened cardboard, beside shelves of sorted cardboard, glass bottles and cans",
+        },
+      },
+      {
+        heading: "What can be recycled, and what cannot",
+        content: [
+          "Most artificial trees are made of PVC or other plastic needles wrapped around a steel wire frame and pole, with a metal or plastic stand. Those mixed materials are hard to separate, so a whole tree is not suitable for the building's recycling bins. A metal stand on its own can go with scrap metal.",
+          "The packaging is different. Cardboard boxes, paper and plastic film from gifts and decorations can be flattened and recycled as usual; our guide to [recycling household waste](/blog/how-to-recycle-household-waste-in-dubai) explains how. Tinsel, glitter-covered paper and foil wrapping are not recyclable and go in general waste. If the festive season ended with a party at home, our guide to [rubbish removal after a party or event](/blog/rubbish-removal-after-a-party-or-event-at-home-dubai) covers the rest of the clean-up.",
+        ],
+      },
+      {
+        heading: "Store what you keep, clear what you do not",
+        content: [
+          "Keep the tree you are holding on to in a sealed box or bag, indoors if possible. A roof store, garage or outdoor cupboard in a Dubai villa gets very hot over the summer, and plastic needles and light wiring can become brittle and fade. In towers in areas such as [The Greens](/areas/the-greens) and [Jumeirah Village Triangle](/areas/jumeirah-village-triangle), a building storage cage is usually cooler than a balcony cupboard.",
+          "Do not leave a broken tree beside the building bins or in the corridor. It blocks shared space and is rarely taken by the regular waste collection. Our [bulky item collection](/services/bulky-item-removal-dubai) can take the tree, a broken stand and boxes of old decorations, and our [rubbish removal service](/services/rubbish-removal-dubai) can clear the packaging and bags at the same time. [Send us a photo of what needs to go](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["bulky-item-removal-dubai", "rubbish-removal-dubai"],
+    relatedAreas: ["the-greens", "jumeirah-village-triangle"],
+  },
+  {
+    slug: "how-to-clear-an-office-storeroom-dubai",
+    title: "How to Clear an Office Storeroom in Dubai",
+    seoTitle: "How to Clear an Office Storeroom in Dubai Without Mistakes",
+    metaDescription:
+      "How to clear an office storeroom in Dubai: find the owner of every box, check records before shredding, wipe old IT, and clear the rest without disruption.",
+    excerpt:
+      "Find who owns each box, check which records must be kept, wipe old IT before it leaves, then clear the broken chairs, packaging and leftovers in one quiet visit.",
+    category: "Commercial & Office",
+    tags: ["Office Storeroom", "Office Clearance", "Records", "IT Equipment", "Dubai"],
+    coverImage: "/images/blog/occupied-office-clearance-dubai-20260919-hero.webp",
+    coverImageAlt:
+      "Two workers in green uniforms wheeling an empty white shelving unit along a corridor of an open-plan office while staff work at desks by tall windows overlooking city towers",
+    publishedAt: "2026-12-10",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Give every department a deadline to claim its boxes. Anything unclaimed is reviewed, not thrown out automatically.",
+      "Check with finance or your records owner before shredding any paper; some records must be kept for years.",
+      "Old laptops, phones and drives are data, not just junk. Wipe them or remove the drives before they leave.",
+      "Return leased and borrowed items, then clear the rest outside busy hours with the building's permit and loading bay booked.",
+    ],
+    sections: [
+      {
+        heading: "How to clear an office storeroom in Dubai",
+        content: [
+          "To clear an office storeroom in Dubai, list what is in it, give each department a deadline to claim its boxes, check which records must be kept, and wipe or remove the drives from any old IT. Then return leased items, sell or donate usable furniture, and have everything else collected in one visit outside working hours.",
+          "Every office storeroom fills the same way. Chairs with broken gas lifts, monitors from the last upgrade, archive boxes from a project that ended years ago, event banners, spare partition panels and stacks of flattened packaging. Nobody owns it, so nobody clears it, until the room is needed for a new meeting room or the lease is up for renewal.",
+        ],
+        callout: {
+          title: "Unclaimed does not mean unimportant",
+          text: "The box nobody remembers can hold signed contracts, staff files or client data. Unclaimed boxes go to a review pile, not straight onto the truck.",
+        },
+      },
+      {
+        heading: "Find out what is in there and who owns it",
+        content: [
+          "Photograph each shelf and stack, and make a simple list by category: furniture, IT, records, stock and marketing material, packaging and other. Share the list with department heads and give them a clear date, usually two weeks, to claim anything they need. After that date, an agreed person reviews whatever is left.",
+          "Check for items that belong to someone else: leased printers or water dispensers, items borrowed from another office, or a supplier's display stand. Those are returned, not cleared. Our guide to [clearing an office while staff work](/blog/how-to-clear-an-office-while-staff-work-dubai) explains how to keep the rest of the office running while this happens.",
+        ],
+      },
+      {
+        heading: "Records and data come first",
+        content: [
+          "Before any archive box leaves, ask finance or whoever manages company records what must be kept and for how long. Accounting, tax, employment and contract records often have minimum retention periods. Keep those, scan them if space is the problem, and shred the rest securely; our guide to [disposing of old documents and paperwork](/blog/how-to-dispose-of-old-documents-and-paperwork-dubai) covers the options.",
+          "Old laptops, desktops, phones, external drives and even some printers store company and client data. Have IT wipe them or remove the drives before they are sold, donated or collected. Our guides to [old computers and laptops](/blog/how-to-dispose-of-old-computers-and-laptops-in-dubai) and [office printers and photocopiers](/blog/how-to-dispose-of-old-office-printers-and-photocopiers-in-dubai) explain the steps.",
+        ],
+        image: {
+          src: "/images/blog/office-zone-release-dubai-20260919-body.webp",
+          alt: "Worker in a green polo shirt coiling cables at an office desk while a woman records items on a tablet, beside a metal trolley holding a desktop computer, monitor and cables",
+        },
+      },
+      {
+        heading: "Sort what is left by where it goes",
+        content: [
+          "Once records and IT are dealt with, the rest of the room usually falls into a few groups.",
+        ],
+        listItems: [
+          "Usable furniture: chairs, desks, cabinets and shelving in good order can be reused elsewhere in the office, sold or donated. Our guides to [old office chairs](/blog/how-to-dispose-of-old-office-chairs-in-dubai) and [filing cabinets](/blog/how-to-dispose-of-old-filing-cabinets-in-dubai) cover the common pieces.",
+          "Broken furniture: chairs with failed gas lifts, cracked desks and damaged panels go for collection.",
+          "Stock and marketing material: banners, brochures and branded items. Recycle the paper, and check before disposing of anything with client names on it.",
+          "Consumables: ink and toner cartridges go to a cartridge return scheme, as explained in our [toner cartridge recycling guide](/blog/how-to-recycle-printer-ink-and-toner-cartridges-dubai).",
+          "Packaging: flatten cardboard and bag plastic film for recycling.",
+          "Cleaning products and chemicals: keep them upright and sealed, and check the labels before disposal.",
+        ],
+      },
+      {
+        heading: "Plan the collection around the building",
+        content: [
+          "Most office towers in areas such as [DIFC](/areas/difc) and [Dubai Internet City](/areas/dubai-internet-city) need a work permit or approval for the clearance, a loading bay slot and a service-lift booking, and many restrict furniture movements to evenings or weekends. Ask the facility management team what they require at least a few days ahead.",
+          "Stage everything in the storeroom itself, or in one agreed area near the service lift, so the crew can load without crossing working areas. Keep the corridor and fire exits clear while you wait.",
+        ],
+      },
+      {
+        heading: "Book the storeroom clearance",
+        content: [
+          "Our [office clearance team](/services/office-cleanout-dubai) can clear the furniture, equipment and boxes in one visit, outside working hours where the building allows, with reusable furniture set aside for donation. If what is left is mostly bags of packaging and paper, our [rubbish removal service](/services/rubbish-removal-dubai) is the simpler booking.",
+          "[Send us photos of the storeroom and the building's access rules](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["office-cleanout-dubai", "rubbish-removal-dubai"],
+    relatedAreas: ["difc", "dubai-internet-city"],
+  },
+  {
     slug: "how-to-dispose-of-an-old-window-ac-unit-dubai",
     title: "How to Dispose of an Old Window AC Unit in Dubai",
     seoTitle: "Old Window AC Unit in Dubai? How to Remove and Dispose of It",
@@ -4910,7 +5147,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "Food scraps, half-finished drinks and greasy trays are the urgent part. In Dubai's climate they smell within hours and attract ants and cockroaches by morning. Drain drinks into the sink, scrape plates into the food-waste bag, tie it off and take it to the bin room or outside bin before bed.",
           "Used cooking oil from frying should not go down the sink or into the bin bag. Let it cool, pour it into a sealed bottle and follow the [used cooking oil guide](/blog/how-to-dispose-of-used-cooking-oil-in-dubai). Gas cylinders from a barbecue or outdoor stove belong with the supplier, as explained in the [gas cylinder guide](/blog/how-to-dispose-of-gas-cylinders-in-dubai).",
-          "Everything else can wait for daylight. Decorations, packaging, flattened boxes and any broken furniture are easier to sort when you can see what is reusable. Rinse and flatten recyclables so they take less space.",
+          "Everything else can wait for daylight. Decorations, packaging, flattened boxes and any broken furniture are easier to sort when you can see what is reusable. Rinse and flatten recyclables so they take less space. At the end of the festive season, our guide to [disposing of an old artificial Christmas tree and decorations](/blog/how-to-dispose-of-an-old-artificial-christmas-tree-and-decorations-dubai) covers the tree, the lights and the broken baubles.",
         ],
         image: {
           src: "/images/blog/dubai-apartment-recycling-route.webp",
@@ -16769,7 +17006,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Audit categories by limits, not vague intentions",
         content: [
           "For clothing, define the storage that will exist at the destination: hanging width, drawer volume and seasonal space. Keep the best items that fit those limits. For books, records and documents, allocate shelf length or archive boxes and remove duplicates, obsolete manuals and papers that can be securely destroyed.",
-          "For kitchenware, map actual cupboards and the appliances supplied with the new home. Retain complete sets and tools you use; do not move duplicate small appliances or unmatched containers merely because they fit a box. Check electrical compatibility and condition before moving devices.",
+          "For kitchenware, map actual cupboards and the appliances supplied with the new home. Retain complete sets and tools you use; do not move duplicate small appliances or unmatched containers merely because they fit a box. If two people are moving into one home, our guide to [combining two households when moving in together](/blog/how-to-combine-two-households-when-moving-in-together-dubai) covers choosing between duplicates. Check electrical compatibility and condition before moving devices.",
           "For balcony, garage and hobby items, confirm that the next property permits and accommodates them. Plan specialist routes for paint, batteries and chemicals rather than placing them in mover boxes or a general junk load, and arrange an unwanted cylinder through the [gas-cylinder return guide](/blog/how-to-dispose-of-gas-cylinders-in-dubai).",
         ],
       },
@@ -16965,7 +17202,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Create a map of occupied, waiting and released areas",
         content: [
           "Mark three states on a simple floor plan. Occupied areas remain available to staff. Waiting areas have been assessed but are not authorised for clearance. Released areas have an approved item list, an available carry route and completed IT checks. Colour can help, but pair it with words or numbers so the status is unambiguous.",
-          "Choose a first area that is easy to isolate, such as an unused store or spare meeting room. Use it to confirm how long checking, protection, dismantling and loading actually take. Adjust later stages if the lift cycle or loading route is slower than expected.",
+          "Choose a first area that is easy to isolate, such as an unused store or spare meeting room. Use it to confirm how long checking, protection, dismantling and loading actually take. Adjust later stages if the lift cycle or loading route is slower than expected. If the first area is a storeroom, our guide to [clearing an office storeroom](/blog/how-to-clear-an-office-storeroom-dubai) covers claiming boxes, records and old IT before it is released.",
           "An area should be small enough to return to use before the next team needs it. Avoid opening several zones at once merely to keep everyone busy. Half-dismantled furniture and unresolved equipment spread across the office create more disruption than one completed section.",
         ],
         image: {
