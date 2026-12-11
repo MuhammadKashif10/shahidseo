@@ -908,3 +908,17 @@ Canonical implementation: `data/blog.ts`
 - The office storeroom guide owns clearing a shared office store: claim deadlines per department, unclaimed boxes reviewed not binned, records retention checked with finance, data-bearing IT wiped first, sorting by route, and building permits and staging. `/blog/how-to-clear-an-office-while-staff-work-dubai` retains phased zone release; `/blog/how-to-clear-out-an-office-when-a-company-closes-dubai` retains full closures; item guides keep chairs, filing cabinets, printers and cartridges.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the party rubbish, declutter-before-moving and occupied-office guides.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-10.md`.
+
+## Cannibalization notes for 2026-12-11 batch (Day 35)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 257 | `what to do with fire and smoke damaged items in dubai` | Informational | `/blog/what-to-do-with-fire-and-smoke-damaged-items-dubai` | 2026-12-11 | Published |
+| 258 | `how to dispose of an old hospital bed in dubai` | Informational | `/blog/how-to-dispose-of-an-old-hospital-bed-dubai` | 2026-12-11 | Published |
+| 259 | `how to clear out an office kitchen and pantry in dubai` | Informational | `/blog/how-to-clear-out-an-office-kitchen-and-pantry-dubai` | 2026-12-11 | Published |
+
+- The fire and smoke guide owns contents after a home fire: waiting for the all-clear, recording items for the insurer or loss adjuster, landlord versus tenant insurance, what must go (food, medicines, heat-exposed electronics, melted items, damaged batteries), what can often be cleaned, and containing debris away from shared areas. `/blog/what-to-do-with-water-damaged-items-after-a-leak-dubai` retains leaks and firefighting-water soaking.
+- The hospital bed guide owns home-care beds: rented versus owned, manual and electric profiling types, lowering, unplugging and isolating the backup battery, dismantling into sections, cleaning before reuse, mattresses and air pumps, and the carry out. `/blog/how-to-dispose-of-an-old-wheelchair-and-mobility-aids-in-dubai` retains wheelchairs, walkers and commodes; `/blog/how-to-dispose-of-an-old-bed-frame-in-dubai` retains ordinary beds.
+- The office pantry guide owns clearing a shared office kitchen: the staff deadline and fridge clear-out, returning leased coffee machines, dispensers and deposit bottles, sorting appliances, crockery, supplies and cleaning products, and building access. Item guides keep coffee machines, water dispensers and microwaves; `/blog/how-to-clear-an-office-storeroom-dubai` retains storerooms.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the water damage, wheelchair and coffee machine guides.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-11.md`.

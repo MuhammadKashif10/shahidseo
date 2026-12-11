@@ -50,6 +50,245 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "what-to-do-with-fire-and-smoke-damaged-items-dubai",
+    title: "What to Do With Fire and Smoke Damaged Items in Dubai",
+    seoTitle: "Fire and Smoke Damaged Items in Dubai: What to Do Next",
+    metaDescription:
+      "What to do with fire and smoke damaged items in Dubai: wait for the all-clear, record everything for the insurer, then sort what can be cleaned from what goes.",
+    excerpt:
+      "Wait until the home is declared safe, photograph everything before it moves, let the insurer see it, then separate what can be cleaned from what has to go.",
+    category: "Guides",
+    tags: ["Fire Damage", "Smoke Damage", "Insurance", "Household Clearance", "Dubai"],
+    coverImage: "/images/blog/long-empty-villa-item-triage-dubai.webp",
+    coverImageAlt:
+      "Worker in a face mask, gloves and high-visibility vest writing on a clipboard beside rolled rugs, cushions, a television, computer equipment and dried cuttings laid out in a villa courtyard",
+    publishedAt: "2026-12-11",
+    readingTime: "7 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Do not go back in, or start clearing, until Civil Defence or building management says the home is safe.",
+      "Photograph and list every damaged item before anything is moved or thrown away; your insurer or loss adjuster may need to see it.",
+      "Food, medicines, cosmetics and anything exposed to heat go. Electronics and appliances that were in the fire or heavy smoke should not be switched on again.",
+      "Light smoke on hard surfaces and some fabrics can be cleaned. Charred, melted or heavily soaked items cannot.",
+    ],
+    sections: [
+      {
+        heading: "What to do with fire and smoke damaged items in Dubai",
+        content: [
+          "After a fire in a Dubai home, wait until Civil Defence or building management confirms it is safe to go back in, then record the damage before you move anything. Contact your insurer or the landlord's insurer, let them inspect or approve, and only then sort the contents into items that can be cleaned and items that have to be removed. Clear the debris in one organised collection rather than bag by bag.",
+          "Most home fires in apartments and villas are small: a kitchen fire, an overheated charger, a balcony or a single room. Even so, smoke travels further than the flames. Soot settles on walls, curtains, cupboards and clothes in rooms that never caught fire, and the smell can stay in soft furnishings for weeks. Knowing what to keep and what to let go is most of the work.",
+        ],
+        callout: {
+          title: "Safety and the insurer come first",
+          text: "Wear gloves and a well-fitting mask when handling soot and debris, keep children and pets away, and do not throw anything out until your insurer has said how it wants the loss recorded.",
+        },
+      },
+      {
+        heading: "Record everything before it moves",
+        content: [
+          "Photograph each room from the doorway, then each damaged item up close, including model numbers on appliances and electronics. Make a simple list by room: the item, its rough age, what happened to it and whether you think it can be cleaned. Keep receipts and warranty cards if you can find them.",
+          "If you have home contents insurance, call the insurer before any clearance. Many insurers appoint a loss adjuster who will want to see the damaged items or approve their removal. If you rent, tell the landlord and building management in writing; damage to the building and fixtures is usually a matter for the landlord's insurance, not yours. Our guide to [taking photos for a junk removal quote](/blog/how-to-take-photos-for-a-junk-removal-quote-dubai) shows which pictures also help the clearance company price the job.",
+        ],
+        image: {
+          src: "/images/blog/junk-removal-scope-estimate-workbook-dubai.webp",
+          alt: "Clipboard with a blank inventory grid, a phone showing room photos, a pen, a laser measure and a tape measure on a table overlooking an apartment with boxes, an armchair, a washing machine and a fridge",
+        },
+      },
+      {
+        heading: "What has to go",
+        content: ["Some items are not worth trying to save, whatever they cost."],
+        listItems: [
+          "Food, drinks and medicines that were in the room or exposed to heat or heavy smoke, including anything in the fridge if the power was off for long.",
+          "Cosmetics, toiletries and baby products near the fire.",
+          "Mattresses, pillows and upholstered furniture that are charred, melted, soaked by firefighting water or still smell strongly after airing.",
+          "Electronics and appliances that were in the fire or heavy smoke. Do not plug them back in; heat and soot can damage wiring you cannot see.",
+          "Anything melted, warped or blistered: plastic furniture, storage boxes, toys and kitchenware.",
+          "Damaged batteries, including power banks, e-scooter and e-bike batteries. Keep them apart in a cool, open space and follow our [battery disposal guide](/blog/how-to-dispose-of-batteries-and-small-electronics-dubai).",
+        ],
+      },
+      {
+        heading: "What can often be cleaned",
+        content: [
+          "Hard, non-porous items in rooms with only light smoke, such as glass, ceramics, metal and sealed wood, can usually be washed clean. Clothes and curtains with a light smoke smell often recover with repeated washing or professional cleaning. Ask your insurer whether specialist cleaning is covered before deciding a sofa or rug is a write-off.",
+          "Documents, photographs and books are worth setting aside carefully even if they look bad. Keep them flat and dry, and do not try to scrub soot off photographs. If firefighting water has soaked a room as well, the steps in our guide to [water-damaged items after a leak](/blog/what-to-do-with-water-damaged-items-after-a-leak-dubai) apply to those items too.",
+        ],
+      },
+      {
+        heading: "Clearing the debris from an apartment or villa",
+        content: [
+          "Keep fire debris in heavy-duty bags or boxes, sealed, and do not leave it in the corridor, bin room or car park, where it smells and spreads soot to shared areas. In towers in areas such as [Al Furjan](/areas/al-furjan) and [Dubai Sports City](/areas/dubai-sports-city), building management usually needs to approve the removal and book the service lift, and some buildings will want the damage assessed before work starts.",
+          "Large burnt items such as sofas, wardrobes, mattresses and kitchen units are best removed in one booked collection once the insurer has agreed. If the kitchen was the source, our guide to [disposing of old kitchen cabinets](/blog/how-to-dispose-of-old-kitchen-cabinets-in-dubai) covers dismantling fitted units, but leave anything fixed to the walls until the landlord's contractor has looked at it.",
+        ],
+      },
+      {
+        heading: "Book the clear-out after the insurer has seen it",
+        content: [
+          "Our [household junk collection team](/services/junk-removal-dubai) can remove fire- and smoke-damaged furniture, appliances and bagged debris once the home is safe to enter and the loss has been recorded. If the whole home has to be emptied before repairs, our [house clearance service](/services/house-clearance-dubai) can clear every room in one or more visits.",
+          "[Send us your photos and tell us whether the insurer has approved the removal](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "house-clearance-dubai"],
+    relatedAreas: ["al-furjan", "dubai-sports-city"],
+  },
+  {
+    slug: "how-to-dispose-of-an-old-hospital-bed-dubai",
+    title: "How to Dispose of an Old Hospital Bed in Dubai",
+    seoTitle: "Old Hospital Bed at Home in Dubai? How to Dispose of It",
+    metaDescription:
+      "How to dispose of an old hospital bed in Dubai: return it if rented, lower and unplug it safely, clean it, pass it on if sound, and plan the heavy lift out.",
+    excerpt:
+      "Check whether it is rented, lower and unplug it, clean it properly, pass it on if it is sound, and plan for a heavy frame that comes apart in sections.",
+    category: "Guides",
+    tags: ["Hospital Bed", "Home Care", "Mobility Equipment", "Bulky Items", "Dubai"],
+    coverImage: "/images/blog/old-wheelchair-disposal-dubai-hero.webp",
+    coverImageAlt:
+      "Two men in green uniforms checking a folding wheelchair in a bright apartment hallway, with a folding walking frame standing against the wall",
+    publishedAt: "2026-12-11",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Many home-care beds in Dubai are rented. Check the paperwork and ask the supplier to collect before arranging anything else.",
+      "Lower the bed fully, flatten it, unplug it and remove any backup battery before anyone starts taking it apart.",
+      "Clean and disinfect the frame and rails before it is passed on. A used pressure mattress or foam mattress that is stained goes for disposal.",
+      "Electric beds are heavy and come apart in sections; plan the stairs or service lift before the collection day.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of an old hospital bed in Dubai",
+        content: [
+          "To dispose of an old hospital bed in Dubai, first check whether it was rented or bought. A rented bed goes back to the supplier. A bed you own can be passed on if it works and is complete, or collected as a bulky item if not. Lower it, unplug it and remove any battery, clean it, then take it apart into its head end, foot end, base sections and rails for the carry out.",
+          "These beds usually arrive quickly, when a family member comes home from hospital or needs care at home. They tend to leave at a harder time: after a recovery, a move into other care, or a bereavement. There is no need to deal with it straight away. When you are ready, the steps below make it a straightforward job.",
+        ],
+        callout: {
+          title: "Check whether it is rented",
+          text: "Home healthcare suppliers often rent beds, air mattresses, hoists and overbed tables by the month. Find the agreement or invoice, and book the supplier's collection so the rent stops. Rented equipment should not be sold, donated or thrown away.",
+        },
+      },
+      {
+        heading: "Know what you are dealing with",
+        content: [
+          "Home-care beds come in a few common forms, and each one comes apart differently.",
+        ],
+        listItems: [
+          "Manual bed: height and backrest adjusted with a crank handle. Mostly steel, with no electrics.",
+          "Electric profiling bed: motors and actuators raise the bed and the back and knee sections, controlled by a handset. Some have a backup battery in the control box.",
+          "Side rails and bed extensions: removable rails, bumpers and length extensions that should travel with the bed.",
+          "Pressure-relief mattress: an air mattress with an electric pump, or a dense foam mattress. Handled separately from the frame.",
+          "Accessories: overbed tables, lifting poles, patient hoists and commodes. Some may be rented from a different supplier.",
+        ],
+      },
+      {
+        heading: "Make it safe before it comes apart",
+        content: [
+          "Use the handset to bring the bed to its lowest height and lay all sections flat, then unplug it. If the control box has a backup battery, disconnect it and keep it apart: our [battery disposal guide](/blog/how-to-dispose-of-batteries-and-small-electronics-dubai) explains where it goes. Lock the wheels, take off the side rails, then lift the mattress off.",
+          "Most profiling beds separate into a head end, a foot end and one or two base sections, joined with pins or bolts. Two people should take each section; the motors make some sections much heavier than they look. Bag the pins, bolts and the handset, and tape the bag to the frame. If you are also clearing a wheelchair, walking frame or commode, our guide to [wheelchairs and mobility aids](/blog/how-to-dispose-of-an-old-wheelchair-and-mobility-aids-in-dubai) covers those.",
+        ],
+        image: {
+          src: "/images/blog/wheelchair-mobility-aid-sorting-dubai.webp",
+          alt: "Worker in green overalls adjusting a folding wheelchair beside a walking frame, with a seat cushion, detached footrests, a tray of fixings and a separate black battery box laid out in front",
+        },
+      },
+      {
+        heading: "Clean it, then decide whether it can be reused",
+        content: [
+          "Wipe the frame, rails and handset with a disinfectant cleaner and let them dry before anyone else handles them. A working bed with all its parts and a handset in good order may be welcome to another family, a community group or a charity that supports home care; ask before you deliver it, as not every organisation can take medical equipment.",
+          "Mattresses are a separate decision. A foam or air mattress that is stained, torn or has been used for a long time should be disposed of, not passed on. Our [mattress disposal guide](/blog/how-to-dispose-of-an-old-mattress-in-dubai) covers the options. An air mattress pump is a small electrical item and goes to e-waste.",
+        ],
+      },
+      {
+        heading: "Plan the carry out of the home",
+        content: [
+          "Even in sections, a profiling bed is heavy and awkward. Measure the longest section and check it against the doorways, the stairs and the service lift; our guide to [checking whether furniture fits through doors and lifts](/blog/how-to-check-if-furniture-will-fit-through-doors-and-lifts-dubai) shows how. In villas in areas such as [Umm Suqeim](/areas/umm-suqeim) and [Arabian Ranches 2](/areas/arabian-ranches-2), the bed is often in a ground-floor room, which makes the carry easier; in apartments, book the service lift.",
+          "Our [bulky item collection](/services/bulky-item-removal-dubai) can dismantle and take the bed frame, mattress and accessories in one visit. If the room is being cleared at the same time, our [furniture collection team](/services/furniture-removal-dubai) can take the rest. [Send us a photo of the bed and tell us whether it is electric](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["bulky-item-removal-dubai", "furniture-removal-dubai"],
+    relatedAreas: ["umm-suqeim", "arabian-ranches-2"],
+  },
+  {
+    slug: "how-to-clear-out-an-office-kitchen-and-pantry-dubai",
+    title: "How to Clear Out an Office Kitchen and Pantry in Dubai",
+    seoTitle: "Clearing Out an Office Kitchen and Pantry in Dubai",
+    metaDescription:
+      "How to clear out an office kitchen and pantry in Dubai: give staff a deadline, empty the fridge, return leased machines and bottles, and pass on what works.",
+    excerpt:
+      "Give staff a deadline for their things, empty the fridge, return the leased coffee machine and water bottles, then reuse, donate or clear the rest.",
+    category: "Commercial & Office",
+    tags: ["Office Pantry", "Office Kitchen", "Office Clearance", "Appliances", "Dubai"],
+    coverImage: "/images/blog/restaurant-closure-asset-sorting-dubai.webp",
+    coverImageAlt:
+      "Stainless-steel kitchen with a microwave, espresso machine and blender on a counter, shelves of plates, cups and glasses, a wire cage of trays and a container of used oil on a tray by the open door",
+    publishedAt: "2026-12-11",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Announce a clear-out date a week ahead. Anything left in the fridge or cupboards after that date goes.",
+      "Coffee machines, water dispensers and their bottles are often leased or deposit-based: return them to the supplier.",
+      "Clean, working appliances, mugs and crockery can be reused elsewhere or donated; broken ones go for collection.",
+      "Keep cleaning chemicals sealed and upright, and never pour them down the pantry sink together.",
+    ],
+    sections: [
+      {
+        heading: "How to clear out an office kitchen and pantry in Dubai",
+        content: [
+          "To clear out an office kitchen and pantry in Dubai, tell staff a week ahead when it will happen, empty the fridge and cupboards on that date, and return any leased coffee machines, water dispensers and bottles to their suppliers. Then reuse or donate the working appliances and crockery, and have the broken items, old stock and packaging collected in one visit.",
+          "Office pantries collect more than any other shared space. There are three kettles, a microwave nobody cleans, a fridge with lunches from last month, a drawer of takeaway cutlery, empty water bottles stacked in the corner and a cupboard of mugs from old company events. Clearing it usually happens before a move, a refit or a deep clean, and it goes faster with a plan.",
+        ],
+        callout: {
+          title: "Give people a deadline, then keep to it",
+          text: "Send one message with the date and time, ask staff to label anything they want to keep, and say clearly that unlabelled food and containers will be thrown away on the day.",
+        },
+      },
+      {
+        heading: "Start with the fridge and food",
+        content: [
+          "On the agreed day, empty the fridge and freezer completely. Throw out unlabelled and out-of-date food, pour drinks into the sink, and bag food waste separately from recyclables. Clean the fridge and leave the door propped open if it is being switched off, so it does not grow mould.",
+          "Sealed, in-date snacks, tea, coffee and bottled water can be shared with staff or donated, depending on your office's policy. Our guide to [recycling household waste](/blog/how-to-recycle-household-waste-in-dubai) explains which packaging can be recycled, and the same rules apply to an office pantry.",
+        ],
+      },
+      {
+        heading: "Return what you do not own",
+        content: [
+          "Check the supplier contracts before anything leaves. Coffee machines, water dispensers, vending machines and sometimes the fridge are often leased or provided by a supplier, and large water bottles are usually deposit-based and collected by the water company. Ask each supplier to collect their equipment and bottles, and keep the collection note.",
+          "If your office owns the coffee machine or water dispenser, our guides to [old coffee machines](/blog/how-to-dispose-of-an-old-coffee-machine-in-dubai) and [old water dispensers](/blog/how-to-dispose-of-an-old-water-dispenser-in-dubai) explain how to clean, drain and pass them on.",
+        ],
+      },
+      {
+        heading: "Sort appliances, crockery and supplies",
+        content: ["What is left usually falls into a few groups."],
+        listItems: [
+          "Working appliances: kettles, microwaves, toasters and small fridges. Clean them and reuse them in another office, offer them to staff, or donate them.",
+          "Broken appliances: anything that does not work or has a damaged cable goes to e-waste or appliance recycling.",
+          "Crockery, glasses and cutlery: complete, clean sets donate easily. Chipped mugs and odd pieces go with general waste, wrapped if broken.",
+          "Disposable supplies: paper cups, plates and plastic cutlery that are still sealed can be used up or passed on.",
+          "Cleaning products: keep them sealed and upright, use them up where possible, and follow our guide to [household cleaning products](/blog/how-to-dispose-of-household-cleaning-products-dubai) for the rest.",
+        ],
+        image: {
+          src: "/images/blog/donate-old-appliances-dubai-hero.webp",
+          alt: "Man in a white shirt resting his hand on a microwave while a worker in a green cap and polo shirt takes notes on a clipboard, beside a stand mixer, a vacuum cleaner and a washing machine in a bright apartment",
+        },
+      },
+      {
+        heading: "Plan the collection with the building",
+        content: [
+          "In office towers in areas such as [Business Bay](/areas/business-bay) and [Dubai Silicon Oasis](/areas/dubai-silicon-oasis), the building usually needs notice for any furniture or appliance removal, a service-lift booking and a loading bay slot, often outside working hours. Ask the facility management team what they require a few days ahead.",
+          "If the whole office is being cleared or refitted, the pantry is one room in a bigger job; our guide to [clearing an office while staff work](/blog/how-to-clear-an-office-while-staff-work-dubai) explains how to do it in stages.",
+        ],
+      },
+      {
+        heading: "Book the pantry clear-out",
+        content: [
+          "Our [office clearance team](/services/office-cleanout-dubai) can take the broken appliances, old furniture and boxes from the pantry, with working items set aside for donation. If it is mainly a fridge, microwave and a dispenser your office owns, our [appliance collection team](/services/appliance-removal-dubai) is the simpler booking.",
+          "[Send us photos of the pantry and the building's access rules](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["office-cleanout-dubai", "appliance-removal-dubai"],
+    relatedAreas: ["business-bay", "dubai-silicon-oasis"],
+  },
+  {
     slug: "how-to-combine-two-households-when-moving-in-together-dubai",
     title: "How to Combine Two Households When Moving In Together in Dubai",
     seoTitle: "Combining Two Households When Moving In Together in Dubai",
@@ -7022,7 +7261,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "Photograph the apparent source, water line, every affected wall and floor, and groups of belongings in place. Then record individual high-value items, model or serial labels and visible swelling, staining or corrosion. Make a simple inventory with keep-for-assessment, drying and disposal-pending columns.",
           "Contact the landlord, property manager and insurer through their stated channels. Ask what immediate mitigation they expect, whether a surveyor must inspect, which invoices and photographs to retain, and whether damaged items must remain available. Do not promise that a clearance receipt proves cause, value or insurance coverage; it proves only the collection scope provided.",
-          "Save leak reports, maintenance messages, dated photographs and restoration or collection documents together. Keep landlord-owned furniture and appliances on a separate list until the owner authorises the next step in writing.",
+          "Save leak reports, maintenance messages, dated photographs and restoration or collection documents together. Keep landlord-owned furniture and appliances on a separate list until the owner authorises the next step in writing. If the damage came from a fire rather than a leak, our guide to [fire and smoke damaged items](/blog/what-to-do-with-fire-and-smoke-damaged-items-dubai) covers what to keep, clean or remove.",
         ],
       },
       {
@@ -9322,7 +9561,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Preserve dignity, consent and useful accessories",
         content: [
-          "Do not clear mobility equipment merely because it appears unused. Ask the person who uses it, or the appropriate family member or care provider, and keep the conversation separate from an ordinary room declutter. A spare chair may be essential while another is repaired.",
+          "Do not clear mobility equipment merely because it appears unused. Ask the person who uses it, or the appropriate family member or care provider, and keep the conversation separate from an ordinary room declutter. A spare chair may be essential while another is repaired. A home-care bed raises the same ownership and rental questions; our [hospital bed disposal guide](/blog/how-to-dispose-of-an-old-hospital-bed-dubai) covers lowering, dismantling and moving it.",
           "Gather the footrests, cushion, headrest, charger, lap belt, anti-tip wheels, tray and tool kit that belong to the device. Photograph the model and serial labels for the supplier or recipient, but do not post a former user's personal documents or medical information in a public listing.",
           "Walking frames, crutches and canes should remain paired and set to a safe neutral position for transport. Do not promise that an aid will fit another person; individual setup and clinical suitability are matters for the recipient and an appropriate professional.",
         ],
@@ -10859,7 +11098,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "If your coffee maker is still in good operating condition and was simply replaced during a kitchen upgrade, do not send it for scrap. Working pod machines and filter coffee makers are warmly welcomed by local charity collection drives, community support organizations, and maintenance staff accommodations.",
           "Several premium espresso machine retailers in Dubai operate trade-in programs, providing credit towards new equipment while ensuring older machines are refurbished or systematically harvested for spare parts. When machines are permanently burnt out or mechanically defective, however, they enter the formal electronic waste stream.",
-          "Residential high-rise buildings in [Downtown Dubai](/areas/downtown-dubai) and [Business Bay](/areas/business-bay) prohibit leaving small electrical appliances in communal waste chute rooms. Grouping your decommissioned machine with other small appliances makes disposal straightforward.",
+          "Residential high-rise buildings in [Downtown Dubai](/areas/downtown-dubai) and [Business Bay](/areas/business-bay) prohibit leaving small electrical appliances in communal waste chute rooms. Grouping your decommissioned machine with other small appliances makes disposal straightforward. If the machine is one of several items in a shared office pantry, our guide to [clearing out an office kitchen and pantry](/blog/how-to-clear-out-an-office-kitchen-and-pantry-dubai) covers leased machines, water bottles and the fridge.",
         ],
         image: {
           src: "/images/blog/secure-electronics-recycling-dubai.webp",

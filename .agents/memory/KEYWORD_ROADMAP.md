@@ -1,6 +1,6 @@
 # Keyword Roadmap Status
 
-Last synchronized: **2026-12-10**
+Last synchronized: **2026-12-11**
 
 The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `keywords.md`; publication ownership is logged in `ARTICLE_REGISTRY.md`.
 
@@ -117,15 +117,18 @@ The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `
 |      100 |  34 | 10/12/2026   | `how to combine two households when moving in together in dubai`   | `/blog/how-to-combine-two-households-when-moving-in-together-dubai`         | `/services/junk-removal-dubai`          | Floor plan first, one of each duplicate, sale deadlines, two tenancy handovers         | Written |
 |      101 |  34 | 10/12/2026   | `how to dispose of an old artificial christmas tree and decorations in dubai` | `/blog/how-to-dispose-of-an-old-artificial-christmas-tree-and-decorations-dubai` | `/services/bulky-item-removal-dubai` | Rehoming, lights as e-waste, what recycles, storage heat, bulky collection | Written |
 |      102 |  34 | 10/12/2026   | `how to clear an office storeroom in dubai`                         | `/blog/how-to-clear-an-office-storeroom-dubai`                              | `/services/office-cleanout-dubai`       | Claim deadlines, records retention, data on old IT, sorting routes, building access    | Written |
+|      103 |  35 | 11/12/2026   | `what to do with fire and smoke damaged items in dubai`             | `/blog/what-to-do-with-fire-and-smoke-damaged-items-dubai`                  | `/services/junk-removal-dubai`          | All-clear first, record for the insurer, what goes vs what cleans, debris handling     | Written |
+|      104 |  35 | 11/12/2026   | `how to dispose of an old hospital bed in dubai`                    | `/blog/how-to-dispose-of-an-old-hospital-bed-dubai`                         | `/services/bulky-item-removal-dubai`    | Rented or owned, lower/unplug/battery, cleaning and reuse, heavy sections              | Written |
+|      105 |  35 | 11/12/2026   | `how to clear out an office kitchen and pantry in dubai`            | `/blog/how-to-clear-out-an-office-kitchen-and-pantry-dubai`                 | `/services/office-cleanout-dubai`       | Staff deadline, fridge, leased machines and bottles, sorting, building access          | Written |
 
 ## Progress
 
 - Roadmap total: **30 articles**
 - Roadmap published: **30 (100%)**
 - Roadmap remaining: **0 (0%)**
-- Supplemental approved articles published: **169**
-- Total published articles: **256**
-- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions rows 94–96 added 2026-12-08 as Day 32 extensions rows 97–99 added 2026-12-09 as Day 33 extensions and rows 100–102 added 2026-12-10 as Day 34 extensions, each after the §16 overlap check)
+- Supplemental approved articles published: **172**
+- Total published articles: **259**
+- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions rows 94–96 added 2026-12-08 as Day 32 extensions rows 97–99 added 2026-12-09 as Day 33 extensions rows 100–102 added 2026-12-10 as Day 34 extensions and rows 103–105 added 2026-12-11 as Day 35 extensions, each after the §16 overlap check)
 - Phase 3: **100% (6/6)**
 - Phase 4: **100% (9/9)**
 - Phase 5: **100% (8/8)**

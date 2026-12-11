@@ -226,6 +226,9 @@ _Objective: Support the homepage and every service page with long-tail informati
 | 129 | `how-to-combine-two-households-when-moving-in-together-dubai`         | `how to combine two households when moving in together in dubai`    | `/services/junk-removal-dubai`          | 10/12/2026 |
 | 130 | `how-to-dispose-of-an-old-artificial-christmas-tree-and-decorations-dubai` | `how to dispose of an old artificial christmas tree and decorations in dubai` | `/services/bulky-item-removal-dubai` | 10/12/2026 |
 | 131 | `how-to-clear-an-office-storeroom-dubai`                              | `how to clear an office storeroom in dubai`                         | `/services/office-cleanout-dubai`       | 10/12/2026 |
+| 132 | `what-to-do-with-fire-and-smoke-damaged-items-dubai`                  | `what to do with fire and smoke damaged items in dubai`             | `/services/junk-removal-dubai`          | 11/12/2026 |
+| 133 | `how-to-dispose-of-an-old-hospital-bed-dubai`                         | `how to dispose of an old hospital bed in dubai`                    | `/services/bulky-item-removal-dubai`    | 11/12/2026 |
+| 134 | `how-to-clear-out-an-office-kitchen-and-pantry-dubai`                 | `how to clear out an office kitchen and pantry in dubai`            | `/services/office-cleanout-dubai`       | 11/12/2026 |
 
 ---
 
@@ -241,12 +244,13 @@ _Objective: Support the homepage and every service page with long-tail informati
 
 ---
 
-## 4. Publication Progress (Updated 2026-12-10)
+## 4. Publication Progress (Updated 2026-12-11)
 
 - Published roadmap articles: **30 / 30 (complete)**
-- Published supplemental approved articles: **169**
-- Total published blog articles: **256**
-- Phase 7 service-support queue: **90 / 90 written**, plus 2 Day 31, 3 Day 32, 3 Day 33 and 3 Day 34 extensions
+- Published supplemental approved articles: **172**
+- Total published blog articles: **259**
+- Phase 7 service-support queue: **90 / 90 written**, plus 2 Day 31, 3 Day 32, 3 Day 33, 3 Day 34 and 3 Day 35 extensions
+- Published on 2026-12-11: **3**
 - Published on 2026-12-10: **3**
 - Published on 2026-12-09: **3**
 - Published on 2026-12-08: **3**
