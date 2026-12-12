@@ -229,6 +229,9 @@ _Objective: Support the homepage and every service page with long-tail informati
 | 132 | `what-to-do-with-fire-and-smoke-damaged-items-dubai`                  | `what to do with fire and smoke damaged items in dubai`             | `/services/junk-removal-dubai`          | 11/12/2026 |
 | 133 | `how-to-dispose-of-an-old-hospital-bed-dubai`                         | `how to dispose of an old hospital bed in dubai`                    | `/services/bulky-item-removal-dubai`    | 11/12/2026 |
 | 134 | `how-to-clear-out-an-office-kitchen-and-pantry-dubai`                 | `how to clear out an office kitchen and pantry in dubai`            | `/services/office-cleanout-dubai`       | 11/12/2026 |
+| 135 | `how-to-dispose-of-an-old-electric-heater-dubai`                      | `how to dispose of an old electric heater in dubai`                 | `/services/appliance-removal-dubai`     | 12/12/2026 |
+| 136 | `how-to-remove-an-old-outdoor-kitchen-and-bbq-island-dubai`           | `how to remove an old outdoor kitchen and bbq island in dubai`      | `/services/villa-clearance-dubai`       | 12/12/2026 |
+| 137 | `how-to-clear-out-an-office-server-room-dubai`                        | `how to clear out an office server room in dubai`                   | `/services/office-cleanout-dubai`       | 12/12/2026 |
 
 ---
 
@@ -244,12 +247,13 @@ _Objective: Support the homepage and every service page with long-tail informati
 
 ---
 
-## 4. Publication Progress (Updated 2026-12-11)
+## 4. Publication Progress (Updated 2026-12-12)
 
 - Published roadmap articles: **30 / 30 (complete)**
-- Published supplemental approved articles: **172**
-- Total published blog articles: **259**
-- Phase 7 service-support queue: **90 / 90 written**, plus 2 Day 31, 3 Day 32, 3 Day 33, 3 Day 34 and 3 Day 35 extensions
+- Published supplemental approved articles: **175**
+- Total published blog articles: **262**
+- Phase 7 service-support queue: **90 / 90 written**, plus 2 Day 31, 3 Day 32, 3 Day 33, 3 Day 34, 3 Day 35 and 3 Day 36 extensions
+- Published on 2026-12-12: **3**
 - Published on 2026-12-11: **3**
 - Published on 2026-12-10: **3**
 - Published on 2026-12-09: **3**

@@ -1,6 +1,6 @@
 # Keyword Roadmap Status
 
-Last synchronized: **2026-12-11**
+Last synchronized: **2026-12-12**
 
 The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `keywords.md`; publication ownership is logged in `ARTICLE_REGISTRY.md`.
 
@@ -120,15 +120,18 @@ The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `
 |      103 |  35 | 11/12/2026   | `what to do with fire and smoke damaged items in dubai`             | `/blog/what-to-do-with-fire-and-smoke-damaged-items-dubai`                  | `/services/junk-removal-dubai`          | All-clear first, record for the insurer, what goes vs what cleans, debris handling     | Written |
 |      104 |  35 | 11/12/2026   | `how to dispose of an old hospital bed in dubai`                    | `/blog/how-to-dispose-of-an-old-hospital-bed-dubai`                         | `/services/bulky-item-removal-dubai`    | Rented or owned, lower/unplug/battery, cleaning and reuse, heavy sections              | Written |
 |      105 |  35 | 11/12/2026   | `how to clear out an office kitchen and pantry in dubai`            | `/blog/how-to-clear-out-an-office-kitchen-and-pantry-dubai`                 | `/services/office-cleanout-dubai`       | Staff deadline, fridge, leased machines and bottles, sorting, building access          | Written |
+|      106 |  36 | 12/12/2026   | `how to dispose of an old electric heater in dubai`                 | `/blog/how-to-dispose-of-an-old-electric-heater-dubai`                      | `/services/appliance-removal-dubai`     | Heater types, safety check, sealed oil radiators, rehoming in season, storage          | Written |
+|      107 |  36 | 12/12/2026   | `how to remove an old outdoor kitchen and bbq island in dubai`      | `/blog/how-to-remove-an-old-outdoor-kitchen-and-bbq-island-dubai`           | `/services/villa-clearance-dubai`       | Ownership and community approval, gas/water/power, appliances and stone top, rubble    | Written |
+|      108 |  36 | 12/12/2026   | `how to clear out an office server room in dubai`                   | `/blog/how-to-clear-out-an-office-server-room-dubai`                        | `/services/office-cleanout-dubai`       | IT release, drives and records, provider returns, UPS batteries, building systems, racks | Written |
 
 ## Progress
 
 - Roadmap total: **30 articles**
 - Roadmap published: **30 (100%)**
 - Roadmap remaining: **0 (0%)**
-- Supplemental approved articles published: **172**
-- Total published articles: **259**
-- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions rows 94–96 added 2026-12-08 as Day 32 extensions rows 97–99 added 2026-12-09 as Day 33 extensions rows 100–102 added 2026-12-10 as Day 34 extensions and rows 103–105 added 2026-12-11 as Day 35 extensions, each after the §16 overlap check)
+- Supplemental approved articles published: **175**
+- Total published articles: **262**
+- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions rows 94–96 added 2026-12-08 as Day 32 extensions rows 97–99 added 2026-12-09 as Day 33 extensions rows 100–102 added 2026-12-10 as Day 34 extensions rows 103–105 added 2026-12-11 as Day 35 extensions and rows 106–108 added 2026-12-12 as Day 36 extensions, each after the §16 overlap check)
 - Phase 3: **100% (6/6)**
 - Phase 4: **100% (9/9)**
 - Phase 5: **100% (8/8)**

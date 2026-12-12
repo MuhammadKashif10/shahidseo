@@ -50,6 +50,241 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-dispose-of-an-old-electric-heater-dubai",
+    title: "How to Dispose of an Old Electric Heater in Dubai",
+    seoTitle: "Old Electric Heater in Dubai? How to Dispose of It Safely",
+    metaDescription:
+      "How to dispose of an old electric heater in Dubai: check it for damage, never drain an oil-filled radiator, pass on safe ones and recycle the rest properly.",
+    excerpt:
+      "Check the cable and plug, never open an oil-filled radiator, pass on heaters that are safe, and send the rest to appliance recycling instead of the bin room.",
+    category: "Guides",
+    tags: ["Electric Heater", "Oil Radiator", "Small Appliances", "E-Waste", "Dubai"],
+    coverImage: "/images/blog/old-appliance-disposal-routes-dubai-hero.webp",
+    coverImageAlt:
+      "Two workers in high-visibility vests sorting a fridge, washing machine, microwave, fan, kettle, television and laptop into crates on a loading area, with a truck being loaded behind them",
+    publishedAt: "2026-12-12",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "A heater with a scorched plug, a damaged cable, a broken tip-over switch or a burning smell should not be used again or passed on.",
+      "Oil-filled radiators are sealed. Do not drain, cut or puncture them; they are recycled whole.",
+      "Halogen and quartz heaters have fragile glass tubes. Keep the guard on and wrap the heater before it travels.",
+      "Working heaters are easiest to rehome in late autumn, when people start looking for them.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of an old electric heater in Dubai",
+        content: [
+          "To dispose of an old electric heater in Dubai, unplug it, let it cool, and check the cable, plug and casing. A clean, working heater with its safety features intact can be sold or given away. A damaged or faulty heater goes to appliance or e-waste recycling as a whole unit; it should not go into the building's general bins or recycling bins.",
+          "Dubai winters are short, but evenings from December to February are cool enough that many homes keep a heater for a bedroom, a home office or the majlis. Because they are used for a few weeks a year and stored for the rest, heaters tend to pile up: an oil radiator from one winter, a fan heater from the next and a halogen heater from a previous tenant, all at the back of a storeroom.",
+        ],
+        callout: {
+          title: "Check it before you store it",
+          text: "If a heater tripped the power, smelled of burning or made a clicking noise last winter, do not put it back in the cupboard for next year. Retire it now while you remember.",
+        },
+      },
+      {
+        heading: "Know which type you have",
+        content: ["Each type is built differently, which changes how it should be handled."],
+        listItems: [
+          "Oil-filled radiator: a sealed metal body with oil inside, on wheels. Heavy and slow to cool, but simple to recycle as long as it stays sealed.",
+          "Fan or ceramic heater: a small plastic or metal box with a fan and a heating element. Light, and handled like other small appliances.",
+          "Halogen or quartz heater: glowing glass tubes behind a guard. The tubes break easily, so the heater needs wrapping.",
+          "Infrared or panel heater: a flat panel, sometimes wall-mounted. If it is fixed to the wall in a rental, check whether it belongs to the landlord.",
+          "Convector heater: a slim metal case with a thermostat, usually freestanding on feet.",
+        ],
+      },
+      {
+        heading: "Make it safe before it goes",
+        content: [
+          "Unplug the heater and leave it to cool completely; an oil radiator can stay hot for a long time after it is switched off. Wipe off dust, wrap the cable around the body or tape it down so nobody trips on it, and fit any loose feet or wheels back on or bag them with the heater.",
+          "Never drain or open an oil-filled radiator. The oil is sealed in at the factory, and cutting the body releases it onto floors, the vehicle and the recycling line. Keep it upright and whole. For halogen and quartz heaters, leave the front guard in place and wrap the front in cardboard or a towel so the tubes cannot crack in transit.",
+        ],
+        image: {
+          src: "/images/blog/portable-lamp-material-sorting-dubai.webp",
+          alt: "Worker in gloves examining a brass lamp fitting at a workbench, with a lampshade, a glass globe, a ceramic lamp base, brass tubes, a cable with a switch and plug, a boxed bulb and a tray of small fixings laid out separately",
+        },
+      },
+      {
+        heading: "Can someone else use it?",
+        content: [
+          "A heater is worth passing on only if it works properly and every safety feature works: the thermostat, the tip-over switch on fan and halogen heaters, the guard and the cable. Test it under supervision, look at the plug for scorch marks, and include the manual if you still have it. Offer it in October or November, when people are getting ready for winter; one offered in February usually waits until the following year.",
+          "If you are replacing it with a new heater, ask whether the retailer will take the old one away; our guide to [appliance trade-in options](/blog/appliance-trade-in-options-dubai) explains what to ask. Anything damaged, unsafe or very old goes for recycling, as set out in our guide on [where to recycle and dispose of appliances](/blog/where-to-recycle-and-dispose-appliances-in-dubai).",
+        ],
+      },
+      {
+        heading: "Store the ones you keep, clear the ones you do not",
+        content: [
+          "Keep a heater you are using next winter in its box or a bag, indoors and away from moisture. In towers and townhouses in areas such as [Town Square](/areas/town-square) and [Remraam](/areas/remraam), storerooms and balcony cupboards collect old heaters, fans and air coolers together; our guide to [standing fans and air coolers](/blog/how-to-dispose-of-an-old-standing-fan-and-air-cooler-in-dubai) covers the summer half of that cupboard.",
+          "Do not leave old heaters beside the building bins. Our [appliance collection team](/services/appliance-removal-dubai) can take heaters, fans and other small appliances in one visit and route them to recycling, and our [household junk collection team](/services/junk-removal-dubai) can clear the rest of the storeroom at the same time. [Send us a photo of what needs to go](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["appliance-removal-dubai", "junk-removal-dubai"],
+    relatedAreas: ["town-square", "remraam"],
+  },
+  {
+    slug: "how-to-remove-an-old-outdoor-kitchen-and-bbq-island-dubai",
+    title: "How to Remove an Old Outdoor Kitchen and BBQ Island in Dubai",
+    seoTitle: "Removing an Old Outdoor Kitchen or BBQ Island in Dubai",
+    metaDescription:
+      "How to remove an old outdoor kitchen or BBQ island in Dubai: get approval, disconnect gas, water and power, lift the stone top, then clear the blockwork.",
+    excerpt:
+      "Get the owner's and community's approval, have the gas, water and power disconnected, take out the appliances and stone top, then clear the blockwork.",
+    category: "Moving & Clearance",
+    tags: ["Outdoor Kitchen", "BBQ Island", "Villa Garden", "Renovation Waste", "Dubai"],
+    coverImage: "/images/site/renovation-tile-and-mortar-debris.webp",
+    coverImageAlt:
+      "Terracotta floor tiles beside a whitewashed wall with broken mortar, a hammer, a bucket of mixed mortar, a scraper and a black watering can on the ground",
+    publishedAt: "2026-12-12",
+    readingTime: "7 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "An outdoor kitchen is usually a fixture. In a rental it belongs to the landlord, and many communities require approval before garden works.",
+      "Have a qualified technician disconnect and cap the gas, and a plumber and electrician deal with the water and power, before demolition starts.",
+      "Remove the grill, fridge and sink first, then lift the stone worktop whole with enough people; it is heavier than it looks.",
+      "The blockwork and tiles are construction waste, which needs a different route from garden waste.",
+    ],
+    sections: [
+      {
+        heading: "How to remove an old outdoor kitchen or BBQ island in Dubai",
+        content: [
+          "To remove an old outdoor kitchen or BBQ island in Dubai, confirm that you are allowed to, have the gas, water and electricity disconnected by qualified trades, and take out the built-in grill, fridge and sink. Then lift off the stone or tiled worktop, break down the blockwork base, and clear the rubble through a construction-waste route, separately from any garden waste.",
+          "Many Dubai villas have a built-in BBQ counter on the terrace, added by the developer, a previous owner or a landscaping company. Years of sun and grease take their toll: the grill rusts, the tiles crack, the cupboard doors swell and the outdoor fridge stops working. At that point the choice is to refurbish it or take it out and reclaim the terrace.",
+        ],
+        callout: {
+          title: "This is a demolition job, not a collection",
+          text: "Removing a built-in outdoor kitchen involves services and masonry. Plan it like small building works: approvals, a contractor for the services and demolition, and a separate collection for what comes out.",
+        },
+      },
+      {
+        heading: "Check who owns it and what approvals you need",
+        content: [
+          "A built-in outdoor kitchen is normally part of the property. If you rent, it belongs to the landlord, and you need written agreement before removing or altering it; our guide to [what to remove before a rental handover](/blog/what-to-remove-before-rental-handover-dubai) explains the difference between fixtures and belongings.",
+          "If you own the villa, check your community's rules. Many master communities in Dubai ask owners to apply for approval or a no-objection certificate before structural or landscaping works, and set working hours and contractor access rules. In communities such as [Palm Jumeirah](/areas/palm-jumeirah) and [Emirates Hills](/areas/emirates-hills), ask community management what is needed before booking anyone.",
+        ],
+      },
+      {
+        heading: "Disconnect gas, water and power first",
+        content: [
+          "Most built-in grills run on an LPG cylinder in the cupboard below or on a piped gas supply. Close the valve, then have a qualified gas technician disconnect the grill and cap the supply. Cylinders go back to the gas supplier, as explained in our [gas cylinder disposal guide](/blog/how-to-dispose-of-gas-cylinders-in-dubai). Never cut a gas pipe.",
+          "An outdoor sink needs a plumber to isolate and cap the water supply and drain. Outdoor sockets, lighting and a built-in fridge need an electrician to isolate the circuit and make the cable ends safe. Only once all three are confirmed safe should anyone start lifting or breaking anything.",
+        ],
+      },
+      {
+        heading: "Take out the appliances and the worktop",
+        content: [
+          "Remove the built-in units first: the grill or burner unit, side burners, outdoor fridge, sink and any cupboard doors and drawers. A working stainless-steel grill may be reusable; otherwise our guide to [disposing of an old BBQ grill](/blog/how-to-dispose-of-an-old-bbq-grill-in-dubai) covers the metals. An outdoor fridge follows the same route as any fridge, set out in our [fridge disposal guide](/blog/how-to-dispose-of-an-old-fridge-in-dubai).",
+          "The worktop is usually granite, marble, quartz or tiled concrete. Stone tops are heavy for their size and crack along any cut-out, so cut the sealant, lift the top with enough people and carry it on edge, never flat. A sound slab can sometimes be reused; our guide to [marble and stone tabletops](/blog/how-to-dispose-of-old-marble-and-stone-tabletops-dubai) explains the options.",
+        ],
+        image: {
+          src: "/images/blog/kitchen-cabinet-material-sorting-dubai.webp",
+          alt: "Worker stacking white cabinet panels on pallets beside bundled timber, crates of hinges and drawer runners, and a wrapped marble worktop on an A-frame trolley next to a truck",
+        },
+      },
+      {
+        heading: "Break down the base and clear the rubble",
+        content: [
+          "The base is usually concrete blockwork clad with tiles, stone or render. Breaking it down creates dust, noise and heavy rubble, so it is best done by a contractor with the right tools, during the community's permitted hours, with the terrace and nearby pool or planting protected.",
+          "Rubble, tiles and cement are construction and demolition waste. Keep them separate from plants and soil, and bag or crate them in containers that can be lifted safely. Our guide to [construction and renovation waste removal](/blog/construction-and-renovation-waste-removal-dubai) explains how this kind of waste is handled, and the [paving and garden stones guide](/blog/how-to-dispose-of-old-paving-and-garden-stones-dubai) covers dense hard-landscaping loads.",
+        ],
+      },
+      {
+        heading: "Book the collection for what comes out",
+        content: [
+          "Our [villa clearance team](/services/villa-clearance-dubai) can collect the old grill, fridge, cupboard doors, worktop and bagged rubble once the services have been disconnected and the base has been broken down, and our [bulky item collection](/services/bulky-item-removal-dubai) can take a heavy stone top or grill on its own. If you are clearing the rest of the terrace at the same time, mention the garden furniture and planters too.",
+          "[Send us photos of the outdoor kitchen, the worktop material and the route to the road](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["villa-clearance-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["palm-jumeirah", "emirates-hills"],
+  },
+  {
+    slug: "how-to-clear-out-an-office-server-room-dubai",
+    title: "How to Clear Out an Office Server Room in Dubai",
+    seoTitle: "How to Clear Out an Office Server or Comms Room in Dubai",
+    metaDescription:
+      "How to clear out an office server room in Dubai: let IT decommission it, destroy the data, return leased kit, separate UPS batteries and plan the heavy racks.",
+    excerpt:
+      "Let IT decommission it, deal with every drive, return what is leased, separate the UPS batteries, leave building systems alone, then plan for heavy racks.",
+    category: "Commercial & Office",
+    tags: ["Server Room", "IT Equipment", "E-Waste", "Office Clearance", "Dubai"],
+    coverImage: "/images/blog/cctv-security-system-electronics-sorting-dubai.webp",
+    coverImageAlt:
+      "Worker in green overalls writing on a clipboard at a steel workbench covered with security cameras, a network video recorder, circuit boards, mounting brackets, coiled cables, power adapters and an open case of hard drives",
+    publishedAt: "2026-12-12",
+    readingTime: "7 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Nothing in a server room is unplugged or moved until IT has decommissioned it and confirmed in writing that it is released.",
+      "Every drive is data: servers, storage, backup units, recorders and some switches and printers. Wipe or destroy them, and keep a record.",
+      "Telecom routers, leased servers and some firewalls belong to the provider. Return them, do not dispose of them.",
+      "UPS batteries are hazardous and heavy. They are separated, kept upright and routed to battery recycling.",
+    ],
+    sections: [
+      {
+        heading: "How to clear out an office server room in Dubai",
+        content: [
+          "To clear out an office server room in Dubai, let IT decommission and release each system first, then destroy or wipe every drive and record it, return leased and provider-owned equipment, and separate the UPS batteries. Leave the building's own systems, such as fire suppression and cooling, to the landlord. Only then remove the servers, racks and cabling, with the heavy items planned around the building's lift and loading bay.",
+          "Server and comms rooms are cleared when an office moves to the cloud, downsizes, relocates or closes. They look small, but they hold the company's most sensitive data, some of its heaviest objects and a few items that are hazardous to handle. They are the one room in an office clearance where doing things in the wrong order causes real problems.",
+        ],
+        callout: {
+          title: "IT releases, the crew removes",
+          text: "A clearance crew should never decide whether a device is still in use. Each item needs to be released by IT on a written list before it is touched.",
+        },
+      },
+      {
+        heading: "Decommission before anything moves",
+        content: [
+          "IT should migrate or shut down each service, power down the equipment in order and label everything that is released. A simple inventory with the device, serial number, owner, data status and outcome (return, reuse, sell, recycle) is enough. Photograph the racks before anything comes out, so there is a record of what was there.",
+          "Check the room for anything that still serves the rest of the building or office: a switch feeding the access control, a recorder for the CCTV, or a telecom line for the alarm. Those stay until their replacement is working. Our guide to [old CCTV and security cameras](/blog/how-to-dispose-of-old-cctv-and-security-cameras-in-dubai) covers recorders and cameras once they are released.",
+        ],
+      },
+      {
+        heading: "Deal with every drive and record it",
+        content: [
+          "Servers, storage arrays, backup units, network video recorders and many printers contain drives. Each one should be wiped with suitable software or physically destroyed, and the serial numbers recorded against the inventory. If a specialist destroys the drives, ask for a written record of what was destroyed. Our [computer and laptop disposal guide](/blog/how-to-dispose-of-old-computers-and-laptops-in-dubai) explains the options for wiping and destruction.",
+          "Do not let drives travel loose with general equipment. Keep them in a locked case or sealed box until they are destroyed or handed to the agreed specialist.",
+        ],
+        image: {
+          src: "/images/blog/router-modem-electronics-sorting-dubai.webp",
+          alt: "Worker in safety glasses scanning a white router at a workbench, with trays of routers, circuit boards, network ports, cooling fans, power adapters, antennas and blue and grey network cables sorted separately",
+        },
+      },
+      {
+        heading: "Return what is not yours, separate what is hazardous",
+        content: [
+          "Routers and modems supplied by the telecom provider, leased servers, managed firewalls and rented UPS units usually have to go back to their owners. Contact each provider, book the return and keep the receipt; our guide to [old routers and modems](/blog/how-to-dispose-of-old-routers-and-modems-in-dubai) explains how to tell provider equipment from your own.",
+          "UPS units contain large batteries, usually sealed lead-acid or lithium, which are heavy and hazardous if damaged. IT or the supplier should disconnect them; keep them upright and separate from the rest of the load, and route them to battery recycling as set out in our [battery disposal guide](/blog/how-to-dispose-of-batteries-and-small-electronics-dubai). Anything swollen, leaking or hot needs specialist handling.",
+        ],
+      },
+      {
+        heading: "Leave building systems to the landlord",
+        content: [
+          "Fire suppression systems, dedicated air-conditioning units, raised floors and the room's electrical distribution are usually part of the building or the fit-out, not loose equipment. Do not disconnect, move or remove them without the landlord's and facility management's instructions. Whether they stay or go at the end of a lease is a reinstatement question, covered in our guide to [office reinstatement and make good](/blog/office-reinstatement-and-make-good-dubai).",
+          "The same applies to cabling in ceilings, floors and walls. Loose patch cables and cable managers can go with the equipment; structured cabling is removed only if the lease requires it.",
+        ],
+      },
+      {
+        heading: "Plan the racks and the route",
+        content: [
+          "Empty racks are tall and heavy, and full ones far more so. Remove all equipment, shelves and side panels first, unbolt the rack from the floor and any neighbouring racks, and move it upright on a suitable trolley with at least two people. Measure the rack against the service lift and doors before the day.",
+          "In office towers in areas such as [Jumeirah Lake Towers](/areas/jumeirah-lake-towers) and [Dubai Production City](/areas/dubai-production-city), facility management usually needs a work permit, a loading bay slot and a service-lift booking, often outside working hours. If the server room is part of a full closure, our guide to [clearing out an office when a company closes](/blog/how-to-clear-out-an-office-when-a-company-closes-dubai) covers the wider sequence.",
+        ],
+      },
+      {
+        heading: "Book the server room clearance",
+        content: [
+          "Our [office clearance team](/services/office-cleanout-dubai) can collect released servers, racks, network equipment and cabling once IT has signed off and the drives have been dealt with, and route them to e-waste recycling. Heavy empty racks and cabinets on their own can go with our [bulky item collection](/services/bulky-item-removal-dubai).",
+          "[Send us the released inventory, photos of the room and the building's access rules](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["office-cleanout-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["jumeirah-lake-towers", "dubai-production-city"],
+  },
+  {
     slug: "what-to-do-with-fire-and-smoke-damaged-items-dubai",
     title: "What to Do With Fire and Smoke Damaged Items in Dubai",
     seoTitle: "Fire and Smoke Damaged Items in Dubai: What to Do Next",
@@ -8834,7 +9069,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Keep move-out collections organised",
         content: [
-          "In [Business Bay](/areas/business-bay), do the ownership and reset checks before the service-lift booking; a clearance crew cannot decide which live provider box belongs to the building. In [Dubai Internet City](/areas/dubai-internet-city), offices should have their IT administrator inventory networking equipment and approve serial-numbered assets before any collection.",
+          "In [Business Bay](/areas/business-bay), do the ownership and reset checks before the service-lift booking; a clearance crew cannot decide which live provider box belongs to the building. In [Dubai Internet City](/areas/dubai-internet-city), offices should have their IT administrator inventory networking equipment and approve serial-numbered assets before any collection. For a whole office comms room, our guide to [clearing out an office server room](/blog/how-to-clear-out-an-office-server-room-dubai) covers decommissioning, drives and UPS batteries.",
           "Our [appliance and electronics collection team](/services/appliance-removal-dubai) can take confirmed customer-owned networking equipment with other e-waste. For an office refresh involving racks, chairs and boxed equipment, the [office-clearance service](/services/office-cleanout-dubai) can work from an approved asset list.",
           "[Send us a photo of the equipment after provider-owned items are separated](/contact), with the quantity, access details and any damaged batteries. We will confirm the collection scope and provide a fixed quote.",
         ],
@@ -11025,7 +11260,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "At accredited UAE electrical waste and scrap reclamation facilities, discarded standing fans and air coolers are broken down into distinct circular material streams. Electric motors are removed from their plastic housings and sheared open on hydraulic workbenches to extract high-purity copper stator windings, diverting heavy non-ferrous metals from landfills as detailed in our [scrap metal recycling guide](/blog/how-to-dispose-of-scrap-metal-in-dubai).",
           "Telescoping steel extension tubes, base weight retaining plates, and wire blade cages are routed into structural ferrous metal recycling. The outer plastic shells—manufactured from impact-resistant polypropylene (PP) or ABS polymers—are mechanically chipped, washed, and pelletized for conversion into industrial utility containers.",
-          "For related home cooling and climate equipment clear-outs, see our specialized [air purifier and dehumidifier disposal guide](/blog/how-to-dispose-of-an-old-air-purifier-and-dehumidifier-in-dubai) and our comprehensive [refrigerator and AC disposal guide](/blog/how-to-safely-dispose-of-refrigerators-ac-units-dubai).",
+          "For related home cooling and climate equipment clear-outs, see our specialized [air purifier and dehumidifier disposal guide](/blog/how-to-dispose-of-an-old-air-purifier-and-dehumidifier-in-dubai) and our comprehensive [refrigerator and AC disposal guide](/blog/how-to-safely-dispose-of-refrigerators-ac-units-dubai). For the winter half of the same cupboard, our [electric heater disposal guide](/blog/how-to-dispose-of-an-old-electric-heater-dubai) covers oil-filled radiators, fan heaters and halogen heaters.",
         ],
       },
       {
@@ -11266,7 +11501,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Villa access, side gate clearance, and patio transport",
         content: [
           "Freestanding gas barbecues with four-burner cookboxes are wide and top-heavy. Moving an assembled grill from a rear garden patio across grassy turf, decorative gravel, or sunken stepping stones can easily buckle small plastic caster wheels.",
-          "Fold down or unbolt modular side prep shelves and side-burner wings to trim the grill's total width down to under 80 cm, allowing smooth transit through standard villa garden side gates. Two crew members using a wide-axle appliance dolly can roll heavy units across interlocking pavers without chipping stone edges or marring decorative garden borders.",
+          "Fold down or unbolt modular side prep shelves and side-burner wings to trim the grill's total width down to under 80 cm, allowing smooth transit through standard villa garden side gates. Two crew members using a wide-axle appliance dolly can roll heavy units across interlocking pavers without chipping stone edges or marring decorative garden borders. A grill built into a masonry counter is a different job; our guide to [removing an outdoor kitchen or BBQ island](/blog/how-to-remove-an-old-outdoor-kitchen-and-bbq-island-dubai) covers disconnecting the services and clearing the blockwork.",
           "In gated communities such as [The Springs](/areas/the-springs) or [Arabian Ranches](/areas/arabian-ranches), inform your community security gate of the scheduled pickup window. Staging the decommissioned, grease-free grill on your private driveway immediately before the collection appointment ensures swift loading.",
         ],
         image: {

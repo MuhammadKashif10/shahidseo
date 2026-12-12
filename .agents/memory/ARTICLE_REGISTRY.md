@@ -922,3 +922,17 @@ Canonical implementation: `data/blog.ts`
 - The office pantry guide owns clearing a shared office kitchen: the staff deadline and fridge clear-out, returning leased coffee machines, dispensers and deposit bottles, sorting appliances, crockery, supplies and cleaning products, and building access. Item guides keep coffee machines, water dispensers and microwaves; `/blog/how-to-clear-an-office-storeroom-dubai` retains storerooms.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the water damage, wheelchair and coffee machine guides.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-11.md`.
+
+## Cannibalization notes for 2026-12-12 batch (Day 36)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 260 | `how to dispose of an old electric heater in dubai` | Informational | `/blog/how-to-dispose-of-an-old-electric-heater-dubai` | 2026-12-12 | Published |
+| 261 | `how to remove an old outdoor kitchen and bbq island in dubai` | Informational | `/blog/how-to-remove-an-old-outdoor-kitchen-and-bbq-island-dubai` | 2026-12-12 | Published |
+| 262 | `how to clear out an office server room in dubai` | Informational | `/blog/how-to-clear-out-an-office-server-room-dubai` | 2026-12-12 | Published |
+
+- The electric heater guide owns portable indoor heaters: oil-filled, fan/ceramic, halogen/quartz, infrared panel and convector types, the safety check, never draining sealed oil radiators, wrapping halogen tubes, rehoming in season, and storage. `/blog/how-to-dispose-of-an-old-patio-heater-in-dubai` retains outdoor gas and electric patio heaters; `/blog/how-to-dispose-of-an-old-standing-fan-and-air-cooler-in-dubai` retains fans and coolers; `/blog/how-to-dispose-of-an-old-water-heater-in-dubai` retains water heaters.
+- The outdoor kitchen guide owns built-in BBQ counters and outdoor kitchens: fixture ownership and community approval, disconnecting gas, water and power by qualified trades, removing appliances and the stone worktop, and routing blockwork and tiles as construction waste. `/blog/how-to-dispose-of-an-old-bbq-grill-in-dubai` retains freestanding grills; `/blog/how-to-dispose-of-old-kitchen-cabinets-in-dubai` retains indoor kitchens.
+- The server room guide owns office server and comms rooms: IT release on a written list, drive wiping or destruction with records, returning provider and leased equipment, separating UPS batteries, leaving fire suppression, cooling, raised floors and structured cabling to the landlord, and moving racks. `/blog/how-to-dispose-of-old-computers-and-laptops-in-dubai`, `/blog/how-to-dispose-of-old-routers-and-modems-in-dubai` and `/blog/how-to-dispose-of-old-cctv-and-security-cameras-in-dubai` retain individual devices; `/blog/how-to-clear-an-office-storeroom-dubai` retains storerooms.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the standing fan, BBQ grill and routers guides.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-12.md`.
