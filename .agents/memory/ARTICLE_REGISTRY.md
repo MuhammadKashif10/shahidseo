@@ -936,3 +936,17 @@ Canonical implementation: `data/blog.ts`
 - The server room guide owns office server and comms rooms: IT release on a written list, drive wiping or destruction with records, returning provider and leased equipment, separating UPS batteries, leaving fire suppression, cooling, raised floors and structured cabling to the landlord, and moving racks. `/blog/how-to-dispose-of-old-computers-and-laptops-in-dubai`, `/blog/how-to-dispose-of-old-routers-and-modems-in-dubai` and `/blog/how-to-dispose-of-old-cctv-and-security-cameras-in-dubai` retain individual devices; `/blog/how-to-clear-an-office-storeroom-dubai` retains storerooms.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the standing fan, BBQ grill and routers guides.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-12.md`.
+
+## Cannibalization notes for 2026-12-14 batch (Day 37)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 263 | `how to clear junk from villa side passages in dubai` | Informational | `/blog/how-to-clear-junk-from-villa-side-passages-dubai` | 2026-12-14 | Published |
+| 264 | `how to dispose of an old wall bed or murphy bed in dubai` | Informational | `/blog/how-to-dispose-of-an-old-wall-bed-dubai` | 2026-12-14 | Published |
+| 265 | `how to dispose of old garden lights in dubai` | Informational | `/blog/how-to-dispose-of-old-garden-lights-dubai` | 2026-12-14 | Published |
+
+- The side passage guide owns villa side passages and service paths: leaving AC units, tanks, pumps, gas lines and meters alone, protective clothing and lifting carefully, separating gas cylinders, chemicals, batteries and sharps first, sorting by route, gate width, and keeping the passage clear for access and emergencies. `/blog/how-to-clear-out-a-villa-garage-dubai` retains garages; `/blog/how-to-clear-a-villa-drivers-room-and-outhouse-dubai` retains staff rooms and outhouses; `/blog/how-to-clear-a-villa-roof-dubai` retains roofs.
+- The wall bed guide owns fold-up wall beds: ownership in rentals, releasing spring or piston tension in the down position per the manufacturer, never unfixing the cabinet while closed or under tension, filling holes, and reuse as a complete set. `/blog/how-to-dispose-of-an-old-bed-frame-in-dubai` retains ordinary and ottoman gas-lift beds; `/blog/how-to-dispose-of-an-old-daybed-and-futon-dubai` retains daybeds and futons.
+- The garden lights guide owns outdoor lighting: solar, plug-in, low-voltage and mains-voltage types, electrician removal of fixed lighting, battery removal from solar lights, bulbs versus fittings, keeping lights out of green waste, and rental fixtures. `/blog/how-to-dispose-of-light-bulbs-and-fluorescent-tubes-dubai` retains lamps; `/blog/how-to-dispose-of-old-floor-and-table-lamps-in-dubai` retains indoor lamps.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the villa garage, bed frame and light bulb guides.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-14.md`.

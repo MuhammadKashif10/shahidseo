@@ -117,6 +117,9 @@ Ninety informational keywords planned in the `KEYWORD_ROADMAP.md` 30-day queue (
 | `how to dispose of an old electric heater in dubai`                 | Informational | `/blog/how-to-dispose-of-an-old-electric-heater-dubai`                      | Blog Guide | `/services/appliance-removal-dubai`     | 12/12/2026 (Day 36) | Written |
 | `how to remove an old outdoor kitchen and bbq island in dubai`      | Informational | `/blog/how-to-remove-an-old-outdoor-kitchen-and-bbq-island-dubai`           | Blog Guide | `/services/villa-clearance-dubai`       | 12/12/2026 (Day 36) | Written |
 | `how to clear out an office server room in dubai`                   | Informational | `/blog/how-to-clear-out-an-office-server-room-dubai`                        | Blog Guide | `/services/office-cleanout-dubai`       | 12/12/2026 (Day 36) | Written |
+| `how to clear junk from villa side passages in dubai`               | Informational | `/blog/how-to-clear-junk-from-villa-side-passages-dubai`                    | Blog Guide | `/services/villa-clearance-dubai`       | 14/12/2026 (Day 37) | Written |
+| `how to dispose of an old wall bed or murphy bed in dubai`          | Informational | `/blog/how-to-dispose-of-an-old-wall-bed-dubai`                             | Blog Guide | `/services/furniture-removal-dubai`     | 14/12/2026 (Day 37) | Written |
+| `how to dispose of old garden lights in dubai`                      | Informational | `/blog/how-to-dispose-of-old-garden-lights-dubai`                           | Blog Guide | `/services/garden-waste-removal-dubai`  | 14/12/2026 (Day 37) | Written |
 
 Overlap rule: run the `content-rules.md` §16 check before each day's batch. If a planned keyword conflicts with an existing page, change the angle or URL here and in the `KEYWORD_ROADMAP.md` queue before writing.
 

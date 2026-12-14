@@ -50,6 +50,246 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-clear-junk-from-villa-side-passages-dubai",
+    title: "How to Clear Junk From Villa Side Passages in Dubai",
+    seoTitle: "Clearing Junk From Villa Side Passages in Dubai",
+    metaDescription:
+      "How to clear junk from villa side passages in Dubai: leave the AC units, meters and gas lines alone, sort what has piled up, and keep the passage clear.",
+    excerpt:
+      "Leave the villa's equipment alone, sort what has piled up in the side passage, send each group to the right place, and keep the route clear afterwards.",
+    category: "Moving & Clearance",
+    tags: ["Villa", "Side Passage", "Outdoor Clutter", "Villa Clearance", "Dubai"],
+    coverImage: "/images/blog/garden-streams-dubai-20260919-body.webp",
+    coverImageAlt:
+      "Worker measuring the width of an open decorative metal gate in a paved villa side passage, beside bins of dry leaves and grass clippings, bundled branches and palm fronds, a tub of soil and a tub of broken clay pots",
+    publishedAt: "2026-12-14",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Do not move or disconnect anything fixed: AC outdoor units, water tanks, pumps, gas lines and meters belong to the villa and need the right technician.",
+      "Wear gloves and closed shoes, and lift stacked material slowly. Insects and other small creatures shelter in piles that have not moved for months.",
+      "Gas cylinders, paint tins and chemicals are separated before anything else is loaded.",
+      "A clear side passage matters for maintenance access and as a route out in an emergency, so keep it clear after the clean-up.",
+    ],
+    sections: [
+      {
+        heading: "How to clear junk from villa side passages in Dubai",
+        content: [
+          "To clear junk from a villa side passage in Dubai, first identify everything that is fixed to the villa and leave it alone. Then take out the loose items in stages, wearing gloves, and sort them into what you are keeping, what can be reused, green waste, hazardous items and junk for collection. Measure the side gate before you book, and keep the passage clear once it is done.",
+          "The side passage is where villa clutter goes when there is nowhere else to put it. A ladder, old paint tins, a broken garden chair, spare tiles from the last repair, a gas cylinder, flattened boxes, a rusted BBQ and a pile of cuttings from the gardener. Because nobody walks along it every day, it fills up slowly until the AC technician cannot get to the outdoor unit, or the gate will not open.",
+        ],
+        callout: {
+          title: "Leave the villa's equipment alone",
+          text: "Outdoor AC units, water tanks, pumps, filters, gas pipes, electricity and water meters and irrigation controllers are part of the villa. Clear around them, but never move, disconnect or remove them yourself.",
+        },
+      },
+      {
+        heading: "Walk the passage before you lift anything",
+        content: [
+          "Start at the gate and walk to the far end, noting what is fixed and what is loose. Look for cables, pipes and valves under or behind piles, cracked paving and anything leaking. Take photos as you go; they help you plan, and they are what a collection company needs for a quote.",
+          "Wear gloves, long sleeves and closed shoes. Material stacked against a wall in the shade for months is a natural shelter for insects and other small creatures, so lift each item slowly, look before you put a hand underneath, and keep children and pets away while you work. In the warmer months, start early in the morning, when the passage is still in shade.",
+        ],
+      },
+      {
+        heading: "Separate the hazardous items first",
+        content: [
+          "A few things in a side passage need their own route and should never go in a general junk load.",
+        ],
+        listItems: [
+          "Gas cylinders, full or empty: return them to the gas supplier, as explained in our [gas cylinder disposal guide](/blog/how-to-dispose-of-gas-cylinders-in-dubai).",
+          "Paint, thinners, pool chemicals and pesticides: keep them upright and sealed, and follow our guide to [paint and hazardous liquids](/blog/how-to-safely-dispose-of-paint-and-hazardous-liquids-dubai).",
+          "Batteries, from garden tools, solar lights or old scooters: separate them and take them to a battery collection point.",
+          "Broken glass and sharp metal: wrap or box them before they go in any bag.",
+        ],
+      },
+      {
+        heading: "Sort the rest by where it goes",
+        content: [
+          "Once the hazards are out, sort what is left into groups on a tarp or the driveway: keep, reuse, green waste and junk. Things you are keeping, such as ladders, tools and spare tiles, need a proper home in the garage or store rather than going back into the passage; our guide to [clearing out a villa garage](/blog/how-to-clear-out-a-villa-garage-dubai) can help make that space.",
+          "Bag leaves and clippings, bundle branches and keep soil separate, as described in our [garden waste guide](/blog/how-to-dispose-of-garden-waste-in-dubai). Broken furniture, old bins, scrap wood and metal, and building leftovers go on the collection list. If the same rubbish keeps reappearing, check whether it is the gardener's or a contractor's, and agree where they should leave it in future.",
+        ],
+        image: {
+          src: "/images/blog/spring-cleaning-decluttering-garage-dubai.webp",
+          alt: "A woman and a man sorting items in a villa garage into boxes labelled donation, clothing, books, toys and charity, clear tubs labelled home decor, tools and storage, a pile of camping gear and a stack of panels marked removal and disposal",
+        },
+      },
+      {
+        heading: "Plan the route to the vehicle",
+        content: [
+          "Measure the side gate and the narrowest point of the passage, including where AC units or pipes stick out from the wall. Long items such as ladders, old doors and timber need to travel upright or be carried end-first, and heavy items may need a trolley over paving. In gated communities such as [The Villa](/areas/the-villa) and [Al Barari](/areas/al-barari), check the contractor access rules before booking a truck.",
+          "Once the passage is clear, keep it that way. Agree with the household and any staff that nothing is stored there, so the AC and pump technicians can reach the equipment and the passage stays usable as a way out in an emergency. The rest of the villa's outdoor storage spaces, such as the [driver's room and outhouse](/blog/how-to-clear-a-villa-drivers-room-and-outhouse-dubai), are often worth clearing at the same time.",
+        ],
+      },
+      {
+        heading: "Book the side passage clear-out",
+        content: [
+          "Our [villa clearance team](/services/villa-clearance-dubai) can clear the junk, scrap and old furniture from side passages, the garage and outdoor stores in one visit, and our [garden waste collection team](/services/garden-waste-removal-dubai) can take the bagged cuttings and fronds at the same time.",
+          "[Send us photos of the passage, the gate width and what needs to go](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["villa-clearance-dubai", "garden-waste-removal-dubai"],
+    relatedAreas: ["the-villa", "al-barari"],
+  },
+  {
+    slug: "how-to-dispose-of-an-old-wall-bed-dubai",
+    title: "How to Dispose of an Old Wall Bed or Murphy Bed in Dubai",
+    seoTitle: "Old Wall Bed or Murphy Bed in Dubai? How to Remove It",
+    metaDescription:
+      "How to dispose of an old wall bed or Murphy bed in Dubai: check who owns it, release the spring or piston tension safely, then unfix the cabinet last.",
+    excerpt:
+      "Check who owns it, find the instructions, take the tension off the springs or pistons with the bed down, and only then unfix the cabinet from the wall.",
+    category: "Guides",
+    tags: ["Wall Bed", "Murphy Bed", "Fitted Furniture", "Furniture Disposal", "Dubai"],
+    coverImage: "/images/blog/kitchen-cabinet-dismantling-dubai-hero.webp",
+    coverImageAlt:
+      "Two workers removing a white wall cabinet with a cordless drill in an apartment kitchen, with stacked cabinet doors and hinges on a covered island and a tool trolley by a window overlooking city towers",
+    publishedAt: "2026-12-14",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "A wall bed fitted in a rental usually belongs to the landlord. Get written approval before anyone takes it down.",
+      "The lifting mechanism stores a lot of energy in springs or gas pistons. Release it only as the manufacturer describes, with the bed in the down position.",
+      "Never unbolt the cabinet from the wall while the bed is folded up or the mechanism is still under tension; it can tip forward.",
+      "Reuse is possible but needs the full mechanism, all fixings and an installer, so check the brand and model before offering it.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of an old wall bed or Murphy bed in Dubai",
+        content: [
+          "To dispose of an old wall bed in Dubai, check who owns it, find the model and the instructions, then lower the bed and release the tension in the springs or gas pistons exactly as the manufacturer describes. Remove the mattress and the bed frame, take off any shelving or side units, and unfix the cabinet from the wall last. Fill the wall holes before a rental handover.",
+          "Wall beds are popular in Dubai studios, one-bedroom flats and villa guest rooms because they free up floor space. They are also one of the few pieces of household furniture that can injure someone during removal. The mechanism that makes a heavy bed easy to lift is a set of strong springs or pistons, and taking it apart in the wrong order releases that force suddenly.",
+        ],
+        callout: {
+          title: "If in doubt, call the installer",
+          text: "Many wall beds were fitted by a joinery or furniture company. If you cannot find the instructions or the mechanism looks unfamiliar, ask the supplier or a fitter to release it. The collection can follow once it is safe.",
+        },
+      },
+      {
+        heading: "Check who owns it",
+        content: [
+          "A wall bed bolted into the wall of a rented apartment is often listed on the landlord's inventory. Check the tenancy contract and the move-in inventory, and ask the landlord or agent in writing before removing it, even if it is worn out. Our guide to [landlord furniture in a furnished rental](/blog/what-to-do-with-landlord-furniture-in-a-furnished-rental-dubai) explains how to handle items that are not yours.",
+          "If you own the property, or you bought and installed the bed yourself, note the brand and model, usually on a label inside the cabinet or on the mechanism. That decides how it comes apart and whether anyone else could reuse it.",
+        ],
+      },
+      {
+        heading: "Release the mechanism safely",
+        content: [
+          "Lower the bed fully and remove the mattress, bedding and anything stored in the cabinet. Most wall beds use either coil springs or gas pistons on each side. With the bed in the down position, follow the manufacturer's steps to release or remove them; on many spring models this means taking the springs off one at a time with the right tool, and on piston models unhooking the pistons at one end.",
+          "Do not cut, prise or force a spring or piston, and never work under a bed frame that is partly raised. If the manufacturer's instructions are not available and the mechanism cannot be released in a controlled way, stop and call a fitter. Once the mechanism is out, the bed frame comes off its pivot like any other frame; our [bed frame disposal guide](/blog/how-to-dispose-of-an-old-bed-frame-in-dubai) covers slats and fixings.",
+        ],
+        image: {
+          src: "/images/blog/bed-slats-frame-service-lift-transport-dubai.webp",
+          alt: "Two workers pushing a flatbed trolley carrying strapped bundles of timber bed slats and a padded, blanket-wrapped panel towards an open service lift in a tower corridor",
+        },
+      },
+      {
+        heading: "Take the cabinet off the wall last",
+        content: [
+          "The cabinet is held to the wall by brackets or bolts, and on some models to the floor as well. Only unfix it once the bed frame and mechanism are out and the cabinet is empty. With one person holding the cabinet steady, remove the fixings from the top down, then lower or walk the cabinet away from the wall. Side wardrobes or shelving units attached to the bed come off separately, like any [wardrobe](/blog/how-to-dispose-of-an-old-wardrobe-in-dubai).",
+          "In a rental, fill the bolt holes and touch up the paint before the inspection, and check the floor for marks where the cabinet stood. Our guide to [what to remove before a rental handover](/blog/what-to-remove-before-rental-handover-dubai) covers the rest of the checklist.",
+        ],
+      },
+      {
+        heading: "Can it be reused?",
+        content: [
+          "A wall bed in good condition can be worth passing on, but only as a complete set: cabinet, frame, mechanism, fixings and ideally the instructions. Whoever takes it will usually need a fitter to install it, and some mechanisms are only safe at a set mattress weight. Be clear about all of this in any listing.",
+          "If the cabinet is chipboard that has swollen, the mechanism is worn or parts are missing, it is a disposal item. The board, metal mechanism and mattress then go their separate ways; the [mattress disposal guide](/blog/how-to-dispose-of-an-old-mattress-in-dubai) covers the mattress.",
+        ],
+      },
+      {
+        heading: "Plan the carry out and book the collection",
+        content: [
+          "Dismantled, a wall bed is mostly large flat panels and a heavy metal mechanism. Measure the longest panel against the service lift and doors; our guide to [checking whether furniture fits through doors and lifts](/blog/how-to-check-if-furniture-will-fit-through-doors-and-lifts-dubai) shows how. In towers in areas such as [Jumeirah Beach Residence](/areas/jumeirah-beach-residence) and [Bluewaters Island](/areas/bluewaters-island), book the service lift with building management first.",
+          "Our [furniture collection team](/services/furniture-removal-dubai) can take the panels, frame, mechanism and mattress once the tension has been released, and our [bulky item collection](/services/bulky-item-removal-dubai) can take a heavy cabinet on its own. [Send us a photo of the wall bed, open and closed](/contact), and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["furniture-removal-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["jumeirah-beach-residence", "bluewaters-island"],
+  },
+  {
+    slug: "how-to-dispose-of-old-garden-lights-dubai",
+    title: "How to Dispose of Old Garden Lights in Dubai",
+    seoTitle: "Old Garden Lights in Dubai? How to Remove and Dispose of Them",
+    metaDescription:
+      "How to dispose of old garden lights in Dubai: leave fixed wiring to an electrician, take out solar light batteries, sort bulbs and fittings, and recycle them.",
+    excerpt:
+      "Leave hard-wired lights to an electrician, take the batteries out of solar lights, sort the bulbs from the fittings, and keep it all out of the garden waste.",
+    category: "Guides",
+    tags: ["Garden Lights", "Solar Lights", "Villa Garden", "E-Waste", "Dubai"],
+    coverImage: "/images/blog/irrigation-components-material-sorting-dubai.webp",
+    coverImageAlt:
+      "Coil of black irrigation pipe, trays of drippers and fittings, brass valves, a filter and an open digital timer with a battery compartment and spare batteries laid out on a villa patio beside a lawn",
+    publishedAt: "2026-12-14",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Mains-powered garden lights are fixed electrical work. An electrician isolates and removes them, not the person clearing the garden.",
+      "Solar stake lights contain small rechargeable batteries. Take them out and send them to battery recycling.",
+      "Light fittings, transformers and string lights are e-waste. Old halogen and fluorescent bulbs go to the light-bulb route.",
+      "Fixed garden lighting in a rental usually belongs to the landlord and stays when you move out.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of old garden lights in Dubai",
+        content: [
+          "To dispose of old garden lights in Dubai, first decide which are plug-in or solar and which are wired into the villa's electrics. Have an electrician isolate and remove any fixed lighting. Take the batteries out of solar lights, separate bulbs from fittings, and send the fittings, cables and transformers to e-waste recycling rather than the garden-waste bags or the household bin.",
+          "Villa gardens collect lights over the years: solar stake lights along the path, a set of string lights over the terrace, spotlights under the palms, lanterns on the wall and a low-voltage kit someone installed years ago. Sun, irrigation spray and sand are hard on them, so many stop working within a few seasons and get left where they stand.",
+        ],
+        callout: {
+          title: "Keep them out of the green waste",
+          text: "Garden lights often end up in the bags with cuttings during a garden clear-out. Pull them out first: batteries and electronics in green waste are a fire risk and contaminate the load.",
+        },
+      },
+      {
+        heading: "Know what kind of lighting you have",
+        content: ["The power source decides who removes it and how it is handled."],
+        listItems: [
+          "Solar stake and path lights: a small panel, an LED and a rechargeable battery in each light. Easy to pull up and handle yourself.",
+          "Plug-in string and festoon lights: plug into an outdoor socket. Unplug them, unclip them and coil them.",
+          "Low-voltage lighting: lights running from a transformer plugged into an outdoor socket. Unplug the transformer before touching any cable.",
+          "Mains-voltage fixed lighting: wall lights, bollards, spotlights and pool lights wired into the villa's circuit. This is electrician work.",
+          "Battery lanterns and candles: remove the batteries and treat the lantern as a small electrical item.",
+        ],
+      },
+      {
+        heading: "Fixed lighting needs an electrician",
+        content: [
+          "Wall lights, bollards, in-ground uplights and pool lights connected to the villa's electricity need a qualified electrician to isolate the circuit, disconnect the fittings and make the cable ends safe. Pool lights also involve the pool's structure, so the pool technician should be involved. Do not cut cables or pull fittings out of the ground while the circuit may be live.",
+          "In a rental, fixed garden lighting is usually part of the villa and stays when you move out, even if some of it no longer works; report it rather than removing it. Our guide to [clearing a rented villa garden before moving out](/blog/how-to-clear-a-rented-villa-garden-before-moving-out-dubai) explains what stays and what goes.",
+        ],
+      },
+      {
+        heading: "Remove the lights you can handle yourself",
+        content: [
+          "Pull up solar stakes gently, especially where they sit near drip lines; our [irrigation pipe and dripper guide](/blog/how-to-dispose-of-old-irrigation-pipes-and-drippers-dubai) shows how to repair any you snag. Open each solar light and take out the battery. Unplug string lights and low-voltage transformers at the socket before unclipping anything, then coil the cables and tie them.",
+          "Batteries go to a battery collection point, as explained in our [battery disposal guide](/blog/how-to-dispose-of-batteries-and-small-electronics-dubai). Keep any that are swollen, leaking or corroded apart from the rest.",
+        ],
+        image: {
+          src: "/images/blog/fluorescent-lamp-recycling-dubai-20260929-body.webp",
+          alt: "Worker in a hard hat and high-visibility vest checking a crate of fluorescent tubes held in foam, beside a box of compact fluorescent bulbs and a green crate of LED bulbs in separate compartments",
+        },
+      },
+      {
+        heading: "Sort bulbs, fittings and cables",
+        content: [
+          "Old halogen, fluorescent and compact fluorescent bulbs from garden fittings go to the light-bulb route in our [light bulb and fluorescent tube guide](/blog/how-to-dispose-of-light-bulbs-and-fluorescent-tubes-dubai); keep them whole and wrapped. LED fittings, transformers, string lights and solar light bodies are electronics and go to e-waste recycling.",
+          "Glass lantern panels and broken glass covers should be wrapped before they go in any bag. Metal posts and brackets can go with scrap metal once the electrical parts are removed.",
+        ],
+      },
+      {
+        heading: "Clear the lights with the rest of the garden",
+        content: [
+          "Garden lights are usually removed during a wider garden refresh or move-out. In villa communities such as [Damac Hills](/areas/damac-hills) and [Green Community Village](/areas/green-community-village), it is simplest to collect the bagged lights, transformers and cables at the same time as the green waste and old garden furniture.",
+          "Our [garden waste collection team](/services/garden-waste-removal-dubai) can take the cuttings and the old lights, kept separate, in one visit, and our [household junk collection team](/services/junk-removal-dubai) can clear the rest of the outdoor clutter. [Send us photos of what needs to go](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["garden-waste-removal-dubai", "junk-removal-dubai"],
+    relatedAreas: ["damac-hills", "green-community-village"],
+  },
+  {
     slug: "how-to-dispose-of-an-old-electric-heater-dubai",
     title: "How to Dispose of an Old Electric Heater in Dubai",
     seoTitle: "Old Electric Heater in Dubai? How to Dispose of It Safely",
@@ -8426,7 +8666,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "How to clear out a villa garage in Dubai",
         content: [
           "To clear out a villa garage in Dubai, choose a collection date, open a safe central lane, and work through the space in fixed zones: doorway, vehicle bay, shelves, workbench and back wall. Pull out hazardous or unidentified items first, then sort the rest into keep, sell or donate, recycle and remove. Photograph the final groups before booking the load. Checked on 02/11/2026.",
-          "Do not empty the whole garage onto the driveway. That removes shade, mixes categories and can block vehicles, neighbours or community access. A better method finishes one small zone before starting the next. The keep group goes straight back to its assigned shelf; the exit groups move to a protected staging strip beside the garage door. If your villa also has below-grade storage, our [villa basement clearance guide](/blog/how-to-clear-a-villa-basement-dubai) covers damp checks and stair carry planning.",
+          "Do not empty the whole garage onto the driveway. That removes shade, mixes categories and can block vehicles, neighbours or community access. A better method finishes one small zone before starting the next. The keep group goes straight back to its assigned shelf; the exit groups move to a protected staging strip beside the garage door. If your villa also has below-grade storage, our [villa basement clearance guide](/blog/how-to-clear-a-villa-basement-dubai) covers damp checks and stair carry planning. The side passages often hold the overflow from the garage; our guide to [clearing junk from villa side passages](/blog/how-to-clear-junk-from-villa-side-passages-dubai) covers the equipment to leave alone and keeping the route clear.",
           "Dubai Municipality's current services directory lists a household-appliance and furniture disposal service with eligibility, location and timing conditions. Check the [official service directory](https://www.dm.gov.ae/dubai-municipality-services/) before relying on it. A mixed garage containing chemicals, tyres, batteries or renovation debris is not automatically one ordinary bulky-waste request.",
         ],
         callout: {
@@ -19504,7 +19744,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Whole fittings, smart bulbs and emergency lights",
         content: [
-          "A removed light fitting is more than a bulb. Drivers, ballasts, sensors, smart controls and emergency-light batteries create electrical and electronic waste streams. Separate removable batteries only when the manufacturer’s design and your competence make that safe; otherwise keep the fitting intact for the e-waste handler.",
+          "A removed light fitting is more than a bulb. Drivers, ballasts, sensors, smart controls and emergency-light batteries create electrical and electronic waste streams. Separate removable batteries only when the manufacturer’s design and your competence make that safe; otherwise keep the fitting intact for the e-waste handler. Outdoor fittings, solar stake lights and string lights are covered in our [garden lights disposal guide](/blog/how-to-dispose-of-old-garden-lights-dubai).",
           "Older fluorescent fittings may contain ballasts that need their own assessment. Do not dismantle or strip components merely to create a metal pile. Describe the complete fitting and its approximate age to the collector so it reaches the right inspection route.",
           "Fixed wiring and ceiling fixtures should be disconnected by a qualified electrician before collection. Our [office-clearance service](/services/office-cleanout-dubai) can coordinate accepted loose equipment after electrical isolation, while the [bulky-item service](/services/bulky-item-removal-dubai) is not a substitute for hazardous-lamp handling.",
           "Keep purchase and maintenance records where practical. They can reveal whether a tube is fluorescent or LED when the markings have faded, and whether an emergency unit contains a replaceable battery. If the type remains uncertain, label it as unidentified and ask the specialist to assess it; guessing is less useful than preserving the item intact with an honest description.",
@@ -20607,7 +20847,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "Ottoman gas-lift frames store tremendous mechanical energy. The nitrogen-filled hydraulic struts are engineered to lift a heavy mattress effortlessly; when the mattress is removed, the bare metal platform can spring open violently if unlatched without care.",
           "Before loosening any bolts, raise the Ottoman platform to its highest locked position. Use a solid wooden block or prop to support the frame so it cannot accidentally drop on your hands while working underneath.",
-          "Unbolt the lower ball-joint bracket of each gas piston first, keeping your face clear of the pivot path. Never attempt to puncture, cut, compress, or heat a gas-lift strut, as internal pressures exceed 100 bar. Once the struts are unhooked, the steel mattress platform can be unbolted from the perimeter wooden carcass. A free-standing storage ottoman or bench at the foot of the bed is a separate item; our [storage ottoman and bench guide](/blog/how-to-dispose-of-an-old-storage-ottoman-and-bench-dubai) covers emptying it and making its lid safe.",
+          "Unbolt the lower ball-joint bracket of each gas piston first, keeping your face clear of the pivot path. Never attempt to puncture, cut, compress, or heat a gas-lift strut, as internal pressures exceed 100 bar. Once the struts are unhooked, the steel mattress platform can be unbolted from the perimeter wooden carcass. A free-standing storage ottoman or bench at the foot of the bed is a separate item; our [storage ottoman and bench guide](/blog/how-to-dispose-of-an-old-storage-ottoman-and-bench-dubai) covers emptying it and making its lid safe. A fold-up wall bed uses a stronger mechanism fixed into the wall; our [wall bed and Murphy bed guide](/blog/how-to-dispose-of-an-old-wall-bed-dubai) covers releasing it and unfixing the cabinet.",
         ],
       },
       {

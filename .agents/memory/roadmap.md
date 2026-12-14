@@ -232,6 +232,9 @@ _Objective: Support the homepage and every service page with long-tail informati
 | 135 | `how-to-dispose-of-an-old-electric-heater-dubai`                      | `how to dispose of an old electric heater in dubai`                 | `/services/appliance-removal-dubai`     | 12/12/2026 |
 | 136 | `how-to-remove-an-old-outdoor-kitchen-and-bbq-island-dubai`           | `how to remove an old outdoor kitchen and bbq island in dubai`      | `/services/villa-clearance-dubai`       | 12/12/2026 |
 | 137 | `how-to-clear-out-an-office-server-room-dubai`                        | `how to clear out an office server room in dubai`                   | `/services/office-cleanout-dubai`       | 12/12/2026 |
+| 138 | `how-to-clear-junk-from-villa-side-passages-dubai`                    | `how to clear junk from villa side passages in dubai`               | `/services/villa-clearance-dubai`       | 14/12/2026 |
+| 139 | `how-to-dispose-of-an-old-wall-bed-dubai`                             | `how to dispose of an old wall bed or murphy bed in dubai`          | `/services/furniture-removal-dubai`     | 14/12/2026 |
+| 140 | `how-to-dispose-of-old-garden-lights-dubai`                           | `how to dispose of old garden lights in dubai`                      | `/services/garden-waste-removal-dubai`  | 14/12/2026 |
 
 ---
 
@@ -247,12 +250,13 @@ _Objective: Support the homepage and every service page with long-tail informati
 
 ---
 
-## 4. Publication Progress (Updated 2026-12-12)
+## 4. Publication Progress (Updated 2026-12-14)
 
 - Published roadmap articles: **30 / 30 (complete)**
-- Published supplemental approved articles: **175**
-- Total published blog articles: **262**
-- Phase 7 service-support queue: **90 / 90 written**, plus 2 Day 31, 3 Day 32, 3 Day 33, 3 Day 34, 3 Day 35 and 3 Day 36 extensions
+- Published supplemental approved articles: **178**
+- Total published blog articles: **265**
+- Phase 7 service-support queue: **90 / 90 written**, plus 2 Day 31, 3 Day 32, 3 Day 33, 3 Day 34, 3 Day 35, 3 Day 36 and 3 Day 37 extensions
+- Published on 2026-12-14: **3**
 - Published on 2026-12-12: **3**
 - Published on 2026-12-11: **3**
 - Published on 2026-12-10: **3**

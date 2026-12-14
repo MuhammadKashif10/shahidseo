@@ -1,6 +1,6 @@
 # Keyword Roadmap Status
 
-Last synchronized: **2026-12-12**
+Last synchronized: **2026-12-14**
 
 The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `keywords.md`; publication ownership is logged in `ARTICLE_REGISTRY.md`.
 
@@ -123,15 +123,18 @@ The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `
 |      106 |  36 | 12/12/2026   | `how to dispose of an old electric heater in dubai`                 | `/blog/how-to-dispose-of-an-old-electric-heater-dubai`                      | `/services/appliance-removal-dubai`     | Heater types, safety check, sealed oil radiators, rehoming in season, storage          | Written |
 |      107 |  36 | 12/12/2026   | `how to remove an old outdoor kitchen and bbq island in dubai`      | `/blog/how-to-remove-an-old-outdoor-kitchen-and-bbq-island-dubai`           | `/services/villa-clearance-dubai`       | Ownership and community approval, gas/water/power, appliances and stone top, rubble    | Written |
 |      108 |  36 | 12/12/2026   | `how to clear out an office server room in dubai`                   | `/blog/how-to-clear-out-an-office-server-room-dubai`                        | `/services/office-cleanout-dubai`       | IT release, drives and records, provider returns, UPS batteries, building systems, racks | Written |
+|      109 |  37 | 14/12/2026   | `how to clear junk from villa side passages in dubai`               | `/blog/how-to-clear-junk-from-villa-side-passages-dubai`                    | `/services/villa-clearance-dubai`       | Leave fixed equipment, hazards first, sort by route, gate width, keep it clear         | Written |
+|      110 |  37 | 14/12/2026   | `how to dispose of an old wall bed or murphy bed in dubai`          | `/blog/how-to-dispose-of-an-old-wall-bed-dubai`                             | `/services/furniture-removal-dubai`     | Ownership, releasing spring or piston tension, cabinet off the wall last, reuse        | Written |
+|      111 |  37 | 14/12/2026   | `how to dispose of old garden lights in dubai`                      | `/blog/how-to-dispose-of-old-garden-lights-dubai`                           | `/services/garden-waste-removal-dubai`  | Fixed vs plug-in vs solar, electrician work, batteries, bulbs vs fittings, rentals     | Written |
 
 ## Progress
 
 - Roadmap total: **30 articles**
 - Roadmap published: **30 (100%)**
 - Roadmap remaining: **0 (0%)**
-- Supplemental approved articles published: **175**
-- Total published articles: **262**
-- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions rows 94–96 added 2026-12-08 as Day 32 extensions rows 97–99 added 2026-12-09 as Day 33 extensions rows 100–102 added 2026-12-10 as Day 34 extensions rows 103–105 added 2026-12-11 as Day 35 extensions and rows 106–108 added 2026-12-12 as Day 36 extensions, each after the §16 overlap check)
+- Supplemental approved articles published: **178**
+- Total published articles: **265**
+- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions rows 94–96 added 2026-12-08 as Day 32 extensions rows 97–99 added 2026-12-09 as Day 33 extensions rows 100–102 added 2026-12-10 as Day 34 extensions rows 103–105 added 2026-12-11 as Day 35 extensions rows 106–108 added 2026-12-12 as Day 36 extensions and rows 109–111 added 2026-12-14 as Day 37 extensions, each after the §16 overlap check)
 - Phase 3: **100% (6/6)**
 - Phase 4: **100% (9/9)**
 - Phase 5: **100% (8/8)**
