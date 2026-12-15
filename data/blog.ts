@@ -50,6 +50,233 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-clear-out-a-craft-and-hobby-room-dubai",
+    title: "How to Clear Out a Craft and Hobby Room in Dubai",
+    seoTitle: "Clearing Out a Craft and Hobby Room in Dubai",
+    metaDescription:
+      "How to clear out a craft and hobby room in Dubai: separate paints, resins and sprays first, pass on usable supplies, and clear the rest in one collection.",
+    excerpt:
+      "Separate the paints, resins and sprays first, pass on supplies someone can use, keep the tools you need, and clear the leftovers in one collection.",
+    category: "Guides",
+    tags: ["Craft Room", "Hobby Supplies", "Decluttering", "Paint Disposal", "Dubai"],
+    coverImage: "/images/blog/sewing-machine-cabinet-separation-dubai.webp",
+    coverImageAlt:
+      "Worker in safety glasses and gloves checking a white sewing machine on a felt mat, beside a foot pedal and cable, a tray of oil and cleaning cloths, a tray of hinges and fixings and the panels of a timber sewing cabinet",
+    publishedAt: "2026-12-15",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Start with the chemicals: paints, resins, glues, solvents and spray cans are separated before anything else is bagged.",
+      "Usable supplies such as paper, fabric, yarn, beads and paints are welcome at many schools, nurseries and community art groups. Ask first.",
+      "Keep tools you will use, and pass on good machines and equipment complete, with their accessories.",
+      "Half-finished projects get a deadline: finish, gift or let go.",
+    ],
+    sections: [
+      {
+        heading: "How to clear out a craft and hobby room in Dubai",
+        content: [
+          "To clear out a craft and hobby room in Dubai, take out the paints, resins, glues and spray cans first and store them sealed and upright. Then sort the rest into supplies to keep, supplies to give away, tools and machines, and waste. Offer usable materials to schools or community groups, and have the leftovers and any old furniture collected in one visit.",
+          "A craft room grows quietly. A sewing project leads to a stash of fabric, a painting class to boxes of tubes and brushes, a resin hobby to bottles and moulds, and every new interest adds another set of supplies. When the room is needed for something else, or the family is moving, it is often the slowest room in the house to clear, because almost everything in it looks too good to throw away.",
+        ],
+        callout: {
+          title: "Heat and chemicals do not mix",
+          text: "Paints, resins, solvents and spray cans degrade and can become a hazard in a hot storeroom, garage or car. Keep them indoors and out of direct sun until they have a route out.",
+        },
+      },
+      {
+        heading: "Deal with paints, resins and sprays first",
+        content: [
+          "Gather every chemical into one place, check the labels and keep them in their original containers. Water-based acrylics, poster paints and craft glues are the easiest to pass on if they are still usable. Oil paints, solvents such as white spirit, epoxy and polyester resins with their hardeners, and spray paints and fixatives need more care.",
+          "Do not pour paints, solvents or resin down the sink, and do not put liquid chemicals in the household bin. Small amounts of resin can sometimes be mixed and left to cure solid as the product label describes; follow the manufacturer's instructions rather than guessing. For the rest, our guide to [paint and hazardous liquids](/blog/how-to-safely-dispose-of-paint-and-hazardous-liquids-dubai) explains the safe routes. Spray cans are pressurised: never puncture or burn them.",
+        ],
+        image: {
+          src: "/images/blog/licensed-paint-waste-containment-dubai.webp",
+          alt: "Worker in a hard hat, safety glasses and gloves placing paint tins and a metal solvent can upright in a lidded plastic container at a covered loading area, beside absorbent pads and a spill kit",
+        },
+      },
+      {
+        heading: "Sort the supplies",
+        content: [
+          "Lay everything out by type before deciding. Seeing the full amount usually makes the decision easier.",
+        ],
+        listItems: [
+          "Paper and card: clean sheets, sketchbooks and card stock are easy to give away; scraps and used paper go to recycling.",
+          "Fabric and yarn: usable lengths, fat quarters and full balls of yarn suit sewing and knitting groups. Small scraps go to textile recycling, as in our guide to [old clothes and textiles](/blog/how-to-dispose-of-old-clothes-and-textiles-dubai).",
+          "Beads, buttons and small parts: keep them sorted in clear containers if you are giving them away; a mixed jar is hard to use.",
+          "Brushes, palettes and tools: clean what you are keeping or passing on, and bin anything stiff with dried paint.",
+          "Half-finished projects: give each one a date. Finish it, gift it as a kit, or let it go.",
+        ],
+      },
+      {
+        heading: "Pass on what someone can use",
+        content: [
+          "Schools, nurseries, community centres and art and craft groups often welcome supplies, but they can only use what is clean, complete and sorted. Message first with photos and a list, and deliver it boxed and labelled. Neighbourhood groups are also a quick way to rehome a full box of a single supply, such as yarn or canvases.",
+          "Machines and equipment such as sewing machines, overlockers, cutting machines and kilns are worth more passed on complete, with their manuals, cables and accessories. Our guide to [old sewing machines and tables](/blog/how-to-dispose-of-an-old-sewing-machine-and-table-in-dubai) covers testing and preparing them, and the guide to [old power tools](/blog/how-to-dispose-of-old-power-tools-in-dubai) covers saws, drills and sanders from a woodworking corner.",
+        ],
+      },
+      {
+        heading: "Clear the room and the furniture",
+        content: [
+          "Once supplies are sorted, the furniture is usually simple: a worktable, shelving, storage drawers and perhaps a sewing cabinet. In villas and townhouses in areas such as [Jumeirah 2](/areas/jumeirah-2) and [Meydan](/areas/meydan), the craft room is often a spare bedroom upstairs or a converted garage, so mention the stairs or the route when you ask for a price.",
+          "Our [household junk collection team](/services/junk-removal-dubai) can take the old furniture, bagged waste and boxes of supplies that did not find a home, with reusable pieces set aside for donation. If the room is part of a wider clear-out, our [house clearance service](/services/house-clearance-dubai) can take everything together. [Send us photos of the room](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "house-clearance-dubai"],
+    relatedAreas: ["jumeirah-2", "meydan"],
+  },
+  {
+    slug: "how-to-clear-a-house-in-one-weekend-dubai",
+    title: "How to Clear a House in One Weekend in Dubai",
+    seoTitle: "How to Clear a House in One Weekend in Dubai: A 2-Day Plan",
+    metaDescription:
+      "How to clear a house in one weekend in Dubai: book the collection and lift first, sort on day one, load on day two, and leave the specialist items out.",
+    excerpt:
+      "Book the collection and the lift before the weekend, sort everything on day one, load and clean on day two, and keep the specialist items to one side.",
+    category: "Moving & Clearance",
+    tags: ["House Clearance", "Weekend Plan", "Decluttering", "Moving", "Dubai"],
+    coverImage: "/images/blog/junk-removal-job-duration-dubai-hero.webp",
+    coverImageAlt:
+      "Crew member in a green cap checking a sofa while a colleague reviews his phone with a woman in an apartment, as another crew member wheels boxes on a trolley towards an open lift",
+    publishedAt: "2026-12-15",
+    readingTime: "7 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "The weekend works only if the collection, the service lift and any building permit are booked during the week before.",
+      "Day one is for deciding and sorting; day two is for loading, cleaning and checking. Do not mix the two.",
+      "Sales and charity pick-ups rarely fit inside one weekend. Arrange them earlier, or set reusable items aside for the collection to route.",
+      "Keep gas cylinders, chemicals and anything with personal data out of the load and deal with them separately.",
+    ],
+    sections: [
+      {
+        heading: "How to clear a house in one weekend in Dubai",
+        content: [
+          "To clear a house in one weekend in Dubai, do the planning during the week: book the collection for the second day, reserve the service lift or check the community's access rules, and send photos for a fixed price. Use the first day to go room by room and sort everything into keep, donate and collect. On the second day, the crew loads the collection, and you finish with a clean and a final walk-through.",
+          "A weekend is often all the time a working household has. It suits a flat or a villa where most of the decisions have already been made, such as a home being emptied for the end of a tenancy, a parent's apartment being cleared, or a spare room and storeroom that have been put off for years. What it cannot absorb is a week of unmade decisions, so the trick is to make most of them before Saturday.",
+        ],
+        callout: {
+          title: "Check weekend rules first",
+          text: "Some buildings and communities restrict moves, contractor access or service-lift bookings at weekends, or limit them to certain hours. Ask building management or community security before you book anything for Saturday or Sunday.",
+        },
+      },
+      {
+        heading: "During the week: book and prepare",
+        content: ["Most of the work that makes the weekend possible happens on weekday evenings."],
+        listItems: [
+          "Book the collection for the morning of the second day, and confirm the time and crew size.",
+          "Reserve the service lift and get any move-out permit or gate pass the building or community requires.",
+          "Photograph each room and the large items for a fixed quote; our guide to [taking photos for a junk removal quote](/blog/how-to-take-photos-for-a-junk-removal-quote-dubai) shows what helps.",
+          "Arrange any sale or charity collection for before the weekend; buyers and charities rarely fit into a tight window.",
+          "Buy strong bags, boxes, tape and markers, and set aside one area near the door as the collection zone.",
+        ],
+      },
+      {
+        heading: "Day one: decide and sort",
+        content: [
+          "Start with the rooms that need the fewest decisions, such as the storeroom, balcony and spare room, so the house empties quickly and you have space to sort. Work one room at a time and use four labelled groups: keep, donate, collect and special. The [room-by-room decluttering method](/blog/how-to-declutter-your-home-room-by-room-dubai) works well here, with a fixed time for each room.",
+          "Move everything for collection to the collection zone as you go, bagged or boxed, with large furniture emptied and ready to carry. Put documents, valuables and anything you are unsure about in one box that stays with you. If a decision takes more than a minute, it goes in that box and is not allowed to stop the rest of the room.",
+        ],
+        image: {
+          src: "/images/blog/move-out-junk-sorting-dubai.webp",
+          alt: "Labelled boxes for master bedroom, living room, kitchen and electronics stacked in a villa room, beside a dismantled bed frame with bagged fixings, crates marked plastic recycling, two monitors, a printer and a box of cables",
+        },
+      },
+      {
+        heading: "Keep the special items out of the load",
+        content: [
+          "Some things should never go in an ordinary collection, so pull them out on day one. Gas cylinders go back to the supplier, paint and chemicals follow our guide to [paint and hazardous liquids](/blog/how-to-safely-dispose-of-paint-and-hazardous-liquids-dubai), and batteries go to a battery collection point. Laptops, phones and drives should be wiped first, and papers with personal details shredded, as explained in our guide to [old documents and paperwork](/blog/how-to-dispose-of-old-documents-and-paperwork-dubai).",
+          "Tell the collection company in advance about anything heavy or unusual, such as a piano, a safe or a large fridge, so the right crew and equipment arrive.",
+        ],
+      },
+      {
+        heading: "Day two: load, clean and check",
+        content: [
+          "When the crew arrives, walk them through the collection zone and point out anything staying. While they load, start cleaning the rooms that are already empty. Our guide to [how long a junk removal job takes](/blog/how-long-does-a-typical-junk-removal-job-take) explains what affects the loading time, especially in towers in areas such as [Discovery Gardens](/areas/discovery-gardens) and [Jumeirah Village Circle](/areas/jumeirah-village-circle), where the service lift sets the pace.",
+          "Finish with a walk-through: open every cupboard, drawer and wardrobe, check the balcony and storeroom, and take photos of each empty room. If you are handing the home back to a landlord, those photos are your record of how you left it.",
+        ],
+      },
+      {
+        heading: "Book the weekend collection",
+        content: [
+          "Our [house clearance team](/services/house-clearance-dubai) can clear a whole flat or villa in one visit on the day you choose, with reusable items set aside for donation. For a single room or a storeroom, our [household junk collection](/services/junk-removal-dubai) is the simpler booking.",
+          "[Send us your photos, the address and the weekend you have in mind](/contact) and we will confirm the price and the time before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["house-clearance-dubai", "junk-removal-dubai"],
+    relatedAreas: ["discovery-gardens", "jumeirah-village-circle"],
+  },
+  {
+    slug: "how-to-dispose-of-an-old-kids-ride-on-car-dubai",
+    title: "How to Dispose of an Old Kids' Ride-On Car in Dubai",
+    seoTitle: "Old Kids' Ride-On Car in Dubai? How to Dispose of It",
+    metaDescription:
+      "How to dispose of an old kids' ride-on car in Dubai: take the battery out first, check it before passing it on, and recycle the battery and body separately.",
+    excerpt:
+      "Take the battery out first, check whether the car still works and is complete, pass it on with its charger if it is, and recycle the battery and body separately.",
+    category: "Guides",
+    tags: ["Ride-On Car", "Children's Toys", "Batteries", "Bulky Items", "Dubai"],
+    coverImage: "/images/blog/gaming-console-electronics-sorting-dubai.webp",
+    coverImageAlt:
+      "Worker in safety glasses and gloves examining an open electronics casing at a workbench, with a power supply, fan, heat sink, drive, two controllers, a small battery pack, cables and discs laid out separately",
+    publishedAt: "2026-12-15",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Take the battery out before anything else. Most ride-on cars use a sealed lead-acid or lithium battery, which goes to battery recycling, not the bin.",
+      "A working car with its charger, remote and no cracks is easy to pass on to another family.",
+      "Do not leave an old ride-on car in the garden or side passage over the summer; heat damages the battery and fades the plastic.",
+      "Without its battery, the plastic body and frame can go as a bulky item with the rest of the clear-out.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of an old kids' ride-on car in Dubai",
+        content: [
+          "To dispose of an old kids' ride-on car in Dubai, switch it off, unplug the charger and take the battery out. If the car works and is complete, with its charger, remote control and seat belt, pass it on to another family. If not, send the battery to battery recycling and have the body collected as a bulky item; keep the battery out of household bins and building bin rooms.",
+          "Electric ride-on cars, quad bikes and tractors are popular in Dubai's villa communities, where there is space on the driveway and paths to drive them. Children outgrow them in a few years, and many end up parked in a side passage or under the stairs with a flat battery and a faded body, waiting for someone to decide what to do with them.",
+        ],
+        callout: {
+          title: "Battery first",
+          text: "Do not leave the battery connected in a car that is going for disposal. Unplug it, check it for swelling, leaks or damage, and keep it upright and away from heat until it goes to a battery collection point.",
+        },
+      },
+      {
+        heading: "Find and remove the battery",
+        content: [
+          "The battery is usually under the seat or the bonnet, held by a strap or bracket and connected with a plug. Make sure the car is switched off and the charger unplugged, then disconnect the plug and lift the battery out. Many ride-on cars use 6V, 12V or 24V sealed lead-acid batteries, which are heavy for their size; some newer models use lithium packs.",
+          "Look at the battery before you store it. A swollen, cracked, leaking or very hot battery should be kept on its own in a cool, open place, and dealt with as our [battery disposal guide](/blog/how-to-dispose-of-batteries-and-small-electronics-dubai) describes. Take the small batteries out of the parental remote control too.",
+        ],
+        image: {
+          src: "/images/blog/wheelchair-mobility-aid-sorting-dubai.webp",
+          alt: "Worker in green overalls adjusting a folding wheelchair beside a walking frame, with a seat cushion, detached footrests, a tray of fixings and a separate black battery box laid out in front",
+        },
+      },
+      {
+        heading: "Can another family use it?",
+        content: [
+          "A ride-on car is worth passing on if it drives forwards and backwards, the steering and brakes work, the plastic body is not cracked, and it comes with its charger. A tired battery is not always the end: replacement batteries are available for many models, so say in the listing if the battery no longer holds a charge.",
+          "Community groups and neighbourhood marketplaces are the quickest route, as many families look for second-hand ride-on cars. Charities may not accept battery-powered toys, so ask before you deliver one. Our guide to [baby and children's items](/blog/how-to-dispose-of-baby-and-childrens-items-in-dubai) covers the wider set of outgrown things.",
+        ],
+      },
+      {
+        heading: "What happens to a broken one",
+        content: [
+          "Without the battery, a ride-on car is mostly moulded plastic with a small amount of metal, wiring and one or two motors. The motors, wiring and control board are electrical parts, and the plastic body is bulky but light. It travels as a bulky item, with the battery handled separately.",
+          "Do not leave it beside the building bins or on the street. If the garden also has a trampoline, swing set or playhouse that is past its best, our guide to [trampolines and outdoor play equipment](/blog/how-to-dispose-of-an-old-trampoline-and-outdoor-play-equipment-in-dubai) covers those, and they can all be collected together.",
+        ],
+      },
+      {
+        heading: "Have it collected with the rest of the outgrown kit",
+        content: [
+          "In villa communities such as [Arabian Ranches](/areas/arabian-ranches) and [Dubai South](/areas/dubai-south), ride-on cars usually leave in a clear-out of the garage, garden and children's rooms. Our [bulky item collection](/services/bulky-item-removal-dubai) can take the car body and other large toys, and our [household junk collection team](/services/junk-removal-dubai) can take the rest of the clear-out at the same time.",
+          "[Send us a photo of the ride-on car and tell us whether the battery has been removed](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["bulky-item-removal-dubai", "junk-removal-dubai"],
+    relatedAreas: ["arabian-ranches", "dubai-south"],
+  },
+  {
     slug: "how-to-clear-junk-from-villa-side-passages-dubai",
     title: "How to Clear Junk From Villa Side Passages in Dubai",
     seoTitle: "Clearing Junk From Villa Side Passages in Dubai",
@@ -10225,7 +10452,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Identify the machine before deciding its route",
         content: [
           "Find the model plate, photograph it and note whether the machine powers on, feeds fabric and forms a stitch. Do not energise a machine with a cracked plug, brittle insulation, scorch marks or a strong electrical smell. A repair shop can assess it without creating a shock or fire risk at home.",
-          "Older does not automatically mean worthless. Complete mechanical machines, treadle models and well-made cabinets may interest repairers, sewing groups or collectors, but condition and parts availability matter. Record rust, seized controls, missing bobbin cases and damaged veneer honestly. Avoid cleaning decals or painted details with strong solvents.",
+          "Older does not automatically mean worthless. Complete mechanical machines, treadle models and well-made cabinets may interest repairers, sewing groups or collectors, but condition and parts availability matter. Record rust, seized controls, missing bobbin cases and damaged veneer honestly. Avoid cleaning decals or painted details with strong solvents. If the machine is leaving with the rest of a sewing or craft room, our guide to [clearing out a craft and hobby room](/blog/how-to-clear-out-a-craft-and-hobby-room-dubai) covers fabric, paints and supplies.",
           "Keep presser feet, bobbins, plates, the foot controller, knee lever and instruction book with the correct machine. A small proprietary part can determine whether a recipient can use it. Loose needles and pins should go into a closed puncture-resistant container, not a fabric accessory bag.",
         ],
       },
@@ -16482,7 +16709,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Use this five-input method to plan your removal window",
         content: [
           "Start with a baseline for the photographed load, then add time for the route, building controls, dismantling and exceptions. The provider should return a window rather than a minute-perfect finish time. Ask whether the estimate begins at building arrival or inside the unit, and whether multiple truck trips or downstream drop-offs occur after the on-site work.",
-          "For your own calendar, reserve the access slot requested by building management and add a separate handover buffer. Keep cleaners, movers and key return after that buffer whenever possible. If the work has a fixed deadline, say so at quotation stage so the provider can adjust crew size or propose phases.",
+          "For your own calendar, reserve the access slot requested by building management and add a separate handover buffer. Keep cleaners, movers and key return after that buffer whenever possible. If the work has a fixed deadline, say so at quotation stage so the provider can adjust crew size or propose phases. If the whole home has to be cleared in two days, our [one-weekend house clearance plan](/blog/how-to-clear-a-house-in-one-weekend-dubai) sets out what to book during the week and what to do on each day.",
         ],
         image: {
           src: "/images/blog/service-lift-loading-time-dubai.webp",
@@ -23088,7 +23315,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "Metal swing sets come apart at the top beam and A-frame brackets. Remove the swings, chains and seats first, then lower the top beam with two people. Climbing frames are similar: take off accessories like slides and ladders before loosening the main structure.",
           "Wooden play towers and cubby houses are usually built from treated softwood. Unscrew panels rather than breaking them up, because splintered treated timber is unpleasant to handle and harder to load. Clean timber can follow the [wood waste guide](/blog/how-to-dispose-of-wood-waste-in-dubai); painted or treated sections may be limited to general waste depending on the facility.",
-          "Rotomoulded plastic slides, sandpits and playhouses are bulky but light. Some recyclers accept clean, large pieces of hard plastic; faded, cracked or mixed-material parts generally go to residual waste. Empty sandpits fully: play sand can be spread over garden beds or bagged, but it should not be tipped into drains or community landscaping.",
+          "Rotomoulded plastic slides, sandpits and playhouses are bulky but light. Some recyclers accept clean, large pieces of hard plastic; faded, cracked or mixed-material parts generally go to residual waste. Empty sandpits fully: play sand can be spread over garden beds or bagged, but it should not be tipped into drains or community landscaping. Battery-powered ride-on cars need their battery taken out first; our [kids' ride-on car guide](/blog/how-to-dispose-of-an-old-kids-ride-on-car-dubai) covers them.",
         ],
       },
       {

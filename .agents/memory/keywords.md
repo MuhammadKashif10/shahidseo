@@ -120,6 +120,9 @@ Ninety informational keywords planned in the `KEYWORD_ROADMAP.md` 30-day queue (
 | `how to clear junk from villa side passages in dubai`               | Informational | `/blog/how-to-clear-junk-from-villa-side-passages-dubai`                    | Blog Guide | `/services/villa-clearance-dubai`       | 14/12/2026 (Day 37) | Written |
 | `how to dispose of an old wall bed or murphy bed in dubai`          | Informational | `/blog/how-to-dispose-of-an-old-wall-bed-dubai`                             | Blog Guide | `/services/furniture-removal-dubai`     | 14/12/2026 (Day 37) | Written |
 | `how to dispose of old garden lights in dubai`                      | Informational | `/blog/how-to-dispose-of-old-garden-lights-dubai`                           | Blog Guide | `/services/garden-waste-removal-dubai`  | 14/12/2026 (Day 37) | Written |
+| `how to clear out a craft and hobby room in dubai`                  | Informational | `/blog/how-to-clear-out-a-craft-and-hobby-room-dubai`                       | Blog Guide | `/services/junk-removal-dubai`          | 15/12/2026 (Day 38) | Written |
+| `how to clear a house in one weekend in dubai`                      | Informational | `/blog/how-to-clear-a-house-in-one-weekend-dubai`                           | Blog Guide | `/services/house-clearance-dubai`       | 15/12/2026 (Day 38) | Written |
+| `how to dispose of an old kids ride-on car in dubai`                | Informational | `/blog/how-to-dispose-of-an-old-kids-ride-on-car-dubai`                     | Blog Guide | `/services/bulky-item-removal-dubai`    | 15/12/2026 (Day 38) | Written |
 
 Overlap rule: run the `content-rules.md` §16 check before each day's batch. If a planned keyword conflicts with an existing page, change the angle or URL here and in the `KEYWORD_ROADMAP.md` queue before writing.
 

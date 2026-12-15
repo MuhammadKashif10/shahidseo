@@ -950,3 +950,17 @@ Canonical implementation: `data/blog.ts`
 - The garden lights guide owns outdoor lighting: solar, plug-in, low-voltage and mains-voltage types, electrician removal of fixed lighting, battery removal from solar lights, bulbs versus fittings, keeping lights out of green waste, and rental fixtures. `/blog/how-to-dispose-of-light-bulbs-and-fluorescent-tubes-dubai` retains lamps; `/blog/how-to-dispose-of-old-floor-and-table-lamps-in-dubai` retains indoor lamps.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the villa garage, bed frame and light bulb guides.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-14.md`.
+
+## Cannibalization notes for 2026-12-15 batch (Day 38)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 266 | `how to clear out a craft and hobby room in dubai` | Informational | `/blog/how-to-clear-out-a-craft-and-hobby-room-dubai` | 2026-12-15 | Published |
+| 267 | `how to clear a house in one weekend in dubai` | Informational | `/blog/how-to-clear-a-house-in-one-weekend-dubai` | 2026-12-15 | Published |
+| 268 | `how to dispose of an old kids ride-on car in dubai` | Informational | `/blog/how-to-dispose-of-an-old-kids-ride-on-car-dubai` | 2026-12-15 | Published |
+
+- The craft room guide owns hobby and craft rooms: separating paints, resins, solvents and sprays first, sorting paper, fabric, yarn, small parts and projects, donating to schools and community groups, passing on machines complete, and clearing the room furniture. `/blog/how-to-safely-dispose-of-paint-and-hazardous-liquids-dubai` retains chemical routes; `/blog/how-to-dispose-of-an-old-sewing-machine-and-table-in-dubai` retains sewing machines.
+- The one-weekend guide owns a two-day whole-home clearance schedule: weekday bookings (collection, lift, permits, quote photos, sales and charities), weekend building rules, day-one sorting, keeping specialist items out, and day-two loading, cleaning and walk-through. `/blog/how-long-does-a-typical-junk-removal-job-take` retains duration estimates; `/blog/how-to-clear-a-studio-apartment-in-one-trip-dubai` retains single-visit studios; `/blog/how-to-declutter-your-home-room-by-room-dubai` retains the room-by-room method.
+- The ride-on car guide owns children's battery ride-on vehicles: removing and checking the battery, the reuse check, replacement batteries, charities and battery toys, and broken bodies as bulky items. `/blog/how-to-dispose-of-an-old-trampoline-and-outdoor-play-equipment-in-dubai` retains outdoor play equipment; `/blog/how-to-dispose-of-old-electric-scooters-and-e-bikes-in-dubai` retains scooters and e-bikes.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the sewing machine, job duration and trampoline guides.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-15.md`.
