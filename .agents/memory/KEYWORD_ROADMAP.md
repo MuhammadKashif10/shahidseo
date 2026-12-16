@@ -1,6 +1,6 @@
 # Keyword Roadmap Status
 
-Last synchronized: **2026-12-15**
+Last synchronized: **2026-12-16**
 
 The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `keywords.md`; publication ownership is logged in `ARTICLE_REGISTRY.md`.
 
@@ -129,15 +129,18 @@ The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `
 |      112 |  38 | 15/12/2026   | `how to clear out a craft and hobby room in dubai`                  | `/blog/how-to-clear-out-a-craft-and-hobby-room-dubai`                       | `/services/junk-removal-dubai`          | Chemicals first, sorting supplies, donating usable materials, machines, furniture      | Written |
 |      113 |  38 | 15/12/2026   | `how to clear a house in one weekend in dubai`                      | `/blog/how-to-clear-a-house-in-one-weekend-dubai`                           | `/services/house-clearance-dubai`       | Weekday bookings, day one sorting, special items, day two loading and walk-through     | Written |
 |      114 |  38 | 15/12/2026   | `how to dispose of an old kids ride-on car in dubai`                | `/blog/how-to-dispose-of-an-old-kids-ride-on-car-dubai`                     | `/services/bulky-item-removal-dubai`    | Battery out first, reuse check, broken bodies as bulky items, summer storage           | Written |
+|      115 |  39 | 16/12/2026   | `how to dispose of old pillows and duvets in dubai`                 | `/blog/how-to-dispose-of-old-pillows-and-duvets-dubai`                      | `/services/junk-removal-dubai`          | Fillings and condition, where clean bedding goes, animal groups, compressing waste     | Written |
+|      116 |  39 | 16/12/2026   | `how to dispose of an old office reception desk in dubai`           | `/blog/how-to-dispose-of-an-old-office-reception-desk-dubai`                | `/services/office-cleanout-dubai`       | Lease and fit-out, disconnecting IT/power, glass and stone tops, reuse vs dismantle    | Written |
+|      117 |  39 | 16/12/2026   | `how to dispose of old artwork and picture frames in dubai`         | `/blog/how-to-dispose-of-old-artwork-and-picture-frames-dubai`              | `/services/junk-removal-dubai`          | Value check, reuse of prints and frames, glass-fronted frames, rental wall holes       | Written |
 
 ## Progress
 
 - Roadmap total: **30 articles**
 - Roadmap published: **30 (100%)**
 - Roadmap remaining: **0 (0%)**
-- Supplemental approved articles published: **181**
-- Total published articles: **268**
-- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions rows 94–96 added 2026-12-08 as Day 32 extensions rows 97–99 added 2026-12-09 as Day 33 extensions rows 100–102 added 2026-12-10 as Day 34 extensions rows 103–105 added 2026-12-11 as Day 35 extensions rows 106–108 added 2026-12-12 as Day 36 extensions rows 109–111 added 2026-12-14 as Day 37 extensions and rows 112–114 added 2026-12-15 as Day 38 extensions, each after the §16 overlap check)
+- Supplemental approved articles published: **184**
+- Total published articles: **271**
+- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions rows 94–96 added 2026-12-08 as Day 32 extensions rows 97–99 added 2026-12-09 as Day 33 extensions rows 100–102 added 2026-12-10 as Day 34 extensions rows 103–105 added 2026-12-11 as Day 35 extensions rows 106–108 added 2026-12-12 as Day 36 extensions rows 109–111 added 2026-12-14 as Day 37 extensions rows 112–114 added 2026-12-15 as Day 38 extensions and rows 115–117 added 2026-12-16 as Day 39 extensions, each after the §16 overlap check)
 - Phase 3: **100% (6/6)**
 - Phase 4: **100% (9/9)**
 - Phase 5: **100% (8/8)**

@@ -123,6 +123,9 @@ Ninety informational keywords planned in the `KEYWORD_ROADMAP.md` 30-day queue (
 | `how to clear out a craft and hobby room in dubai`                  | Informational | `/blog/how-to-clear-out-a-craft-and-hobby-room-dubai`                       | Blog Guide | `/services/junk-removal-dubai`          | 15/12/2026 (Day 38) | Written |
 | `how to clear a house in one weekend in dubai`                      | Informational | `/blog/how-to-clear-a-house-in-one-weekend-dubai`                           | Blog Guide | `/services/house-clearance-dubai`       | 15/12/2026 (Day 38) | Written |
 | `how to dispose of an old kids ride-on car in dubai`                | Informational | `/blog/how-to-dispose-of-an-old-kids-ride-on-car-dubai`                     | Blog Guide | `/services/bulky-item-removal-dubai`    | 15/12/2026 (Day 38) | Written |
+| `how to dispose of old pillows and duvets in dubai`                 | Informational | `/blog/how-to-dispose-of-old-pillows-and-duvets-dubai`                      | Blog Guide | `/services/junk-removal-dubai`          | 16/12/2026 (Day 39) | Written |
+| `how to dispose of an old office reception desk in dubai`           | Informational | `/blog/how-to-dispose-of-an-old-office-reception-desk-dubai`                | Blog Guide | `/services/office-cleanout-dubai`       | 16/12/2026 (Day 39) | Written |
+| `how to dispose of old artwork and picture frames in dubai`         | Informational | `/blog/how-to-dispose-of-old-artwork-and-picture-frames-dubai`              | Blog Guide | `/services/junk-removal-dubai`          | 16/12/2026 (Day 39) | Written |
 
 Overlap rule: run the `content-rules.md` §16 check before each day's batch. If a planned keyword conflicts with an existing page, change the angle or URL here and in the `KEYWORD_ROADMAP.md` queue before writing.
 

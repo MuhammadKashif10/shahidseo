@@ -964,3 +964,17 @@ Canonical implementation: `data/blog.ts`
 - The ride-on car guide owns children's battery ride-on vehicles: removing and checking the battery, the reuse check, replacement batteries, charities and battery toys, and broken bodies as bulky items. `/blog/how-to-dispose-of-an-old-trampoline-and-outdoor-play-equipment-in-dubai` retains outdoor play equipment; `/blog/how-to-dispose-of-old-electric-scooters-and-e-bikes-in-dubai` retains scooters and e-bikes.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the sewing machine, job duration and trampoline guides.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-15.md`.
+
+## Cannibalization notes for 2026-12-16 batch (Day 39)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 269 | `how to dispose of old pillows and duvets in dubai` | Informational | `/blog/how-to-dispose-of-old-pillows-and-duvets-dubai` | 2026-12-16 | Published |
+| 270 | `how to dispose of an old office reception desk in dubai` | Informational | `/blog/how-to-dispose-of-an-old-office-reception-desk-dubai` | 2026-12-16 | Published |
+| 271 | `how to dispose of old artwork and picture frames in dubai` | Informational | `/blog/how-to-dispose-of-old-artwork-and-picture-frames-dubai` | 2026-12-16 | Published |
+
+- The pillows and duvets guide owns filled bedding: when to replace, filling types, textile banks that list bedding, animal welfare groups (ask first), why used pillows are usually declined, compressing and bagging waste, and large volumes. `/blog/how-to-dispose-of-old-clothes-and-textiles-dubai` retains clothing and general textiles; `/blog/how-to-dispose-of-an-old-mattress-in-dubai` retains mattresses.
+- The reception desk guide owns office reception counters: lease and fit-out ownership, disconnecting IT, access control, power and lighting, removing signage, taking off glass and stone tops, dismantling modular versus custom desks, and material routes. `/blog/how-to-dispose-of-old-office-desks-in-dubai` retains workstations; `/blog/how-to-dispose-of-old-office-partitions-in-dubai` retains partitions; `/blog/office-reinstatement-and-make-good-dubai` retains reinstatement.
+- The artwork guide owns wall art and frames: checking originals for value, reusing prints, canvases and frames, sentimental pieces, handling glass-fronted frames, and filling wall holes in rentals. `/blog/how-to-dispose-of-mirrors-and-glass-in-dubai` retains mirrors and loose glass; `/blog/how-to-sell-antique-furniture-dubai` retains antique furniture.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the clothes and textiles, office partitions and mirrors guides.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-16.md`.

@@ -50,6 +50,227 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-dispose-of-old-pillows-and-duvets-dubai",
+    title: "How to Dispose of Old Pillows and Duvets in Dubai",
+    seoTitle: "Old Pillows and Duvets in Dubai? How to Dispose of Them",
+    metaDescription:
+      "How to dispose of old pillows and duvets in Dubai: wash and check them, offer clean bedding to animal groups, compress the rest, and keep damp items apart.",
+    excerpt:
+      "Wash and check them first, offer clean duvets and blankets where they are wanted, compress what goes, and keep anything damp or stained out of donation bags.",
+    category: "Guides",
+    tags: ["Pillows", "Duvets", "Bedding", "Textiles", "Dubai"],
+    coverImage: "/images/blog/recycle-household-waste-dubai-hero.webp",
+    coverImageAlt:
+      "A family sorting cardboard, cans, plastic bottles and electrical items into separate bins in a bright apartment, with a box of folded clothes and a soft toy in the foreground",
+    publishedAt: "2026-12-16",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Used pillows are rarely accepted for donation for hygiene reasons. Clean duvets, blankets and throws have more options.",
+      "Some animal welfare groups ask for clean old duvets, blankets and towels. Message them before you deliver anything.",
+      "Compress bulky bedding in strong bags or vacuum bags so it takes up less space in the bin room or the collection.",
+      "Damp, mouldy or stained bedding goes to general waste. Do not put it in textile banks or donation bags.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of old pillows and duvets in Dubai",
+        content: [
+          "To dispose of old pillows and duvets in Dubai, wash and check them first. Clean duvets, blankets and throws can go to a textile bank that accepts bedding, or to an animal welfare group that has asked for them. Worn pillows, flattened or lumpy duvets and anything damp or stained go to general waste, compressed and bagged, or with a household collection if there is a lot of it.",
+          "Bedding builds up quietly. Every new mattress or guest visit adds a set of pillows, winter duvets are bought for the cooler months and then stored, and a move often leaves a cupboard of mismatched bedding that nobody wants to sleep under. Pillows and duvets are light but very bulky, which is why they so often end up stuffed back into a storeroom.",
+        ],
+        callout: {
+          title: "Know when to replace",
+          text: "A pillow that stays flat when folded in half, smells after washing or has lumpy filling is past its useful life. A duvet with clumped filling or thin patches is the same. Neither is worth passing on.",
+        },
+      },
+      {
+        heading: "Check what you have",
+        content: ["The filling and condition decide where each item can go."],
+        listItems: [
+          "Synthetic pillows and duvets: polyester fibre filling. Usually machine washable, and the most common type.",
+          "Feather and down: natural filling, often heavier and warmer. Needs thorough drying after washing, or it can smell.",
+          "Memory foam and latex pillows: solid foam blocks. Not washable in a machine, and rarely accepted second-hand.",
+          "Blankets, throws and bedspreads: woven fabric with no filling. These have the most reuse options.",
+          "Mattress toppers and protectors: treat thin ones like bedding and thick foam toppers like a small mattress.",
+        ],
+      },
+      {
+        heading: "Where clean bedding can go",
+        content: [
+          "Clean, dry duvets, blankets and throws in good condition can be given to friends, offered in community groups, or taken to clothing and textile banks that list bedding as accepted. Check the label on the bank or the organisation's website first, and bag the bedding separately from clothes, dry and tied, as explained in our guide to [old clothes and textiles](/blog/how-to-dispose-of-old-clothes-and-textiles-dubai).",
+          "Animal welfare groups and pet boarding facilities sometimes ask for old duvets, blankets and towels for bedding. Needs change, so message them before delivering, and only give items that are washed and dry. Used pillows are a different matter: most charities and shelters cannot accept them, so do not be surprised if pillows are declined.",
+        ],
+        image: {
+          src: "/images/blog/apartment-closet-storage-declutter-dubai.webp",
+          alt: "Woman sitting on a small bench in a walk-in wardrobe folding clothes into a clear box labelled donate, with fabric bins marked donate and keep on the floor and labelled storage boxes on the shelves",
+        },
+      },
+      {
+        heading: "What goes to waste, and how to bag it",
+        content: [
+          "Worn pillows, flattened duvets, memory foam pillows and any bedding that is damp, mouldy, stained or has been near pests go to general waste. Squeeze the air out and pack them into strong bags or vacuum storage bags; a duvet compressed in a tied bag takes up a fraction of the space and will not jam a rubbish chute. Do not force pillows down a chute at all; take them to the bin room.",
+          "Bedding from a bed with bed bugs needs extra care and should never be donated; follow the steps in our [bed bug furniture disposal guide](/blog/how-to-dispose-of-furniture-with-bed-bugs-dubai). If the mattress is going at the same time, our [mattress disposal guide](/blog/how-to-dispose-of-an-old-mattress-in-dubai) covers it.",
+        ],
+      },
+      {
+        heading: "When there is a lot of it",
+        content: [
+          "A move-out, a guest room clear-out or a holiday-home refresh can produce dozens of pillows and several duvets at once, far more than a building's bin room is meant to take in one go. In towers in areas such as [Al Sufouh](/areas/al-sufouh) and [Dubai Marina](/areas/dubai-marina), spread bags over a few days or have them collected from your door instead.",
+          "Our [household junk collection team](/services/junk-removal-dubai) can take bagged bedding along with old mattresses, cushions and furniture in one visit, and our [rubbish removal service](/services/rubbish-removal-dubai) can take a large number of bags on their own. [Send us a photo of the bags and tell us roughly how many](/contact), and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "rubbish-removal-dubai"],
+    relatedAreas: ["al-sufouh", "dubai-marina"],
+  },
+  {
+    slug: "how-to-dispose-of-an-old-office-reception-desk-dubai",
+    title: "How to Dispose of an Old Office Reception Desk in Dubai",
+    seoTitle: "Old Office Reception Desk in Dubai? How to Remove It",
+    metaDescription:
+      "How to dispose of an old office reception desk in Dubai: check the lease, disconnect IT and power, remove glass and stone tops, then dismantle and route it.",
+    excerpt:
+      "Check whether the lease says it stays, disconnect the IT, power and lighting, lift off the glass and stone, then dismantle the desk and route each material.",
+    category: "Commercial & Office",
+    tags: ["Reception Desk", "Office Furniture", "Office Clearance", "Reinstatement", "Dubai"],
+    coverImage: "/images/site/empty-office-corridor.webp",
+    coverImageAlt:
+      "Empty office floor with a long open timber shelving unit and teal bench seating on the left, glass-walled rooms along a central corridor and dark kitchen cabinets with a large fridge on the right",
+    publishedAt: "2026-12-16",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Check the lease and fit-out records first: a built-in reception counter may be part of the landlord's fit-out, or something you must remove at handover.",
+      "IT, phones, card readers, access control, power and lighting are disconnected by the right people before anyone starts dismantling.",
+      "Glass panels and stone or solid-surface tops come off first and travel separately.",
+      "Modular reception desks resell; custom counters rarely do, so plan for dismantling and material routes.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of an old office reception desk in Dubai",
+        content: [
+          "To dispose of an old office reception desk in Dubai, check whether the lease or fit-out records say it stays or must be removed, then have IT, phones, power and any built-in lighting disconnected. Lift off glass panels and stone or solid-surface tops, take down the signage, and dismantle the desk into panels. Sell a modular desk if it is in good order; route a custom counter's board, metal, glass and stone separately.",
+          "The reception desk is the most visible piece of furniture in an office and often the hardest to remove. It is usually large, built for one space, and wired for computers, phones, card readers and lights. It is also the piece that most often raises the question of who owns it when a lease ends, a company rebrands or the front of house is redesigned.",
+        ],
+        callout: {
+          title: "Check before you demolish",
+          text: "A built-in reception counter may have been installed by the landlord as part of a fitted unit. Removing it without permission can cost more than leaving it. Get written confirmation from the landlord or facility management first.",
+        },
+      },
+      {
+        heading: "Check the lease and the fit-out",
+        content: [
+          "Find the lease, the fit-out drawings and any handover photos. If the unit was taken as shell and core and you built the reception, the lease usually requires it to be removed at the end; if the landlord provided a fitted unit, the counter may stay. Our guide to [office reinstatement and make good](/blog/office-reinstatement-and-make-good-dubai) explains how these obligations usually work.",
+          "If you are only replacing the desk, check whether the new one needs the same power and data points, and whether the building needs a work permit for the change. Facility management can confirm both.",
+        ],
+      },
+      {
+        heading: "Disconnect everything first",
+        content: [
+          "Ask IT to remove and wipe computers, phones and card readers, and to disconnect network points. Access control readers, door release buttons and intercoms fixed to or near the desk may belong to the building's security system; ask facility management before anything is touched. Built-in lighting, signage lights and floor boxes need an electrician to isolate and make safe.",
+          "Remove the branded signage and logo panel separately, especially if the company name or old branding should not end up on public display. Cut-out letters and acrylic panels are usually screwed or bonded to the front panel.",
+        ],
+      },
+      {
+        heading: "Take off glass and stone, then dismantle",
+        content: [
+          "Glass transaction ledges and screens come off first; wrap them and carry them on edge, as described in our guide to [mirrors and glass](/blog/how-to-dispose-of-mirrors-and-glass-in-dubai). Stone, quartz and solid-surface tops are heavy for their size and crack along joints, so lift them with enough people and keep them upright on a trolley; our guide to [marble and stone tabletops](/blog/how-to-dispose-of-old-marble-and-stone-tabletops-dubai) covers reuse and routes.",
+          "With the tops off, a modular desk unbolts into its panels and frames. A custom counter is usually joinery screwed to a timber or metal sub-frame and sometimes to the floor or wall, so it is taken apart panel by panel. Bag the fixings, and keep any reusable pedestals or drawer units whole.",
+        ],
+        image: {
+          src: "/images/blog/furniture-material-route-sorting-dubai.webp",
+          alt: "Worker in a hard hat and high-visibility vest reviewing a tablet in a warehouse beside pallets of timber and board panels, racks of metal furniture frames, a cage of upholstery and foam, and a rack of glass panels",
+        },
+      },
+      {
+        heading: "Reuse or route the materials",
+        content: [
+          "A modular reception desk in good condition can be sold to a used office furniture dealer or reused in another office, especially if it is a standard size and colour. Our guide to [old office furniture during a relocation](/blog/what-to-do-with-old-office-furniture-during-relocation) compares the routes. Custom counters built for one space rarely find a second home, so plan to dismantle them.",
+          "After dismantling, board and timber, metal frames, glass and stone go to their own routes. If the reception area also has glass partitions, our guide to [office partitions](/blog/how-to-dispose-of-old-office-partitions-in-dubai) covers them, and the guide to [old office desks](/blog/how-to-dispose-of-old-office-desks-in-dubai) covers the workstations behind.",
+        ],
+      },
+      {
+        heading: "Plan the access and book the removal",
+        content: [
+          "Large panels and stone tops need the service lift and loading bay, and most office buildings in areas such as [Dubai Design District](/areas/dubai-design-district) and [Dubai Investments Park](/areas/dubai-investment-park) require a work permit and an out-of-hours slot for dismantling. Measure the longest panel and the stone top against the lift before the day.",
+          "Our [office clearance team](/services/office-cleanout-dubai) can dismantle and remove the reception desk once IT and the electrician have disconnected it, and our [bulky item collection](/services/bulky-item-removal-dubai) can take a heavy stone top or a modular desk on its own. [Send us photos of the desk from the front and behind, and the building's access rules](/contact), and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["office-cleanout-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["dubai-design-district", "dubai-investment-park"],
+  },
+  {
+    slug: "how-to-dispose-of-old-artwork-and-picture-frames-dubai",
+    title: "How to Dispose of Old Artwork and Picture Frames in Dubai",
+    seoTitle: "Old Artwork and Picture Frames in Dubai: What to Do",
+    metaDescription:
+      "How to dispose of old artwork and picture frames in Dubai: check for value, offer prints and frames for reuse, protect the glass, and clear the rest safely.",
+    excerpt:
+      "Check whether anything has value, offer prints and good frames for reuse, wrap glass-fronted frames safely, and clear broken pieces with the rest of the room.",
+    category: "Guides",
+    tags: ["Artwork", "Picture Frames", "Wall Art", "Decluttering", "Dubai"],
+    coverImage: "/images/blog/measure-items-before-junk-pickup-dubai.webp",
+    coverImageAlt:
+      "Woman photographing a sectional sofa in a tower lobby on her phone, beside taped boxes, a wrapped washing machine, coiled cables and a large glass-fronted panel wrapped in bubble wrap with a green tape cross, while a worker measures the lift door",
+    publishedAt: "2026-12-16",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Before disposing of an original painting or signed print, check whether it has value; a gallery, framer or auction house can advise.",
+      "Mass-produced prints and canvases in good condition rehome easily; sound frames are useful to framers, artists and schools.",
+      "Glass-fronted frames are the hazard. Tape a cross on the glass, wrap the frame and carry it on edge.",
+      "In a rental, fill the hook and nail holes before the move-out inspection.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of old artwork and picture frames in Dubai",
+        content: [
+          "To dispose of old artwork and picture frames in Dubai, first set aside anything original, signed or inherited and check whether it has value. Then offer prints, canvases and good frames to friends, community groups or charity shops that accept homeware. Wrap glass-fronted frames before they move, and send broken frames and damaged prints out with a household collection rather than leaving them by the bins.",
+          "Wall art collects over years in Dubai homes: canvases bought to fill a new apartment, framed prints from a previous life, a large mirror-backed piece from a furnished rental, and children's artwork in frames. When a family downsizes or redecorates, the pictures come off the walls and lean against them for weeks, because nobody is quite sure what to do with them.",
+        ],
+        callout: {
+          title: "Keep the sentimental pieces apart",
+          text: "Family photographs, children's artwork and gifts can be hard to decide on in the middle of a clear-out. Put them in one place and decide on them last, so they do not slow down the rest.",
+        },
+      },
+      {
+        heading: "Check for value first",
+        content: [
+          "Look at the back of each piece for a signature, gallery label, edition number or certificate. An original painting, a signed limited print or a piece by a known artist may be worth having valued by a gallery, a specialist framer or an auction house before you decide anything. Our guide to [selling antique furniture](/blog/how-to-sell-antique-furniture-dubai) covers the same approach for older pieces.",
+          "Most wall art in a typical home is mass-produced: printed canvases, poster prints and decorative pieces from furniture stores. These are worth passing on if they are in good condition, but rarely worth selling individually.",
+        ],
+      },
+      {
+        heading: "Pass on what someone can use",
+        content: [
+          "Clean prints and canvases in good condition can be offered in community groups or to charity shops that accept homeware; ask first, as some do not take large items or glass. A good frame is often more useful than the picture in it: framers, artists, schools and craft groups can reuse sturdy wooden or metal frames, especially standard sizes.",
+          "Children's artwork and family photographs are a separate decision. Photograph or scan what you want to remember, and keep a few originals. Our guide to [sentimental items during a clear-out](/blog/what-to-do-with-sentimental-items-during-a-clear-out-dubai) has a simple method.",
+        ],
+      },
+      {
+        heading: "Handle glass-fronted frames safely",
+        content: [
+          "Glass is the main hazard with framed pictures. Before moving a glass-fronted frame, put a cross of masking tape over the glass, wrap the frame in cardboard or a blanket, and carry it upright on its edge, never flat. Large framed pieces and mirror-backed art are two-person lifts. If the glass is already cracked, remove it carefully with gloves and wrap it separately, as described in our guide to [disposing of mirrors and glass](/blog/how-to-dispose-of-mirrors-and-glass-in-dubai).",
+          "Canvases on wooden stretcher bars have no glass and are lighter, but they are awkward in lifts. Stack them face to face with cardboard between them so they do not tear.",
+        ],
+        image: {
+          src: "/images/blog/safe-furniture-removal-service-lift-dubai.webp",
+          alt: "Two workers in a tower corridor, one measuring a door frame with a tape and the other wheeling a large wood-veneer panel upright on a padded trolley towards a service lift lined with protective padding",
+        },
+      },
+      {
+        heading: "Clear the rest with the room",
+        content: [
+          "Broken frames, damaged prints and canvases nobody wants go out with the rest of the household waste, with glass wrapped and labelled. In apartments in areas such as [Downtown Dubai](/areas/downtown-dubai) and villas in [Jumeirah Golf Estates](/areas/jumeirah-golf-estates), large pieces usually leave with the furniture from the same room, which also means one service-lift booking or one trip to the gate. In a rental, fill the nail and hook holes before the inspection.",
+          "Our [household junk collection team](/services/junk-removal-dubai) can take wrapped frames, canvases and the rest of the clear-out in one visit, with reusable pieces set aside for donation. A single very large framed piece or mirror can go with our [bulky item collection](/services/bulky-item-removal-dubai). [Send us photos of the pieces leaning against the wall](/contact), and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["downtown-dubai", "jumeirah-golf-estates"],
+  },
+  {
     slug: "how-to-clear-out-a-craft-and-hobby-room-dubai",
     title: "How to Clear Out a Craft and Hobby Room in Dubai",
     seoTitle: "Clearing Out a Craft and Hobby Room in Dubai",
@@ -18789,7 +19010,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "Damp is the single biggest destroyer of donated textiles in this climate. A bag left in a car boot or on a balcony for two days in humidity can come back smelling of mildew, and mildew spreads through everything it is packed against. Bag fabric dry, seal it, and keep it indoors until it goes.",
           "Use bags you can actually carry. Textiles are deceptively heavy in bulk, and an over-filled bag splits at exactly the wrong moment — usually in a car park. Several medium bags beat two enormous ones.",
-          "Label them. A marker line saying 'clothes', 'shoes' or 'linen' takes two seconds and saves the receiving end from opening and re-sorting everything, which is the difference between a donation that gets used and one that sits in a queue.",
+          "Label them. A marker line saying 'clothes', 'shoes' or 'linen' takes two seconds and saves the receiving end from opening and re-sorting everything, which is the difference between a donation that gets used and one that sits in a queue. Pillows and duvets follow slightly different rules; our [pillow and duvet disposal guide](/blog/how-to-dispose-of-old-pillows-and-duvets-dubai) explains which can be passed on and how to compress the rest.",
         ],
         image: {
           src: "/images/blog/recycle-household-waste-dubai-hero.webp",
@@ -19560,7 +19781,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Can someone else use it first?",
         content: [
-          "Framed mirrors, glass dining tables and display cabinets in good condition are easy to pass on. Clean the glass, photograph it with the dimensions, and offer it through a community group or a charity that accepts furniture. Ask the charity before you deliver, because some do not take glass-topped pieces or unframed mirrors.",
+          "Framed mirrors, glass dining tables and display cabinets in good condition are easy to pass on. Clean the glass, photograph it with the dimensions, and offer it through a community group or a charity that accepts furniture. Ask the charity before you deliver, because some do not take glass-topped pieces or unframed mirrors. Framed artwork and prints raise a few extra questions about value and reuse, covered in our guide to [old artwork and picture frames](/blog/how-to-dispose-of-old-artwork-and-picture-frames-dubai).",
           "Separate the glass top from a table base before anyone moves it, and keep any clips, pads or brackets taped to the base. A buyer or charity is far more likely to accept a table that arrives in two protected pieces than one carried assembled.",
           "The [furniture donation guide](/blog/where-to-donate-used-furniture-in-dubai) lists the questions to ask before arranging a handover. If the glass is scratched, chipped at the edge or de-silvering at the back, treat it as disposal rather than donation. A mirror attached to bedroom furniture needs to be supported before its brackets are released; see the [dressing-table and vanity disposal guide](/blog/how-to-dispose-of-an-old-dressing-table-and-vanity-in-dubai) for that sequence.",
         ],
@@ -22481,7 +22702,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "How to dispose of old office partitions in Dubai",
         content: [
           "Identify whether each partition is a movable screen, a desk-mounted divider or fixed joinery. Get the property and asset owners' approval, arrange disconnection of any integrated services, then label and dismantle panels in a supported order. Reuse complete, sound systems where possible and arrange the building's approved commercial collection for the remainder.",
-          "The crucial difference is ownership. A wheeled acoustic screen is usually furniture. A glazed wall, ceiling track or fire-rated enclosure may be part of the premises and should not be removed on the strength of a furniture disposal instruction alone.",
+          "The crucial difference is ownership. A wheeled acoustic screen is usually furniture. A glazed wall, ceiling track or fire-rated enclosure may be part of the premises and should not be removed on the strength of a furniture disposal instruction alone. The same question applies to a built-in reception counter; our [reception desk guide](/blog/how-to-dispose-of-an-old-office-reception-desk-dubai) covers checking the lease and taking off glass and stone tops.",
         ],
         callout: {
           title: "Check fixed partitions before touching them",
