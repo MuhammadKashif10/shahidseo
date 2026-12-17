@@ -1,6 +1,6 @@
 # Keyword Roadmap Status
 
-Last synchronized: **2026-12-16**
+Last synchronized: **2026-12-17**
 
 The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `keywords.md`; publication ownership is logged in `ARTICLE_REGISTRY.md`.
 
@@ -132,15 +132,18 @@ The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `
 |      115 |  39 | 16/12/2026   | `how to dispose of old pillows and duvets in dubai`                 | `/blog/how-to-dispose-of-old-pillows-and-duvets-dubai`                      | `/services/junk-removal-dubai`          | Fillings and condition, where clean bedding goes, animal groups, compressing waste     | Written |
 |      116 |  39 | 16/12/2026   | `how to dispose of an old office reception desk in dubai`           | `/blog/how-to-dispose-of-an-old-office-reception-desk-dubai`                | `/services/office-cleanout-dubai`       | Lease and fit-out, disconnecting IT/power, glass and stone tops, reuse vs dismantle    | Written |
 |      117 |  39 | 16/12/2026   | `how to dispose of old artwork and picture frames in dubai`         | `/blog/how-to-dispose-of-old-artwork-and-picture-frames-dubai`              | `/services/junk-removal-dubai`          | Value check, reuse of prints and frames, glass-fronted frames, rental wall holes       | Written |
+|      118 |  40 | 17/12/2026   | `how to clear out a salon or barbershop in dubai`                   | `/blog/how-to-clear-out-a-salon-or-barbershop-dubai`                        | `/services/office-cleanout-dubai`       | Chemicals and sharps first, leased devices, basins and stations, resale, mall access   | Written |
+|      119 |  40 | 17/12/2026   | `how to remove an old hedge from a villa garden in dubai`           | `/blog/how-to-remove-an-old-hedge-from-a-villa-garden-dubai`                | `/services/garden-waste-removal-dubai`  | Permission and boundary, irrigation and cables, cutting in sections, roots, volume     | Written |
+|      120 |  40 | 17/12/2026   | `how to dispose of old cds dvds and video tapes in dubai`           | `/blog/how-to-dispose-of-old-cds-dvds-and-video-tapes-dubai`                | `/services/junk-removal-dubai`          | Digitise family videos, destroy burned discs, pass on collections, what recycles       | Written |
 
 ## Progress
 
 - Roadmap total: **30 articles**
 - Roadmap published: **30 (100%)**
 - Roadmap remaining: **0 (0%)**
-- Supplemental approved articles published: **184**
-- Total published articles: **271**
-- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions rows 94–96 added 2026-12-08 as Day 32 extensions rows 97–99 added 2026-12-09 as Day 33 extensions rows 100–102 added 2026-12-10 as Day 34 extensions rows 103–105 added 2026-12-11 as Day 35 extensions rows 106–108 added 2026-12-12 as Day 36 extensions rows 109–111 added 2026-12-14 as Day 37 extensions rows 112–114 added 2026-12-15 as Day 38 extensions and rows 115–117 added 2026-12-16 as Day 39 extensions, each after the §16 overlap check)
+- Supplemental approved articles published: **187**
+- Total published articles: **274**
+- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions rows 94–96 added 2026-12-08 as Day 32 extensions rows 97–99 added 2026-12-09 as Day 33 extensions rows 100–102 added 2026-12-10 as Day 34 extensions rows 103–105 added 2026-12-11 as Day 35 extensions rows 106–108 added 2026-12-12 as Day 36 extensions rows 109–111 added 2026-12-14 as Day 37 extensions rows 112–114 added 2026-12-15 as Day 38 extensions rows 115–117 added 2026-12-16 as Day 39 extensions and rows 118–120 added 2026-12-17 as Day 40 extensions, each after the §16 overlap check)
 - Phase 3: **100% (6/6)**
 - Phase 4: **100% (9/9)**
 - Phase 5: **100% (8/8)**

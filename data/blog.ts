@@ -50,6 +50,230 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-clear-out-a-salon-or-barbershop-dubai",
+    title: "How to Clear Out a Salon or Barbershop in Dubai",
+    seoTitle: "Clearing Out a Salon or Barbershop in Dubai at Lease End",
+    metaDescription:
+      "How to clear out a salon or barbershop in Dubai: deal with chemicals and sharps first, return leased devices, have plumbing disconnected, then clear the unit.",
+    excerpt:
+      "Deal with dyes, developers, acetone and blades first, return leased devices, have the basins and electrics disconnected, then clear the furniture before handover.",
+    category: "Commercial & Office",
+    tags: ["Salon", "Barbershop", "Shop Clearance", "Commercial Clearance", "Dubai"],
+    coverImage: "/images/blog/restaurant-closure-clearance-dubai-hero.webp",
+    coverImageAlt:
+      "Man with a clipboard taking notes in a restaurant dining room while a worker stacks green upholstered chairs and another packs plates and glasses onto a trolley beside boxes and an open steel kitchen",
+    publishedAt: "2026-12-17",
+    readingTime: "7 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Hair dye, developer, bleach, acetone and aerosols are sorted and stored safely before anything else moves.",
+      "Razors and blades go in a sharps container, never loose in a bag.",
+      "Leased equipment, such as laser and aesthetic devices, goes back to the supplier. Check every contract.",
+      "Backwash basins, fixed stations and lighting are disconnected by a plumber and an electrician before they are removed.",
+    ],
+    sections: [
+      {
+        heading: "How to clear out a salon or barbershop in Dubai",
+        content: [
+          "To clear out a salon or barbershop in Dubai, start with the chemicals and sharps: gather dyes, developers, bleach, solvents and aerosols, keep them sealed and upright, and put blades in a sharps container. Return leased devices to their suppliers, have a plumber and an electrician disconnect basins, stations and lighting, then sell or remove the chairs, mirrors and furniture before the landlord's handover.",
+          "Salons and barbershops close, move or refit more often than most businesses, and they are more complicated to clear than they look. Behind a few chairs and mirrors there is a back room of chemicals, a row of basins plumbed into the floor, electrical equipment on every station and often a leased device or two. Doing things in the right order keeps the clear-out safe and avoids paying for equipment that was never yours.",
+        ],
+        callout: {
+          title: "Check the lease and the mall rules",
+          text: "Salons in malls and retail units usually have to return the unit in a set condition, often with fixed stations, signage and lighting removed. Read the reinstatement terms and ask the landlord or mall management what work needs approval.",
+        },
+      },
+      {
+        heading: "Chemicals and sharps first",
+        content: [
+          "Gather every product from the back room, stations and trolleys into one place. Unopened, in-date stock may be returnable to the distributor or saleable to another salon; ask your suppliers. Opened colour, developer, bleach powder, perm solutions, nail polish, acetone and spray products should stay in their original containers, sealed and upright, away from heat, and go to a hazardous waste route rather than the sink or the general bin. Our guide to [paint and hazardous liquids](/blog/how-to-safely-dispose-of-paint-and-hazardous-liquids-dubai) explains the approach, and the [household cleaning products guide](/blog/how-to-dispose-of-household-cleaning-products-dubai) covers cleaners and disinfectants.",
+          "Razor blades, needles and other sharps go into a proper sharps container, sealed and labelled, and handled through your usual clinical or sharps disposal arrangement. Never put loose blades in a bag that someone else will lift.",
+        ],
+        image: {
+          src: "/images/blog/licensed-paint-waste-containment-dubai.webp",
+          alt: "Worker in a hard hat, safety glasses and gloves placing paint tins and a metal solvent can upright in a lidded plastic container at a covered loading area, beside absorbent pads and a spill kit",
+        },
+      },
+      {
+        heading: "Return what is leased or supplied",
+        content: [
+          "Check the contracts for laser, aesthetic and skin-treatment devices, card terminals, water dispensers and product display stands. Many of these are leased or supplied by a distributor and must be returned, sometimes with data wiped. Book each collection before the clear-out date and keep the receipts.",
+          "Computers, tablets and booking systems hold client details. Back up what you need, then wipe the devices before they are sold or recycled, as set out in our [computer and laptop disposal guide](/blog/how-to-dispose-of-old-computers-and-laptops-in-dubai).",
+        ],
+      },
+      {
+        heading: "Disconnect basins, stations and lighting",
+        content: [
+          "Backwash units and shampoo basins are connected to water and drainage, and stations often have sockets, mirror lights and built-in shelving fixed to the wall. Have a plumber cap the water and drains and an electrician isolate and make safe the circuits before anything is removed. Fixed mirrors need careful removal; our guide to [mirrors and glass](/blog/how-to-dispose-of-mirrors-and-glass-in-dubai) explains how to protect and carry them.",
+          "Hydraulic styling and barber chairs contain oil in their pumps. Keep them upright, do not drain or cut the hydraulic unit, and sell them whole if they work; good chairs are in demand from other salons.",
+        ],
+      },
+      {
+        heading: "Sell, donate or clear the rest",
+        content: [
+          "Working chairs, dryers, steamers, trolleys, towel warmers and reception furniture can be sold to other salons or through trade groups. Clean towels and capes can be donated or used as cleaning rags. Damaged furniture, broken equipment and fixtures you are required to remove go for collection.",
+          "Most of the clearance sequence is the same as for any retail unit; our guide to [shop clearance at the end of a retail lease](/blog/shop-clearance-at-the-end-of-a-retail-lease-dubai) covers stock, signage and the mall handover, and the [office reinstatement guide](/blog/office-reinstatement-and-make-good-dubai) explains make-good obligations.",
+        ],
+      },
+      {
+        heading: "Plan the access and book the clearance",
+        content: [
+          "Malls and retail buildings in areas such as [Al Barsha](/areas/al-barsha) and [Dubai Motor City](/areas/dubai-motor-city) usually require a work permit, a loading bay slot and out-of-hours access for clearances. Ask management what is needed a few days ahead.",
+          "Our [office and commercial clearance team](/services/office-cleanout-dubai) can clear the furniture, chairs, fixtures and equipment once the chemicals, sharps and leased devices have been dealt with, and our [bulky item collection](/services/bulky-item-removal-dubai) can take a few heavy chairs or basins on their own. [Send us photos of the salon and the handover date](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["office-cleanout-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["al-barsha", "dubai-motor-city"],
+  },
+  {
+    slug: "how-to-remove-an-old-hedge-from-a-villa-garden-dubai",
+    title: "How to Remove an Old Hedge From a Villa Garden in Dubai",
+    seoTitle: "Removing an Old Hedge From a Villa Garden in Dubai",
+    metaDescription:
+      "How to remove an old hedge from a villa garden in Dubai: get permission, protect the irrigation, cut it down in sections, deal with the roots and the volume.",
+    excerpt:
+      "Get the landlord's and neighbour's agreement, find the irrigation, cut the hedge down in sections, take out or grind the roots, and plan for a lot of green waste.",
+    category: "Moving & Clearance",
+    tags: ["Hedge Removal", "Villa Garden", "Garden Waste", "Landscaping", "Dubai"],
+    coverImage: "/images/blog/old-irrigation-pipes-drippers-dubai-hero.webp",
+    coverImageAlt:
+      "Gardener in gloves lifting a black drip-irrigation line from a planted border beneath bougainvillea and a palm, with a coil of pipe, valves, fittings and a digital timer laid on a tarp on the lawn",
+    publishedAt: "2026-12-17",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "In a rental the hedge is the landlord's, and a boundary hedge may be shared with the neighbour. Agree in writing first.",
+      "Find and mark the irrigation lines and any lighting cables at the base before cutting.",
+      "Cut from the top down in short sections and bundle as you go; a long hedge produces far more green waste than it looks.",
+      "The roots are the hard part: dig them out or have them ground, then refill and level the bed.",
+    ],
+    sections: [
+      {
+        heading: "How to remove an old hedge from a villa garden in Dubai",
+        content: [
+          "To remove an old hedge from a villa garden in Dubai, first get permission from the landlord and, for a boundary hedge, the neighbour. Find the irrigation lines and cables at its base, then cut the hedge down from the top in short sections, bundling the branches as you go. Dig out or grind the roots, refill the bed and book a green-waste collection big enough for the volume.",
+          "Hedges are planted along villa walls and boundaries for privacy and shade, and many of them have been growing for years. They come out when they die back after a hot summer, when the roots crack a path or a wall, when a new owner wants a different layout, or when the hedge has simply grown too tall and wide to manage. Removal is heavy work, and the volume of material catches most people out.",
+        ],
+        callout: {
+          title: "A hedge is bigger than it looks",
+          text: "A ten-metre run of mature hedge can fill more than one collection vehicle once it is cut. Photograph its full length and height for the quote, and ask for enough space on the truck.",
+        },
+      },
+      {
+        heading: "Get permission first",
+        content: [
+          "In a rented villa, the hedge belongs to the landlord, so ask in writing before cutting more than a normal trim. Our guide to [clearing a rented villa garden before moving out](/blog/how-to-clear-a-rented-villa-garden-before-moving-out-dubai) explains what tenants are usually expected to leave in place.",
+          "A hedge on the boundary may be shared, and removing it changes your neighbour's privacy as well as yours. Talk to them first, agree what will replace it, and check your community's guidelines for boundary planting and contractor access. The guide to [clearing an overgrown villa garden](/blog/how-to-clear-an-overgrown-villa-garden-dubai) covers the wider permissions for removing large plants.",
+        ],
+      },
+      {
+        heading: "Find the irrigation and cables",
+        content: [
+          "Hedges are usually watered by a drip line or bubblers running along their base, and garden lighting cables often follow the same route. Switch off the irrigation and the garden lighting circuit, then find and mark every line before cutting. Lift drip lines out of the way where you can; our [irrigation pipe and dripper guide](/blog/how-to-dispose-of-old-irrigation-pipes-and-drippers-dubai) explains how to remove or cap them.",
+          "Look for anything else hidden in the hedge: old fencing wire, nails, a forgotten tap, or birds nesting in it. If there are active nests, wait until the young have left.",
+        ],
+      },
+      {
+        heading: "Cut it down in sections",
+        content: [
+          "Work from the top down and from one end, cutting the hedge into manageable sections and bundling or bagging the material as you go. Keep thick stems apart from leafy cuttings, and do not pile everything against the wall in one heap: a loose pile of hedge cuttings is hard to load and dries into a fire risk in the heat. Wear gloves, eye protection and long sleeves, and work in the cooler part of the day.",
+          "Cut the remaining stems down to about knee height. Leaving short stumps gives you something to grip and lever when the roots come out.",
+        ],
+        image: {
+          src: "/images/blog/garden-disposal-dubai-20260919-hero.webp",
+          alt: "Crew member carrying dry palm fronds past a pile of green cuttings while a woman points out filled garden bags, empty plant pots and a heap of soil in a villa garden",
+        },
+      },
+      {
+        heading: "Deal with the roots and the bed",
+        content: [
+          "Old hedge roots form a dense mat along the whole line. Dig around each stump, cut the main roots and lever it out, or have a contractor grind the stumps below the surface. Our guide to [getting rid of a tree stump](/blog/how-to-get-rid-of-a-tree-stump-dubai) explains the difference between grinding and full removal.",
+          "Root balls come out with a lot of soil. Shake off what you can, keep the soil separate from the green waste, and refill and level the trench. If you are left with spare soil and sand, our guide to [removing excess soil from a villa garden](/blog/how-to-remove-excess-soil-and-sand-from-a-villa-garden-dubai) covers it. Then decide what replaces the hedge, such as new planting, a fence or a screen, before the bed is left bare through a summer.",
+        ],
+      },
+      {
+        heading: "Book a collection big enough for the hedge",
+        content: [
+          "In villa communities such as [The Springs](/areas/the-springs) and [Arabian Ranches 2](/areas/arabian-ranches-2), hedges along boundary walls are common, and the cuttings usually have to cross the garden and a side gate. Bundle long branches to a length that fits through the gate, and keep the route clear.",
+          "Our [garden waste collection team](/services/garden-waste-removal-dubai) can take the cuttings, root balls and bagged material, kept separate from soil, in one or more visits. If the whole garden is being cleared or redesigned, our [villa clearance service](/services/villa-clearance-dubai) can take the old garden furniture and pots at the same time. [Send us photos of the hedge and its length](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["garden-waste-removal-dubai", "villa-clearance-dubai"],
+    relatedAreas: ["the-springs", "arabian-ranches-2"],
+  },
+  {
+    slug: "how-to-dispose-of-old-cds-dvds-and-video-tapes-dubai",
+    title: "How to Dispose of Old CDs, DVDs and Video Tapes in Dubai",
+    seoTitle: "Old CDs, DVDs and Video Tapes in Dubai? What to Do",
+    metaDescription:
+      "How to dispose of old CDs, DVDs and video tapes in Dubai: digitise what matters, pass on complete collections, destroy discs with personal data, clear the rest.",
+    excerpt:
+      "Digitise the family videos first, pass on complete collections, destroy discs with personal data, and clear the cases, sleeves and tapes nobody wants.",
+    category: "Guides",
+    tags: ["CDs", "DVDs", "Video Tapes", "Decluttering", "Dubai"],
+    coverImage: "/images/blog/e-waste-disposal-dubai-hero.webp",
+    coverImageAlt:
+      "Four bins against a villa wall holding flattened cardboard, metal cans, small electrical items and a tied black rubbish bag, beside potted plants and a palm-lined community street",
+    publishedAt: "2026-12-17",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Before anything goes, check home-recorded tapes and discs for family videos and photos, and have them digitised.",
+      "Discs you burned yourself may hold documents, photos or backups. Destroy them rather than giving them away.",
+      "Complete collections of films, music and games are easier to pass on than single discs.",
+      "Paper sleeves and inserts can be recycled; cases, discs and tapes usually go to general waste or a specialist route.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of old CDs, DVDs and video tapes in Dubai",
+        content: [
+          "To dispose of old CDs, DVDs and video tapes in Dubai, first set aside anything home-recorded and have the family videos and photos digitised. Destroy discs you burned yourself, as they may hold personal files. Offer complete collections to friends, community groups or charity shops that accept media, recycle the paper inserts, and send the rest out with the household waste or a collection.",
+          "Most homes still have a shelf or a box of them: a film collection from before streaming, music CDs, software and game discs, a drawer of burned backups and a few video tapes of birthdays and holidays. They tend to surface during a move or a storeroom clear-out, and the question is the same every time: is anything here worth keeping, and where does the rest go?",
+        ],
+        callout: {
+          title: "Look for the family recordings first",
+          text: "Video tapes and burned DVDs labelled with names, dates or places may be the only copy of a wedding, a birth or a child's first years. Watch or digitise them before deciding; they cannot be replaced.",
+        },
+      },
+      {
+        heading: "Digitise what matters",
+        content: [
+          "Home videos on VHS, camcorder tapes and burned DVDs degrade with age and heat, and players are getting harder to find. Digitising services in Dubai can transfer them to files you keep on a computer or in cloud storage. Make two copies, check that the files play, and then decide whether to keep the originals.",
+          "Music CDs and films you still enjoy can be ripped or replaced with digital versions you already own access to. Once a collection is copied or replaced, the physical discs become a decision about space.",
+        ],
+      },
+      {
+        heading: "Protect your data",
+        content: [
+          "Discs you burned yourself may hold documents, photos, tax files or old computer backups. Do not donate or sell them. Check what is on them, copy anything you need, then make them unreadable: many office shredders accept discs, or you can score the data side deeply and snap the disc inside a bag to avoid sharp fragments. Our guide to [old documents and paperwork](/blog/how-to-dispose-of-old-documents-and-paperwork-dubai) covers secure shredding.",
+          "Old software discs with licence keys and game discs linked to accounts are worth checking too. Remove any paper with codes or account details before passing them on.",
+        ],
+        image: {
+          src: "/images/blog/gaming-console-electronics-sorting-dubai.webp",
+          alt: "Worker in safety glasses and gloves examining an open electronics casing at a workbench, with a power supply, fan, heat sink, drive, two controllers, a small battery pack, cables and several discs laid out separately",
+        },
+      },
+      {
+        heading: "Pass on complete collections",
+        content: [
+          "Complete sets, such as a box-set series, a full album collection or games for a console someone still uses, are easier to give away than single discs. Offer them in community groups, to friends, or to charity shops and schools that accept media; ask first, as many no longer take CDs and DVDs. Keep discs in their cases with the inserts, and check each disc for deep scratches.",
+          "Old consoles, DVD players and video recorders go to e-waste once they are checked; our guide to [old gaming consoles](/blog/how-to-dispose-of-old-gaming-consoles-in-dubai) covers consoles, and the guide to [batteries and small electronics](/blog/how-to-dispose-of-batteries-and-small-electronics-dubai) covers remotes and small devices.",
+        ],
+      },
+      {
+        heading: "What happens to the rest",
+        content: [
+          "Paper sleeves, booklets and cardboard boxes can go with paper and cardboard recycling, as in our guide to [recycling household waste](/blog/how-to-recycle-household-waste-in-dubai). Plastic cases, discs and video tapes are mixed materials that household recycling usually does not accept, so they go to general waste unless you find a specialist route that takes them.",
+          "If the media is part of a bigger clear-out, such as a storeroom or a whole home in [International City](/areas/international-city) or [Mirdif](/areas/mirdif), there is no need to make separate trips. Our [household junk collection team](/services/junk-removal-dubai) can take boxes of discs, tapes, old players and the rest of the clear-out in one visit, and our [rubbish removal service](/services/rubbish-removal-dubai) can take bags on their own. [Send us a photo of the boxes](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "rubbish-removal-dubai"],
+    relatedAreas: ["international-city", "mirdif"],
+  },
+  {
     slug: "how-to-dispose-of-old-pillows-and-duvets-dubai",
     title: "How to Dispose of Old Pillows and Duvets in Dubai",
     seoTitle: "Old Pillows and Duvets in Dubai? How to Dispose of Them",
@@ -4478,7 +4702,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Get the right permission before removing anything large",
         content: [
-          "A tenant may be responsible for keeping the garden tidy without having the right to remove a hedge, pergola or established tree. Send the landlord photos and a short list: what will be cut back, what will be removed, what is staying. Wait for a written answer on anything that cannot grow back by next year.",
+          "A tenant may be responsible for keeping the garden tidy without having the right to remove a hedge, pergola or established tree. Send the landlord photos and a short list: what will be cut back, what will be removed, what is staying. Wait for a written answer on anything that cannot grow back by next year. If the plan is to take out a whole hedge, our guide to [removing an old hedge from a villa garden](/blog/how-to-remove-an-old-hedge-from-a-villa-garden-dubai) covers the irrigation, the roots and the volume.",
           "Owners should check community rules on trees, boundary planting and contractor working hours. Growth shared with the next plot needs a conversation first. Cutting a hedge from your side can open a view straight into a neighbour's majlis or leave half of it unsupported.",
         ],
       },
@@ -8521,7 +8745,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "A junk-removal crew can handle declared loose shelves, counters, furniture, packaging and disconnected equipment. Fixed electrical work, plumbing, fire systems, refrigeration, gas, shutters, ceilings and structural fit-out belong with appropriately authorised contractors. Obtain isolation records or completion evidence where the landlord requires it; do not ask a loading crew to cut live cables or cap services.",
           "Release the shop in zones: back store, office, sales floor and shopfront. In [Dubai Mall and Downtown](/areas/downtown-dubai), loading access and mall permits can control every shift. In [Dubai Marina](/areas/dubai-marina), a street retail unit and a mall unit may have completely different contractor routes. Confirm vehicle details, staff identification, insurance evidence, lift protection and working hours before dispatch.",
-          "Sort timber, metal, glass, electronics, clean cardboard and residual material where the site allows. Keep paint, chemicals, lamps, extinguishers and unknown liquids isolated and declared. Complete removals before the final clean so hidden wall holes, adhesive, cable penetrations and floor damage can be repaired and inspected.",
+          "Sort timber, metal, glass, electronics, clean cardboard and residual material where the site allows. Keep paint, chemicals, lamps, extinguishers and unknown liquids isolated and declared. Complete removals before the final clean so hidden wall holes, adhesive, cable penetrations and floor damage can be repaired and inspected. A salon or barbershop adds dyes, solvents, sharps and plumbed basins; our [salon and barbershop clear-out guide](/blog/how-to-clear-out-a-salon-or-barbershop-dubai) covers them.",
         ],
       },
       {
@@ -9985,7 +10209,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Remove discs, storage and battery-powered accessories",
         content: [
-          "Eject any game or film disc and check external USB drives, memory cards, expansion storage, camera adapters and wireless receivers. A small receiver left in a rear port can make a controller or headset unusable to its next owner. Label each power adapter instead of mixing similar-looking units.",
+          "Eject any game or film disc and check external USB drives, memory cards, expansion storage, camera adapters and wireless receivers. A small receiver left in a rear port can make a controller or headset unusable to its next owner. Label each power adapter instead of mixing similar-looking units. For shelves of old games, films and music, our guide to [old CDs, DVDs and video tapes](/blog/how-to-dispose-of-old-cds-dvds-and-video-tapes-dubai) covers passing on collections and destroying burned discs.",
           "Switch controllers and headsets off. Remove ordinary replaceable cells and protect their terminals as appropriate. Do not prise out a built-in rechargeable pack unless the manufacturer provides a user-removal procedure. Swollen, hot, leaking or damaged batteries need isolation and the precautions in our [battery disposal guide](/blog/how-to-dispose-of-batteries-and-small-electronics-dubai).",
           "Wipe the exterior with a dry or lightly damp cloth suited to electronics; do not spray cleaner into vents or ports. Let every part dry before packing, and keep discs upright in cases rather than loose under the console.",
         ],

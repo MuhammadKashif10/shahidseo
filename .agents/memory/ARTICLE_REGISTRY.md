@@ -978,3 +978,17 @@ Canonical implementation: `data/blog.ts`
 - The artwork guide owns wall art and frames: checking originals for value, reusing prints, canvases and frames, sentimental pieces, handling glass-fronted frames, and filling wall holes in rentals. `/blog/how-to-dispose-of-mirrors-and-glass-in-dubai` retains mirrors and loose glass; `/blog/how-to-sell-antique-furniture-dubai` retains antique furniture.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the clothes and textiles, office partitions and mirrors guides.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-16.md`.
+
+## Cannibalization notes for 2026-12-17 batch (Day 40)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 272 | `how to clear out a salon or barbershop in dubai` | Informational | `/blog/how-to-clear-out-a-salon-or-barbershop-dubai` | 2026-12-17 | Published |
+| 273 | `how to remove an old hedge from a villa garden in dubai` | Informational | `/blog/how-to-remove-an-old-hedge-from-a-villa-garden-dubai` | 2026-12-17 | Published |
+| 274 | `how to dispose of old cds dvds and video tapes in dubai` | Informational | `/blog/how-to-dispose-of-old-cds-dvds-and-video-tapes-dubai` | 2026-12-17 | Published |
+
+- The salon guide owns salon and barbershop clear-outs: hair and nail chemicals and aerosols, sharps containers, returning leased aesthetic devices and terminals, wiping booking systems, plumber and electrician disconnection of basins and stations, hydraulic chairs kept whole, and resale. `/blog/shop-clearance-at-the-end-of-a-retail-lease-dubai` retains general retail units; `/blog/restaurant-closure-clearance-dubai` retains restaurants.
+- The hedge guide owns removing a whole hedge: landlord and neighbour permission for boundary hedges, finding irrigation and lighting cables, nesting birds, cutting in sections, stumps and root mats, soil, replacement and volume. `/blog/how-to-clear-an-overgrown-villa-garden-dubai` retains neglected gardens; `/blog/how-to-get-rid-of-a-tree-stump-dubai` retains single stumps; `/blog/what-to-do-with-grass-cuttings-dubai` retains lawn clippings.
+- The CDs and DVDs guide owns physical media: digitising home recordings, destroying burned discs with personal data, licence keys, passing on complete collections, and paper versus case and disc routes. `/blog/how-to-dispose-of-old-gaming-consoles-in-dubai` retains consoles; `/blog/how-to-dispose-of-old-documents-and-paperwork-dubai` retains paper records.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the shop clearance, gaming console and overgrown garden guides.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-17.md`.
