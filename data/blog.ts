@@ -50,6 +50,229 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-remove-old-garden-decking-from-a-villa-dubai",
+    title: "How to Remove Old Garden Decking From a Villa in Dubai",
+    seoTitle: "Removing Old Garden Decking From a Villa in Dubai",
+    metaDescription:
+      "How to remove old garden decking from a villa in Dubai: get approval, find the cables and pipes, lift boards and frame, check for termites, then clear it all.",
+    excerpt:
+      "Agree the work with the landlord or community, find the cables and irrigation underneath, lift the boards and frame in order, check for termites and plan for the volume.",
+    category: "Moving & Clearance",
+    tags: ["Decking Removal", "Villa Garden", "Wood Waste", "Landscaping", "Dubai"],
+    coverImage: "/images/blog/garden-storage-shed-disposal-dubai-hero.webp",
+    coverImageAlt:
+      "Two workers in gloves lifting the roof off a beige garden shed in a villa garden, with stacked wall panels beside them and a toolbox and drill laid on a mat on the paving",
+    publishedAt: "2026-12-18",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "In a rented villa the deck is usually the landlord's. Agree its removal, and what replaces it, in writing.",
+      "Lighting cables, irrigation lines and drains often run under the boards. Switch them off and find them first.",
+      "Natural timber, composite boards and aluminium frames go to different routes, so keep them apart as you lift.",
+      "Old decks often hide sand, debris and sometimes termites. Look before you decide what goes back on the ground.",
+    ],
+    sections: [
+      {
+        heading: "How to remove old garden decking from a villa in Dubai",
+        content: [
+          "To remove old garden decking from a villa in Dubai, first agree the work with the landlord or your community, then switch off and locate the lighting cables, irrigation and drains under the boards. Unscrew or lever up the boards, take apart the frame, and keep natural timber, composite and metal in separate stacks. Check the ground for termites and debris before deciding what goes back, then book a collection for the volume.",
+          "Decks around villa pools, majlis terraces and garden seating areas take a beating from sun, sprinkler water and sand. Timber boards grey, split and lift; composite boards fade and sag between joists; screws rust and work loose. Once a deck becomes a trip hazard or starts to rot underneath, replacing the surface is often less work than repairing it board by board.",
+        ],
+        callout: {
+          title: "Look under a board before you quote",
+          text: "Lift one board near the edge and photograph what is underneath: the frame, the ground and any cables or pipes. It tells you how the deck was built and how much work the removal will be.",
+        },
+      },
+      {
+        heading: "Agree the work first",
+        content: [
+          "In a rented villa, decking is normally part of the property, even if a previous tenant paid for it. Ask the landlord in writing, and agree what the area should look like at handover: bare ground, paving or new decking. Our guide to [clearing a rented villa garden before moving out](/blog/how-to-clear-a-rented-villa-garden-before-moving-out-dubai) covers what tenants are usually expected to leave in place.",
+          "Owners should check their community's guidelines before changing hard landscaping. Some master communities want to know about contractor access and changes to the garden layout, and a deck that runs up to a boundary wall or pool edge may affect a neighbour or a pool fence.",
+        ],
+      },
+      {
+        heading: "Find what runs underneath",
+        content: [
+          "Decks are often the easiest place to hide services. Garden lights, socket cables, pool and fountain pipes, irrigation lines and surface drains may all run beneath the boards. Switch off the garden lighting circuit and the irrigation controller before you start, and have an electrician make safe any cable that has to be cut or moved. Our guide to [old irrigation pipes and drippers](/blog/how-to-dispose-of-old-irrigation-pipes-and-drippers-dubai) explains how to cap lines you no longer need.",
+          "A hot tub or plunge pool recessed into a deck needs its own plan; the [hot tub and jacuzzi guide](/blog/how-to-dispose-of-an-old-hot-tub-and-jacuzzi-in-dubai) covers draining and disconnection.",
+        ],
+      },
+      {
+        heading: "Lift the boards and take the frame apart",
+        content: [
+          "Start at the edge furthest from the house and work back towards it, so you always stand on solid boards. Screwed boards come up with a drill once the heads are cleaned out; hidden clip systems usually release board by board from one end. Rusted or snapped screws are common, so a pry bar and a pair of grips save time. Wear gloves, eye protection and closed shoes, and work early in the day.",
+          "Pull or cut every fixing as each board comes up, and stack the boards flat and strapped, nails out, so nobody is caught on a sharp end while carrying them. Then unbolt the joists and bearers. Timber frames may be set on concrete pads or posts; aluminium frames often sit on adjustable plastic pedestals that can be lifted out whole.",
+        ],
+        image: {
+          src: "/images/blog/garden-shed-material-sorting-dubai.webp",
+          alt: "Worker in gloves steadying stacked grey panels strapped to a pallet on a trolley beside a lorry with its ramp down, next to panels leaning on a wall, a garden storage box and bags of parts",
+        },
+      },
+      {
+        heading: "Check the ground before you replace it",
+        content: [
+          "The space under an old deck collects years of sand, leaves, lost toys and building offcuts. It can also be where termites, which are found in villa gardens across Dubai, have been feeding on the timber. If you see mud tubes, hollow joists or soft, crumbling wood, stop and call a pest control company before the new surface goes down.",
+          "Rake out the debris and decide what replaces the deck: paving, gravel, artificial grass or new decking. If you are swapping the deck for another surface, our guides to [old paving and garden stones](/blog/how-to-dispose-of-old-paving-and-garden-stones-dubai) and [old artificial grass](/blog/how-to-dispose-of-old-artificial-grass-in-dubai) cover the materials you may be taking up elsewhere in the garden.",
+        ],
+      },
+      {
+        heading: "Sort the materials and book the clearance",
+        content: [
+          "Natural timber can go with wood waste, as in our [wood waste guide](/blog/how-to-dispose-of-wood-waste-in-dubai); composite boards are a plastic and wood-fibre mix that cannot be chipped with natural timber, so keep them apart. Aluminium joists, steel brackets and buckets of screws go with [scrap metal](/blog/how-to-dispose-of-scrap-metal-in-dubai). Never burn old decking, whether it is treated timber or composite.",
+          "Decks around villas in [Jumeirah Golf Estates](/areas/jumeirah-golf-estates) and [Damac Hills](/areas/damac-hills) often sit behind the house, so boards have to come through a side gate or the house itself. Cut long boards to a length that fits, and keep the route clear. Our [villa clearance team](/services/villa-clearance-dubai) can take the boards, frame and fixings with any old garden furniture in one visit, and our [garden waste collection](/services/garden-waste-removal-dubai) can take the cuttings and debris from the area underneath. [Send us photos of the deck and its size](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["villa-clearance-dubai", "garden-waste-removal-dubai"],
+    relatedAreas: ["jumeirah-golf-estates", "damac-hills"],
+  },
+  {
+    slug: "how-to-dispose-of-an-old-shisha-dubai",
+    title: "How to Dispose of an Old Shisha in Dubai",
+    seoTitle: "Old Shisha Pipe in Dubai? How to Dispose of It Safely",
+    metaDescription:
+      "How to dispose of an old shisha in Dubai: put out the coals and ash completely, take the pipe apart, wrap the glass base, and send each part the right way.",
+    excerpt:
+      "Make sure the coals and ash are cold, take the pipe apart, clean off the molasses, wrap the glass base and send the metal, glass, hose and charcoal their separate ways.",
+    category: "Guides",
+    tags: ["Shisha", "Hookah", "Glass", "Household Waste", "Dubai"],
+    coverImage: "/images/blog/sort-junk-recycling-dubai-hero.webp",
+    coverImageAlt:
+      "Worker in green overalls stacking flattened cardboard in a villa garage while a woman folds textiles into a clear box, beside crates of metal kitchenware, small electronics and mixed items",
+    publishedAt: "2026-12-18",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Coals and ash stay hot for hours. Soak them in water and leave them until cold before they go near a bag or a chute.",
+      "Take the shisha apart: bowl, stem, glass base, hose, tray and tongs each go a different way.",
+      "Used hoses and mouthpieces are not worth passing on. A clean stem, base and bowl may be.",
+      "Wrap the glass base before it goes in a bag; thick decorative glass is not the same as bottle glass.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of an old shisha in Dubai",
+        content: [
+          "To dispose of an old shisha in Dubai, first make sure no coals or ash are still warm: soak them in water and leave them until cold. Then take the pipe apart, rinse out the base and bowl, and decide whether a clean stem, base or bowl is worth passing on. Wrap the glass base, put the hose and used foil in general waste, and send the metal parts to scrap.",
+          "A shisha often sits on a balcony, in a majlis or in a garage for years after it was last used. It ends up being cleared during a move, a balcony clear-out or when a newer model arrives. The parts look simple, but a shisha combines glass, metal, rubber and leftover charcoal, and the charcoal is the part that causes trouble.",
+        ],
+        callout: {
+          title: "Never put coals or ash down a rubbish chute",
+          text: "Shisha coals can stay hot long after they look grey. Hot ash in a bag or a tower rubbish chute is a real fire risk. Soak it, wait, and bag it only when it is cold to the touch.",
+        },
+      },
+      {
+        heading: "Put out the coals and clear the ash",
+        content: [
+          "Tip the used coals and ash into a metal container, pour water over them until they stop hissing, and leave them for a few hours. Once they are cold, drain off the water and seal the wet ash in a bag with your general waste. Unused natural or quick-light coals can be given to someone who uses them, or used in a barbecue; our guide to [old BBQ grills](/blog/how-to-dispose-of-an-old-bbq-grill-in-dubai) covers charcoal and ash from a grill.",
+          "Old flavoured tobacco and molasses residue are sticky and smell. Scrape them into a sealed bag with the general waste rather than rinsing large amounts down the sink.",
+        ],
+      },
+      {
+        heading: "Take it apart and clean what you keep",
+        content: [
+          "Pull the hose from the port, lift off the bowl, tray and heat management device, and unscrew or pull the stem from the base. Pour out the old water, then rinse the base, stem and bowl with warm water and a bottle brush. Leave everything to dry before you decide what to keep.",
+          "A stainless steel or brass stem, a heavy glass base and a clay or silicone bowl in good condition can be passed on to friends or family who smoke shisha, or listed in a community selling group. Hoses and mouthpieces are another matter: they are hard to clean inside and are personal items, so bin them rather than giving them away.",
+        ],
+      },
+      {
+        heading: "Glass, metal and the rest",
+        content: [
+          "Shisha bases are usually thick, coloured or decorated glass, sometimes acrylic. This is not the same as bottle and jar glass, so it should not go in a glass recycling bin. Wrap an unwanted base in newspaper or cardboard, tape it, and mark it as glass before it goes in a bag; if it is cracked or broken, follow the wrapping steps in our [mirrors and glass guide](/blog/how-to-dispose-of-mirrors-and-glass-in-dubai).",
+          "Metal stems, trays, tongs and windcovers can go with [scrap metal](/blog/how-to-dispose-of-scrap-metal-in-dubai). An electric shisha head, a coal heater or a battery-powered e-hookah is e-waste; take the batteries out where they are designed to come out, and see our guide to [batteries and small electronics](/blog/how-to-dispose-of-batteries-and-small-electronics-dubai). Foil, used screens and hoses go to general waste.",
+        ],
+        image: {
+          src: "/images/blog/controlled-waste-separation-dubai-20260923-body.webp",
+          alt: "Gas cylinder, a crate of plastic chemical containers, a car battery and a cardboard box of broken glass lined with bubble wrap set out on paving beside a green wheelie bin and a black rubbish bag",
+        },
+      },
+      {
+        heading: "Clearing it with the rest of the balcony or majlis",
+        content: [
+          "A shisha is rarely the only thing being cleared. On apartment balconies in [Jumeirah Lake Towers](/areas/jumeirah-lake-towers) and [Business Bay](/areas/business-bay), it usually goes with old outdoor chairs, cushions and plant pots, and the building will want items taken down the service lift rather than the passenger lift. Our guide to [clearing junk from an apartment balcony](/blog/how-to-clear-junk-from-a-apartment-balcony-dubai) covers the rest.",
+          "Our [household junk collection team](/services/junk-removal-dubai) can take the wrapped glass, metal parts, cold bagged ash and everything else from the balcony or majlis in one visit, and our [rubbish removal service](/services/rubbish-removal-dubai) suits a few bags on their own. [Send us a photo of what is going](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "rubbish-removal-dubai"],
+    relatedAreas: ["jumeirah-lake-towers", "business-bay"],
+  },
+  {
+    slug: "how-to-dispose-of-an-old-fire-extinguisher-dubai",
+    title: "How to Dispose of an Old Fire Extinguisher in Dubai",
+    seoTitle: "Old Fire Extinguisher in Dubai? Safe Disposal Steps",
+    metaDescription:
+      "How to dispose of an old fire extinguisher in Dubai: check who owns it, never empty it yourself, and hand it to a fire safety company for refill or disposal.",
+    excerpt:
+      "Check whether it belongs to the building, read the label and service tag, and let a fire safety company refill or take back the cylinder rather than emptying it yourself.",
+    category: "Guides",
+    tags: ["Fire Extinguisher", "Pressurised Items", "Fire Safety", "Hazardous Waste", "Dubai"],
+    coverImage: "/images/blog/prohibited-junk-items-dubai-20260923-hero.webp",
+    coverImageAlt:
+      "Crew member in a green uniform pointing at paint tins, a car battery, a gas cylinder and a yellow container set apart on a villa driveway, while a woman stands beside a sofa, flattened boxes and a rolled rug",
+    publishedAt: "2026-12-18",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Extinguishers in apartment corridors, offices and many rented homes belong to the building or landlord. Leave those in place.",
+      "An extinguisher is a pressurised cylinder. Do not puncture it, cut it or empty it to make it lighter.",
+      "A fire safety service company can refill, test or take back an old unit; ask when you buy a replacement.",
+      "Junk collection crews do not load pressurised cylinders, so set the extinguisher aside before the clear-out.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of an old fire extinguisher in Dubai",
+        content: [
+          "To dispose of an old fire extinguisher in Dubai, first check whether it belongs to you or to the building. If it is yours, read the label and service tag, then contact a fire safety company to service, refill or take back the cylinder. Do not discharge, puncture or cut it yourself. Keep it upright, out of the sun, and separate from anything going in a junk collection.",
+          "Most homes collect at least one: a small extinguisher bought for the kitchen, one kept in the car, another that came with a villa or was left by a previous tenant. They turn up during move-outs, garage clear-outs and office closures, usually past their service date, and few people know what to do with them.",
+        ],
+        callout: {
+          title: "Check whether it is yours to remove",
+          text: "Extinguishers in tower corridors, villa compounds and offices are part of the building's fire safety system and are maintained by its contractor. Removing one can leave the building out of compliance. Report expired units to building management instead.",
+        },
+      },
+      {
+        heading: "Read the label and the service tag",
+        content: [
+          "The label tells you the type: dry powder, CO2, foam, water or wet chemical for kitchen fires. The service tag or sticker shows when it was last inspected, and the gauge on most powder and foam units shows whether it is still pressurised. CO2 extinguishers have no gauge and hold gas at a much higher pressure, so treat them with extra care.",
+          "An extinguisher that is in date, with the needle in the green, may only need servicing rather than replacing. One with a dented or rusted cylinder, a broken handle, a missing pin or a gauge in the red should not be relied on.",
+        ],
+      },
+      {
+        heading: "Do not empty it yourself",
+        content: [
+          "It can seem easier to set the extinguisher off outside and bin the empty cylinder. Avoid this. Dry powder spreads a fine, irritating dust that gets into AC units, cars and neighbouring gardens and is hard to clean off. A CO2 discharge is extremely cold and can cause burns to bare hands. And a cylinder that looks empty may still hold pressure.",
+          "Never puncture, cut or heat an extinguisher, and do not take the valve head off. Keep it upright, out of direct sun and away from the car's cabin in summer, and stop children from playing with the pin.",
+        ],
+      },
+      {
+        heading: "Hand it to a fire safety company",
+        content: [
+          "Fire safety service companies in Dubai, the same firms that maintain building fire systems, can test and refill extinguishers that are still serviceable and take back units that are not. Many will take the old one when you buy a replacement from them. Call ahead, describe the type and size, and ask whether they collect or whether you drop it off.",
+          "Our guide to [gas cylinders](/blog/how-to-dispose-of-gas-cylinders-in-dubai) explains how other pressurised containers are returned, and the guide to [items junk removal companies cannot take](/blog/items-junk-removal-companies-cannot-take-dubai) lists what else should be set aside before a collection.",
+        ],
+        image: {
+          src: "/images/blog/acceptable-vs-prohibited-waste-sorting-dubai.webp",
+          alt: "Recycling facility floor divided into an accepted zone holding old monitors, an AC unit, wooden shelving and rolled mattresses, and a red prohibited zone holding pressurised gas cylinders, labelled drums and hazard-marked containers",
+        },
+      },
+      {
+        heading: "Offices, shops and restaurants",
+        content: [
+          "When a business closes or moves, extinguishers that belong to the landlord stay with the unit, and those the business owns go back through its fire safety contractor. Kitchens often have wet chemical extinguishers alongside the fixed suppression system; leave both to the contractor. Our guides to [clearing out an office when a company closes](/blog/how-to-clear-out-an-office-when-a-company-closes-dubai) and [restaurant closure clearance](/blog/restaurant-closure-clearance-dubai) cover the rest of the handover.",
+        ],
+      },
+      {
+        heading: "Clear everything else around it",
+        content: [
+          "Extinguishers usually surface in garages, storerooms and under kitchen sinks, next to things that can be collected. In villas in [Dubai Silicon Oasis](/areas/dubai-silicon-oasis) and apartments in [Jumeirah Village Circle](/areas/jumeirah-village-circle), set the extinguisher, paint tins and gas cylinders to one side, and let us take the rest.",
+          "Our [household junk collection team](/services/junk-removal-dubai) clears garages and storerooms once pressurised and hazardous items have been set aside, and our [office clearance team](/services/office-cleanout-dubai) handles commercial units. [Send us photos of the space](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "office-cleanout-dubai"],
+    relatedAreas: ["dubai-silicon-oasis", "jumeirah-village-circle"],
+  },
+  {
     slug: "how-to-clear-out-a-salon-or-barbershop-dubai",
     title: "How to Clear Out a Salon or Barbershop in Dubai",
     seoTitle: "Clearing Out a Salon or Barbershop in Dubai at Lease End",
@@ -12405,7 +12628,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Degreasing drip trays, containing ash, and burner isolation",
         content: [
           "Before any collection crew handles your barbecue, clean out the bottom grease tray and grease catcher cup. Congealed cooking fat liquefies rapidly in Dubai's daytime heat, leaking through vehicle floorboards and staining driveway pavers. Scrape hardened fat into a sealable container with a putty knife and dispose of it in domestic residual waste.",
-          "For charcoal cookers, ensure all coals have been cold for at least 48 hours. Stir the ashes to confirm no latent embers smolder deep within the fire bowl. Lightly mist the ash with water, scoop it into heavy-duty rubble sacks, and knot the bags tightly. Loose fine ash creates choking dust clouds in tight service corridors and wind tunnels between villas.",
+          "For charcoal cookers, ensure all coals have been cold for at least 48 hours. Stir the ashes to confirm no latent embers smolder deep within the fire bowl. Lightly mist the ash with water, scoop it into heavy-duty rubble sacks, and knot the bags tightly. Loose fine ash creates choking dust clouds in tight service corridors and wind tunnels between villas. Coals from a shisha need the same care; our guide to [disposing of an old shisha](/blog/how-to-dispose-of-an-old-shisha-dubai) covers the pipe, glass base and hose.",
           "Unscrew or lift out the cooking grates, warming racks, and heat diffuser tents (flavorizer bars). If cast iron grates are coated in thick baked-on carbon, bundle them tightly in cardboard and wrap them with duct tape so their sharp, greasy edges cannot soil walls or cut handlers.",
         ],
       },
@@ -19639,7 +19862,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "A private car is not the default return method. A cylinder can move, heat up and release gas into an enclosed passenger space, and parking it in a car while you ask around is especially risky in Dubai temperatures. Ask the supplier to confirm collection or the exact authorised handover method.",
           "Never place a cylinder loose in a moving van with furniture, tools or metal. It can be struck, its valve can be damaged, and a crew expecting ordinary contents may not have the vehicle or authority for a pressurised container. The [prohibited-items guide](/blog/items-junk-removal-companies-cannot-take-dubai) explains why route and transport approval matter as much as lifting ability.",
-          "Fire extinguishers, camping cartridges, helium bottles and industrial cylinders are not automatically the same return network as domestic LPG. Identify the product and supplier, keep it isolated, and ask the correct provider for its own route rather than grouping all cylinders together.",
+          "Fire extinguishers, camping cartridges, helium bottles and industrial cylinders are not automatically the same return network as domestic LPG; our [fire extinguisher disposal guide](/blog/how-to-dispose-of-an-old-fire-extinguisher-dubai) covers extinguishers. Identify the product and supplier, keep it isolated, and ask the correct provider for its own route rather than grouping all cylinders together.",
         ],
       },
       {
@@ -22125,7 +22348,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Common sources of wood waste across Dubai properties",
         content: [
           "Wood waste in Dubai originates from both residential properties and commercial fit-out projects. In mature villa communities such as [The Springs](/areas/the-springs) and Arabian Ranches, outdoor timber pergolas, wooden privacy fences, and poolside decking eventually succumb to intense UV radiation and termite intrusion.",
-          "Homeowners undertaking garden makeovers often replace rotting softwood structures with durable aluminium or stone. Interior renovations yield solid wood floorboards, architraves and modular kitchen carcasses. Whole door leaves need an ownership, fire-rating and reuse check first, covered in the [old door disposal guide](/blog/how-to-dispose-of-old-doors-in-dubai).",
+          "Homeowners undertaking garden makeovers often replace rotting softwood structures with durable aluminium or stone. If the job is lifting a whole deck, our guide to [removing old garden decking from a villa](/blog/how-to-remove-old-garden-decking-from-a-villa-dubai) covers the cables underneath, the frame and termite checks. Interior renovations yield solid wood floorboards, architraves and modular kitchen carcasses. Whole door leaves need an ownership, fire-rating and reuse check first, covered in the [old door disposal guide](/blog/how-to-dispose-of-old-doors-in-dubai).",
           "Commercial warehouses and retail businesses generate an ongoing stream of wooden shipping pallets, timber packaging crates, and broken cable drums. Each of these streams requires specific preparation before collection.",
         ],
       },

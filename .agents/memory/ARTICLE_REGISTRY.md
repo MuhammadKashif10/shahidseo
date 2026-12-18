@@ -992,3 +992,17 @@ Canonical implementation: `data/blog.ts`
 - The CDs and DVDs guide owns physical media: digitising home recordings, destroying burned discs with personal data, licence keys, passing on complete collections, and paper versus case and disc routes. `/blog/how-to-dispose-of-old-gaming-consoles-in-dubai` retains consoles; `/blog/how-to-dispose-of-old-documents-and-paperwork-dubai` retains paper records.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the shop clearance, gaming console and overgrown garden guides.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-17.md`.
+
+## Cannibalization notes for 2026-12-18 batch (Day 41)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 275 | `how to remove old garden decking from a villa in dubai` | Informational | `/blog/how-to-remove-old-garden-decking-from-a-villa-dubai` | 2026-12-18 | Published |
+| 276 | `how to dispose of an old shisha in dubai` | Informational | `/blog/how-to-dispose-of-an-old-shisha-dubai` | 2026-12-18 | Published |
+| 277 | `how to dispose of an old fire extinguisher in dubai` | Informational | `/blog/how-to-dispose-of-an-old-fire-extinguisher-dubai` | 2026-12-18 | Published |
+
+- The decking guide owns lifting a whole garden deck: landlord and community approval, cables, irrigation and drains under the boards, recessed hot tubs, lifting boards then frame, termite and debris checks, replacement surfaces, and timber versus composite versus metal routes. `/blog/how-to-dispose-of-wood-waste-in-dubai` retains general timber disposal; `/blog/how-to-dispose-of-an-old-gazebo-and-sun-shade-in-dubai` retains gazebos, pergolas and shade sails.
+- The shisha guide owns shisha pipes: putting out coals and ash, chute fire risk, taking the pipe apart, reusing stems, bases and bowls, binning hoses, decorative glass bases, metal parts and electric heads. `/blog/how-to-dispose-of-an-old-bbq-grill-in-dubai` retains grills and barbecue charcoal.
+- The fire extinguisher guide owns extinguishers: building- and landlord-owned units, reading labels, gauges and service tags, not discharging or puncturing, fire safety company servicing and take-back, and commercial units. `/blog/how-to-dispose-of-gas-cylinders-in-dubai` retains LPG cylinders; `/blog/items-junk-removal-companies-cannot-take-dubai` retains the general excluded-items list.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the wood waste, BBQ grill and gas cylinder guides.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-18.md`.
