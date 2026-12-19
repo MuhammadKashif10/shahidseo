@@ -1006,3 +1006,15 @@ Canonical implementation: `data/blog.ts`
 - The fire extinguisher guide owns extinguishers: building- and landlord-owned units, reading labels, gauges and service tags, not discharging or puncturing, fire safety company servicing and take-back, and commercial units. `/blog/how-to-dispose-of-gas-cylinders-in-dubai` retains LPG cylinders; `/blog/items-junk-removal-companies-cannot-take-dubai` retains the general excluded-items list.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the wood waste, BBQ grill and gas cylinder guides.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-18.md`.
+
+## Cannibalization notes for 2026-12-19 batch (Day 42)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 278 | `how to dispose of old metal storage shelving in dubai` | Informational | `/blog/how-to-dispose-of-old-metal-storage-shelving-dubai` | 2026-12-19 | Published |
+| 279 | `how to dispose of old garden tools and hoses in dubai` | Informational | `/blog/how-to-dispose-of-old-garden-tools-and-hoses-dubai` | 2026-12-19 | Published |
+
+- The metal shelving guide owns household steel shelving: emptying order, boltless, slotted-angle and wall-track units, releasing wall fixings, resale checks, and steel versus board routes. `/blog/how-to-dispose-of-old-bookshelves-in-dubai` retains bookcases and library shelving; `/blog/how-to-clear-out-a-warehouse-dubai` retains pallet racking.
+- The garden tools guide owns hand tools, wheelbarrows, hoses and chemical sprayers: repair or scrap, covering sharp edges, coiling hoses and keeping tools out of green waste. `/blog/how-to-dispose-of-old-power-tools-in-dubai` and `/blog/how-to-dispose-of-an-old-lawn-mower-in-dubai` retain powered equipment; `/blog/how-to-dispose-of-old-irrigation-pipes-and-drippers-dubai` retains fixed irrigation.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the villa garage and lawn mower guides.
+- Four existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-19.md`.

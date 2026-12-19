@@ -132,6 +132,8 @@ Ninety informational keywords planned in the `KEYWORD_ROADMAP.md` 30-day queue (
 | `how to remove old garden decking from a villa in dubai`            | Informational | `/blog/how-to-remove-old-garden-decking-from-a-villa-dubai`                 | Blog Guide | `/services/villa-clearance-dubai`       | 18/12/2026 (Day 41) | Written |
 | `how to dispose of an old shisha in dubai`                          | Informational | `/blog/how-to-dispose-of-an-old-shisha-dubai`                               | Blog Guide | `/services/junk-removal-dubai`          | 18/12/2026 (Day 41) | Written |
 | `how to dispose of an old fire extinguisher in dubai`               | Informational | `/blog/how-to-dispose-of-an-old-fire-extinguisher-dubai`                    | Blog Guide | `/services/junk-removal-dubai`          | 18/12/2026 (Day 41) | Written |
+| `how to dispose of old metal storage shelving in dubai`             | Informational | `/blog/how-to-dispose-of-old-metal-storage-shelving-dubai`                  | Blog Guide | `/services/furniture-removal-dubai`     | 19/12/2026 (Day 42) | Written |
+| `how to dispose of old garden tools and hoses in dubai`             | Informational | `/blog/how-to-dispose-of-old-garden-tools-and-hoses-dubai`                  | Blog Guide | `/services/garden-waste-removal-dubai`  | 19/12/2026 (Day 42) | Written |
 
 Overlap rule: run the `content-rules.md` §16 check before each day's batch. If a planned keyword conflicts with an existing page, change the angle or URL here and in the `KEYWORD_ROADMAP.md` queue before writing.
 

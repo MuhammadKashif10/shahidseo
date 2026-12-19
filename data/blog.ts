@@ -50,6 +50,163 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-dispose-of-old-metal-storage-shelving-dubai",
+    title: "How to Dispose of Old Metal Storage Shelving in Dubai",
+    seoTitle: "Old Metal Storage Shelving in Dubai? How to Clear It",
+    metaDescription:
+      "How to dispose of old metal storage shelving in Dubai: empty it from the top, release the wall fixings last, split steel from boards, then sell, scrap or clear.",
+    excerpt:
+      "Empty the unit from the top down, work out how it is joined, release the wall fixings last, separate the steel from the board shelves, then sell, scrap or clear it.",
+    category: "Moving & Clearance",
+    tags: ["Metal Shelving", "Garage Storage", "Scrap Metal", "Furniture Removal", "Dubai"],
+    coverImage: "/images/blog/spring-cleaning-decluttering-garage-dubai.webp",
+    coverImageAlt:
+      "Woman and man sorting a villa garage in front of tall metal shelving units holding boxes and tubs, with labelled donation boxes, camping gear and a tied stack of boards on the floor",
+    publishedAt: "2026-12-19",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Empty the top shelves first. A unit loaded only at the top can tip as soon as it is nudged.",
+      "Boltless units knock apart with a rubber mallet; slotted-angle units need two spanners. Check before you start.",
+      "Leave the wall fixing until the unit is empty and someone is holding it.",
+      "Steel uprights and beams are scrap metal. Chipboard and MDF shelves are not, so keep them apart.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of old metal storage shelving in Dubai",
+        content: [
+          "To dispose of old metal storage shelving in Dubai, empty it from the top down, then check whether it is bolted, boltless or fixed to the wall. Take the shelves and beams off from the top, with a second person steadying the frame. Sell or give away straight, complete units, send bent or rusted steel to scrap metal, and clear the board shelves separately.",
+          "This is the plain steel shelving found in villa garages, storerooms, maid's rooms and small shops. It is rarely worth shipping abroad, and it rarely suits the next home. It also causes more trouble on moving day than its price suggests: it is usually the last thing to be emptied, so it is still standing when everything else has gone.",
+        ],
+        callout: {
+          title: "This guide is for household shelving",
+          text: "Pallet racking in a warehouse is a load-bearing structure and needs a crew that knows it. Our [warehouse clear-out guide](/blog/how-to-clear-out-a-warehouse-dubai) covers racking.",
+        },
+      },
+      {
+        heading: "Empty it in the right order",
+        content: [
+          "Start at the top and work down, so the weight left on the unit always sits low. Use a proper step ladder rather than the shelves themselves, and pass heavy tins and toolboxes to someone on the ground. Plastic tubs that have spent several summers in a hot garage can split at the handles, so support them from underneath.",
+          "Put paint, solvents, batteries and gas canisters to one side as you find them, because they cannot travel with ordinary junk. If the shelves are only one part of the job, our guide to [clearing out a villa garage](/blog/how-to-clear-out-a-villa-garage-dubai) sets out an order for the whole space.",
+        ],
+      },
+      {
+        heading: "Work out how it is joined",
+        content: ["Most household units are one of three types, and each comes apart differently:"],
+        listItems: [
+          "Boltless: beams with rivets or tabs that drop into slots in the uprights. Lift the shelf out, then tap each beam upwards with a rubber mallet until it releases.",
+          "Slotted angle: L-shaped uprights full of holes, held with nuts and bolts. Use two spanners, and penetrating oil on rusted nuts. Leave the corner plates until last, as they stop the frame from leaning.",
+          "Wall-mounted track: slotted strips screwed to the wall with clip-in brackets. Unhook the shelves and brackets first, then unscrew the strips.",
+        ],
+      },
+      {
+        heading: "Release the wall fixing last",
+        content: [
+          "Tall, shallow units are often strapped or bracketed to the wall. Leave that fixing in place until the unit is empty and a second person has hold of it, then take the frame down in sections rather than lowering it whole. Wear gloves throughout: cut steel edges and old slots are sharp enough to slice a hand.",
+          "Tenants should check whose shelving it is before removing anything fixed, since a storeroom or garage unit may have come with the property. Ask how the landlord wants the holes left as well. Our guide to [what to remove before a rental handover](/blog/what-to-remove-before-rental-handover-dubai) covers fixtures in more detail.",
+        ],
+      },
+      {
+        heading: "Sell, scrap or clear",
+        content: [
+          "A straight unit with all its beams, shelves and feet is easy to pass on. Photograph it while it is still standing, give the height, width and depth, and tape the bolts in a bag to one upright. Do not pass on a unit with a twisted upright, a split weld or rust that flakes away at the base, because the next owner will load it up without knowing.",
+          "Bent or rusted steel can go with [scrap metal](/blog/how-to-dispose-of-scrap-metal-in-dubai). Take off the board shelves, plastic feet and liners first. Chipboard and MDF follow the routes in our [wood waste guide](/blog/how-to-dispose-of-wood-waste-in-dubai), and boards that have swollen from damp are not worth reusing. Timber bookcases are a different job, covered in our [old bookshelves guide](/blog/how-to-dispose-of-old-bookshelves-in-dubai).",
+        ],
+        image: {
+          src: "/images/blog/restaurant-closure-asset-sorting-dubai.webp",
+          alt: "Commercial kitchen with a freestanding steel shelving unit holding boxes, plates and glasses beside a wire crate filled with loose metal trays, panels and pipes",
+        },
+      },
+      {
+        heading: "Bundle it and book the collection",
+        content: [
+          "Strap uprights together in bundles that two people can lift, with cardboard over the ends, and stack the shelves flat. Flat steel takes up little room but weighs more than it looks, so list the number of units when you ask for a price.",
+          "In a villa community such as [Al Furjan](/areas/al-furjan), the bundles can usually go straight from the garage to the vehicle. In an apartment building in [Dubai Sports City](/areas/dubai-sports-city), measure the uprights against the service lift first, because long ones may need to stand diagonally.",
+          "Our [furniture collection team](/services/furniture-removal-dubai) can take shelving along with other storage units, and our [bulky item collection](/services/bulky-item-removal-dubai) suits a single heavy unit. [Send us a photo of the shelving](/contact), say whether it is fixed to the wall, and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["furniture-removal-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["al-furjan", "dubai-sports-city"],
+  },
+  {
+    slug: "how-to-dispose-of-old-garden-tools-and-hoses-dubai",
+    title: "How to Dispose of Old Garden Tools and Hoses in Dubai",
+    seoTitle: "Old Garden Tools and Hoses in Dubai: Reuse or Dispose",
+    metaDescription:
+      "How to dispose of old garden tools and hoses in Dubai: check what is worth repairing, cover sharp edges, separate metal from hose, and handle sprayers with care.",
+    excerpt:
+      "Pass on what is sound, cover every sharp edge, send steel heads to scrap metal, drain and coil the hoses, and keep weedkiller sprayers out of the ordinary load.",
+    category: "Guides",
+    tags: ["Garden Tools", "Garden Hose", "Wheelbarrow", "Villa Garden", "Dubai"],
+    coverImage: "/images/blog/irrigation-components-material-sorting-dubai.webp",
+    coverImageAlt:
+      "Coil of black irrigation pipe, trays of plastic connectors and brass valves, a filter and a watering timer sorted on a villa terrace beside a watering can and terracotta pots",
+    publishedAt: "2026-12-19",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "A loose handle or a blunt blade is a repair. A cracked head or a rusted-through socket is scrap.",
+      "Cover blades and tines before they go near a bag or a vehicle.",
+      "Hoses do not belong in household plastic recycling. Drain them, coil them and tie them.",
+      "A sprayer that held weedkiller or pesticide needs its own route, along with whatever is left inside.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of old garden tools and hoses in Dubai",
+        content: [
+          "To dispose of old garden tools and hoses in Dubai, sort them into four groups: sound tools to pass on, metal for scrap, hoses and broken plastic for general disposal, and sprayers that held chemicals for a hazardous route. Cover sharp edges, drain and coil the hoses, and bundle long handles together before they are collected.",
+          "Garden tools wear out in a particular way here. Wooden handles dry out and shrink away from the head, plastic grips go sticky or crack in the sun, and hoses left on a wall bracket all summer stiffen and split. Many villas also have two sets: the owner's, and the ones a gardening contractor left behind.",
+        ],
+        callout: {
+          title: "Check whose tools they are",
+          text: "If a gardening company looks after the garden, ask before clearing the shed or side passage. Rakes, hoses and sprayers kept there may belong to the gardener.",
+        },
+      },
+      {
+        heading: "Decide what is worth keeping",
+        content: [
+          "Look at the head and the socket first, because those are the parts you cannot easily replace. A spade or rake with solid steel and a worn handle can be re-handled. Secateurs and shears with surface rust often come back with a wire brush, a sharpen and a drop of oil. A cracked fork, a split socket or a wheelbarrow with a rusted-through tray has reached the end.",
+          "Sound hand tools are easy to give away: offer them to neighbours, a community garden group or the gardener. Offer them as a set, and say plainly if a handle is loose.",
+        ],
+      },
+      {
+        heading: "Make sharp tools safe to carry",
+        content: [
+          "Fold thick cardboard over saw blades, shears, sickles and spade edges, and tape it in place. Lock or tie secateurs shut. Push rake and fork tines into a piece of old carpet or foam, then tie the long handles together so the heads all face the same way. Loose tools in a rubbish bag will cut through it, usually while somebody is carrying it.",
+          "Anything with a motor is a separate job. Battery strimmers and hedge trimmers follow our [power tools guide](/blog/how-to-dispose-of-old-power-tools-in-dubai), and the [lawn mower guide](/blog/how-to-dispose-of-an-old-lawn-mower-in-dubai) explains how to deal with fuel and oil.",
+        ],
+      },
+      {
+        heading: "Hoses, reels and sprinklers",
+        content: [
+          "A hose with one split near the end can be cut back and fitted with a new connector. One that has gone stiff along its whole length is finished. Unscrew the brass or plastic fittings, let the water drain onto a planted bed, then coil the hose tightly and tie it in three places. Left loose, it tangles around everything else in the load.",
+          "Garden hose is usually a layered, reinforced plastic or rubber, so keep it out of the household plastic recycling bin. Brass connectors and metal reels can go with [scrap metal](/blog/how-to-dispose-of-scrap-metal-in-dubai). Buried drip lines and controllers are covered in our guide to [irrigation pipes and drippers](/blog/how-to-dispose-of-old-irrigation-pipes-and-drippers-dubai).",
+        ],
+      },
+      {
+        heading: "Treat chemical sprayers separately",
+        content: [
+          "A pump or backpack sprayer may still hold weedkiller, pesticide or fertiliser. Do not tip the contents onto soil, into a drain or into the pool, and do not rinse the tank into a gully. Release the pressure as the instructions describe, keep the sprayer upright and closed, and store it with the original product containers until you have a confirmed route. Our guide to [paint and hazardous liquids](/blog/how-to-safely-dispose-of-paint-and-hazardous-liquids-dubai) explains the next step.",
+          "Never pass on a used chemical sprayer as a water sprayer, even after washing. The next owner has no way of knowing what was in it.",
+        ],
+      },
+      {
+        heading: "Clear the tools with the rest of the garden",
+        content: [
+          "Keep tools out of the green waste. A trowel or a length of wire hidden in a bag of cuttings can spoil the load for composting and injure whoever opens it. Set out cuttings, soil, broken pots and tools as separate groups, and knock dried soil off the tools first.",
+          "In villas in [The Meadows](/areas/the-meadows) and [Mudon](/areas/mudon), tools are often kept along the side passage, so carry them out before the bulkier items block the way. Our [garden clearance team](/services/garden-waste-removal-dubai) can take bundled tools, hoses and a broken wheelbarrow with the cuttings, and our [household junk collection](/services/junk-removal-dubai) is a better fit if the garage or storeroom is going too. [Send us a photo of the pile](/contact) and we will confirm the price before anything is loaded.",
+        ],
+        image: {
+          src: "/images/blog/garden-streams-dubai-20260919-body.webp",
+          alt: "Worker measuring a villa garden gate beside tubs of dry leaves, grass cuttings, soil and broken terracotta pots, with bundled branches and palm fronds stacked along the wall",
+        },
+      },
+    ],
+    relatedServices: ["garden-waste-removal-dubai", "junk-removal-dubai"],
+    relatedAreas: ["the-meadows", "mudon"],
+  },
+  {
     slug: "how-to-remove-old-garden-decking-from-a-villa-dubai",
     title: "How to Remove Old Garden Decking From a Villa in Dubai",
     seoTitle: "Removing Old Garden Decking From a Villa in Dubai",
@@ -9609,7 +9766,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Empty shelves and overhead storage safely",
         content: [
           "Photograph shelves before moving them so tools, fasteners and spare parts can be returned logically. Empty the highest shelf first only when you can reach it from a stable platform; do not stand on paint tins, tyres or a folding chair. Bring small containers down one at a time, and inspect brittle plastic tubs before lifting because heat-damaged handles can fail without warning.",
-          "Treat ceiling racks and wall-mounted cabinets as installed storage until their fixings and load are assessed. Clear their contents, but do not release a heavy frame while people or a vehicle remain below it. If shelving is leaving, bag its bolts and braces together and state whether it is freestanding or anchored when requesting the quote. Dismantled metal can be surprisingly dense even though it occupies little volume.",
+          "Treat ceiling racks and wall-mounted cabinets as installed storage until their fixings and load are assessed. Clear their contents, but do not release a heavy frame while people or a vehicle remain below it. If shelving is leaving, bag its bolts and braces together and state whether it is freestanding or anchored when requesting the quote. Dismantled metal can be surprisingly dense even though it occupies little volume. Our guide to [old metal storage shelving](/blog/how-to-dispose-of-old-metal-storage-shelving-dubai) explains how each type comes apart.",
           "Keep an intentional set of garage spares rather than every unidentified offcut. Match tiles, paint and cabinet hardware to the villa, label them with the room or finish, and retain only a practical repair quantity. Photograph any product code before labels fade. Unknown keys, remote controls and appliance parts belong in a temporary identification tray, not the removal pile, until the final house walkthrough is complete.",
           "Before returning boxes, choose containers that tolerate the garage conditions and lift easily when full. Keep paper records, fabrics and electronics away from floors or walls that show condensation or water entry. Leave labels facing the aisle and maintain clearance around doors, meters and fixed equipment. The point of the reset is not to hide the same load in newer tubs; every retained box should have a named category and a reason to stay.",
         ],
@@ -12898,7 +13055,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Separating attachments, trimmers, and scrap metal streams",
         content: [
           "Remove the grass collection bag or catcher box before collection. Rigid plastic collection boxes can be washed and routed with bulky rigid plastics, whereas porous nylon fabric catchers often go into residual waste streams if contaminated with decayed grass mould.",
-          "If you are clearing out an entire garden shed or tool store, group accompanying equipment together. Petrol weed whackers, cordless hedge trimmers, leaf blowers, and [power tools](/blog/how-to-dispose-of-old-power-tools-in-dubai) follow the exact same fluid-draining and battery-isolation protocols. The [battery disposal guide](/blog/how-to-dispose-of-batteries-and-small-electronics-dubai) details safe handling for spent power-tool cells.",
+          "If you are clearing out an entire garden shed or tool store, group accompanying equipment together. Petrol weed whackers, cordless hedge trimmers, leaf blowers, and [power tools](/blog/how-to-dispose-of-old-power-tools-in-dubai) follow the exact same fluid-draining and battery-isolation protocols. The [battery disposal guide](/blog/how-to-dispose-of-batteries-and-small-electronics-dubai) details safe handling for spent power-tool cells. Spades, rakes, sprayers and hoses need different preparation, covered in our [garden tools and hoses guide](/blog/how-to-dispose-of-old-garden-tools-and-hoses-dubai).",
           "At authorized recycling facilities, drained mower bodies are dismantled with hydraulic shears. The pressed steel or cast aluminium chassis is separated for secondary smelting, while copper wire is recovered from the electric starter and motor assemblies, aligning with the sorting principles in our [scrap metal guide](/blog/how-to-dispose-of-scrap-metal-in-dubai). Discarded green trimmings should be handled separately via our [garden waste guide](/blog/how-to-dispose-of-garden-waste-in-dubai), while synthetic turf conversions follow the [artificial grass disposal guide](/blog/how-to-dispose-of-old-artificial-grass-in-dubai).",
         ],
       },
