@@ -1,6 +1,6 @@
 # Keyword Roadmap Status
 
-Last synchronized: **2026-12-19**
+Last synchronized: **2026-12-21**
 
 The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `keywords.md`; publication ownership is logged in `ARTICLE_REGISTRY.md`.
 
@@ -140,15 +140,18 @@ The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `
 |      123 |  41 | 18/12/2026   | `how to dispose of an old fire extinguisher in dubai`               | `/blog/how-to-dispose-of-an-old-fire-extinguisher-dubai`                    | `/services/junk-removal-dubai`          | Building-owned units, label and tag, never discharge, fire safety company take-back    | Written |
 |      124 |  42 | 19/12/2026   | `how to dispose of old metal storage shelving in dubai`             | `/blog/how-to-dispose-of-old-metal-storage-shelving-dubai`                  | `/services/furniture-removal-dubai`     | Empty top down, boltless vs slotted angle vs wall track, wall fixing last, steel vs board | Written |
 |      125 |  42 | 19/12/2026   | `how to dispose of old garden tools and hoses in dubai`             | `/blog/how-to-dispose-of-old-garden-tools-and-hoses-dubai`                  | `/services/garden-waste-removal-dubai`  | Repair or scrap, covering sharp edges, coiling hoses, chemical sprayers kept separate  | Written |
+|      126 |  43 | 21/12/2026   | `how to clear out a gym or fitness studio in dubai`                 | `/blog/how-to-clear-out-a-gym-or-fitness-studio-dubai`                      | `/services/office-cleanout-dubai`       | Leased machines, resale, weight planning, flooring, mirrors and lockers, handover      | Written |
+|      127 |  43 | 21/12/2026   | `how to dispose of old trophies plaques and awards in dubai`        | `/blog/how-to-dispose-of-old-trophies-and-awards-dubai`                     | `/services/junk-removal-dubai`          | Photograph and keep a few, reuse by clubs and engravers, materials, branded awards     | Written |
+|      128 |  43 | 21/12/2026   | `how to clear out a villa pool area in dubai`                       | `/blog/how-to-clear-out-a-villa-pool-area-dubai`                            | `/services/villa-clearance-dubai`       | Landlord fixtures, pool chemicals, loungers, umbrellas, covers, fences, toys            | Written |
 
 ## Progress
 
 - Roadmap total: **30 articles**
 - Roadmap published: **30 (100%)**
 - Roadmap remaining: **0 (0%)**
-- Supplemental approved articles published: **192**
-- Total published articles: **279**
-- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions rows 94–96 added 2026-12-08 as Day 32 extensions rows 97–99 added 2026-12-09 as Day 33 extensions rows 100–102 added 2026-12-10 as Day 34 extensions rows 103–105 added 2026-12-11 as Day 35 extensions rows 106–108 added 2026-12-12 as Day 36 extensions rows 109–111 added 2026-12-14 as Day 37 extensions rows 112–114 added 2026-12-15 as Day 38 extensions rows 115–117 added 2026-12-16 as Day 39 extensions, rows 118–120 added 2026-12-17 as Day 40 extensions, rows 121–123 added 2026-12-18 as Day 41 extensions and rows 124–125 added 2026-12-19 as Day 42 extensions, each after the §16 overlap check)
+- Supplemental approved articles published: **195**
+- Total published articles: **282**
+- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions rows 94–96 added 2026-12-08 as Day 32 extensions rows 97–99 added 2026-12-09 as Day 33 extensions rows 100–102 added 2026-12-10 as Day 34 extensions rows 103–105 added 2026-12-11 as Day 35 extensions rows 106–108 added 2026-12-12 as Day 36 extensions rows 109–111 added 2026-12-14 as Day 37 extensions rows 112–114 added 2026-12-15 as Day 38 extensions rows 115–117 added 2026-12-16 as Day 39 extensions, rows 118–120 added 2026-12-17 as Day 40 extensions, rows 121–123 added 2026-12-18 as Day 41 extensions and rows 124–125 added 2026-12-19 as Day 42 extensions, each after the §16 overlap check rows 126–128 added 2026-12-21 as Day 43 extensions)
 - Phase 3: **100% (6/6)**
 - Phase 4: **100% (9/9)**
 - Phase 5: **100% (8/8)**

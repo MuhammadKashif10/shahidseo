@@ -50,6 +50,238 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-clear-out-a-gym-or-fitness-studio-dubai",
+    title: "How to Clear Out a Gym or Fitness Studio in Dubai",
+    seoTitle: "Clearing Out a Gym or Fitness Studio in Dubai at Lease End",
+    metaDescription:
+      "How to clear out a gym or fitness studio in Dubai: return leased machines, sell what you can, plan for very heavy weights, and reinstate the unit on time.",
+    excerpt:
+      "Return the leased machines, sell the equipment with a market, plan for very heavy weights and flooring, and leave time to reinstate the unit before handover.",
+    category: "Commercial & Office",
+    tags: ["Gym", "Fitness Studio", "Commercial Clearance", "Gym Equipment", "Dubai"],
+    coverImage: "/images/blog/combined-item-truck-volume-quote-dubai.webp",
+    coverImageAlt:
+      "Worker measuring an armchair with a tape while checking a tablet at a building entrance, as colleagues load boxes, a small fridge, a timber bench frame and wrapped items into a box truck",
+    publishedAt: "2026-12-21",
+    readingTime: "7 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Check every equipment contract first; many studios lease cardio machines and some strength equipment.",
+      "Commercial gym equipment has a real resale market. Sell working machines and weights before anything is scrapped.",
+      "Weights, plates and rubber flooring are extremely dense. Tell the collector the weight, not just the volume.",
+      "Mirrors, lockers, showers and sound systems are part of the reinstatement plan, not loose junk.",
+    ],
+    sections: [
+      {
+        heading: "How to clear out a gym or fitness studio in Dubai",
+        content: [
+          "To clear out a gym or fitness studio in Dubai, start with the paperwork: return leased equipment and confirm what the lease requires at handover. Then sell the working machines, weights and accessories, have powered equipment disconnected and taken apart, and plan the heavy items carefully, because weights and rubber flooring can exceed what a standard collection vehicle can carry. Finish with the mirrors, lockers and fixtures the lease says must go.",
+          "Gyms and studios are among the heaviest units to clear in the city. A small boutique studio may hold bikes, mats and a sound system; a full gym has treadmills, plate-loaded machines, racks, hundreds of kilograms of plates and dumbbells, and a rubber floor that weighs as much as the rest put together. Planning around weight, not just space, is what keeps the clear-out on schedule.",
+        ],
+        callout: {
+          title: "Weight is the planning number",
+          text: "A pile of plates and dumbbells looks small and can still overload a vehicle or a service lift. List the weights in kilograms when you ask for a quote, and check the lift's load limit with building management.",
+        },
+      },
+      {
+        heading: "Contracts, leases and the handover standard",
+        content: [
+          "Find the equipment contracts before anything is advertised. Cardio machines, bikes and some strength equipment are often leased or financed, and the supplier will need to collect them. Sound systems, screens and access control may also belong to a provider. Book each collection and keep the receipts.",
+          "Then read the lease. Many retail and commercial units must be returned to a set condition, which may mean removing rubber flooring, mirrors, lockers, signage and changing-room fittings. Our guide to [office reinstatement and make good](/blog/office-reinstatement-and-make-good-dubai) explains how these obligations usually work, and the [shop clearance guide](/blog/shop-clearance-at-the-end-of-a-retail-lease-dubai) covers mall and retail handovers.",
+        ],
+      },
+      {
+        heading: "Sell what has a market",
+        content: [
+          "Commercial-grade treadmills, bikes, rowers, racks, benches, plates and dumbbells hold their value better than home equipment, and there are dealers and other gyms buying. List the brand, model, age and condition, and photograph each piece. Selling a complete set of weights or a whole studio's bikes as one lot usually moves faster.",
+          "Smaller items such as mats, bands, kettlebells and boxes can go to staff, members or community groups. Anything broken, worn through or unsafe goes for collection rather than resale.",
+        ],
+      },
+      {
+        heading: "Disconnect and dismantle powered equipment",
+        content: [
+          "Treadmills, cross-trainers and bikes with consoles are electrical equipment. Unplug them, and have any hard-wired units disconnected by an electrician. Large machines come apart into frames, consoles and decks; follow the manufacturer's instructions, or ask the dealer buying them to dismantle. Our [home gym equipment guide](/blog/how-to-dispose-of-home-gym-equipment-dubai) explains the dismantling order for treadmills and multi-gyms, and the same principles apply at commercial scale.",
+          "Plate-loaded and cable machines can hold weight stacks and springs under tension. Remove plates and pins first, lower any stacks fully, and never cut cables under load.",
+        ],
+        image: {
+          src: "/images/blog/furniture-material-route-sorting-dubai.webp",
+          alt: "Worker in a hard hat and high-visibility vest reviewing a tablet in a warehouse beside pallets of timber and board panels, racks of metal frames, a cage of upholstery and foam, and a rack of glass panels",
+        },
+      },
+      {
+        heading: "Flooring, mirrors, lockers and sound",
+        content: [
+          "Interlocking rubber tiles lift out and can sometimes be sold; glued rubber flooring needs a contractor to remove it, and both are very heavy. Wall mirrors must be taken down carefully and carried on edge; our guide to [mirrors and glass](/blog/how-to-dispose-of-mirrors-and-glass-in-dubai) covers it. Steel lockers are emptied, unlocked and unbolted from the wall, much like the units in our [metal storage shelving guide](/blog/how-to-dispose-of-old-metal-storage-shelving-dubai).",
+          "Speakers, amplifiers and screens go to e-waste unless they are sold, as explained in our guide to [sound systems and speakers](/blog/how-to-dispose-of-old-sound-systems-and-speakers-in-dubai). Showers, basins and changing-room fittings are plumbing and joinery, handled by the fit-out contractor.",
+        ],
+      },
+      {
+        heading: "Plan the access and book the clearance",
+        content: [
+          "Commercial units in areas such as [Dubai Sports City](/areas/dubai-sports-city) and [The Greens](/areas/the-greens) usually require a work permit, a loading bay slot and often out-of-hours access. Confirm the service-lift load limit, and plan heavy items over several lift trips.",
+          "Our [office and commercial clearance team](/services/office-cleanout-dubai) can clear the gym's equipment, furniture and loose fixtures once leased items have gone back, and our [bulky item collection](/services/bulky-item-removal-dubai) can take a few heavy machines on their own. [Send us photos, a list of the weights and the handover date](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["office-cleanout-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["dubai-sports-city", "the-greens"],
+  },
+  {
+    slug: "how-to-dispose-of-old-trophies-and-awards-dubai",
+    title: "How to Dispose of Old Trophies, Plaques and Awards in Dubai",
+    seoTitle: "Old Trophies, Plaques and Awards in Dubai: What to Do",
+    metaDescription:
+      "How to dispose of old trophies, plaques and awards in Dubai: keep what matters, ask about reuse, separate glass and metal, and clear the rest with the room.",
+    excerpt:
+      "Photograph them, keep one or two that matter, ask clubs and engravers about reuse, wrap glass awards, and clear the rest with the room instead of on their own.",
+    category: "Guides",
+    tags: ["Trophies", "Awards", "Plaques", "Decluttering", "Dubai"],
+    coverImage: "/images/blog/sort-junk-recycling-dubai-hero.webp",
+    coverImageAlt:
+      "Worker stacking flattened cardboard in a villa garage while a woman folds blankets into a clear box, beside crates of metal kitchenware and small electronics, an armchair and a floor lamp",
+    publishedAt: "2026-12-21",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Photograph the whole shelf before deciding. A picture keeps the memory without the dust.",
+      "Keep one or two pieces from each child or achievement, and let the owner choose them.",
+      "Some sports clubs, schools and engravers reuse cups, bases and figures. Ask first.",
+      "Glass and crystal awards are wrapped like any glass; company awards with branding are checked before they go.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of old trophies, plaques and awards in Dubai",
+        content: [
+          "To dispose of old trophies, plaques and awards in Dubai, photograph the collection, let the person who won them choose the few to keep, and ask a sports club, school or engraving shop whether they can reuse any parts. Wrap glass and crystal awards safely, check company awards for branding, and clear the rest with the room rather than making a special trip.",
+          "Trophies accumulate in family homes: swimming galas, football seasons, school prizes, tournaments and long-service awards from work. They are hard to throw away because each one stands for a day someone was proud of, and easy to keep because they are small. Then a move or a children's room clear-out puts three shelves of them in a box, and the decision cannot wait any longer.",
+        ],
+        callout: {
+          title: "Let the winner decide",
+          text: "If the trophies belong to a grown-up child or another family member, ask them before anything goes. Send a photo of the shelf and a reply-by date.",
+        },
+      },
+      {
+        heading: "Keep the memory, not the shelf",
+        content: [
+          "Photograph the whole collection, then each trophy close up so the engraving can be read. A short photo album or a folder on the family computer keeps every name and date. Then keep one or two pieces per person or per sport, the ones with the best story.",
+          "Medals are small enough to keep in a frame or a box with their ribbons. Certificates can be scanned and kept with other family papers. Our guide to [sentimental items during a clear-out](/blog/what-to-do-with-sentimental-items-during-a-clear-out-dubai) has a simple method for the harder choices, and the guide to [clearing children's rooms after they leave home](/blog/how-to-clear-out-childrens-rooms-after-they-leave-home-dubai) covers asking them first.",
+        ],
+      },
+      {
+        heading: "Can any of it be reused?",
+        content: [
+          "Engraved trophies cannot usually be passed on as they are, but parts can be. Some sports clubs, schools and engraving shops reuse cups, bases and figures for future events, with new plates. Ask before you drop anything off, and bring them clean and in one box.",
+          "Undamaged cups and decorative pieces without engraving can be offered in community groups for craft or display. Corporate awards and plaques carrying a company's logo or a person's name should be checked with the company before they leave, as some prefer branded items destroyed rather than passed on.",
+        ],
+        image: {
+          src: "/images/blog/household-junk-triage-sorting-dubai.webp",
+          alt: "Worker with a clipboard on a villa driveway beside boxes labelled donation, books and household, a stack of flattened cardboard, cans and wire, a dismantled desk and a red e-waste bin",
+        },
+      },
+      {
+        heading: "What they are made of",
+        content: ["Knowing the materials makes the rest straightforward."],
+        listItems: [
+          "Plastic figures and columns: lightweight and usually not accepted in household recycling once mixed with other materials.",
+          "Marble, stone or resin bases: heavy for their size. Bag or box them so they do not split a bag.",
+          "Metal cups and plates: often plated, but still metal. They can go with scrap metal once separated.",
+          "Glass and crystal awards: wrap them in cardboard or newspaper and label the box, as in our [mirrors and glass guide](/blog/how-to-dispose-of-mirrors-and-glass-in-dubai).",
+          "Wooden plaques: timber with a metal or acrylic plate; treat them like small wood items.",
+        ],
+      },
+      {
+        heading: "Clear them with the rest of the room",
+        content: [
+          "A box of trophies rarely justifies a collection on its own. In villa communities such as [Mudon](/areas/mudon) and [The Meadows](/areas/the-meadows), they usually leave with the furniture and boxes from a children's room, study or garage clear-out.",
+          "Our [household junk collection team](/services/junk-removal-dubai) can take boxed trophies, plaques and the rest of the clear-out in one visit, and our [house clearance service](/services/house-clearance-dubai) can clear several rooms together. [Send us a photo of what needs to go](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "house-clearance-dubai"],
+    relatedAreas: ["mudon", "the-meadows"],
+  },
+  {
+    slug: "how-to-clear-out-a-villa-pool-area-dubai",
+    title: "How to Clear Out a Villa Pool Area in Dubai",
+    seoTitle: "Clearing Out a Villa Pool Area in Dubai: What Goes Where",
+    metaDescription:
+      "How to clear out a villa pool area in Dubai: sort loungers and covers, check who owns the safety fence, store pool chemicals safely, and clear the deck.",
+    excerpt:
+      "Sort the loungers, umbrellas, covers and pool toys, check who owns the safety fence and covers, keep pool chemicals sealed and apart, and clear the deck in one visit.",
+    category: "Moving & Clearance",
+    tags: ["Swimming Pool", "Villa Clearance", "Pool Chemicals", "Outdoor Furniture", "Dubai"],
+    coverImage: "/images/site/modern-villa-swimming-pool.webp",
+    coverImageAlt:
+      "Modern white two-storey villa with timber-clad ceilings, glass balustrades, an outdoor grill under the stairs and a long swimming pool in front of a wide paved terrace",
+    publishedAt: "2026-12-21",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "In a rental, the pool, its fixed safety fence, cover anchors and plant room usually belong to the landlord.",
+      "Pool chemicals are kept sealed, dry and apart. Never mix chlorine products with acids or with each other.",
+      "Drain water-filled umbrella bases and rinse salt and chlorine off furniture before it is passed on.",
+      "Robotic pool cleaners and pump timers are electronics; the plant room equipment has its own route.",
+    ],
+    sections: [
+      {
+        heading: "How to clear out a villa pool area in Dubai",
+        content: [
+          "To clear out a villa pool area in Dubai, sort what you own from what belongs to the villa, then deal with the pool chemicals first, keeping them sealed, dry and apart. Rinse and pass on the loungers, umbrellas and covers that are still sound, send robotic cleaners and small electricals to e-waste, and clear the broken furniture, inflatables and packaging from the deck in one collection.",
+          "Pool areas collect more than they seem to. Over a few summers there are loungers that have faded, an umbrella with a cracked base, a solar cover that is falling apart, a box of pool toys, a robotic cleaner that stopped working and a shelf of half-used chemicals in the plant room. When a family moves out or the pool is being refurbished, it all has to go somewhere.",
+        ],
+        callout: {
+          title: "Never mix pool chemicals",
+          text: "Chlorine tablets, granules and liquids can react dangerously with acids and with each other. Keep every product in its original container, sealed and upright, and never combine leftovers to save space.",
+        },
+      },
+      {
+        heading: "Check what belongs to the villa",
+        content: [
+          "In a rented villa, the pool and anything fixed to it is normally the landlord's: the plant room equipment, fixed child safety fences, cover anchors set into the deck, pool lights and the pool ladder. If you bought a removable fence, a cover or a robotic cleaner yourself, it is yours to take or dispose of, but leave sleeves or anchors in the deck capped and tidy.",
+          "If the pool is maintained by a company, ask them what they supplied and what they will collect. Our guide to [clearing a rented villa garden before moving out](/blog/how-to-clear-a-rented-villa-garden-before-moving-out-dubai) covers the rest of the outdoor handover.",
+        ],
+      },
+      {
+        heading: "Pool chemicals first",
+        content: [
+          "Gather every chemical from the plant room, garage and poolside: chlorine tablets and granules, liquid chlorine, pH adjusters, algaecides, clarifiers and test kits. Keep them in their original containers, sealed and upright, in a dry, shaded place away from children. Unopened products may be useful to the next occupant or a pool company; ask before leaving them.",
+          "Do not pour chemicals down drains or onto the garden, and do not put them in household bins. Ask your pool maintenance company or supplier how to dispose of leftovers, and follow the general approach in our guide to [paint and hazardous liquids](/blog/how-to-safely-dispose-of-paint-and-hazardous-liquids-dubai).",
+        ],
+        image: {
+          src: "/images/blog/licensed-paint-waste-containment-dubai.webp",
+          alt: "Worker in a hard hat, safety glasses and gloves placing paint tins and a metal solvent can upright in a lidded plastic container at a covered loading area, beside absorbent pads and a spill kit",
+        },
+      },
+      {
+        heading: "Furniture, umbrellas, covers and toys",
+        content: ["Most of what is left falls into a few groups."],
+        listItems: [
+          "Loungers and outdoor furniture: rinse off chlorine and salt, check frames and straps, and pass on what is sound. Our [outdoor and patio furniture guide](/blog/how-to-dispose-of-outdoor-and-patio-furniture-dubai) covers the rest.",
+          "Umbrellas and bases: drain water- or sand-filled bases before lifting, and keep the canopy closed and tied. Heavy concrete or granite bases are two-person lifts.",
+          "Solar and winter covers: roll them up dry. A torn bubble cover goes to general waste; a sound one can be offered to another pool owner.",
+          "Removable safety fences: take down the mesh sections and poles, coil the mesh, and cap the deck sleeves.",
+          "Inflatables and toys: deflate, dry and pass on what is intact. Punctured inflatables go to general waste.",
+          "Robotic cleaners, timers and pool lights you bought: these are electronics and go to e-waste once checked.",
+        ],
+      },
+      {
+        heading: "The plant room and hot tub",
+        content: [
+          "Pumps, filters, heaters and chillers in the plant room are a separate job, usually for the pool technician; our guide to [old swimming pool equipment](/blog/how-to-dispose-of-old-swimming-pool-equipment-in-dubai) explains how they are drained and routed. A hot tub or spa by the pool is covered in our [hot tub and jacuzzi guide](/blog/how-to-dispose-of-an-old-hot-tub-and-jacuzzi-in-dubai).",
+        ],
+      },
+      {
+        heading: "Book the pool area clear-out",
+        content: [
+          "In villa communities such as [Emirates Hills](/areas/emirates-hills) and [Dubai Hills Estate](/areas/dubai-hills-estate), pool furniture usually has to cross the garden and a side gate, so measure the gate and the largest lounger first, and check the community's contractor access rules.",
+          "Our [villa clearance team](/services/villa-clearance-dubai) can take the loungers, umbrellas, bases, covers and pool toys in one visit, and our [bulky item collection](/services/bulky-item-removal-dubai) can take a heavy umbrella base or sun lounger set on its own. [Send us photos of the pool area and what needs to go](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["villa-clearance-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["emirates-hills", "dubai-hills-estate"],
+  },
+  {
     slug: "how-to-dispose-of-old-metal-storage-shelving-dubai",
     title: "How to Dispose of Old Metal Storage Shelving in Dubai",
     seoTitle: "Old Metal Storage Shelving in Dubai? How to Clear It",
@@ -4906,7 +5138,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "What to do with sentimental items during a clear-out",
         content: [
           "During a clear-out, collect sentimental items into a separate, clearly marked zone on the first pass so the rest of the room keeps moving. Once the bulk junk is gone, give keepsakes a fixed container limit, keep the best representative pieces, photograph bulky items you cannot take, and put undecided things into a dated pause box. Checked on 25/11/2026.",
-          "Most clear-outs do not fail because of heavy furniture. They stall at a shelf of school trophies, a drawer of birthday cards or three crates of inherited china that take forty minutes per item to debate while the handover date gets closer.",
+          "Most clear-outs do not fail because of heavy furniture. They stall at a shelf of school trophies, a drawer of birthday cards or three crates of inherited china that take forty minutes per item to debate while the handover date gets closer. For shelves of cups and medals, our guide to [old trophies, plaques and awards](/blog/how-to-dispose-of-old-trophies-and-awards-dubai) covers what to keep and what can be reused.",
           "If you are helping an older relative, start with the [elderly parents decluttering guide](/blog/how-to-help-elderly-parents-declutter-dubai), which covers consent and pacing. If the keepsakes belong to grown-up children who have moved out, our guide to [clearing out children's rooms after they leave home](/blog/how-to-clear-out-childrens-rooms-after-they-leave-home-dubai) covers asking them first and the one-box rule. If the clear-out follows a bereavement, read the [home clearance after a death guide](/blog/how-to-clear-a-loved-ones-home-after-a-death-dubai) first.",
         ],
         callout: {
@@ -13127,7 +13359,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "In many Dubai villas, pool equipment is tucked into sunken subterranean plant pits, narrow side setbacks behind service walls, or purpose-built acoustic masonry enclosures. Extracting a 40 kg pool pump or a 60 kg empty filter shell from a sunken pit requires two workers with heavy-duty lifting straps to hoist the equipment vertically without damaging surrounding pool coping or limestone cladding.",
           "Ensure pump volute drain plugs are removed several hours before pickup. Residual chlorinated water trapped inside pump wet-ends will slosh out across floor tiles, stairways, and truck beds during transit, creating slip hazards and bleach-staining surfaces.",
-          "Stage disconnected equipment near the villa driveway or service gate so collection teams can load directly onto tail-lift vehicles without traversing manicured lawns or delicate garden flowerbeds.",
+          "Stage disconnected equipment near the villa driveway or service gate so collection teams can load directly onto tail-lift vehicles without traversing manicured lawns or delicate garden flowerbeds. The loungers, covers, safety fences and chemicals around the pool are covered in our guide to [clearing out a villa pool area](/blog/how-to-clear-out-a-villa-pool-area-dubai).",
         ],
         image: {
           src: "/images/blog/separated-appliance-recycling-load-dubai.webp",
@@ -19340,7 +19572,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "Most one-item prices assume a two-person carry of something a crew can lift between them. A loaded stack, a full plate set or a long rack breaks that assumption, and the honest version of the quote reflects the extra people and the extra time rather than being corrected on the doorstep.",
           "Give the count and weight of the plates, the make and rough size of any powered machine, the floor level, the lift situation and the carrying distance to the vehicle. The variables that move a price are explained in the [price factors guide](/blog/what-factors-affect-junk-removal-prices-in-dubai), and per-item planning bands are covered in the [item-by-item pricing guide](/blog/item-by-item-junk-removal-pricing-dubai).",
-          "Bundling helps here more than in most categories. If the gym is leaving alongside other furniture, one combined collection is generally more efficient than a separate heavy-item trip, because the larger crew that heavy equipment requires is already on site. Other stored sports gear like golf sets, carts and travel bags often clear out in the same trip, as outlined in our [golf clubs and bags disposal guide](/blog/how-to-dispose-of-old-golf-clubs-and-bags-in-dubai).",
+          "Bundling helps here more than in most categories. If the gym is leaving alongside other furniture, one combined collection is generally more efficient than a separate heavy-item trip, because the larger crew that heavy equipment requires is already on site. Other stored sports gear like golf sets, carts and travel bags often clear out in the same trip, as outlined in our [golf clubs and bags disposal guide](/blog/how-to-dispose-of-old-golf-clubs-and-bags-in-dubai). For a commercial gym or studio leaving a leased unit, our [gym and fitness studio clear-out guide](/blog/how-to-clear-out-a-gym-or-fitness-studio-dubai) covers leased machines, flooring and the handover.",
         ],
       },
       {

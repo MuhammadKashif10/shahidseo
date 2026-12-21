@@ -1018,3 +1018,17 @@ Canonical implementation: `data/blog.ts`
 - The garden tools guide owns hand tools, wheelbarrows, hoses and chemical sprayers: repair or scrap, covering sharp edges, coiling hoses and keeping tools out of green waste. `/blog/how-to-dispose-of-old-power-tools-in-dubai` and `/blog/how-to-dispose-of-an-old-lawn-mower-in-dubai` retain powered equipment; `/blog/how-to-dispose-of-old-irrigation-pipes-and-drippers-dubai` retains fixed irrigation.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the villa garage and lawn mower guides.
 - Four existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-19.md`.
+
+## Cannibalization notes for 2026-12-21 batch (Day 43)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 280 | `how to clear out a gym or fitness studio in dubai` | Informational | `/blog/how-to-clear-out-a-gym-or-fitness-studio-dubai` | 2026-12-21 | Published |
+| 281 | `how to dispose of old trophies plaques and awards in dubai` | Informational | `/blog/how-to-dispose-of-old-trophies-and-awards-dubai` | 2026-12-21 | Published |
+| 282 | `how to clear out a villa pool area in dubai` | Informational | `/blog/how-to-clear-out-a-villa-pool-area-dubai` | 2026-12-21 | Published |
+
+- The gym and studio guide owns commercial fitness clear-outs: leased equipment, lease handover, resale of commercial equipment, weight-based planning and lift limits, dismantling powered and plate-loaded machines, rubber flooring, mirrors, lockers and sound. `/blog/how-to-dispose-of-home-gym-equipment-dubai` retains home gyms; `/blog/shop-clearance-at-the-end-of-a-retail-lease-dubai` retains general retail units.
+- The trophies guide owns trophies, medals, plaques and awards: photographing and keeping a few, asking the winner, reuse by clubs, schools and engravers, branded corporate awards, and materials. `/blog/what-to-do-with-sentimental-items-during-a-clear-out-dubai` retains the general keepsake method.
+- The pool area guide owns poolside contents: landlord-owned fixtures, pool chemicals stored sealed and never mixed, loungers, umbrellas and bases, covers, removable safety fences, inflatables and robotic cleaners. `/blog/how-to-dispose-of-old-swimming-pool-equipment-in-dubai` retains plant-room equipment; `/blog/how-to-dispose-of-outdoor-and-patio-furniture-dubai` retains outdoor furniture in general.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the home gym, swimming pool equipment and sentimental items guides.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-21.md`.
