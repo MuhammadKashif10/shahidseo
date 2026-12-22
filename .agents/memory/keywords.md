@@ -137,6 +137,9 @@ Ninety informational keywords planned in the `KEYWORD_ROADMAP.md` 30-day queue (
 | `how to clear out a gym or fitness studio in dubai`                 | Informational | `/blog/how-to-clear-out-a-gym-or-fitness-studio-dubai`                      | Blog Guide | `/services/office-cleanout-dubai`       | 21/12/2026 (Day 43) | Written |
 | `how to dispose of old trophies plaques and awards in dubai`        | Informational | `/blog/how-to-dispose-of-old-trophies-and-awards-dubai`                     | Blog Guide | `/services/junk-removal-dubai`          | 21/12/2026 (Day 43) | Written |
 | `how to clear out a villa pool area in dubai`                       | Informational | `/blog/how-to-clear-out-a-villa-pool-area-dubai`                            | Blog Guide | `/services/villa-clearance-dubai`       | 21/12/2026 (Day 43) | Written |
+| `how to get rid of wooden pallets in dubai`                         | Informational | `/blog/how-to-get-rid-of-wooden-pallets-dubai`                              | Blog Guide | `/services/rubbish-removal-dubai`       | 22/12/2026 (Day 44) | Written |
+| `what to do with office plants when moving or closing an office in dubai` | Informational | `/blog/what-to-do-with-office-plants-when-moving-out-dubai`         | Blog Guide | `/services/office-cleanout-dubai`       | 22/12/2026 (Day 44) | Written |
+| `how to dispose of old pet cages hutches and kennels in dubai`      | Informational | `/blog/how-to-dispose-of-old-pet-cages-hutches-and-kennels-dubai`           | Blog Guide | `/services/bulky-item-removal-dubai`    | 22/12/2026 (Day 44) | Written |
 
 Overlap rule: run the `content-rules.md` §16 check before each day's batch. If a planned keyword conflicts with an existing page, change the angle or URL here and in the `KEYWORD_ROADMAP.md` queue before writing.
 

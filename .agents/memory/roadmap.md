@@ -252,6 +252,9 @@ _Objective: Support the homepage and every service page with long-tail informati
 | 155 | `how-to-clear-out-a-gym-or-fitness-studio-dubai`                      | `how to clear out a gym or fitness studio in dubai`                 | `/services/office-cleanout-dubai`       | 21/12/2026 |
 | 156 | `how-to-dispose-of-old-trophies-and-awards-dubai`                     | `how to dispose of old trophies plaques and awards in dubai`        | `/services/junk-removal-dubai`          | 21/12/2026 |
 | 157 | `how-to-clear-out-a-villa-pool-area-dubai`                            | `how to clear out a villa pool area in dubai`                       | `/services/villa-clearance-dubai`       | 21/12/2026 |
+| 158 | `how-to-get-rid-of-wooden-pallets-dubai`                              | `how to get rid of wooden pallets in dubai`                         | `/services/rubbish-removal-dubai`       | 22/12/2026 |
+| 159 | `what-to-do-with-office-plants-when-moving-out-dubai`                 | `what to do with office plants when moving or closing an office in dubai` | `/services/office-cleanout-dubai` | 22/12/2026 |
+| 160 | `how-to-dispose-of-old-pet-cages-hutches-and-kennels-dubai`           | `how to dispose of old pet cages hutches and kennels in dubai`      | `/services/bulky-item-removal-dubai`    | 22/12/2026 |
 
 ---
 
@@ -267,12 +270,13 @@ _Objective: Support the homepage and every service page with long-tail informati
 
 ---
 
-## 4. Publication Progress (Updated 2026-12-21)
+## 4. Publication Progress (Updated 2026-12-22)
 
 - Published roadmap articles: **30 / 30 (complete)**
-- Published supplemental approved articles: **195**
-- Total published blog articles: **282**
-- Phase 7 service-support queue: **90 / 90 written**, plus 2 Day 31, 3 Day 32, 3 Day 33, 3 Day 34, 3 Day 35, 3 Day 36, 3 Day 37, 3 Day 38, 3 Day 39, 3 Day 40, 3 Day 41, 2 Day 42 and 3 Day 43 extensions
+- Published supplemental approved articles: **198**
+- Total published blog articles: **285**
+- Phase 7 service-support queue: **90 / 90 written**, plus 2 Day 31, 3 Day 32, 3 Day 33, 3 Day 34, 3 Day 35, 3 Day 36, 3 Day 37, 3 Day 38, 3 Day 39, 3 Day 40, 3 Day 41, 2 Day 42, 3 Day 43 and 3 Day 44 extensions
+- Published on 2026-12-22: **3**
 - Published on 2026-12-21: **3**
 - Published on 2026-12-19: **2**
 - Published on 2026-12-18: **3**

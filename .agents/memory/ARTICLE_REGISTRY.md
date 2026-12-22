@@ -1032,3 +1032,17 @@ Canonical implementation: `data/blog.ts`
 - The pool area guide owns poolside contents: landlord-owned fixtures, pool chemicals stored sealed and never mixed, loungers, umbrellas and bases, covers, removable safety fences, inflatables and robotic cleaners. `/blog/how-to-dispose-of-old-swimming-pool-equipment-in-dubai` retains plant-room equipment; `/blog/how-to-dispose-of-outdoor-and-patio-furniture-dubai` retains outdoor furniture in general.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the home gym, swimming pool equipment and sentimental items guides.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-21.md`.
+
+## Cannibalization notes for 2026-12-22 batch (Day 44)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 283 | `how to get rid of wooden pallets in dubai` | Informational | `/blog/how-to-get-rid-of-wooden-pallets-dubai` | 2026-12-22 | Published |
+| 284 | `what to do with office plants when moving or closing an office in dubai` | Informational | `/blog/what-to-do-with-office-plants-when-moving-out-dubai` | 2026-12-22 | Published |
+| 285 | `how to dispose of old pet cages hutches and kennels in dubai` | Informational | `/blog/how-to-dispose-of-old-pet-cages-hutches-and-kennels-dubai` | 2026-12-22 | Published |
+
+- The pallets guide owns wooden pallets: hire pallet pools and returns, reading HT/MB treatment stamps before reuse, resale and giving away, not burning, safe stacking, and collection with packaging. `/blog/how-to-dispose-of-wood-waste-in-dubai` retains timber waste in general; `/blog/what-to-do-with-moving-boxes-and-packing-waste-dubai` retains cardboard and packing materials.
+- The office plants guide owns plants in a workplace move or closure: hired plant contracts, staff claims and rehoming, watering and heat during the move, heavy planters, soil and artificial plants. `/blog/how-to-dispose-of-old-plant-pots-and-planters-in-dubai` retains pots by material; `/blog/how-to-clear-out-an-office-when-a-company-closes-dubai` retains the closure sequence.
+- The pet cages guide owns pet housing: cleaning and disinfecting, wire crates, travel carriers, small-animal cages, bird cages, outdoor hutches and kennels, rescues and relocating families, the contagion rule, and dismantling by material. `/blog/how-to-dispose-of-old-pet-furniture-and-cat-trees-in-dubai` retains cat trees, beds and ramps; `/blog/how-to-dispose-of-an-old-aquarium-and-fish-tank-in-dubai` retains aquariums.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the wood waste, plant pots and pet furniture guides.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-22.md`.

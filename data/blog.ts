@@ -50,6 +50,233 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-get-rid-of-wooden-pallets-dubai",
+    title: "How to Get Rid of Wooden Pallets in Dubai",
+    seoTitle: "Getting Rid of Wooden Pallets in Dubai Without Burning Them",
+    metaDescription:
+      "How to get rid of wooden pallets in Dubai: return hire pallets to their pool, sell or give away sound ones, never burn them, and stack the rest safely.",
+    excerpt:
+      "Return branded hire pallets, sell or give away sound ones, check the treatment stamp before reusing, never burn them, and stack the rest flat for collection.",
+    category: "Guides",
+    tags: ["Wooden Pallets", "Timber Waste", "Deliveries", "Rubbish Removal", "Dubai"],
+    coverImage: "/images/blog/kitchen-cabinet-material-sorting-dubai.webp",
+    coverImageAlt:
+      "Worker stacking white panels on wooden pallets beside bundled timber, crates of hinges and drawer runners, and a wrapped marble worktop on an A-frame trolley next to a truck",
+    publishedAt: "2026-12-22",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Painted or branded hire pallets usually belong to a pallet pool. Contact the supplier to return them rather than throwing them away.",
+      "Sound, standard-size pallets are wanted by pallet buyers, businesses and DIY builders. Offer them before disposal.",
+      "Check the stamp before reusing a pallet indoors or for furniture: heat-treated (HT) is the one to look for.",
+      "Never burn pallets, and do not leave them on the street or in a building's car park.",
+    ],
+    sections: [
+      {
+        heading: "How to get rid of wooden pallets in Dubai",
+        content: [
+          "To get rid of wooden pallets in Dubai, first return any hire pallets to the company they belong to, then sell or give away the sound ones to pallet buyers, businesses or people building with them. Broken pallets and the rest go out as timber waste: stacked flat, nails facing down, and collected with other bulky waste rather than burned or left by the bins.",
+          "Pallets arrive with everything heavy: a new kitchen, tiles for a renovation, a delivery of furniture, garden stone or stock for a business. The delivery driver rarely takes them back, and a few pallets in a villa driveway or a building's loading bay quickly become a pile. They are awkward to move, full of nails and splinters, and too big for any household bin.",
+        ],
+        callout: {
+          title: "Do not burn them",
+          text: "Burning pallets in a garden or on open ground is a fire risk and a nuisance to neighbours, and treated timber can give off harmful smoke. Keep them stacked away from heat until they are collected.",
+        },
+      },
+      {
+        heading: "Check whether the pallets are yours",
+        content: [
+          "Pallets painted a single colour, often blue or red, or stamped with a company name usually belong to a pallet hire pool, not to whoever received the delivery. Ask the supplier that delivered the goods how to return them; the pool may collect them or ask you to hand them back on the next delivery.",
+          "Plain, unbranded timber pallets are normally one-way packaging and yours to keep or dispose of. If the pallets came with a renovation or a new-build handover, our guide to [leftovers at a new-build handover](/blog/what-to-do-with-leftovers-at-a-new-build-handover-dubai) explains what the developer or contractor may take back.",
+        ],
+      },
+      {
+        heading: "Read the stamp before reusing",
+        content: [
+          "Pallets used for international shipping carry a stamp with codes that show how the timber was treated. HT means heat-treated, which is the type generally preferred for reuse. Pallets marked MB were treated with a chemical fumigant and should not be used for furniture, garden beds or anything indoors. If there is no stamp, or you cannot read it, use the pallet only for rough outdoor jobs or send it for disposal.",
+          "Whatever the stamp, check for oil, paint or chemical stains from what the pallet carried. A stained pallet is a disposal item.",
+        ],
+        image: {
+          src: "/images/blog/furniture-material-route-sorting-dubai.webp",
+          alt: "Worker in a hard hat and high-visibility vest reviewing a tablet in a warehouse beside pallets of timber and board panels, racks of metal frames, a cage of upholstery and foam, and a rack of glass panels",
+        },
+      },
+      {
+        heading: "Sell or give away the sound ones",
+        content: [
+          "Standard-size pallets in good condition are useful to other businesses, pallet recyclers and people building garden furniture or planters. Offer them in community groups or to local businesses, and say how many you have, their size and whether they are heat-treated. Buyers collecting in bulk usually want them stacked and easy to load.",
+          "Broken pallets can sometimes be taken apart for the timber, but it is slow work with a lot of nails. For a few, it is rarely worth it; they go with other wood waste, as explained in our [wood waste guide](/blog/how-to-dispose-of-wood-waste-in-dubai).",
+        ],
+      },
+      {
+        heading: "Stack them safely while they wait",
+        content: [
+          "Stack pallets flat, nails facing down, on firm ground and no higher than waist height so they cannot topple. Keep them out of walkways, driveways shared with neighbours and the building's car park or loading bay, where management may ask for them to be removed. In villas, a side passage is not a good store; it blocks access, as our guide to [clearing villa side passages](/blog/how-to-clear-junk-from-villa-side-passages-dubai) explains.",
+          "Wear gloves when moving them. Loose nails and splinters are the most common injury from pallet handling.",
+        ],
+      },
+      {
+        heading: "Have them collected with the packaging",
+        content: [
+          "Pallets usually arrive alongside cardboard, plastic wrap and strapping. Our guide to [moving boxes and packing waste](/blog/what-to-do-with-moving-boxes-and-packing-waste-dubai) covers those. For businesses in areas such as [Dubai Investments Park](/areas/dubai-investment-park) and [Dubai South](/areas/dubai-south), regular deliveries can make pallet collection a recurring job; the [warehouse clear-out guide](/blog/how-to-clear-out-a-warehouse-dubai) covers larger volumes.",
+          "Our [rubbish removal team](/services/rubbish-removal-dubai) can take pallets, cardboard and wrapping in one visit, and our [household junk collection team](/services/junk-removal-dubai) can take them with other bulky items from a home or villa. [Send us a photo of the stack and tell us how many](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["rubbish-removal-dubai", "junk-removal-dubai"],
+    relatedAreas: ["dubai-investment-park", "dubai-south"],
+  },
+  {
+    slug: "what-to-do-with-office-plants-when-moving-out-dubai",
+    title: "What to Do With Office Plants When Moving or Closing an Office in Dubai",
+    seoTitle: "Office Plants When Moving or Closing an Office in Dubai",
+    metaDescription:
+      "What to do with office plants when moving or closing an office in Dubai: return hired plants, move or rehome your own, and clear pots and soil properly.",
+    excerpt:
+      "Return the hired plants to the plant company, move or rehome the ones you own, keep them watered through the move, and clear the pots, soil and fakes properly.",
+    category: "Commercial & Office",
+    tags: ["Office Plants", "Office Move", "Office Clearance", "Plant Pots", "Dubai"],
+    coverImage: "/images/blog/occupied-office-clearance-dubai-20260919-hero.webp",
+    coverImageAlt:
+      "Two workers in green uniforms wheeling an empty white shelving unit along a corridor of an open-plan office with tall potted plants, while staff work at desks by windows overlooking city towers",
+    publishedAt: "2026-12-22",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Many offices rent their plants through a maintenance contract. Those go back to the plant company; book the collection early.",
+      "Owned plants can move with the office, go home with staff or be rehomed; give people a date to claim them.",
+      "Large planters full of soil are heavy and messy. Empty or wrap them before they travel.",
+      "Artificial plants gather dust and are rarely recyclable; clean ones can be passed on, the rest go with general waste.",
+    ],
+    sections: [
+      {
+        heading: "What to do with office plants when moving or closing an office in Dubai",
+        content: [
+          "When moving or closing an office in Dubai, check first whether the plants are rented through a plant maintenance contract, and if so book their collection with the plant company. Plants the business owns can move to the new office, go home with staff or be given away. Empty or wrap heavy planters before they travel, and clear soil, broken pots and old artificial plants with the rest of the office waste.",
+          "Plants are easy to forget in an office move. They are not on the IT list or the furniture plan, nobody is sure who bought them, and on moving day they are the last thing standing in an empty floor. Left behind, they cost money in the final clean or end up dying in a corridor; planned for, most of them can go somewhere useful.",
+        ],
+        callout: {
+          title: "Find the plant contract",
+          text: "Plants supplied and watered by a plant company usually belong to that company. Check the contract or the invoices for plant maintenance before anyone gives them away.",
+        },
+      },
+      {
+        heading: "Return the hired plants",
+        content: [
+          "If a plant company visits to water and replace the plants, they are almost certainly on hire. Give notice under the contract, agree a collection date before the move, and ask whether they can move the plants to the new office instead. Hired planters and decorative pots usually go with the plants.",
+          "Do not include hired plants in a clearance or let staff take them home. Missing items are typically charged for at the end of the contract.",
+        ],
+      },
+      {
+        heading: "Move, share or rehome the plants you own",
+        content: [
+          "Decide which owned plants are moving to the new office and label them. For the rest, send staff a message with photos and a date to claim them; healthy plants are popular. Anything left can be offered to a school, community garden or neighbouring business.",
+          "Plants moving with the office should be watered a day or two before, not on moving day, so pots are lighter and less likely to leak. Keep them out of hot vans and parked cars for long periods; in Dubai, a closed vehicle in the afternoon can damage a plant within hours.",
+        ],
+      },
+      {
+        heading: "Pots, soil and artificial plants",
+        content: [
+          "Large floor planters full of soil can be very heavy. Either lift the plant out with its root ball into a strong bag, or wrap the top of the pot with plastic so soil does not spill in the lift. Ceramic and stone pots are fragile; terrazzo and fibreglass planters are tough but heavy. Our [plant pot and planter guide](/blog/how-to-dispose-of-old-plant-pots-and-planters-in-dubai) covers each material and what to do with old soil.",
+          "Artificial plants are rarely recyclable because they mix plastic, wire and fabric. Clean ones in good condition can be passed on; dusty, faded or broken ones go with general waste. Dead plants and soil go with green waste, kept separate from office rubbish.",
+        ],
+        image: {
+          src: "/images/blog/garden-streams-dubai-20260919-body.webp",
+          alt: "Worker measuring an open metal gate in a paved side passage beside bins of dry leaves and grass clippings, bundled branches and fronds, a tub of soil and a tub of broken clay pots",
+        },
+      },
+      {
+        heading: "Fit plants into the clearance plan",
+        content: [
+          "Add plants to the office inventory with the furniture and IT, marked as hired, moving, staff or clearance. If the office is closing, our guide to [clearing out an office when a company closes](/blog/how-to-clear-out-an-office-when-a-company-closes-dubai) covers the wider sequence, and the guide to [old office furniture during a relocation](/blog/what-to-do-with-old-office-furniture-during-relocation) covers the desks and chairs around them.",
+          "In office towers in areas such as [DIFC](/areas/difc) and [Business Bay](/areas/business-bay), plants travel in the service lift with everything else, so include them when you book the lift and loading bay.",
+        ],
+      },
+      {
+        heading: "Book the office clearance",
+        content: [
+          "Our [office clearance team](/services/office-cleanout-dubai) can take the unwanted planters, soil, artificial plants and furniture in one visit once the hired plants have been collected, and our [garden waste collection team](/services/garden-waste-removal-dubai) can take larger amounts of soil and dead plants. [Send us photos of the office and the plants that are leaving](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["office-cleanout-dubai", "garden-waste-removal-dubai"],
+    relatedAreas: ["difc", "business-bay"],
+  },
+  {
+    slug: "how-to-dispose-of-old-pet-cages-hutches-and-kennels-dubai",
+    title: "How to Dispose of Old Pet Cages, Hutches and Kennels in Dubai",
+    seoTitle: "Old Pet Cages, Hutches and Kennels in Dubai: What to Do",
+    metaDescription:
+      "How to dispose of old pet cages, hutches and kennels in Dubai: clean them, offer crates and carriers to rescues, and clear rotten hutches and cages safely.",
+    excerpt:
+      "Clean and disinfect them, offer crates and travel carriers to rescues and relocating families, and clear rotten hutches and broken cages with the rest of the clear-out.",
+    category: "Guides",
+    tags: ["Pet Cages", "Dog Crates", "Rabbit Hutches", "Pet Supplies", "Dubai"],
+    coverImage: "/images/blog/pet-furniture-disposal-dubai-hero.webp",
+    coverImageAlt:
+      "Two workers in green uniforms dismantling a tall carpeted cat tree in a bright apartment living room, with a round pet bed and a folded blanket on the floor beside them",
+    publishedAt: "2026-12-22",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Empty and bag the bedding, litter and substrate first, then clean and disinfect the cage with a pet-safe product.",
+      "Wire crates and airline-style travel carriers are often wanted by animal rescues and families relocating with pets. Ask first.",
+      "Do not pass on anything from a pet that was ill with something contagious; dispose of it instead.",
+      "Outdoor timber hutches and kennels that have rotted or warped in the heat are disposal items.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of old pet cages, hutches and kennels in Dubai",
+        content: [
+          "To dispose of old pet cages, hutches and kennels in Dubai, empty and bag the bedding and litter, then clean and disinfect the cage or crate. Fold-flat wire crates and travel carriers in good condition can go to animal rescues or families relocating with pets. Rotten hutches, cracked plastic and broken cages are collected as bulky items, with metal and timber separated where possible.",
+          "Pet housing tends to outlast the need for it. A puppy grows out of its crate, a rabbit hutch stands empty in the garden, the bird cage moves to the storeroom, and the travel carrier from the move to Dubai is still on top of a wardrobe. When a pet has passed away, these are also some of the hardest things to deal with, and there is no hurry to do it.",
+        ],
+        callout: {
+          title: "Clean first, decide second",
+          text: "A cleaned, dry cage is much easier to pass on, store or dispose of. Remove bedding and droppings, wash with warm soapy water and a pet-safe disinfectant, and let it dry fully in the shade.",
+        },
+      },
+      {
+        heading: "Know what you have",
+        content: ["Each type has different reuse options and handling."],
+        listItems: [
+          "Wire dog crates: steel mesh with a plastic tray, usually folding flat. Easy to pass on if the doors and latches work.",
+          "Travel carriers: hard plastic carriers, some designed to airline specifications. Useful to anyone relocating a pet.",
+          "Small animal cages: plastic bases with wire tops for hamsters, rabbits and guinea pigs. Check for chewed bars and cracked bases.",
+          "Bird cages and aviaries: metal, sometimes large and heavy, often with removable trays and perches.",
+          "Outdoor hutches and kennels: timber or plastic, exposed to sun and sand. Timber ones often rot or warp after a few summers.",
+        ],
+      },
+      {
+        heading: "Can it be reused?",
+        content: [
+          "Animal rescues and shelters often need crates and carriers for fostering and transport, but needs change and space is limited, so message them with photos before delivering anything. Families relocating with pets look for travel carriers that meet airline requirements; list the size and any labels on the carrier when you offer it.",
+          "Only pass on items that are clean, complete and safe: working latches, no sharp wire ends, no cracks. If the animal was ill with something contagious, do not pass the cage on; bag the bedding and dispose of the cage. The same hygiene check applies to beds and scratching posts, covered in our [pet furniture guide](/blog/how-to-dispose-of-old-pet-furniture-and-cat-trees-in-dubai).",
+        ],
+      },
+      {
+        heading: "Taking it apart for disposal",
+        content: [
+          "Wire crates fold flat; remove the tray and any fabric cover. Larger cages and aviaries usually unscrew into panels, and the metal can go with scrap metal, as explained in our [scrap metal guide](/blog/how-to-dispose-of-scrap-metal-in-dubai). Plastic carriers come apart into two halves and a door.",
+          "Timber hutches and kennels can be unscrewed into panels or carried whole if they fit through the gate. Wear gloves: old timber hides splinters and nails, and outdoor hutches can shelter insects. Rotten timber goes with wood waste, as described in our [wood waste guide](/blog/how-to-dispose-of-wood-waste-in-dubai). For fish tanks, see our [aquarium disposal guide](/blog/how-to-dispose-of-an-old-aquarium-and-fish-tank-in-dubai).",
+        ],
+        image: {
+          src: "/images/blog/pet-furniture-material-sorting-dubai.webp",
+          alt: "Worker in gloves examining a carpeted panel beside bundled sisal posts, stacked carpet-covered platforms, timber frames, a tub of bolts and a clear bag of fabric pet beds at a covered loading area",
+        },
+      },
+      {
+        heading: "Have it collected with the rest",
+        content: [
+          "A folded crate or carrier is easy to drop off, but large aviaries, kennels and hutches are bulky. In villa communities such as [Jumeirah Village Triangle](/areas/jumeirah-village-triangle) and [Damac Hills 2](/areas/damac-hills-2), outdoor hutches and kennels usually leave with other garden items during a clear-out.",
+          "Our [bulky item collection](/services/bulky-item-removal-dubai) can take cages, kennels and hutches, and our [household junk collection team](/services/junk-removal-dubai) can take them with the rest of a room or garden clear-out. [Send us a photo of what needs to go](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["bulky-item-removal-dubai", "junk-removal-dubai"],
+    relatedAreas: ["jumeirah-village-triangle", "damac-hills-2"],
+  },
+  {
     slug: "how-to-clear-out-a-gym-or-fitness-studio-dubai",
     title: "How to Clear Out a Gym or Fitness Studio in Dubai",
     seoTitle: "Clearing Out a Gym or Fitness Studio in Dubai at Lease End",
@@ -11628,7 +11855,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "A typical cat tree combines sisal or jute rope, synthetic carpet, cardboard or timber posts, particleboard platforms, plastic caps and steel fasteners. Most outlets will not accept that intact object as one recyclable material. Ask what the destination wants before stripping it; premature dismantling also removes any remaining reuse value.",
           "Clean solid-timber parts may have a recovery route, while laminated or carpet-glued engineered board is harder to process. The [wood waste guide](/blog/how-to-dispose-of-wood-waste-in-dubai) covers coatings and composite boards. Worn rope, glued carpet and contaminated foam are commonly residual materials unless a specialist confirms otherwise.",
-          "Wire pet crates and plastic carriers are equipment rather than furniture. Keep doors and latches attached if they are reusable. If damaged, contain sharp wire ends and ask the receiving outlet about its metal or rigid-plastic criteria instead of adding them loose to a mixed pile.",
+          "Wire pet crates and plastic carriers are equipment rather than furniture. Keep doors and latches attached if they are reusable. If damaged, contain sharp wire ends and ask the receiving outlet about its metal or rigid-plastic criteria instead of adding them loose to a mixed pile. Our guide to [pet cages, hutches and kennels](/blog/how-to-dispose-of-old-pet-cages-hutches-and-kennels-dubai) covers them, along with bird cages and outdoor hutches.",
         ],
       },
       {
@@ -22738,7 +22965,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "Wood waste in Dubai originates from both residential properties and commercial fit-out projects. In mature villa communities such as [The Springs](/areas/the-springs) and Arabian Ranches, outdoor timber pergolas, wooden privacy fences, and poolside decking eventually succumb to intense UV radiation and termite intrusion.",
           "Homeowners undertaking garden makeovers often replace rotting softwood structures with durable aluminium or stone. If the job is lifting a whole deck, our guide to [removing old garden decking from a villa](/blog/how-to-remove-old-garden-decking-from-a-villa-dubai) covers the cables underneath, the frame and termite checks. Interior renovations yield solid wood floorboards, architraves and modular kitchen carcasses. Whole door leaves need an ownership, fire-rating and reuse check first, covered in the [old door disposal guide](/blog/how-to-dispose-of-old-doors-in-dubai).",
-          "Commercial warehouses and retail businesses generate an ongoing stream of wooden shipping pallets, timber packaging crates, and broken cable drums. Each of these streams requires specific preparation before collection.",
+          "Commercial warehouses and retail businesses generate an ongoing stream of wooden shipping pallets, timber packaging crates, and broken cable drums. Each of these streams requires specific preparation before collection. Our guide to [getting rid of wooden pallets](/blog/how-to-get-rid-of-wooden-pallets-dubai) covers hire pallets, treatment stamps and reuse before disposal.",
         ],
       },
       {
@@ -23795,7 +24022,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Rehome the plants before you empty the pots",
         content: [
-          "Healthy palms, succulents, bougainvillea and other established plants are often wanted by neighbours, community groups or new tenants. Offer them with a photo and the pot size, and agree a collection time before you start lifting. A plant passed on in its pot is often the easiest outcome of all.",
+          "Healthy palms, succulents, bougainvillea and other established plants are often wanted by neighbours, community groups or new tenants. Offer them with a photo and the pot size, and agree a collection time before you start lifting. A plant passed on in its pot is often the easiest outcome of all. For plants in a workplace, our guide to [office plants when moving or closing an office](/blog/what-to-do-with-office-plants-when-moving-out-dubai) covers hired plants and staff claims.",
           "If you are keeping the plant, lift it out with its root ball and replant it the same day where possible. Plants that are dead, diseased or infested should not be passed on; bag them with the soil they grew in and send them with garden waste.",
           "The [garden waste guide](/blog/how-to-dispose-of-garden-waste-in-dubai) explains how to separate green waste, branches and soil for collection.",
         ],
