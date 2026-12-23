@@ -1,20 +1,28 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Plus_Jakarta_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import "@/styles/globals.css";
 import { PageShell } from "@/components/layout/PageShell";
 import { Analytics } from "@/components/analytics/Analytics";
 import { siteConfig } from "@/lib/seo";
 
-const inter = Inter({
-  subsets: ["latin"],
+// Fonts are self-hosted from app/fonts (SIL Open Font License, see the
+// licence files there) so builds never depend on fetching Google Fonts.
+// Same latin subsets as before.
+const inter = localFont({
+  src: "./fonts/inter-latin-wght-normal.woff2",
+  weight: "100 900",
+  style: "normal",
   variable: "--font-inter",
   display: "swap",
 });
 
 // Headings only use the bold weights; restricting them trims font bytes.
-const plusJakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  weight: ["600", "700", "800"],
+const plusJakarta = localFont({
+  src: [
+    { path: "./fonts/plus-jakarta-sans-latin-600-normal.woff2", weight: "600", style: "normal" },
+    { path: "./fonts/plus-jakarta-sans-latin-700-normal.woff2", weight: "700", style: "normal" },
+    { path: "./fonts/plus-jakarta-sans-latin-800-normal.woff2", weight: "800", style: "normal" },
+  ],
   variable: "--font-plus-jakarta",
   display: "swap",
 });
