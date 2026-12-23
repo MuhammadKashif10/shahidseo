@@ -50,6 +50,242 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-remove-an-old-awning-from-a-villa-dubai",
+    title: "How to Remove an Old Awning From a Villa in Dubai",
+    seoTitle: "Removing an Old Retractable Awning From a Villa in Dubai",
+    metaDescription:
+      "How to remove an old awning from a villa in Dubai: get approval, isolate the motor, keep spring-loaded arms closed, and take it down whole with enough people.",
+    excerpt:
+      "Get the landlord's or community's approval, have the motor isolated, never open the spring-loaded arms, and lift the awning down whole with enough people.",
+    category: "Moving & Clearance",
+    tags: ["Awning", "Villa Terrace", "Outdoor Shade", "Villa Clearance", "Dubai"],
+    coverImage: "/images/site/contemporary-villa-pool-terrace.webp",
+    coverImageAlt:
+      "Modern white two-storey villa with glass balconies, a curved stainless-steel water spout over a mosaic-tiled pool edge and a wide paved terrace under a blue sky",
+    publishedAt: "2026-12-23",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "A wall-mounted awning is usually a fixture. In a rental it belongs to the landlord, and facade changes in many communities need approval.",
+      "Motorised awnings are isolated by an electrician before anyone touches the brackets.",
+      "The folding arms of a retractable awning hold strong spring tension even when closed. Never unbolt the arms or open the cassette.",
+      "Take the awning down whole, closed, from proper access equipment, with at least two or three people and no wind.",
+    ],
+    sections: [
+      {
+        heading: "How to remove an old awning from a villa in Dubai",
+        content: [
+          "To remove an old awning from a villa in Dubai, confirm that you are allowed to, have an electrician isolate any motor and sensors, then close the awning fully and strap it shut. Lift the whole unit off its wall brackets from stable access equipment with enough people, never separating the arms. Remove the brackets, fill the holes, and route the aluminium frame and fabric separately.",
+          "Awnings shade many villa terraces, ground-floor windows and roof decks in Dubai. Years of sun fade and rot the fabric, sand jams the arms, and motors stop responding. At that point the awning is either repaired, re-covered or taken down. Taking it down looks simple and is not, because of the weight, the height and the stored energy in the arms.",
+        ],
+        callout: {
+          title: "The arms are under tension",
+          text: "Retractable awnings use strong springs in their folding arms to keep the fabric taut. That force stays there when the awning is closed. Releasing an arm without the right method can make it snap open violently, so the unit comes down whole, or a specialist handles it.",
+        },
+      },
+      {
+        heading: "Check ownership and approvals",
+        content: [
+          "A wall-mounted awning is normally part of the villa. If you rent, ask the landlord in writing before removing it, even if it no longer works. If you installed it yourself and are moving out, check whether the landlord wants it left or removed, and leave the wall repaired either way; our guide to [what to remove before a rental handover](/blog/what-to-remove-before-rental-handover-dubai) explains fixtures and belongings.",
+          "Owners should check their community's rules. Many master communities in Dubai control changes to the outside of villas and may ask for approval before an awning is added, replaced or removed, as well as contractor access details. In communities such as [Al Furjan](/areas/al-furjan) and [Arabian Ranches](/areas/arabian-ranches), ask community management before booking anyone.",
+        ],
+      },
+      {
+        heading: "Know which type you have",
+        content: ["The type decides who should remove it."],
+        listItems: [
+          "Manual retractable awning: folding arms operated with a crank handle. Spring-loaded arms; handle with care.",
+          "Motorised retractable awning: the same arms with a motor in the roller tube, often with a remote control and a wind or sun sensor. Needs an electrician first.",
+          "Cassette awning: the fabric and arms retract fully into a closed box. Heavier, and the box should stay closed.",
+          "Fixed canopy or drop-arm awning: a frame or simple arms without strong springs. Usually simpler to take down.",
+          "Freestanding shades, gazebos and shade sails: not wall-mounted; covered in our [gazebo and sun shade guide](/blog/how-to-dispose-of-an-old-gazebo-and-sun-shade-in-dubai).",
+        ],
+      },
+      {
+        heading: "Taking it down safely",
+        content: [
+          "Have an electrician isolate the motor circuit and disconnect the motor and any sensors. Close the awning fully, then strap the front bar to the cassette or roller in several places so it cannot open. Work from stable access such as a tower scaffold or proper platform, not a ladder alone, with at least two people for a small awning and more for a wide one. Do not work in wind; even a closed awning catches it.",
+          "Support the full length of the awning, then release it from its wall brackets as the manufacturer describes, usually by loosening the bracket clamps or bolts, and lower it together. Do not unbolt the arms from the roller or try to dismantle the cassette. If the awning is too high, too heavy or the brackets are corroded solid, call an awning company to remove it.",
+        ],
+        image: {
+          src: "/images/blog/garden-shed-material-sorting-dubai.webp",
+          alt: "Worker in a green cap strapping stacked grey panels onto a trolley on a villa driveway, beside long strapped aluminium profiles leaning on a wall, a deck storage box and bags of fixings, with a truck behind",
+        },
+      },
+      {
+        heading: "Brackets, wall repairs and materials",
+        content: [
+          "Once the awning is down, unscrew the wall brackets and remove the anchors where you can. Fill the holes, seal them against water and touch up the paint, especially in a rental before the move-out inspection. Leaving bare anchors on a facade usually counts against the handover.",
+          "The awning itself is mostly an aluminium or steel frame and roller with acrylic or PVC fabric. The frame can go with scrap metal, as explained in our [scrap metal guide](/blog/how-to-dispose-of-scrap-metal-in-dubai); faded or torn fabric goes to general waste. The motor and sensors are electronics. If the terrace is being cleared at the same time, our [outdoor and patio furniture guide](/blog/how-to-dispose-of-outdoor-and-patio-furniture-dubai) covers the rest.",
+        ],
+      },
+      {
+        heading: "Book the collection",
+        content: [
+          "Our [villa clearance team](/services/villa-clearance-dubai) can collect an awning once it has been isolated and taken down safely, along with the brackets, old terrace furniture and other outdoor items, and our [bulky item collection](/services/bulky-item-removal-dubai) can take a long awning on its own. Tell us its length so the right vehicle comes.",
+          "[Send us a photo of the awning down on the ground and its length](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["villa-clearance-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["al-furjan", "arabian-ranches"],
+  },
+  {
+    slug: "what-to-do-with-old-photographs-and-photo-albums-dubai",
+    title: "What to Do With Old Photographs and Photo Albums in Dubai",
+    seoTitle: "Old Photographs and Photo Albums in Dubai: What to Do",
+    metaDescription:
+      "What to do with old photographs and photo albums in Dubai: sort and share, digitise what matters, protect them from heat, and dispose of the rest privately.",
+    excerpt:
+      "Sort out duplicates and blurred shots, share and digitise the ones that matter, move keepers out of old sticky albums, and dispose of the rest privately.",
+    category: "Guides",
+    tags: ["Photographs", "Photo Albums", "Digitising", "Sentimental Items", "Dubai"],
+    coverImage: "/images/blog/room-by-room-decluttering-dubai-hero.webp",
+    coverImageAlt:
+      "Calm apartment living room with a beige sofa, a timber coffee table and built-in shelves holding books, plants and woven storage baskets beside tall windows overlooking marina towers",
+    publishedAt: "2026-12-23",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Throw out duplicates, blurred shots and photos of things nobody remembers first. That usually halves the pile.",
+      "Share the best prints with the family members in them, and digitise the ones you want to keep for good.",
+      "Old self-adhesive albums damage photos over time. Move keepers into acid-free sleeves or boxes, stored indoors.",
+      "Photos showing other people, children or documents are cut or shredded rather than binned whole.",
+    ],
+    sections: [
+      {
+        heading: "What to do with old photographs and photo albums in Dubai",
+        content: [
+          "With old photographs and albums in Dubai, start by removing duplicates, blurred and meaningless shots. Then share prints with the relatives in them, digitise the ones worth keeping, and move the keepers into acid-free storage kept indoors and away from heat. Photos with people, children or documents in them are cut up or shredded before they go out with household waste.",
+          "Most families have more prints than they realise: albums from before phones, envelopes of holiday photos, school portraits, wedding albums and boxes from parents and grandparents. In a Dubai move or a parent's home clear-out, they often travel from one storeroom to the next without anyone opening them. Sorting them once, properly, is the difference between keeping a family history and storing a heavy box.",
+        ],
+        callout: {
+          title: "Do not rush the decision",
+          text: "Photographs are one of the few things in a clear-out that cannot be replaced. Set them aside, keep them dry and cool, and sort them when you have time, not on the day the truck is booked.",
+        },
+      },
+      {
+        heading: "Sort in one pass",
+        content: ["Go through each album or envelope once and make four piles."],
+        listItems: [
+          "Keep: the photos that show people, places and moments that matter.",
+          "Share: good prints of other people, to send to them or their families.",
+          "Digitise only: prints you want a copy of but not the physical photo.",
+          "Discard: duplicates, blurred or dark shots, scenery nobody can place, and photos of things rather than people.",
+        ],
+      },
+      {
+        heading: "Digitise what you want to keep",
+        content: [
+          "For a few hundred prints, a flatbed scanner or a phone scanning app that removes glare works well. For large collections, slides, negatives and old albums, a photo scanning service may be quicker; ask how the originals are handled and returned. Name the files with the year and the people in them while you still remember, and keep two copies in different places, such as a computer and cloud storage.",
+          "Write names and dates on the back of keepers with a soft pencil. The next person to sort them will thank you. If the photos are part of a wider keepsake decision, our guide to [sentimental items during a clear-out](/blog/what-to-do-with-sentimental-items-during-a-clear-out-dubai) has a simple method.",
+        ],
+        image: {
+          src: "/images/blog/junk-removal-scope-estimate-workbook-dubai.webp",
+          alt: "Clipboard with a blank inventory grid, a phone showing a grid of photos, a pen, a laser measure and a tape measure on a table overlooking an apartment with boxes, an armchair, a washing machine and a fridge",
+        },
+      },
+      {
+        heading: "Store the keepers properly",
+        content: [
+          "Older self-adhesive albums with plastic film over sticky pages can yellow and damage prints over time. Peel photos out gently if they come away easily, or leave them and digitise the page if they do not. Store keepers in acid-free sleeves, archival boxes or photo-safe albums.",
+          "Heat and humidity are the biggest risks. A garage, roof store or outdoor cupboard in a Dubai villa can get hot enough over a summer to curl and fade photos, and a damp storeroom can make them stick together or grow mould. Keep them indoors, in a cupboard away from outside walls and air-conditioning drips.",
+        ],
+      },
+      {
+        heading: "Dispose of the rest privately",
+        content: [
+          "Photographs are printed on coated paper that household recycling generally does not accept, so they go with general waste. Prints showing other people, children, the inside of your home or documents such as passports are better cut up or shredded first, as you would with personal papers; our guide to [old documents and paperwork](/blog/how-to-dispose-of-old-documents-and-paperwork-dubai) covers shredding. Mouldy or water-damaged photos should be bagged separately so they do not spread damp.",
+          "Empty albums can go with general waste, and frames can be reused or cleared as described in our guide to [old artwork and picture frames](/blog/how-to-dispose-of-old-artwork-and-picture-frames-dubai). Negatives and slides contain the same images as prints, so treat them the same way.",
+        ],
+      },
+      {
+        heading: "When photos are part of a bigger clear-out",
+        content: [
+          "Photos usually surface during a move, a downsizing or the clear-out of a relative's home in areas such as [Bur Dubai](/areas/bur-dubai) and [Al Barsha](/areas/al-barsha). Take them out of the clearance and sort them separately; everything else can go in one collection.",
+          "Our [household junk collection team](/services/junk-removal-dubai) can take the furniture, boxes and bags once the photos and papers have been set aside, and our [house clearance service](/services/house-clearance-dubai) can clear a whole home. [Send us photos of the rooms](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "house-clearance-dubai"],
+    relatedAreas: ["bur-dubai", "al-barsha"],
+  },
+  {
+    slug: "how-to-dispose-of-old-office-whiteboards-and-noticeboards-dubai",
+    title: "How to Dispose of Old Office Whiteboards and Noticeboards in Dubai",
+    seoTitle: "Old Office Whiteboards and Noticeboards in Dubai: What to Do",
+    metaDescription:
+      "How to dispose of old office whiteboards and noticeboards in Dubai: photograph and wipe them, take glass boards down safely, reuse good ones, recycle the rest.",
+    excerpt:
+      "Photograph and wipe what is written on them, take wall-fixed and glass boards down safely, reuse good boards, and route interactive boards as electronics.",
+    category: "Commercial & Office",
+    tags: ["Whiteboards", "Noticeboards", "Office Furniture", "Office Clearance", "Dubai"],
+    coverImage: "/images/site/open-plan-office-desks.webp",
+    coverImageAlt:
+      "Open-plan office with white desks, frosted glass desk screens, mesh office chairs and red cushioned storage units under a suspended ceiling, with two people working at the far end",
+    publishedAt: "2026-12-23",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Whiteboards and noticeboards often carry confidential notes, plans and client names. Photograph what is needed, then wipe and clear them.",
+      "Glass boards are heavy and fixed on stand-offs. Two people take them down and carry them on edge.",
+      "Porcelain-steel and glass boards in good condition are worth reusing; cheap melamine boards rarely are.",
+      "Interactive whiteboards and display screens are electronics and may hold data.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of old office whiteboards and noticeboards in Dubai",
+        content: [
+          "To dispose of old office whiteboards and noticeboards in Dubai, first photograph anything written or pinned that the business needs, then wipe the boards and clear the noticeboards. Take wall-fixed boards down with the right fixings removed, carry glass boards on edge with two people, and reuse good-quality boards. Interactive whiteboards go to e-waste once any data is cleared; the rest go with the office clearance.",
+          "Boards are one of the last things anyone thinks about in an office move or closure. They hang on meeting-room walls, stand on wheels in corners and lean behind doors, and they often still carry last quarter's plans, phone numbers and names. Dealing with them deliberately protects information and avoids a reinstatement charge for holes left in the walls.",
+        ],
+        callout: {
+          title: "Check the board before you wipe it",
+          text: "Ask each team to photograph anything they need from boards in their area, and set a date after which all boards are wiped and noticeboards emptied. Then make sure nothing confidential leaves the office on a board.",
+        },
+      },
+      {
+        heading: "Know which boards you have",
+        content: ["The type decides whether it is worth reusing and how it comes down."],
+        listItems: [
+          "Melamine whiteboards: light and cheap; they stain and ghost with use and are rarely worth passing on.",
+          "Porcelain or enamel steel whiteboards: durable and magnetic. Good ones are worth reusing in another office or a school.",
+          "Glass boards: heavy tempered glass fixed to the wall on metal stand-offs. Valuable if intact, hazardous if cracked.",
+          "Mobile boards and flipchart easels: on frames or wheels; usually reusable if the frame is sound.",
+          "Cork, felt and pin noticeboards: light, often faded; good ones can be reused, damaged ones go with general waste.",
+          "Interactive whiteboards and smart displays: electronics with a computer or projector attached.",
+        ],
+      },
+      {
+        heading: "Take them down safely",
+        content: [
+          "Wall-mounted boards hang on brackets or are screwed through the frame. Lift the board off its brackets with two people, then remove the brackets. Glass boards are held by stand-offs at each corner; support the glass fully, unscrew the caps evenly and keep the board upright as it comes away. Carry glass on its edge, never flat, as explained in our guide to [mirrors and glass](/blog/how-to-dispose-of-mirrors-and-glass-in-dubai).",
+          "Interactive boards often have a short-throw projector on an arm above them, which comes down first; our [projector disposal guide](/blog/how-to-dispose-of-an-old-projector-and-screen-in-dubai) covers it. Any attached computer or display should be wiped by IT before it leaves.",
+        ],
+        image: {
+          src: "/images/blog/safe-furniture-removal-service-lift-dubai.webp",
+          alt: "Two workers in a tower corridor, one measuring a door frame with a tape and the other wheeling a large wood-veneer panel upright on a padded trolley towards a service lift lined with protective padding",
+        },
+      },
+      {
+        heading: "Walls, reuse and materials",
+        content: [
+          "Once the boards are down, the wall fixings remain. If the lease requires the walls to be made good, fill and paint the holes, or include them in the reinstatement contractor's scope; our guide to [office reinstatement and make good](/blog/office-reinstatement-and-make-good-dubai) explains what landlords usually expect.",
+          "Good steel and glass boards can be reused in a new office, offered to schools and community groups, or sold with other office furniture. Damaged boards are mostly aluminium frame, steel or board, and the frames can go with scrap metal. If the meeting rooms are being cleared at the same time, see our guides to [office partitions](/blog/how-to-dispose-of-old-office-partitions-in-dubai) and [meeting tables](/blog/how-to-dispose-of-old-meeting-tables-in-dubai).",
+        ],
+      },
+      {
+        heading: "Book the collection with the office clearance",
+        content: [
+          "In office towers in areas such as [Dubai Internet City](/areas/dubai-internet-city) and [Dubai Silicon Oasis](/areas/dubai-silicon-oasis), large boards travel in the service lift with other furniture, so measure the biggest board against the lift and include it when booking the loading bay.",
+          "Our [office clearance team](/services/office-cleanout-dubai) can take boards, easels and noticeboards with the rest of the office furniture, and our [bulky item collection](/services/bulky-item-removal-dubai) can take a few large boards on their own. [Send us photos of the boards and their sizes](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["office-cleanout-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["dubai-internet-city", "dubai-silicon-oasis"],
+  },
+  {
     slug: "how-to-get-rid-of-wooden-pallets-dubai",
     title: "How to Get Rid of Wooden Pallets in Dubai",
     seoTitle: "Getting Rid of Wooden Pallets in Dubai Without Burning Them",
@@ -5396,7 +5632,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Photograph what is too large to keep",
         content: [
-          "A bulky keepsake—a child's first bicycle, a worn armchair or a large framed certificate—takes up space you may not have, yet feels hard to let go of because you worry the memory will fade with it. Take two clear photos in good light, write two lines about why it mattered in a shared album, and then release the object.",
+          "A bulky keepsake—a child's first bicycle, a worn armchair or a large framed certificate—takes up space you may not have, yet feels hard to let go of because you worry the memory will fade with it. Take two clear photos in good light, write two lines about why it mattered in a shared album, and then release the object. Boxes of prints and albums need their own approach; our guide to [old photographs and photo albums](/blog/what-to-do-with-old-photographs-and-photo-albums-dubai) covers sorting, digitising and storing them.",
           "For delicate items like glassware, jewellery or family photos that you are keeping, wrap them in acid-free tissue or clean cotton inside rigid, sealed tubs rather than leaving them in open baskets where dust settles.",
         ],
         image: {
@@ -12896,7 +13132,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Temporary pop-up gazebos vs tensioned shade sails and pergolas",
         content: [
           "The effort required for disposal depends heavily on the structural classification of your shading system. Lightweight pop-up gazebos feature scissor-action accordion frames manufactured from thin stamped steel or hollow extruded aluminium. When their polyester canopies tear, these units collapse relatively easily, though bent scissor linkages must be carefully folded to prevent pinched fingers.",
-          "Semi-permanent gazebos and pergolas utilize heavy vertical corner posts (typically 75mm to 100mm square tubing), horizontal roof trusses, and cross-braced polycarbonate or fabric canopies. These structures are fastened with high-tensile metric bolts and anchored into concrete foundation pads or patio paving slabs.",
+          "Semi-permanent gazebos and pergolas utilize heavy vertical corner posts (typically 75mm to 100mm square tubing), horizontal roof trusses, and cross-braced polycarbonate or fabric canopies. These structures are fastened with high-tensile metric bolts and anchored into concrete foundation pads or patio paving slabs. A retractable awning fixed to the villa wall is a different job because of its spring-loaded arms; our [awning removal guide](/blog/how-to-remove-an-old-awning-from-a-villa-dubai) covers it.",
           "Architectural tensioned shade sails are engineered under high pre-tension using 316-grade marine stainless steel corner D-rings, perimeter wire rope borders, turnbuckles, and heavy eye-bolts mounted into structural villa columns or dedicated steel masts. Releasing and taking down these installations requires specialized rigging awareness.",
         ],
       },
@@ -23714,7 +23950,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Dismantle while the top is supported",
         content: [
-          "Remove loose cable lids and detachable accessories, then support the tabletop on padded stands while undoing its base fixings. Mark each base position and bag fasteners by section. Two or more handlers may be needed for a long timber top; stone or thick glass needs a specialist handling plan rather than an improvised lift.",
+          "Remove loose cable lids and detachable accessories, then support the tabletop on padded stands while undoing its base fixings. Mark each base position and bag fasteners by section. Two or more handlers may be needed for a long timber top; stone or thick glass needs a specialist handling plan rather than an improvised lift. Boards on the meeting-room walls are covered in our guide to [old office whiteboards and noticeboards](/blog/how-to-dispose-of-old-office-whiteboards-and-noticeboards-dubai).",
           "Keep glass upright in suitable protection and declare any chipped or cracked edge. If a table includes a heavy stone slab, ask the collector to confirm equipment and vehicle restraint before booking. The [dining table guide](/blog/how-to-dispose-of-an-old-dining-table-and-chairs-in-dubai) explains the separate issues posed by stone and glass surfaces in smaller residential sets.",
         ],
         image: {

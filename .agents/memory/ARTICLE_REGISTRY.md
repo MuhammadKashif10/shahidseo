@@ -1046,3 +1046,17 @@ Canonical implementation: `data/blog.ts`
 - The pet cages guide owns pet housing: cleaning and disinfecting, wire crates, travel carriers, small-animal cages, bird cages, outdoor hutches and kennels, rescues and relocating families, the contagion rule, and dismantling by material. `/blog/how-to-dispose-of-old-pet-furniture-and-cat-trees-in-dubai` retains cat trees, beds and ramps; `/blog/how-to-dispose-of-an-old-aquarium-and-fish-tank-in-dubai` retains aquariums.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the wood waste, plant pots and pet furniture guides.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-22.md`.
+
+## Cannibalization notes for 2026-12-23 batch (Day 45)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 286 | `how to remove an old awning from a villa in dubai` | Informational | `/blog/how-to-remove-an-old-awning-from-a-villa-dubai` | 2026-12-23 | Published |
+| 287 | `what to do with old photographs and photo albums in dubai` | Informational | `/blog/what-to-do-with-old-photographs-and-photo-albums-dubai` | 2026-12-23 | Published |
+| 288 | `how to dispose of old office whiteboards and noticeboards in dubai` | Informational | `/blog/how-to-dispose-of-old-office-whiteboards-and-noticeboards-dubai` | 2026-12-23 | Published |
+
+- The awning guide owns wall-mounted awnings: fixture ownership and community approval for facade changes, manual, motorised, cassette and fixed types, electrician isolation, spring-loaded arms never opened, taking the unit down whole from proper access, wall repairs and materials. `/blog/how-to-dispose-of-an-old-gazebo-and-sun-shade-in-dubai` retains gazebos, pergolas and shade sails.
+- The photographs guide owns print collections and albums: one-pass sorting, sharing, digitising, labelling, moving keepers out of self-adhesive albums, heat and humidity, and private disposal of prints and negatives. `/blog/what-to-do-with-sentimental-items-during-a-clear-out-dubai` retains the general keepsake method; `/blog/how-to-dispose-of-old-artwork-and-picture-frames-dubai` retains frames and wall art.
+- The whiteboards guide owns office boards: photographing and wiping confidential content, melamine, steel, glass, mobile, cork and interactive types, taking glass boards down, wall make-good, reuse and materials. `/blog/how-to-dispose-of-an-old-projector-and-screen-in-dubai` retains projectors; `/blog/how-to-dispose-of-old-office-partitions-in-dubai` retains partitions.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the gazebo, sentimental items and meeting tables guides.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-23.md`.
