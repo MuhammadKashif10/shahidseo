@@ -143,6 +143,9 @@ Ninety informational keywords planned in the `KEYWORD_ROADMAP.md` 30-day queue (
 | `how to remove an old awning from a villa in dubai`                 | Informational | `/blog/how-to-remove-an-old-awning-from-a-villa-dubai`                      | Blog Guide | `/services/villa-clearance-dubai`       | 23/12/2026 (Day 45) | Written |
 | `what to do with old photographs and photo albums in dubai`         | Informational | `/blog/what-to-do-with-old-photographs-and-photo-albums-dubai`              | Blog Guide | `/services/junk-removal-dubai`          | 23/12/2026 (Day 45) | Written |
 | `how to dispose of old office whiteboards and noticeboards in dubai` | Informational | `/blog/how-to-dispose-of-old-office-whiteboards-and-noticeboards-dubai`    | Blog Guide | `/services/office-cleanout-dubai`       | 23/12/2026 (Day 45) | Written |
+| `what to do with leftover tiles after a renovation in dubai`        | Informational | `/blog/what-to-do-with-leftover-tiles-after-a-renovation-dubai`             | Blog Guide | `/services/junk-removal-dubai`          | 24/12/2026 (Day 46) | Written |
+| `how to dispose of an old water softener in dubai`                  | Informational | `/blog/how-to-dispose-of-an-old-water-softener-dubai`                       | Blog Guide | `/services/appliance-removal-dubai`     | 24/12/2026 (Day 46) | Written |
+| `how to dispose of old shop fittings and display stands in dubai`   | Informational | `/blog/how-to-dispose-of-old-shop-fittings-and-display-stands-dubai`        | Blog Guide | `/services/office-cleanout-dubai`       | 24/12/2026 (Day 46) | Written |
 
 Overlap rule: run the `content-rules.md` §16 check before each day's batch. If a planned keyword conflicts with an existing page, change the angle or URL here and in the `KEYWORD_ROADMAP.md` queue before writing.
 

@@ -1,6 +1,6 @@
 # Keyword Roadmap Status
 
-Last synchronized: **2026-12-23**
+Last synchronized: **2026-12-24**
 
 The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `keywords.md`; publication ownership is logged in `ARTICLE_REGISTRY.md`.
 
@@ -149,15 +149,18 @@ The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `
 |      132 |  45 | 23/12/2026   | `how to remove an old awning from a villa in dubai`                 | `/blog/how-to-remove-an-old-awning-from-a-villa-dubai`                      | `/services/villa-clearance-dubai`       | Approval, motor isolation, spring-loaded arms, taking down whole, wall repairs         | Written |
 |      133 |  45 | 23/12/2026   | `what to do with old photographs and photo albums in dubai`         | `/blog/what-to-do-with-old-photographs-and-photo-albums-dubai`              | `/services/junk-removal-dubai`          | Sorting, sharing, digitising, archival storage and heat, private disposal              | Written |
 |      134 |  45 | 23/12/2026   | `how to dispose of old office whiteboards and noticeboards in dubai` | `/blog/how-to-dispose-of-old-office-whiteboards-and-noticeboards-dubai`    | `/services/office-cleanout-dubai`       | Photograph and wipe, board types, glass boards, interactive boards, walls and reuse    | Written |
+|      135 |  46 | 24/12/2026   | `what to do with leftover tiles after a renovation in dubai`        | `/blog/what-to-do-with-leftover-tiles-after-a-renovation-dubai`             | `/services/junk-removal-dubai`          | Labelled spares, supplier returns, resale, broken tiles as renovation waste            | Written |
+|      136 |  46 | 24/12/2026   | `how to dispose of an old water softener in dubai`                  | `/blog/how-to-dispose-of-an-old-water-softener-dubai`                       | `/services/appliance-removal-dubai`     | Ownership, plumber bypass and capping, draining tanks, salt kept off the garden        | Written |
+|      137 |  46 | 24/12/2026   | `how to dispose of old shop fittings and display stands in dubai`   | `/blog/how-to-dispose-of-old-shop-fittings-and-display-stands-dubai`        | `/services/office-cleanout-dubai`       | Landlord and brand ownership, branding removal, resale, counters, glass and lighting   | Written |
 
 ## Progress
 
 - Roadmap total: **30 articles**
 - Roadmap published: **30 (100%)**
 - Roadmap remaining: **0 (0%)**
-- Supplemental approved articles published: **201**
-- Total published articles: **288**
-- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions rows 94–96 added 2026-12-08 as Day 32 extensions rows 97–99 added 2026-12-09 as Day 33 extensions rows 100–102 added 2026-12-10 as Day 34 extensions rows 103–105 added 2026-12-11 as Day 35 extensions rows 106–108 added 2026-12-12 as Day 36 extensions rows 109–111 added 2026-12-14 as Day 37 extensions rows 112–114 added 2026-12-15 as Day 38 extensions rows 115–117 added 2026-12-16 as Day 39 extensions, rows 118–120 added 2026-12-17 as Day 40 extensions, rows 121–123 added 2026-12-18 as Day 41 extensions and rows 124–125 added 2026-12-19 as Day 42 extensions, each after the §16 overlap check rows 126–128 added 2026-12-21 as Day 43 extensions rows 129–131 added 2026-12-22 as Day 44 extensions rows 132–134 added 2026-12-23 as Day 45 extensions)
+- Supplemental approved articles published: **204**
+- Total published articles: **291**
+- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions rows 94–96 added 2026-12-08 as Day 32 extensions rows 97–99 added 2026-12-09 as Day 33 extensions rows 100–102 added 2026-12-10 as Day 34 extensions rows 103–105 added 2026-12-11 as Day 35 extensions rows 106–108 added 2026-12-12 as Day 36 extensions rows 109–111 added 2026-12-14 as Day 37 extensions rows 112–114 added 2026-12-15 as Day 38 extensions rows 115–117 added 2026-12-16 as Day 39 extensions, rows 118–120 added 2026-12-17 as Day 40 extensions, rows 121–123 added 2026-12-18 as Day 41 extensions and rows 124–125 added 2026-12-19 as Day 42 extensions, each after the §16 overlap check rows 126–128 added 2026-12-21 as Day 43 extensions rows 129–131 added 2026-12-22 as Day 44 extensions rows 132–134 added 2026-12-23 as Day 45 extensions rows 135–137 added 2026-12-24 as Day 46 extensions)
 - Phase 3: **100% (6/6)**
 - Phase 4: **100% (9/9)**
 - Phase 5: **100% (8/8)**

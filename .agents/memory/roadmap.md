@@ -258,6 +258,9 @@ _Objective: Support the homepage and every service page with long-tail informati
 | 161 | `how-to-remove-an-old-awning-from-a-villa-dubai`                      | `how to remove an old awning from a villa in dubai`                 | `/services/villa-clearance-dubai`       | 23/12/2026 |
 | 162 | `what-to-do-with-old-photographs-and-photo-albums-dubai`              | `what to do with old photographs and photo albums in dubai`         | `/services/junk-removal-dubai`          | 23/12/2026 |
 | 163 | `how-to-dispose-of-old-office-whiteboards-and-noticeboards-dubai`     | `how to dispose of old office whiteboards and noticeboards in dubai` | `/services/office-cleanout-dubai`      | 23/12/2026 |
+| 164 | `what-to-do-with-leftover-tiles-after-a-renovation-dubai`             | `what to do with leftover tiles after a renovation in dubai`        | `/services/junk-removal-dubai`          | 24/12/2026 |
+| 165 | `how-to-dispose-of-an-old-water-softener-dubai`                       | `how to dispose of an old water softener in dubai`                  | `/services/appliance-removal-dubai`     | 24/12/2026 |
+| 166 | `how-to-dispose-of-old-shop-fittings-and-display-stands-dubai`        | `how to dispose of old shop fittings and display stands in dubai`   | `/services/office-cleanout-dubai`       | 24/12/2026 |
 
 ---
 
@@ -273,12 +276,13 @@ _Objective: Support the homepage and every service page with long-tail informati
 
 ---
 
-## 4. Publication Progress (Updated 2026-12-23)
+## 4. Publication Progress (Updated 2026-12-24)
 
 - Published roadmap articles: **30 / 30 (complete)**
-- Published supplemental approved articles: **201**
-- Total published blog articles: **288**
-- Phase 7 service-support queue: **90 / 90 written**, plus 2 Day 31, 3 Day 32, 3 Day 33, 3 Day 34, 3 Day 35, 3 Day 36, 3 Day 37, 3 Day 38, 3 Day 39, 3 Day 40, 3 Day 41, 2 Day 42, 3 Day 43, 3 Day 44 and 3 Day 45 extensions
+- Published supplemental approved articles: **204**
+- Total published blog articles: **291**
+- Phase 7 service-support queue: **90 / 90 written**, plus 2 Day 31, 3 Day 32, 3 Day 33, 3 Day 34, 3 Day 35, 3 Day 36, 3 Day 37, 3 Day 38, 3 Day 39, 3 Day 40, 3 Day 41, 2 Day 42, 3 Day 43, 3 Day 44, 3 Day 45 and 3 Day 46 extensions
+- Published on 2026-12-24: **3**
 - Published on 2026-12-23: **3**
 - Published on 2026-12-22: **3**
 - Published on 2026-12-21: **3**

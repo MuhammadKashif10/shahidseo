@@ -1060,3 +1060,17 @@ Canonical implementation: `data/blog.ts`
 - The whiteboards guide owns office boards: photographing and wiping confidential content, melamine, steel, glass, mobile, cork and interactive types, taking glass boards down, wall make-good, reuse and materials. `/blog/how-to-dispose-of-an-old-projector-and-screen-in-dubai` retains projectors; `/blog/how-to-dispose-of-old-office-partitions-in-dubai` retains partitions.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the gazebo, sentimental items and meeting tables guides.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-23.md`.
+
+## Cannibalization notes for 2026-12-24 batch (Day 46)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 289 | `what to do with leftover tiles after a renovation in dubai` | Informational | `/blog/what-to-do-with-leftover-tiles-after-a-renovation-dubai` | 2026-12-24 | Published |
+| 290 | `how to dispose of an old water softener in dubai` | Informational | `/blog/how-to-dispose-of-an-old-water-softener-dubai` | 2026-12-24 | Published |
+| 291 | `how to dispose of old shop fittings and display stands in dubai` | Informational | `/blog/how-to-dispose-of-old-shop-fittings-and-display-stands-dubai` | 2026-12-24 | Published |
+
+- The leftover tiles guide owns surplus tiles and tiling materials: labelled spares for repairs, supplier returns of unopened boxes, resale and giving away, unused adhesive and grout, broken tiles and offcuts as renovation waste, and rental or new-build spares. `/blog/construction-and-renovation-waste-removal-dubai` retains renovation debris in general; `/blog/what-to-do-with-leftovers-at-a-new-build-handover-dubai` retains developer handover leftovers.
+- The water softener guide owns whole-house softeners and filtration units: ownership, service contracts, plumber bypass and capping, draining resin and brine tanks, keeping salt off gardens, and parts routes. `/blog/how-to-dispose-of-an-old-ro-water-filter-dubai` retains under-sink RO systems.
+- The shop fittings guide owns retail fixtures: landlord, mall and brand ownership, removing branding, resale of rails, gondolas, slatwall and mannequins, counters, glass and lighting, and mall access. `/blog/shop-clearance-at-the-end-of-a-retail-lease-dubai` retains the lease handover sequence; `/blog/how-to-dispose-of-an-old-display-cabinet-dubai` retains freestanding household display cabinets.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the construction waste, RO filter and display cabinet guides.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-24.md`.

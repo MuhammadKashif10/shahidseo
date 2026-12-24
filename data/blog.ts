@@ -50,6 +50,229 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "what-to-do-with-leftover-tiles-after-a-renovation-dubai",
+    title: "What to Do With Leftover Tiles After a Renovation in Dubai",
+    seoTitle: "Leftover Tiles After a Renovation in Dubai: What to Do",
+    metaDescription:
+      "What to do with leftover tiles after a renovation in Dubai: keep a labelled spare box, return or sell full boxes, and send broken tiles to the right route.",
+    excerpt:
+      "Keep a labelled box of spares, ask the supplier about returns, sell or give away full boxes, and send broken tiles, grout and adhesive out as renovation waste.",
+    category: "Guides",
+    tags: ["Tiles", "Renovation Waste", "Leftover Materials", "Villa", "Dubai"],
+    coverImage: "/images/site/renovation-tile-and-mortar-debris.webp",
+    coverImageAlt:
+      "Terracotta floor tiles beside a whitewashed wall with broken mortar, a hammer, a bucket of mixed mortar, a scraper and a black watering can on the ground",
+    publishedAt: "2026-12-24",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Keep a few spare tiles, labelled with the name, batch and room, for future repairs. A later batch may not match.",
+      "Unopened boxes may be returnable to the supplier within its policy; ask before you open them.",
+      "Full boxes and unused adhesive and grout are easy to sell or give away to other homeowners and small contractors.",
+      "Broken tiles, offcuts and dried adhesive are dense renovation waste. Keep them out of household bins and chutes.",
+    ],
+    sections: [
+      {
+        heading: "What to do with leftover tiles after a renovation in Dubai",
+        content: [
+          "After a renovation in Dubai, keep a small labelled box of spare tiles for future repairs, then ask the supplier whether unopened boxes can be returned. Sell or give away the remaining full boxes and unused adhesive or grout, and send broken tiles, offcuts and dried materials out as renovation waste, bagged in small, liftable loads rather than through household bins.",
+          "Tile orders always include extra for cuts and breakages, so most bathroom, kitchen or floor projects end with a stack of boxes in the garage or maid's room. Some are full and sealed, some are half-used, and there is usually a pile of offcuts and broken pieces the contractor did not take. Sorting them early saves a heavy, awkward job later.",
+        ],
+        callout: {
+          title: "Keep the spares, and label them",
+          text: "Tiles from a later production batch can differ in shade or size. Keep a few full tiles from each room, write the product name, batch number and room on the box, and store it somewhere dry. One cracked tile is then a quick repair, not a whole floor.",
+        },
+      },
+      {
+        heading: "Return unopened boxes first",
+        content: [
+          "Many tile suppliers accept returns of unopened, undamaged boxes within a set period, sometimes with a restocking charge. Check your invoice or ask the showroom before opening any more boxes, and keep the receipts. If the contractor bought the tiles, ask them to handle the return.",
+          "Specially ordered or discontinued tiles are usually non-returnable, which makes them good candidates for selling instead.",
+        ],
+      },
+      {
+        heading: "Sell or give away what is left",
+        content: [
+          "Full boxes of tiles sell well in community groups and to small contractors looking for a few square metres for a repair, a balcony or a feature wall. List the product name, size, finish, number of boxes and square metres. Half boxes and loose tiles are better given away free to someone who will collect them.",
+          "Unopened bags of tile adhesive and grout can be passed on too, as long as they are dry, sealed and in date; they set if they get damp. Sealants, primers and cleaning chemicals from the job follow our guide to [paint and hazardous liquids](/blog/how-to-safely-dispose-of-paint-and-hazardous-liquids-dubai).",
+        ],
+        image: {
+          src: "/images/blog/sanitary-ware-material-sorting-dubai.webp",
+          alt: "Two workers in hard hats and high-visibility vests at a building loading area beside a wrapped basin and toilet on pallets, a crate of brass taps and fittings, and crates of broken tile and stone pieces near a truck",
+        },
+      },
+      {
+        heading: "Broken tiles, offcuts and dried materials",
+        content: [
+          "Broken tiles, offcuts, dried adhesive, grout and old tiles lifted from the floor or walls are construction and demolition waste. They are heavy for their size, so use small, strong bags or crates you can lift, and never put them in household bins, rubbish chutes or garden-waste bags. Our guide to [construction and renovation waste](/blog/construction-and-renovation-waste-removal-dubai) explains how this kind of waste is handled, and the [post-renovation cleanup guide](/blog/post-renovation-junk-and-debris-cleanup-guide-dubai) covers the rest of the job.",
+          "Wrap sharp tile edges or put them in a box before bagging. Tile shards cut through thin bags and hands.",
+        ],
+      },
+      {
+        heading: "In a rental or a new home",
+        content: [
+          "Spare tiles left by a landlord or developer usually belong with the property, so leave them in place when you move out. If you have just taken over a new home, our guide to [leftovers at a new-build handover](/blog/what-to-do-with-leftovers-at-a-new-build-handover-dubai) explains what to keep.",
+          "In villa communities such as [Town Square](/areas/town-square) and [Damac Hills](/areas/damac-hills), tile leftovers often sit in the garage for years after the renovation. Clearing them alongside other renovation leftovers saves a second trip.",
+        ],
+      },
+      {
+        heading: "Book the collection",
+        content: [
+          "Our [household junk collection team](/services/junk-removal-dubai) can take boxes of unwanted tiles and bagged broken pieces with other renovation leftovers, and our [rubbish removal service](/services/rubbish-removal-dubai) can take bagged materials on their own. Tell us roughly how many boxes and bags, as weight matters more than size.",
+          "[Send us a photo of the stack and the number of boxes](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "rubbish-removal-dubai"],
+    relatedAreas: ["town-square", "damac-hills"],
+  },
+  {
+    slug: "how-to-dispose-of-an-old-water-softener-dubai",
+    title: "How to Dispose of an Old Water Softener in Dubai",
+    seoTitle: "Old Water Softener in Dubai? How to Remove and Dispose of It",
+    metaDescription:
+      "How to dispose of an old water softener in Dubai: check who owns it, have a plumber bypass and cap it, drain the tanks, and keep the salt out of the garden.",
+    excerpt:
+      "Check whether the landlord owns it, have a plumber bypass and disconnect it, drain both tanks, keep softener salt out of the garden, and route the parts.",
+    category: "Guides",
+    tags: ["Water Softener", "Water Filtration", "Villa", "Appliance Disposal", "Dubai"],
+    coverImage: "/images/blog/dishwasher-disconnection-drain-prep-dubai-hero.webp",
+    coverImageAlt:
+      "Technician kneeling on a kitchen floor draining a hose into a bucket on a towel beside a pulled-out stainless-steel dishwasher, with pipes visible in the empty cabinet space and tools on the floor",
+    publishedAt: "2026-12-24",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "A whole-house softener plumbed into a villa's supply is usually a fixture. In a rental, the landlord decides.",
+      "A plumber puts the system on bypass, isolates it and caps the pipes, so the villa keeps its water supply.",
+      "Both tanks are drained before lifting; a full brine tank is far heavier than it looks.",
+      "Do not tip softener salt or brine onto the garden. Salt damages soil and plants.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of an old water softener in Dubai",
+        content: [
+          "To dispose of an old water softener in Dubai, first check whether it belongs to you or the landlord. Have a plumber put it on bypass, isolate it and cap the connections so the villa keeps its water. Drain the resin tank and the brine tank, bag any leftover salt rather than tipping it on the garden, and route the control head as electronics and the tanks as bulky waste.",
+          "Many Dubai villas have a whole-house water softener or filtration unit in the garage, plant room or side passage, added to reduce scale from hard water. They usually come out when they stop working, when a new system goes in, or when a tenant who installed one moves out. They look like simple tanks, but they are part of the plumbing and should be removed in the right order.",
+        ],
+        callout: {
+          title: "Keep the water on",
+          text: "Disconnecting a softener without capping the pipes can leave the whole villa without water. A plumber should bypass and cap it, and test the supply before anyone takes the tanks away.",
+        },
+      },
+      {
+        heading: "Check who owns it",
+        content: [
+          "A softener plumbed into the villa's supply is normally treated as part of the property. If you rent, ask the landlord in writing before removing it. If you installed it yourself and are moving out, agree whether it stays or goes, and leave the plumbing capped and tidy either way; our guide to [what to remove before a rental handover](/blog/what-to-remove-before-rental-handover-dubai) explains the difference between fixtures and belongings.",
+          "If the unit is on a service contract, the supplier may remove it when the contract ends. Check the paperwork first.",
+        ],
+      },
+      {
+        heading: "Have a plumber bypass and disconnect it",
+        content: [
+          "Most softeners have a bypass valve that sends water around the unit. The plumber switches it to bypass, closes the isolation valves, unplugs the control head, and disconnects the inlet, outlet and drain lines, then caps or reconnects the pipework so the villa's supply runs normally. Ask them to check for leaks before they leave.",
+          "Under-sink drinking water systems are a smaller job, covered in our [RO water filter guide](/blog/how-to-dispose-of-an-old-ro-water-filter-dubai). If a water heater is being replaced at the same time, our [water heater guide](/blog/how-to-dispose-of-an-old-water-heater-in-dubai) covers it.",
+        ],
+        image: {
+          src: "/images/blog/irrigation-components-material-sorting-dubai.webp",
+          alt: "Coil of black pipe, trays of plastic fittings, brass valves, a filter housing with a mesh cartridge and an open digital controller laid out on a villa patio beside a lawn",
+        },
+      },
+      {
+        heading: "Drain the tanks and deal with the salt",
+        content: [
+          "A softener has a tall resin tank and a separate brine tank holding salt and water. Drain both into a floor drain or outside drain point the plumber identifies, not onto planted beds or the lawn. A brine tank with water and salt in it is very heavy, so empty it before anyone lifts it.",
+          "Leftover dry salt can be bagged and kept, given to someone with a softener, or bagged for general waste. Do not spread salt or brine on the garden; salt damages soil and plants. The resin beads inside the tank stay in the tank, so do not try to open it.",
+        ],
+      },
+      {
+        heading: "What happens to the parts",
+        content: [
+          "The control head is electronics and goes to e-waste. The tanks are fibreglass or plastic, and the valves and fittings are plastic or brass; the brass can go with scrap metal. Old filter cartridges go with general waste. A drained, disconnected softener is a bulky item that a collection crew can carry like any tall appliance.",
+          "In villa communities such as [Al Barari](/areas/al-barari) and [Arabian Ranches](/areas/arabian-ranches), softeners usually sit in the garage or side passage; keep the route to the vehicle clear on the collection day.",
+        ],
+      },
+      {
+        heading: "Book the collection",
+        content: [
+          "Our [appliance collection team](/services/appliance-removal-dubai) can take a drained, disconnected softener and its brine tank, and our [villa clearance service](/services/villa-clearance-dubai) can take it with other items from the garage or plant room. [Send us a photo of the unit and tell us whether the plumber has disconnected it](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["appliance-removal-dubai", "villa-clearance-dubai"],
+    relatedAreas: ["al-barari", "arabian-ranches"],
+  },
+  {
+    slug: "how-to-dispose-of-old-shop-fittings-and-display-stands-dubai",
+    title: "How to Dispose of Old Shop Fittings and Display Stands in Dubai",
+    seoTitle: "Old Shop Fittings and Display Stands in Dubai: What to Do",
+    metaDescription:
+      "How to dispose of old shop fittings and display stands in Dubai: check who owns them, remove branding, resell rails and shelving, and route glass and metal.",
+    excerpt:
+      "Check which fittings belong to the landlord or the brand, remove the branding, resell rails, shelving and mannequins, and route the glass, metal and board.",
+    category: "Commercial & Office",
+    tags: ["Shop Fittings", "Display Stands", "Retail Clearance", "Mannequins", "Dubai"],
+    coverImage: "/images/blog/scheduled-service-lift-pickup-dubai.webp",
+    coverImageAlt:
+      "Two workers wheeling a wrapped shelving unit on a trolley into a padded service lift while a supervisor in a high-visibility vest checks a tablet beside a loaded truck at a building loading area",
+    publishedAt: "2026-12-24",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Some fittings belong to the landlord, the mall or a brand supplier. Check before anything is sold or scrapped.",
+      "Remove logos, lightbox faces and branded graphics so they do not end up on public display.",
+      "Garment rails, gondola shelving, slatwall and mannequins have a resale market with other retailers and shopfitters.",
+      "Glass counters and cabinets are heavy and fragile; they travel on edge, wrapped, with enough people.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of old shop fittings and display stands in Dubai",
+        content: [
+          "To dispose of old shop fittings and display stands in Dubai, first check which pieces belong to you, the landlord or a brand supplier. Remove the branding, then sell or pass on rails, shelving, mannequins and display units that are in good order. Have built-in counters and lighting disconnected, and send the rest out by material: glass, metal, board and electronics.",
+          "Shop fittings come out when a store refits, rebrands, moves or closes. A typical shop has more of them than it seems: garment rails, wall slatwall, gondola shelving, glass counters, mannequins, display tables, lightboxes and fitting-room mirrors. Many of them are reusable, but only if they are removed carefully and offered before the lease end date makes everything urgent.",
+        ],
+        callout: {
+          title: "Not every fitting is yours",
+          text: "Franchise and brand fixtures are often supplied by the brand and must go back. Mall or landlord fit-outs may have to stay. Check the lease and supplier agreements before advertising anything.",
+        },
+      },
+      {
+        heading: "Check ownership and remove the branding",
+        content: [
+          "List every fitting and note whether it was bought by the business, supplied by a brand or provided with the unit. Brand-supplied display units and point-of-sale stands are often collected by the brand. For the lease side, our guide to [shop clearance at the end of a retail lease](/blog/shop-clearance-at-the-end-of-a-retail-lease-dubai) covers the handover standard and mall approvals.",
+          "Take off logos, vinyl graphics, lightbox faces and printed panels before anything is sold or collected. Branded material on a resold fitting can cause problems for the brand, and some brands require proof it was destroyed.",
+        ],
+      },
+      {
+        heading: "Sell what has a market",
+        content: [
+          "Garment rails, gondola shelving, slatwall panels and hooks, glass display cabinets and mannequins are wanted by other retailers, market traders and shopfitters. Photograph them assembled, list sizes and quantities, and sell larger sets as one lot. Mannequins sell better complete, with arms, hands and stands.",
+          "Metal shelving that does not sell can go with scrap metal once it is taken apart; our guide to [metal storage shelving](/blog/how-to-dispose-of-old-metal-storage-shelving-dubai) explains how freestanding units come down.",
+        ],
+      },
+      {
+        heading: "Counters, glass and lighting",
+        content: [
+          "Cash counters and built-in displays are joinery fixed to the floor or wall, often with power, data and lighting inside. Have the card terminals returned and the electrics disconnected by an electrician before the counter is dismantled. Glass shelves and cabinet panels come out first; carry them on edge, wrapped, as explained in our guide to [mirrors and glass](/blog/how-to-dispose-of-mirrors-and-glass-in-dubai). Freestanding glass cabinets are covered in our [display cabinet guide](/blog/how-to-dispose-of-an-old-display-cabinet-dubai).",
+          "Lightboxes, LED strips, screens and spotlights are electronics and go to e-waste. Fitting-room mirrors fixed to walls need careful removal.",
+        ],
+        image: {
+          src: "/images/blog/furniture-material-route-sorting-dubai.webp",
+          alt: "Worker in a hard hat and high-visibility vest reviewing a tablet in a warehouse beside pallets of timber and board panels, racks of metal frames, a cage of upholstery and foam, and a rack of glass panels",
+        },
+      },
+      {
+        heading: "Plan the access and book the removal",
+        content: [
+          "Malls and retail buildings in areas such as [Downtown Dubai](/areas/downtown-dubai) and [Deira](/areas/deira) usually require a work permit, a loading bay slot and out-of-hours removal. Ask management what is needed a few days ahead, and stage fittings inside the unit, not in the mall corridor.",
+          "Our [office and commercial clearance team](/services/office-cleanout-dubai) can dismantle and remove shop fittings once brand items and electrics have been dealt with, and our [bulky item collection](/services/bulky-item-removal-dubai) can take a few large units on their own. [Send us photos of the shop and the handover date](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["office-cleanout-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["downtown-dubai", "deira"],
+  },
+  {
     slug: "how-to-remove-an-old-awning-from-a-villa-dubai",
     title: "How to Remove an Old Awning From a Villa in Dubai",
     seoTitle: "Removing an Old Retractable Awning From a Villa in Dubai",
@@ -6124,7 +6347,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "To dispose of an old display cabinet in Dubai, remove every ornament, drawer and loose shelf before the cabinet moves. Unplug built-in lights, photograph and label the hardware, take out glass shelves and removable glass doors, and wrap each pane separately. With two people controlling the empty carcass, release its wall restraint, measure the route and either pass the cabinet on intact or book furniture collection with the glass declared. Checked on 23/11/2026.",
           "A display cabinet is deceptive. Once empty it may look like an ordinary wardrobe, but its tall centre of gravity, narrow feet and multiple panes make it far less forgiving. A shelf can slide out when the unit tilts; a glass door can swing into a wall; an unrestrained cabinet can tip while its wall strap is being removed.",
-          "This guide covers freestanding curio, china and trophy cabinets. A fitted wall unit belongs with joinery and may require a carpenter, while an aquarium cabinet should follow the [fish tank disposal guide](/blog/how-to-dispose-of-an-old-aquarium-and-fish-tank-in-dubai) because water damage and tank handling change the job.",
+          "This guide covers freestanding curio, china and trophy cabinets. A fitted wall unit belongs with joinery and may require a carpenter, while an aquarium cabinet should follow the [fish tank disposal guide](/blog/how-to-dispose-of-an-old-aquarium-and-fish-tank-in-dubai) because water damage and tank handling change the job. Retail display counters, rails and mannequins are covered in our guide to [old shop fittings and display stands](/blog/how-to-dispose-of-old-shop-fittings-and-display-stands-dubai).",
         ],
         callout: {
           title: "Glass leaves before the cabinet moves",
@@ -6702,7 +6925,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "To dispose of an old RO water filter in Dubai, first confirm it is yours to remove. Then turn off the feed water, drain the tank through the RO faucet, unplug any pump or UV lamp, disconnect the tubing and cap the plumbing. Bag the used cartridges and membrane with general waste, send the steel tank with metal, and take the pump, adapter and UV lamp to e-waste routes. Checked on 20/11/2026.",
           "An under-sink reverse osmosis system looks like one appliance, but it is a set of different materials joined by plastic tubing: filter cartridges in plastic housings, a membrane, a pressurised storage tank, a faucet on the sink, and sometimes a booster pump or UV lamp with a power adapter. Each part has a different route.",
-          "This guide covers under-sink and countertop RO units. Freestanding bottled-water coolers are covered in the [water dispenser disposal guide](/blog/how-to-dispose-of-an-old-water-dispenser-in-dubai).",
+          "This guide covers under-sink and countertop RO units. Freestanding bottled-water coolers are covered in the [water dispenser disposal guide](/blog/how-to-dispose-of-an-old-water-dispenser-in-dubai). A whole-house softener in a villa's garage or plant room is covered in our [water softener disposal guide](/blog/how-to-dispose-of-an-old-water-softener-dubai).",
         ],
         callout: {
           title: "Leave the plumbing safe",
@@ -15751,7 +15974,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "Before booking a removal truck or skip, categorize the materials coming out of your property:",
         ],
         listItems: [
-          "Inert Heavy Rubble: Ceramic tiles, porcelain slabs, concrete screed, brickwork, and plaster. These items are heavy, dense, and 100% recyclable into construction aggregate.",
+          "Inert Heavy Rubble: Ceramic tiles, porcelain slabs, concrete screed, brickwork, and plaster. These items are heavy, dense, and 100% recyclable into construction aggregate. Unused boxes of tiles are a different matter; our guide to [leftover tiles after a renovation](/blog/what-to-do-with-leftover-tiles-after-a-renovation-dubai) covers returns, spares and resale.",
           "Fit-Out Timber & Drywall: Gypsum board partitions, wooden door frames, laminate flooring, and plywood cabinetry. These must be kept dry and separated from wet cement.",
           "Metals & MEP Scraps: Copper pipes, electrical wiring, aluminum window frames, and steel rebar. These carry high recyclable value and are routed to metal smelting plants.",
           "Hazardous & Chemical Waste: Leftover solvent-based paint tins, chemical adhesives, varnish, and aerosol cans. These require dedicated hazardous waste handling and cannot be mixed with general rubble.",
