@@ -261,6 +261,9 @@ _Objective: Support the homepage and every service page with long-tail informati
 | 164 | `what-to-do-with-leftover-tiles-after-a-renovation-dubai`             | `what to do with leftover tiles after a renovation in dubai`        | `/services/junk-removal-dubai`          | 24/12/2026 |
 | 165 | `how-to-dispose-of-an-old-water-softener-dubai`                       | `how to dispose of an old water softener in dubai`                  | `/services/appliance-removal-dubai`     | 24/12/2026 |
 | 166 | `how-to-dispose-of-old-shop-fittings-and-display-stands-dubai`        | `how to dispose of old shop fittings and display stands in dubai`   | `/services/office-cleanout-dubai`       | 24/12/2026 |
+| 167 | `how-to-clear-out-leftover-stock-from-a-home-business-dubai`          | `how to clear out leftover stock from a home business in dubai`     | `/services/junk-removal-dubai`          | 25/12/2026 |
+| 168 | `how-to-dispose-of-old-office-lockers-dubai`                          | `how to dispose of old office lockers in dubai`                     | `/services/office-cleanout-dubai`       | 25/12/2026 |
+| 169 | `how-to-dispose-of-an-old-garden-swing-seat-dubai`                    | `how to dispose of an old garden swing seat in dubai`               | `/services/garden-waste-removal-dubai`  | 25/12/2026 |
 
 ---
 
@@ -276,12 +279,13 @@ _Objective: Support the homepage and every service page with long-tail informati
 
 ---
 
-## 4. Publication Progress (Updated 2026-12-24)
+## 4. Publication Progress (Updated 2026-12-25)
 
 - Published roadmap articles: **30 / 30 (complete)**
-- Published supplemental approved articles: **204**
-- Total published blog articles: **291**
-- Phase 7 service-support queue: **90 / 90 written**, plus 2 Day 31, 3 Day 32, 3 Day 33, 3 Day 34, 3 Day 35, 3 Day 36, 3 Day 37, 3 Day 38, 3 Day 39, 3 Day 40, 3 Day 41, 2 Day 42, 3 Day 43, 3 Day 44, 3 Day 45 and 3 Day 46 extensions
+- Published supplemental approved articles: **207**
+- Total published blog articles: **294**
+- Phase 7 service-support queue: **90 / 90 written**, plus 2 Day 31, 3 Day 32, 3 Day 33, 3 Day 34, 3 Day 35, 3 Day 36, 3 Day 37, 3 Day 38, 3 Day 39, 3 Day 40, 3 Day 41, 2 Day 42, 3 Day 43, 3 Day 44, 3 Day 45, 3 Day 46 and 3 Day 47 extensions
+- Published on 2026-12-25: **3**
 - Published on 2026-12-24: **3**
 - Published on 2026-12-23: **3**
 - Published on 2026-12-22: **3**

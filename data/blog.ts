@@ -50,6 +50,231 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-clear-out-leftover-stock-from-a-home-business-dubai",
+    title: "How to Clear Out Leftover Stock From a Home Business in Dubai",
+    seoTitle: "Clearing Leftover Stock From a Home Business in Dubai",
+    metaDescription:
+      "How to clear out leftover stock from a home business in Dubai: return or sell what you can, donate safely, protect customer data and clear the packaging.",
+    excerpt:
+      "Return what suppliers will take, sell the rest as a lot, donate only what is safe and in date, shred customer records, and clear the packaging pile.",
+    category: "Guides",
+    tags: ["Home Business", "Stock Clearance", "Packaging", "Decluttering", "Dubai"],
+    coverImage: "/images/blog/prepare-junk-removal-pickup-dubai-hero.webp",
+    coverImageAlt:
+      "Woman photographing a pile of boxes, a television, speakers and a crate of cables on her phone in an apartment living room while two workers with a hand truck come through the front door",
+    publishedAt: "2026-12-25",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Count the stock first: what can go back to suppliers, what can be sold, what can be donated and what must be disposed of.",
+      "Expired food, cosmetics and anything with safety rules are never donated; they are disposed of.",
+      "Order forms, labels and customer lists hold personal data. Keep what your accountant needs and shred the rest.",
+      "The packaging stockpile is often the biggest part of the job. Reuse, give away or recycle it before booking a collection.",
+    ],
+    sections: [
+      {
+        heading: "How to clear out leftover stock from a home business in Dubai",
+        content: [
+          "To clear out leftover stock from a home business in Dubai, start with a stock count. Return what suppliers will take back, sell the rest as one lot or in bundles, and donate only items that are new, safe and in date. Keep the records your accountant needs, shred customer details, pass on or recycle packaging, and have what is left collected in one visit.",
+          "Plenty of Dubai homes double as small businesses: an online shop run from the spare room, a baking or catering side line, handmade crafts, or a reseller's stock in the maid's room. When the business winds down, moves into a unit or changes direction, the home is left with boxes of products, rolls of packaging, a label printer and years of paperwork. Sorting it in the right order recovers money and gets the room back.",
+        ],
+        callout: {
+          title: "Do the count before anything leaves",
+          text: "Open every box and write down what is there: product, quantity, condition and expiry date. That list is what you send to suppliers, buyers and charities, and it stops good stock being thrown out with the packaging.",
+        },
+      },
+      {
+        heading: "Return, sell or donate the stock",
+        content: ["Work through the list in this order."],
+        listItems: [
+          "Return to suppliers: some suppliers take back unopened stock or offer credit. Ask before you sell it elsewhere.",
+          "Sell as a lot: other sellers and resellers often buy remaining stock in bulk at a discount. One buyer collecting everything saves weeks of single sales.",
+          "Bundle and sell online: for smaller quantities, bundles of the same product sell faster than single items.",
+          "Donate: new, sealed, in-date goods such as clothing, toys, stationery and household items can go to charities that accept new goods. Ask first.",
+          "Dispose: expired, damaged, recalled or unsellable stock goes for collection, not into the building's bins all at once.",
+        ],
+      },
+      {
+        heading: "Products with extra rules",
+        content: [
+          "Food, cosmetics, skincare, supplements and anything you are not sure is safe should not be donated once they are past their date or have been stored in heat. Dispose of them sealed in their packaging. Batteries, electronics and chargers go to e-waste or battery collection, as explained in our guide to [batteries and small electronics](/blog/how-to-dispose-of-batteries-and-small-electronics-dubai). Liquids such as resins, inks and cleaning products follow our guide to [paint and hazardous liquids](/blog/how-to-safely-dispose-of-paint-and-hazardous-liquids-dubai).",
+          "Branded or custom-printed items, such as stock with your logo or a customer's name, are often better destroyed than passed on.",
+        ],
+      },
+      {
+        heading: "Records and customer data",
+        content: [
+          "Invoices, receipts and sales records may be needed for tax and accounting for some years, so ask your accountant what to keep before shredding anything. Order slips, delivery labels and printed customer lists contain names, phone numbers and addresses; shred them rather than putting them in the recycling. Our guide to [old documents and paperwork](/blog/how-to-dispose-of-old-documents-and-paperwork-dubai) covers secure shredding.",
+          "Laptops, tablets and phones used for the business should be backed up and wiped before they are sold or recycled. Label and receipt printers go to e-waste; our guide to [office printers and photocopiers](/blog/how-to-dispose-of-old-office-printers-and-photocopiers-in-dubai) explains why some printers hold data.",
+        ],
+        image: {
+          src: "/images/blog/urgent-junk-pickup-preparation-dubai.webp",
+          alt: "Person photographing a stack of taped cardboard boxes, a bubble-wrapped floor lamp, side table and suitcase in an apartment hallway on a phone",
+        },
+      },
+      {
+        heading: "Clear the packaging pile",
+        content: [
+          "Home businesses build up packaging: flat-packed boxes, mailing bags, bubble wrap, tissue, tape and void fill. Clean, unused packaging is useful to other sellers and to anyone moving home, so offer it in community groups. Used cardboard can be flattened and recycled, as described in our guide to [moving boxes and packing waste](/blog/what-to-do-with-moving-boxes-and-packing-waste-dubai).",
+          "If the stock is in a rented storage unit rather than at home, our guide to [clearing out a storage unit](/blog/how-to-clear-out-a-storage-unit-in-dubai) covers that, and if the business has moved into an office or shop that is now closing, see our guide to [clearing out an office when a company closes](/blog/how-to-clear-out-an-office-when-a-company-closes-dubai).",
+        ],
+      },
+      {
+        heading: "Book one collection for what is left",
+        content: [
+          "In apartments in areas such as [Jumeirah Village Circle](/areas/jumeirah-village-circle) and [International City](/areas/international-city), a home business's stock and packaging can fill a room, and the building's bin room is not meant for it. Book a collection instead of spreading bags over weeks.",
+          "Our [household junk collection team](/services/junk-removal-dubai) can take unsold stock, packaging, shelving and equipment in one visit, and our [rubbish removal service](/services/rubbish-removal-dubai) can take bagged packaging on its own. [Send us photos of the stock and the room](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "rubbish-removal-dubai"],
+    relatedAreas: ["jumeirah-village-circle", "international-city"],
+  },
+  {
+    slug: "how-to-dispose-of-old-office-lockers-dubai",
+    title: "How to Dispose of Old Office Lockers in Dubai",
+    seoTitle: "Old Office Lockers in Dubai? How to Remove and Scrap Them",
+    metaDescription:
+      "How to dispose of old office lockers in Dubai: empty and check every locker, reset the locks, unbolt banks from the wall, and sell or scrap the steel.",
+    excerpt:
+      "Empty and check every locker, collect the keys and reset the locks, unbolt banks from the wall and each other, then sell sound lockers or scrap the steel.",
+    category: "Commercial & Office",
+    tags: ["Office Lockers", "Steel Furniture", "Office Clearance", "Staff Rooms", "Dubai"],
+    coverImage: "/images/site/office-workstations-chairs.webp",
+    coverImageAlt:
+      "Two long rows of empty open-plan workstations with black office chairs and teal desk dividers leading to a window with towers outside",
+    publishedAt: "2026-12-25",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Give staff a date to empty their lockers, then open and check every one, including the top shelves.",
+      "Collect keys, reset combination locks and disconnect power to electronic lockers before they move.",
+      "Locker banks are usually bolted to the wall and to each other. Unbolt them before tilting, and move them with two people.",
+      "Sound steel lockers sell to schools, gyms and warehouses; damaged ones go with scrap metal.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of old office lockers in Dubai",
+        content: [
+          "To dispose of old office lockers in Dubai, give staff a deadline to empty them, then open and check every locker. Collect the keys, reset combination locks and disconnect any electronic locking. Unbolt the banks from the wall and from each other, move them upright with two people, and sell or donate sound lockers before sending damaged ones to scrap metal.",
+          "Lockers sit in staff rooms, changing rooms, warehouses and co-working spaces, and they tend to be forgotten until an office moves or a room is refitted. Then they turn out to be heavy, fixed to the wall and still half full of other people's belongings.",
+        ],
+        callout: {
+          title: "Check every locker before it leaves",
+          text: "Lockers are where staff keep passports, wallets, keys, medicines and company devices. Open each one, including any that look empty, and keep a short record of anything found and returned.",
+        },
+      },
+      {
+        heading: "Empty them and deal with the locks",
+        content: [
+          "Send staff a message with a clear deadline to empty their lockers and hand in keys. On the day, open every locker with the master key or the facilities team, check the top shelf and the hooks, and bag anything left with a label. Unclaimed personal items are held for collection, not thrown away.",
+          "Collect all keys and tape them to the lockers they belong to if they are being sold. Reset combination locks to a factory code. Electronic and smart lockers need their power disconnected by an electrician and any user data cleared by the supplier or IT.",
+        ],
+      },
+      {
+        heading: "Unbolt and move them safely",
+        content: [
+          "Tall locker banks are usually fixed to the wall to stop them tipping, and bolted to each other at the sides. Empty them fully, remove the wall fixings, then unbolt the banks from each other before anyone tilts them. Move each bank upright on a trolley with at least two people, and keep the doors taped shut.",
+          "Fill the wall holes if the lease requires the walls to be made good; our guide to [office reinstatement and make good](/blog/office-reinstatement-and-make-good-dubai) explains what landlords usually expect.",
+        ],
+        image: {
+          src: "/images/blog/safe-furniture-removal-service-lift-dubai.webp",
+          alt: "Two workers in a tower corridor, one measuring a door frame with a tape and the other wheeling a large wood-veneer panel upright on a padded trolley towards a service lift lined with protective padding",
+        },
+      },
+      {
+        heading: "Sell, donate or scrap",
+        content: [
+          "Steel lockers in good condition, with working doors and keys, are wanted by schools, gyms, warehouses and other offices. Photograph them, list the number of doors and the dimensions, and sell banks together. Damaged or rusted steel lockers go with scrap metal, as explained in our [scrap metal guide](/blog/how-to-dispose-of-scrap-metal-in-dubai). Laminate or timber lockers go with furniture waste.",
+          "Lockers usually leave with other storage furniture. Our guides to [filing cabinets](/blog/how-to-dispose-of-old-filing-cabinets-in-dubai) and [metal storage shelving](/blog/how-to-dispose-of-old-metal-storage-shelving-dubai) cover the units around them, and the [gym and studio clear-out guide](/blog/how-to-clear-out-a-gym-or-fitness-studio-dubai) covers changing-room lockers in fitness businesses.",
+        ],
+      },
+      {
+        heading: "Plan the access and book the collection",
+        content: [
+          "Office buildings in areas such as [Dubai Production City](/areas/dubai-production-city) and [Al Sufouh](/areas/al-sufouh) usually require a service-lift booking and a loading bay slot, often outside working hours. Measure the tallest locker bank against the lift before the day.",
+          "Our [office clearance team](/services/office-cleanout-dubai) can unbolt and remove lockers with the rest of the office furniture, and our [bulky item collection](/services/bulky-item-removal-dubai) can take a few banks on their own. [Send us photos of the lockers and the number of banks](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["office-cleanout-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["dubai-production-city", "al-sufouh"],
+  },
+  {
+    slug: "how-to-dispose-of-an-old-garden-swing-seat-dubai",
+    title: "How to Dispose of an Old Garden Swing Seat in Dubai",
+    seoTitle: "Old Garden Swing Seat in Dubai? How to Take It Down",
+    metaDescription:
+      "How to dispose of an old garden swing seat in Dubai: remove cushions and canopy, unhook the seat, take the frame down safely, and reuse or scrap the parts.",
+    excerpt:
+      "Take off the cushions and canopy, unhook the seat, take the frame down with two people, and reuse a sound frame or send the steel, fabric and foam their own ways.",
+    category: "Guides",
+    tags: ["Swing Seat", "Garden Furniture", "Villa Garden", "Outdoor Furniture", "Dubai"],
+    coverImage: "/images/blog/garden-shed-material-sorting-dubai.webp",
+    coverImageAlt:
+      "Worker in a green cap strapping stacked grey panels onto a trolley on a villa driveway, beside long strapped metal profiles leaning on a wall, a deck storage box and bags of fixings, with a truck behind",
+    publishedAt: "2026-12-25",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Sun, sand and irrigation spray rot canopies and cushions long before the steel frame fails.",
+      "Take off cushions and the canopy first, then unhook the seat before touching the frame bolts.",
+      "Take the frame down with two people, top bar first, so it cannot fold or fall.",
+      "A sound frame with a new canopy is worth passing on; rusted frames go to scrap metal.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of an old garden swing seat in Dubai",
+        content: [
+          "To dispose of an old garden swing seat in Dubai, take off the cushions and canopy, unhook the seat from its chains or springs, and then take the frame down with two people, starting with the top bar. A frame that is still straight and sound can be sold or given away with a new canopy; a rusted one goes to scrap metal, and worn fabric and foam go with general waste.",
+          "Canopy swing seats, hanging egg chairs and hammocks on stands are a favourite on villa terraces and gardens. Dubai's sun is hard on them: canopies fade and tear, cushions go mouldy after irrigation spray, and steel frames rust at the joints. Most are taken down during a garden refresh or a move-out, when they turn out to be bigger and heavier than they looked.",
+        ],
+        callout: {
+          title: "Work in the cool of the day",
+          text: "Metal frames left in the afternoon sun get too hot to hold. Take the swing seat down in the early morning or evening, and wear gloves.",
+        },
+      },
+      {
+        heading: "Know which type you have",
+        content: ["The type changes how it comes apart."],
+        listItems: [
+          "Canopy swing seat: a two- or three-seat bench hanging from a steel A-frame, with a fabric canopy and cushions.",
+          "Hanging egg or pod chair: a rattan or wicker seat on a hook and a heavy curved stand. Our [rattan and wicker guide](/blog/how-to-dispose-of-old-rattan-and-wicker-furniture-dubai) covers the seat.",
+          "Hammock with stand: fabric or rope hammock on a steel or timber stand.",
+          "Wooden swing bench: a timber bench on a timber frame, heavy and often weathered.",
+          "Children's swings: covered in our guide to [trampolines and outdoor play equipment](/blog/how-to-dispose-of-an-old-trampoline-and-outdoor-play-equipment-in-dubai).",
+        ],
+      },
+      {
+        heading: "Take it apart safely",
+        content: [
+          "Remove the cushions and the canopy fabric, then the canopy frame if it lifts out. Unhook the seat from its chains or springs and lower it to the ground with two people; a steel bench seat is heavy. Only then start on the frame: support the top bar, remove its bolts, lower it, and then unbolt the legs. Rusted bolts may need penetrating oil and time.",
+          "Keep all bolts in a bag if the frame might be reused. Watch for sharp rusted edges and for insects that shelter inside hollow tubes and under cushions left outside.",
+        ],
+        image: {
+          src: "/images/blog/furniture-material-route-sorting-dubai.webp",
+          alt: "Worker in a hard hat and high-visibility vest reviewing a tablet in a warehouse beside pallets of timber and board panels, racks of metal frames, a cage of upholstery and foam, and a rack of glass panels",
+        },
+      },
+      {
+        heading: "Reuse or route the parts",
+        content: [
+          "A straight, sound frame is worth offering in community groups, since replacement canopies and cushions are easy to buy. Be honest about rust and missing parts. Faded canopies and mouldy cushions are not worth passing on and go with general waste.",
+          "Steel frames and chains go with scrap metal, as explained in our [scrap metal guide](/blog/how-to-dispose-of-scrap-metal-in-dubai). Timber frames go with wood waste. If other garden furniture is leaving at the same time, our [outdoor and patio furniture guide](/blog/how-to-dispose-of-outdoor-and-patio-furniture-dubai) covers it.",
+        ],
+      },
+      {
+        heading: "Book the collection",
+        content: [
+          "In villa communities such as [Mudon](/areas/mudon) and [Remraam](/areas/remraam), swing seats usually have to cross the garden and a side gate, so take the frame apart before the collection day and keep the route clear.",
+          "Our [garden waste collection team](/services/garden-waste-removal-dubai) can take the swing seat with green waste and old garden furniture in one visit, and our [bulky item collection](/services/bulky-item-removal-dubai) can take it on its own. [Send us a photo of the swing seat and tell us whether it is still assembled](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["garden-waste-removal-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["mudon", "remraam"],
+  },
+  {
     slug: "what-to-do-with-leftover-tiles-after-a-renovation-dubai",
     title: "What to Do With Leftover Tiles After a Renovation in Dubai",
     seoTitle: "Leftover Tiles After a Renovation in Dubai: What to Do",
@@ -20321,7 +20546,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Reuse and return before you recycle",
         content: [
           "Ask your movers before the truck leaves. Many Dubai moving companies will take back their own cartons and wardrobe boxes, and some build it into the contract, but it usually has to be arranged rather than assumed. A collection two or three days after delivery is a common arrangement and removes the bulk of the problem in one visit.",
-          "Good cartons are genuinely wanted by other people. Someone in your building or community is moving within the next month, and intact double-walled boxes, wardrobe cartons and the paper padding are worth offering. Say plainly how many you have, whether they are flat or assembled, and when they need to be gone.",
+          "Good cartons are genuinely wanted by other people. Someone in your building or community is moving within the next month, and intact double-walled boxes, wardrobe cartons and the paper padding are worth offering. Say plainly how many you have, whether they are flat or assembled, and when they need to be gone. If the packaging comes from a home business that is winding down, our guide to [clearing leftover stock from a home business](/blog/how-to-clear-out-leftover-stock-from-a-home-business-dubai) covers the stock and records too.",
           "Keep a few for yourself. Five or six sturdy boxes are useful for seasonal storage, for the next move, and for holding the things you have not decided about yet. Keeping forty is not storage, it is postponement, and it turns into a clearance job of its own.",
           "If you are still mid-move and items are going out as well as coming in, the [pre-move decluttering guide](/blog/how-to-declutter-before-moving-in-dubai) covers deciding what actually travels with you. If you are moving into a newly handed-over unit, the [new-build handover leftovers guide](/blog/what-to-do-with-leftovers-at-a-new-build-handover-dubai) covers the developer's packaging, spare tiles and snag debris.",
         ],
@@ -22070,7 +22295,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "Break outdoor furniture into four groups before collection day: frames, soft parts, glass, and fixings. Aluminium and steel frames can go to metal recycling, weathered decking and wooden pergola slats follow municipal chipping streams outlined in our [wood waste disposal guide](/blog/how-to-dispose-of-wood-waste-in-dubai), and cushions, covers and hammocks go as textiles or general waste depending on condition.",
           "Keep screws, bolts, feet and glides in a labelled bag taped to the frame they came from. If the piece is being passed on, the new owner needs them; if it is being scrapped, loose hardware lying in the grass is a hazard for mowers and bare feet.",
-          "Stackable chairs and folding loungers are easiest to move nested and strapped together. Large corner sofas and daybeds usually come apart into modules; unclip them rather than carrying a full L-shape through a villa’s side gate.",
+          "Stackable chairs and folding loungers are easiest to move nested and strapped together. Large corner sofas and daybeds usually come apart into modules; unclip them rather than carrying a full L-shape through a villa’s side gate. A canopy swing seat or hanging egg chair has its own order of work, covered in our [garden swing seat guide](/blog/how-to-dispose-of-an-old-garden-swing-seat-dubai).",
         ],
         image: {
           src: "/images/blog/furniture-material-route-sorting-dubai.webp",
@@ -24123,7 +24348,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Choose the material route and arrange access",
         content: [
-          "Steel cases can be kept apart from timber tops, plastic drawer inserts and mixed furniture. Ask the receiving collector what preparation its metal route accepts; an entire cabinet should not be described as recycled simply because it contains steel. The [scrap metal guide](/blog/how-to-dispose-of-scrap-metal-in-dubai) covers clean-metal separation.",
+          "Steel cases can be kept apart from timber tops, plastic drawer inserts and mixed furniture. Ask the receiving collector what preparation its metal route accepts; an entire cabinet should not be described as recycled simply because it contains steel. The [scrap metal guide](/blog/how-to-dispose-of-scrap-metal-in-dubai) covers clean-metal separation. Staff-room and changing-room lockers are covered in our [office lockers guide](/blog/how-to-dispose-of-old-office-lockers-dubai).",
           "In [Business Bay](/areas/business-bay), reserve the loading bay and service lift before releasing a floor. In [DIFC](/areas/difc), confirm the premises' contractor and work-hour requirements. Our [office cleanout team](/services/office-cleanout-dubai) can handle a records-room batch, while the [bulky-item service](/services/bulky-item-removal-dubai) can assess a few empty units. [Send cabinet counts, dimensions and access photos](/contact) for a collection scope.",
         ],
       },

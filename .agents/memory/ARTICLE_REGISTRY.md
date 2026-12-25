@@ -1074,3 +1074,17 @@ Canonical implementation: `data/blog.ts`
 - The shop fittings guide owns retail fixtures: landlord, mall and brand ownership, removing branding, resale of rails, gondolas, slatwall and mannequins, counters, glass and lighting, and mall access. `/blog/shop-clearance-at-the-end-of-a-retail-lease-dubai` retains the lease handover sequence; `/blog/how-to-dispose-of-an-old-display-cabinet-dubai` retains freestanding household display cabinets.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the construction waste, RO filter and display cabinet guides.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-24.md`.
+
+## Cannibalization notes for 2026-12-25 batch (Day 47)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 292 | `how to clear out leftover stock from a home business in dubai` | Informational | `/blog/how-to-clear-out-leftover-stock-from-a-home-business-dubai` | 2026-12-25 | Published |
+| 293 | `how to dispose of old office lockers in dubai` | Informational | `/blog/how-to-dispose-of-old-office-lockers-dubai` | 2026-12-25 | Published |
+| 294 | `how to dispose of an old garden swing seat in dubai` | Informational | `/blog/how-to-dispose-of-an-old-garden-swing-seat-dubai` | 2026-12-25 | Published |
+
+- The home business stock guide owns winding down stock kept at home: stock count, supplier returns, lot and bundle sales, safe donation, products with extra rules, records retention and customer data, packaging stockpiles. `/blog/what-to-do-with-moving-boxes-and-packing-waste-dubai` retains moving packaging; `/blog/how-to-clear-out-an-office-when-a-company-closes-dubai` retains office closures; `/blog/how-to-clear-out-a-storage-unit-in-dubai` retains storage units.
+- The office lockers guide owns staff and changing-room lockers: emptying and checking every locker, keys and combination resets, electronic lockers, unbolting wall-fixed banks, resale and scrap. `/blog/how-to-dispose-of-old-filing-cabinets-in-dubai` retains filing cabinets; `/blog/how-to-dispose-of-old-metal-storage-shelving-dubai` retains shelving.
+- The swing seat guide owns canopy swing seats, hanging egg chairs, hammock stands and wooden swing benches: removing cushions and canopy, unhooking the seat, frame take-down, reuse and scrap. `/blog/how-to-dispose-of-outdoor-and-patio-furniture-dubai` retains outdoor furniture in general; `/blog/how-to-dispose-of-an-old-trampoline-and-outdoor-play-equipment-in-dubai` retains children's swings.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the moving boxes, filing cabinets and outdoor furniture guides.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-25.md`.
