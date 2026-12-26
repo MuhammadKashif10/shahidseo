@@ -50,6 +50,230 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-dispose-of-old-laminate-and-wooden-flooring-dubai",
+    title: "How to Dispose of Old Laminate and Wooden Flooring in Dubai",
+    seoTitle: "Old Laminate and Wooden Flooring in Dubai: How to Remove It",
+    metaDescription:
+      "How to dispose of old laminate and wooden flooring in Dubai: check approvals, lift boards and skirting in order, separate underlay, and route the boards.",
+    excerpt:
+      "Check the landlord's and building's approval, lift the skirting and boards in order, keep the underlay separate, and route laminate, solid wood and vinyl correctly.",
+    category: "Moving & Clearance",
+    tags: ["Flooring", "Laminate", "Renovation Waste", "Wood Waste", "Dubai"],
+    coverImage: "/images/site/kitchen-under-renovation.webp",
+    coverImageAlt:
+      "Kitchen under renovation with white cabinets, worktop, extractor and walls covered in plastic sheeting and paper, a stepladder in front and protective covering on the floor",
+    publishedAt: "2026-12-26",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "In a rental the flooring is the landlord's. In a tower, flooring work usually needs building approval and set working hours.",
+      "Take off the skirting and threshold strips first, then lift click boards row by row from the wall.",
+      "Glued and nailed floors need the right tools or a contractor; forcing them damages the screed underneath.",
+      "Laminate and engineered boards are composite material, not clean timber. Keep the foam underlay separate.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of old laminate and wooden flooring in Dubai",
+        content: [
+          "To dispose of old laminate or wooden flooring in Dubai, first confirm you are allowed to remove it and what the building requires. Take off the skirting and threshold strips, lift click boards row by row from the wall, and leave glued or nailed floors to a contractor. Bundle the boards, bag the foam underlay separately, and send laminate and engineered boards out as composite wood waste rather than clean timber.",
+          "Laminate and wood floors are common in Dubai bedrooms, villas and some apartments, and they wear in predictable ways: swelling near balcony doors and bathrooms, peeling edges from cleaning water, and scratches from years of furniture. When a floor is replaced, the old boards come out in a single, heavy pile that is too big for any bin room, and the job is often squeezed into the gap before the new floor goes down.",
+        ],
+        callout: {
+          title: "Check the rules before you lift a board",
+          text: "Flooring removal is noisy and dusty. Most towers and many communities require approval for flooring works, a contractor's details and working within set hours. Ask building management or community management first.",
+        },
+      },
+      {
+        heading: "Know what kind of floor it is",
+        content: ["The floor type decides how it comes up and where it goes."],
+        listItems: [
+          "Laminate: a click-fit board of compressed fibreboard with a printed top layer, usually floating on a foam underlay.",
+          "Engineered wood: a thin real-wood layer on plywood or board, either clicked together or glued to the floor.",
+          "Solid wood or parquet: real timber, often glued or nailed. Older parquet can sometimes be reclaimed.",
+          "Vinyl, LVT or SPC: plastic-based planks or tiles, clicked or glued down.",
+          "Carpet and carpet tiles: covered in our [carpet and rug disposal guide](/blog/how-to-dispose-of-old-carpets-and-rugs-dubai).",
+        ],
+      },
+      {
+        heading: "Lift it in the right order",
+        content: [
+          "Clear the room and protect anything staying, such as kitchen units, door frames and the floors in neighbouring rooms. Remove the skirting boards and any threshold or transition strips first; on a floating floor, the skirting is what holds the edges down. Then start at the wall opposite the door and lift click boards row by row, angling each one up to release the joint.",
+          "Glued engineered boards, parquet and glued vinyl are a different job. Prising them up by hand tears the screed or tiles underneath, so use a contractor with the right scraping tools. Wear gloves and eye protection, and keep the door closed and the AC vents covered to keep the dust in the room. Watch for nails, staples and the metal edge strips at doorways.",
+        ],
+        image: {
+          src: "/images/blog/bed-slats-frame-service-lift-transport-dubai.webp",
+          alt: "Two workers pushing a flatbed trolley carrying strapped bundles of long timber strips and a padded, blanket-wrapped panel towards an open service lift in a tower corridor",
+        },
+      },
+      {
+        heading: "Bundle, bag and separate",
+        content: [
+          "Stack boards in short bundles you can lift, taped or strapped, with any nails knocked flat. Bag the foam underlay and plastic membrane separately; they are light but bulky and go with general waste. Keep skirting boards with the flooring, and set aside metal edge strips for scrap metal.",
+          "Laminate and engineered boards are composite material with resins and coatings, so they are not handled as clean timber. Solid wood that is unfinished or only lightly finished has more options. Our [wood waste guide](/blog/how-to-dispose-of-wood-waste-in-dubai) explains the difference, and the [construction and renovation waste guide](/blog/construction-and-renovation-waste-removal-dubai) covers the rest of the debris.",
+        ],
+      },
+      {
+        heading: "Can any of it be reused?",
+        content: [
+          "Click laminate and click vinyl lifted carefully, with clean joints and no swelling, can sometimes be reused for a small room, a storeroom or a garage. Spare unopened boxes from the original fit are easy to sell or give away. Solid wood and parquet in good condition can interest reclaimed-timber buyers. Swollen, water-damaged or glued boards are not worth passing on.",
+          "In a rental, the floor belongs to the landlord and stays. If you are clearing before a renovation, our guide to [what to clear out before a villa renovation](/blog/what-to-clear-out-before-a-villa-renovation-dubai) covers the order of work.",
+        ],
+      },
+      {
+        heading: "Plan the access and book the collection",
+        content: [
+          "Old flooring is heavy in bulk. In towers in areas such as [Jumeirah Lake Towers](/areas/jumeirah-lake-towers), book the service lift and protect the corridors; in villas in [Mirdif](/areas/mirdif), stage the bundles near the door so they do not cross finished floors twice.",
+          "Our [house clearance team](/services/house-clearance-dubai) can collect bundled flooring, underlay and skirting once it has been lifted, and our [household junk collection team](/services/junk-removal-dubai) can take it with other renovation leftovers. Tell us roughly how many square metres came up. [Send us a photo of the stack](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["house-clearance-dubai", "junk-removal-dubai"],
+    relatedAreas: ["jumeirah-lake-towers", "mirdif"],
+  },
+  {
+    slug: "what-to-do-with-old-vinyl-records-and-turntables-dubai",
+    title: "What to Do With Old Vinyl Records and Turntables in Dubai",
+    seoTitle: "Old Vinyl Records and Turntables in Dubai: What to Do",
+    metaDescription:
+      "What to do with old vinyl records and turntables in Dubai: check for value, sell or pass on the collection, protect records from heat, and recycle the rest.",
+    excerpt:
+      "Check the collection for value, sell or pass it on as a whole, keep records away from heat, test the turntable, and send broken equipment to e-waste.",
+    category: "Guides",
+    tags: ["Vinyl Records", "Turntables", "Music Collections", "Decluttering", "Dubai"],
+    coverImage: "/images/blog/acoustic-upright-piano-assessment-dubai-hero.webp",
+    coverImageAlt:
+      "Man in gloves checking the keys of an open upright piano in a bright villa living room with tall windows onto a garden, beside folded moving blankets and straps on the floor",
+    publishedAt: "2026-12-26",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Some records are worth real money. Check pressings, condition and sleeves before giving a collection away.",
+      "Heat warps vinyl. Never leave records in a car, a garage or a roof store over a Dubai summer.",
+      "A whole collection sells or rehomes more easily than single records; list it with photos of the spines.",
+      "Working turntables sell; broken ones and old amplifiers go to e-waste.",
+    ],
+    sections: [
+      {
+        heading: "What to do with old vinyl records and turntables in Dubai",
+        content: [
+          "With old vinyl records and turntables in Dubai, first check the collection for valuable records, then sell or pass on the whole collection to collectors, record shops or friends. Keep records upright, in their sleeves and away from heat while you decide. Test the turntable and sell it if it works; send broken turntables, amplifiers and speakers to e-waste, and only throw away records that are badly warped or broken.",
+          "Record collections often come out during a move, a downsizing or the clear-out of a parent's home: a few boxes of albums, a turntable that has not played for years and a pair of large speakers. They are easy to undervalue, and just as easy to damage in Dubai's heat while they sit in a storeroom waiting for a decision.",
+        ],
+        callout: {
+          title: "Keep them cool and upright",
+          text: "Vinyl warps when it gets hot. Store records indoors, upright like books, out of direct sun and away from outside walls. A box of records left in a car boot or garage for one afternoon can be ruined.",
+        },
+      },
+      {
+        heading: "Check the collection for value",
+        content: [
+          "Most records are worth little individually, but some are sought after: first pressings, limited editions, records in rare genres and anything in excellent condition with its original sleeve and inserts. Look at each record's label and the codes printed in the run-out area near the centre, and check online marketplaces where collectors list prices for the same pressing.",
+          "Condition matters more than age. Scratches, warping, water damage and torn or mouldy sleeves reduce value sharply. If there are many records, photograph the spines in rows so a buyer can see the whole collection.",
+        ],
+      },
+      {
+        heading: "Sell, give away or pass on",
+        content: [
+          "Record shops, collectors and music fans often buy whole collections, which saves listing records one by one. Community groups are good for giving away common records to people who will play them. Ask before giving records to a charity, as not all accept them.",
+          "Family records with personal meaning, such as a parent's favourite albums, can be kept in a small selection, with the rest passed on. Our guide to [sentimental items during a clear-out](/blog/what-to-do-with-sentimental-items-during-a-clear-out-dubai) has a simple method. CDs, DVDs and tapes are covered in our [physical media guide](/blog/how-to-dispose-of-old-cds-dvds-and-video-tapes-dubai).",
+        ],
+      },
+      {
+        heading: "Turntables, amplifiers and speakers",
+        content: [
+          "Test the turntable at the right speed and check the belt, the platter and the stylus. A working turntable, even an older one, has a market; a worn stylus or belt is a cheap replacement for the buyer, so mention it. Secure the tonearm and remove the platter and belt before moving a turntable, and pack it in a box with padding.",
+          "Amplifiers, receivers and speakers that work can be sold with the turntable as a set. Broken equipment is electronics and goes to e-waste; our guide to [sound systems and speakers](/blog/how-to-dispose-of-old-sound-systems-and-speakers-in-dubai) covers the larger pieces.",
+        ],
+        image: {
+          src: "/images/blog/projector-screen-electronics-sorting-dubai.webp",
+          alt: "Worker in safety glasses writing on a clipboard at a workbench with a projector, a lamp unit, a circuit board, a fan, a power cable, a remote control with batteries, a mounting bracket and a rolled screen laid out separately",
+        },
+      },
+      {
+        heading: "Clear what is left",
+        content: [
+          "Records that are badly warped, cracked or covered in mould are not worth passing on. Vinyl is a type of plastic that household recycling generally does not accept, so these go with general waste, while clean card sleeves can go with paper recycling.",
+          "In homes in areas such as [Jumeirah 1](/areas/jumeirah-1) and [Dubai Silicon Oasis](/areas/dubai-silicon-oasis), record collections usually leave with other furniture and boxes. Our [household junk collection team](/services/junk-removal-dubai) can take unwanted records, broken equipment and the rest of the clear-out in one visit, and our [house clearance service](/services/house-clearance-dubai) can clear a whole home. [Send us photos of what needs to go](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "house-clearance-dubai"],
+    relatedAreas: ["jumeirah-1", "dubai-silicon-oasis"],
+  },
+  {
+    slug: "how-to-dispose-of-an-old-table-tennis-table-dubai",
+    title: "How to Dispose of an Old Table Tennis Table in Dubai",
+    seoTitle: "Old Table Tennis Table in Dubai? How to Dispose of It",
+    metaDescription:
+      "How to dispose of an old table tennis table in Dubai: lock it folded, watch the hinges, check it before passing it on, and plan the heavy halves out.",
+    excerpt:
+      "Fold and lock it, keep fingers clear of the hinges, pass it on if the top is flat and dry, and plan for heavy halves that need two people each.",
+    category: "Guides",
+    tags: ["Table Tennis", "Games Room", "Bulky Items", "Sports Equipment", "Dubai"],
+    coverImage: "/images/blog/new-home-furniture-fit-test-dubai.webp",
+    coverImageAlt:
+      "Woman photographing a living room on her phone while a man measures a doorway, with blue tape outlines marking furniture positions on the floor and packed boxes and suitcases around them",
+    publishedAt: "2026-12-26",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Fold the table into its storage position and lock it before moving it; the folding mechanism can pinch fingers badly.",
+      "Each half of a full-size table is heavy. Plan for two people per half, more on stairs.",
+      "A flat, dry top with working wheels and locks is easy to pass on; a warped or swollen top is not.",
+      "Outdoor tables are heavier and made differently, but the same folding rules apply.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of an old table tennis table in Dubai",
+        content: [
+          "To dispose of an old table tennis table in Dubai, take off the net and posts, fold the table into its storage position and engage the locks. If the top is flat and dry and the wheels and locks work, sell or give it away; if not, separate the two halves from the frame where the design allows and have it collected as a bulky item. Measure the halves against doors, stairs and the lift first.",
+          "Table tennis tables are a favourite in villa garages, games rooms and office break areas, and they tend to outlast the enthusiasm for playing. Indoor tables take up a lot of floor space even when folded, and outdoor tables stand in the garden through every summer. When a family moves or a room is reclaimed, they turn out to be heavier and more awkward than expected.",
+        ],
+        callout: {
+          title: "Mind the folding mechanism",
+          text: "Folding tables use hinges, springs and locking arms that can trap fingers as the halves move. Keep hands on the edges of the top, not near the hinges or the frame, and fold one half at a time with someone steadying the table.",
+        },
+      },
+      {
+        heading: "Know what kind of table you have",
+        content: ["Construction changes the weight and the options."],
+        listItems: [
+          "Indoor folding table: a thick board top in two halves on a steel frame with wheels. Heavy, and the top is easily damaged by damp.",
+          "Outdoor table: aluminium or resin-composite top on a galvanised frame, built to cope with sun and rain but heavier still.",
+          "Two-piece table without a frame: two separate halves on separate legs; each half moves on its own.",
+          "Mini or junior table: smaller and lighter, often easy for one or two people.",
+        ],
+      },
+      {
+        heading: "Can it be passed on?",
+        content: [
+          "Check the top first. A board top that has swollen at the edges, warped from air-conditioning condensation or a leak, or bubbled in a hot garage will not play well and is rarely wanted. A flat top with intact edges, working wheels, locks and folding mechanism, and its net and posts, is easy to sell or give away to another family, school or office.",
+          "Bats and balls can go with the table or to a sports group. If the games room is being cleared at the same time, our [pool table guide](/blog/how-to-dispose-of-an-old-pool-table-in-dubai) and [home gym equipment guide](/blog/how-to-dispose-of-home-gym-equipment-dubai) cover the other heavy pieces.",
+        ],
+      },
+      {
+        heading: "Taking it apart and moving it",
+        content: [
+          "With the table folded and locked, many models allow each half to be lifted off the frame by releasing bolts or clips; follow the manufacturer's instructions where you have them. If the halves stay on the frame, roll the folded table on its own wheels on flat ground and carry it only where you must.",
+          "Each half of a full-size table is a two-person lift, and stairs need more. Measure the folded table or each half against the doorways, the stair turns and the service lift; our guide to [checking whether furniture fits through doors and lifts](/blog/how-to-check-if-furniture-will-fit-through-doors-and-lifts-dubai) shows how. Protect floors and door frames as it goes.",
+        ],
+        image: {
+          src: "/images/blog/piano-heavy-duty-trolley-ramp-transport-dubai.webp",
+          alt: "Four workers moving a large blanket-wrapped and strapped item on a heavy-duty trolley up an aluminium ramp from a villa driveway towards a truck",
+        },
+      },
+      {
+        heading: "What happens to a broken one",
+        content: [
+          "A broken table separates into a board or composite top and a steel frame with wheels. The steel frame can go with scrap metal, as explained in our [scrap metal guide](/blog/how-to-dispose-of-scrap-metal-in-dubai), and board tops follow the composite wood route in our [wood waste guide](/blog/how-to-dispose-of-wood-waste-in-dubai).",
+          "In villa communities such as [Green Community Village](/areas/green-community-village) and [Jumeirah Golf Estates](/areas/jumeirah-golf-estates), the table usually leaves from a garage or games room. Our [bulky item collection](/services/bulky-item-removal-dubai) can take it folded or in halves, and our [villa clearance team](/services/villa-clearance-dubai) can take it with the rest of the room. [Send us a photo of the table folded](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["bulky-item-removal-dubai", "villa-clearance-dubai"],
+    relatedAreas: ["green-community-village", "jumeirah-golf-estates"],
+  },
+  {
     slug: "how-to-clear-out-leftover-stock-from-a-home-business-dubai",
     title: "How to Clear Out Leftover Stock From a Home Business in Dubai",
     seoTitle: "Clearing Leftover Stock From a Home Business in Dubai",
@@ -1781,7 +2005,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Pass on complete collections",
         content: [
-          "Complete sets, such as a box-set series, a full album collection or games for a console someone still uses, are easier to give away than single discs. Offer them in community groups, to friends, or to charity shops and schools that accept media; ask first, as many no longer take CDs and DVDs. Keep discs in their cases with the inserts, and check each disc for deep scratches.",
+          "Complete sets, such as a box-set series, a full album collection or games for a console someone still uses, are easier to give away than single discs. Offer them in community groups, to friends, or to charity shops and schools that accept media; ask first, as many no longer take CDs and DVDs. Keep discs in their cases with the inserts, and check each disc for deep scratches. Vinyl records follow different rules on value and heat; our guide to [old vinyl records and turntables](/blog/what-to-do-with-old-vinyl-records-and-turntables-dubai) covers them.",
           "Old consoles, DVD players and video recorders go to e-waste once they are checked; our guide to [old gaming consoles](/blog/how-to-dispose-of-old-gaming-consoles-in-dubai) covers consoles, and the guide to [batteries and small electronics](/blog/how-to-dispose-of-batteries-and-small-electronics-dubai) covers remotes and small devices.",
         ],
       },
@@ -14803,7 +15027,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "Measure every doorway, stair turn and the lift before the day, and compare them with the largest slate section and the longest rail. Slate is moved flat on a padded trolley or carried with straps; never slide it across tiled floors, and protect marble with boards or thick blankets along the route.",
           "Villas in [Dubai Hills Estate](/areas/dubai-hills-estate) and [Jumeirah Golf Estates](/areas/jumeirah-golf-estates) often keep pool tables in basements or upper-floor majlis and games rooms, so the stairs usually set the crew size. In towers, the slate is dense enough that the service lift's rated load matters; tell building management what is moving when you book.",
-          "The same weight and stair planning applies to other heavy household instruments and equipment. The [piano disposal guide](/blog/how-to-dispose-of-an-old-piano-in-dubai) covers the similar problem of moving a dense item down villa steps and ramps.",
+          "The same weight and stair planning applies to other heavy household instruments and equipment. The [piano disposal guide](/blog/how-to-dispose-of-an-old-piano-in-dubai) covers the similar problem of moving a dense item down villa steps and ramps. A folding table tennis table is lighter but has its own pinch points; our [table tennis table guide](/blog/how-to-dispose-of-an-old-table-tennis-table-dubai) covers it.",
         ],
         image: {
           src: "/images/blog/new-home-furniture-fit-test-dubai.webp",
@@ -20355,7 +20579,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "Lifting fitted carpet produces the carpet itself, the underlay beneath it and the gripper rods pinned around the perimeter. They are different materials with different handling, and they should leave the room as three separate bundles rather than one mixed pile.",
           "Gripper rods are the injury risk in the whole job. They are thin timber strips studded with upward-facing nails, and they go straight through a bin liner and through a shoe. Put them into a rigid container — a sturdy box or a bucket — nails pointing inward, and tell whoever is collecting that the container holds sharps. Do not tip them loose into a bag of underlay.",
           "Underlay compresses far more than carpet does, so bagging it separately reduces the load volume noticeably. Foam, rubber crumb and felt underlays all behave differently at a recovery facility, which is another reason not to roll them inside the carpet and hope.",
-          "Adhesive residue, staple stubs and screed damage are a flooring question rather than a waste question. A collection crew will take away the material you have lifted; making good the floor underneath belongs with a flooring contractor. If the carpet is coming up as part of a wider renovation, the [renovation debris guide](/blog/construction-and-renovation-waste-removal-dubai) explains how that material is separated and priced.",
+          "Adhesive residue, staple stubs and screed damage are a flooring question rather than a waste question. A collection crew will take away the material you have lifted; making good the floor underneath belongs with a flooring contractor. If the carpet is coming up as part of a wider renovation, the [renovation debris guide](/blog/construction-and-renovation-waste-removal-dubai) explains how that material is separated and priced. If laminate, wood or vinyl planks are coming up instead, our [laminate and wooden flooring guide](/blog/how-to-dispose-of-old-laminate-and-wooden-flooring-dubai) covers lifting and routing them.",
         ],
       },
       {

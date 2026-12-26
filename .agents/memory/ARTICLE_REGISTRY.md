@@ -1088,3 +1088,17 @@ Canonical implementation: `data/blog.ts`
 - The swing seat guide owns canopy swing seats, hanging egg chairs, hammock stands and wooden swing benches: removing cushions and canopy, unhooking the seat, frame take-down, reuse and scrap. `/blog/how-to-dispose-of-outdoor-and-patio-furniture-dubai` retains outdoor furniture in general; `/blog/how-to-dispose-of-an-old-trampoline-and-outdoor-play-equipment-in-dubai` retains children's swings.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the moving boxes, filing cabinets and outdoor furniture guides.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-25.md`.
+
+## Cannibalization notes for 2026-12-26 batch (Day 48)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 295 | `how to dispose of old laminate and wooden flooring in dubai` | Informational | `/blog/how-to-dispose-of-old-laminate-and-wooden-flooring-dubai` | 2026-12-26 | Published |
+| 296 | `what to do with old vinyl records and turntables in dubai` | Informational | `/blog/what-to-do-with-old-vinyl-records-and-turntables-dubai` | 2026-12-26 | Published |
+| 297 | `how to dispose of an old table tennis table in dubai` | Informational | `/blog/how-to-dispose-of-an-old-table-tennis-table-dubai` | 2026-12-26 | Published |
+
+- The flooring guide owns hard floor removal: building and landlord approval, laminate, engineered, solid wood, parquet and vinyl types, skirting-first lifting order, glued floors left to contractors, underlay separation, composite versus timber routes, and reuse. `/blog/how-to-dispose-of-old-carpets-and-rugs-dubai` retains carpets; `/blog/how-to-dispose-of-wood-waste-in-dubai` retains timber waste in general.
+- The vinyl guide owns record collections and turntables: value checks, heat damage, selling whole collections, family records, turntables, amplifiers and speakers, and what goes to waste. `/blog/how-to-dispose-of-old-cds-dvds-and-video-tapes-dubai` retains CDs, DVDs and tapes; `/blog/how-to-dispose-of-old-sound-systems-and-speakers-in-dubai` retains larger audio equipment.
+- The table tennis guide owns indoor, outdoor and two-piece tables: folding and pinch points, reuse checks on warped tops, moving halves, and frame versus top routes. `/blog/how-to-dispose-of-an-old-pool-table-in-dubai` retains pool tables.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the carpets, CDs and DVDs, and pool table guides.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-26.md`.
