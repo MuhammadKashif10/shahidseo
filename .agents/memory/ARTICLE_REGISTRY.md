@@ -1102,3 +1102,17 @@ Canonical implementation: `data/blog.ts`
 - The table tennis guide owns indoor, outdoor and two-piece tables: folding and pinch points, reuse checks on warped tops, moving halves, and frame versus top routes. `/blog/how-to-dispose-of-an-old-pool-table-in-dubai` retains pool tables.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the carpets, CDs and DVDs, and pool table guides.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-26.md`.
+
+## Cannibalization notes for 2026-12-28 batch (Day 49)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 298 | `how to remove an old satellite dish in dubai` | Informational | `/blog/how-to-remove-an-old-satellite-dish-dubai` | 2026-12-28 | Published |
+| 299 | `how to dispose of old company uniforms and branded items in dubai` | Informational | `/blog/how-to-dispose-of-old-company-uniforms-and-branded-items-dubai` | 2026-12-28 | Published |
+| 300 | `how to dispose of an old hoverboard in dubai` | Informational | `/blog/how-to-dispose-of-an-old-hoverboard-dubai` | 2026-12-28 | Published |
+
+- The satellite dish guide owns dishes and receivers: landlord and building ownership and rules, provider receivers, disconnecting indoors, work at height, sealing cable and bracket holes, and metal versus electronics routes. `/blog/how-to-clear-a-villa-roof-dubai` retains roof clear-outs in general; `/blog/how-to-dispose-of-old-cctv-and-security-cameras-in-dubai` retains cameras.
+- The uniforms and branded items guide owns a business's branded stock: misuse risk, collecting uniforms and ID cards, deactivating and destroying cards, de-branding before donation or textile recycling, printed stationery, banners and stands. `/blog/how-to-dispose-of-old-clothes-and-textiles-dubai` retains household textiles; `/blog/how-to-dispose-of-old-shop-fittings-and-display-stands-dubai` retains retail displays.
+- The hoverboard guide owns self-balancing boards: battery damage signs, safe charging, recalls, the reuse rule, keeping the board whole for e-waste, and storage. `/blog/how-to-dispose-of-old-electric-scooters-and-e-bikes-in-dubai` retains scooters and e-bikes; `/blog/how-to-dispose-of-an-old-kids-ride-on-car-dubai` retains ride-on cars.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the villa roof, clothes and textiles, and e-scooter guides.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-28.md`.

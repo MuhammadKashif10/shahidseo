@@ -50,6 +50,219 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-remove-an-old-satellite-dish-dubai",
+    title: "How to Remove an Old Satellite Dish in Dubai",
+    seoTitle: "Old Satellite Dish in Dubai? How to Remove and Dispose of It",
+    metaDescription:
+      "How to remove an old satellite dish in Dubai: check ownership, return provider equipment, take it down safely from the roof or wall, and seal the cable hole.",
+    excerpt:
+      "Check who owns the dish, return any provider receiver, leave roof work to someone equipped for it, seal the cable entry, and route the metal and electronics.",
+    category: "Moving & Clearance",
+    tags: ["Satellite Dish", "Villa Roof", "Electronics", "Villa Clearance", "Dubai"],
+    coverImage: "/images/blog/old-ceiling-fan-disposal-dubai-hero.webp",
+    coverImageAlt:
+      "Worker on a stepladder holding a ceiling fan motor while a colleague steadies the ladder on a protective blanket in an empty apartment with tall windows overlooking towers",
+    publishedAt: "2026-12-28",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "A dish fitted by the landlord or developer usually stays with the property; ask before removing it.",
+      "Receivers and decoders supplied by a TV provider may have to go back. Check the contract.",
+      "Roof and high-wall dishes are work at height. Use someone with the right access equipment, not a chair on a roof.",
+      "Seal the cable entry hole after the cable comes out, or water and insects get in.",
+    ],
+    sections: [
+      {
+        heading: "How to remove an old satellite dish in Dubai",
+        content: [
+          "To remove an old satellite dish in Dubai, first check whether it belongs to you, the landlord or the building, and return any receiver that belongs to a TV provider. Disconnect the receiver indoors, then have the dish unbolted from its bracket by someone with safe access to the roof or wall. Remove the bracket and cable, seal the hole where the cable entered, and route the dish and bracket as metal and the electronics as e-waste.",
+          "Many villas still have a satellite dish on the roof or a wall long after the family switched to streaming. The dish rusts, the bracket loosens in the wind, and the cable runs through a hole in the wall to a receiver nobody uses. When a villa is being cleared, renovated or handed back, the dish is usually one of the last things anyone thinks about, because it is out of sight.",
+        ],
+        callout: {
+          title: "Do not work alone at height",
+          text: "Roof edges, parapets and high walls are where falls happen. If the dish cannot be reached safely from the ground or a properly secured ladder with someone holding it, use a technician or contractor with the right access equipment.",
+        },
+      },
+      {
+        heading: "Check ownership and the rules",
+        content: [
+          "In a rented villa, a dish installed by the landlord or developer is normally part of the property and stays. A dish you installed yourself should usually be removed before handover, with the fixings taken out and the holes sealed; our guide to [what to remove before a rental handover](/blog/what-to-remove-before-rental-handover-dubai) explains the difference.",
+          "Many apartment buildings do not allow dishes on balconies or facades at all, and many villa communities have rules for equipment on roofs and walls. If a dish was put up against those rules, building or community management may ask for it to be removed; our guide to [requests from building management to remove items](/blog/what-to-do-when-building-management-asks-you-to-remove-items-dubai) covers that situation.",
+        ],
+      },
+      {
+        heading: "Disconnect and return the indoor equipment",
+        content: [
+          "Switch off and unplug the receiver or decoder, then disconnect the cable at the back. If the receiver or viewing card came from a TV provider, check the contract; some must be returned when the service ends. Receivers you own can be reset and sold if they still work, or sent to e-waste. Our guide to [old routers and modems](/blog/how-to-dispose-of-old-routers-and-modems-in-dubai) explains how to tell provider equipment from your own.",
+        ],
+      },
+      {
+        heading: "Taking the dish down safely",
+        content: [
+          "A dish is light but catches the wind like a sail, so do not work in wind. With safe access, support the dish, undo the clamp that holds it to the mounting arm and lower it to someone below, rather than carrying it down a ladder. Then unscrew the LNB arm and the bracket, and pull the cable back out through the wall.",
+          "Seal the cable entry hole from both sides with a suitable exterior sealant or filler, and fill and touch up the bracket holes. On a roof, take care not to damage the waterproofing; if the bracket was fixed through the roof membrane, have the roofer seal it. Our guide to [clearing a villa roof](/blog/how-to-clear-a-villa-roof-dubai) covers the rest of the roof.",
+        ],
+        image: {
+          src: "/images/blog/old-cctv-security-camera-disposal-dubai-hero.webp",
+          alt: "Worker in gloves photographing a removed camera while a woman lifts a hard drive from a recorder on a table covered with dome and bullet cameras, coiled cables, wall plugs, a power adapter and a checklist",
+        },
+      },
+      {
+        heading: "Where the parts go",
+        content: [
+          "The dish and bracket are steel or aluminium and can go with scrap metal, as explained in our [scrap metal guide](/blog/how-to-dispose-of-scrap-metal-in-dubai). The LNB, receiver, power supplies and any switches are electronics and go to e-waste. Coaxial cable can go with cables and small electronics. If you are taking down cameras at the same time, our [CCTV and security camera guide](/blog/how-to-dispose-of-old-cctv-and-security-cameras-in-dubai) covers them.",
+        ],
+      },
+      {
+        heading: "Book the collection",
+        content: [
+          "In villa communities such as [Umm Suqeim](/areas/umm-suqeim) and [The Springs](/areas/the-springs), an old dish usually leaves with other items from the roof, garage or a wider villa clear-out. Our [villa clearance team](/services/villa-clearance-dubai) can collect the dish, bracket, cable and receiver once it is down, and our [appliance and electronics collection team](/services/appliance-removal-dubai) can take the receivers and other electronics. [Send us a photo of the dish](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["villa-clearance-dubai", "appliance-removal-dubai"],
+    relatedAreas: ["umm-suqeim", "the-springs"],
+  },
+  {
+    slug: "how-to-dispose-of-old-company-uniforms-and-branded-items-dubai",
+    title: "How to Dispose of Old Company Uniforms and Branded Items in Dubai",
+    seoTitle: "Old Company Uniforms and Branded Items in Dubai: What to Do",
+    metaDescription:
+      "How to dispose of old company uniforms and branded items in Dubai: collect them back, de-brand before donating, shred printed stock and destroy ID cards.",
+    excerpt:
+      "Collect uniforms and ID cards back, remove logos before anything is donated, shred printed stationery, and route banners, stands and merchandise properly.",
+    category: "Commercial & Office",
+    tags: ["Uniforms", "Branded Merchandise", "Rebranding", "Office Clearance", "Dubai"],
+    coverImage: "/images/blog/urgent-junk-collection-sorting-dubai.webp",
+    coverImageAlt:
+      "Worker with a tablet beside a truck at a building loading area, next to strapped stacks of flattened cardboard, metal chair frames, bags of textiles on pallets, a sofa, chairs and timber furniture",
+    publishedAt: "2026-12-28",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Branded uniforms can be misused to look like your staff. Never donate or bin them with the logos intact.",
+      "Staff ID and access cards are collected and destroyed, not thrown away.",
+      "Printed stationery and business cards with old details are shredded rather than recycled whole.",
+      "Plain items and de-branded clothing can be donated or recycled as textiles.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of old company uniforms and branded items in Dubai",
+        content: [
+          "To dispose of old company uniforms and branded items in Dubai, collect uniforms and ID cards back from staff, remove or destroy logos before anything is donated or recycled, and shred printed stationery and business cards. Reuse or pass on merchandise that is not branded, recycle banners and display stands by material, and have the rest collected with the office clearance.",
+          "A rebrand, a move or a closure leaves a business with boxes of things carrying its name: staff uniforms, polo shirts and caps from events, lanyards and access cards, roll-up banners, exhibition stands, mugs, pens, notebooks, letterheads and thousands of business cards. Most of it is still in good condition, which makes it tempting to donate as it is. That is exactly what needs a little care.",
+        ],
+        callout: {
+          title: "Why branding matters",
+          text: "A uniform or ID card with your company's name can be used by someone else to look like your staff, for example to get into a building or a customer's home. Treat branded clothing and ID as security items, not ordinary waste.",
+        },
+      },
+      {
+        heading: "Collect uniforms and ID back first",
+        content: [
+          "Ask staff to return uniforms, caps, badges and access cards when they leave, when the design changes, or when the office closes, and keep a simple list of what has come back. Access cards and ID badges should be deactivated in the building or access system and then cut or shredded.",
+          "Uniforms from security, delivery or customer-facing roles are the most sensitive, because they are the most convincing. Keep them locked away until they are de-branded or destroyed.",
+        ],
+      },
+      {
+        heading: "De-brand before donating or recycling",
+        content: [
+          "Logos that are sewn on can be unpicked; printed or embroidered logos can be cut out. Once the branding is gone, clean clothing can be donated, and worn items can go to textile recycling, as explained in our guide to [old clothes and textiles](/blog/how-to-dispose-of-old-clothes-and-textiles-dubai). If de-branding is not practical for a large quantity, ask a textile recycler about a route where the clothing is shredded into fibre rather than resold.",
+          "Unused event merchandise such as plain mugs, notebooks and pens without logos can go to staff, schools or community groups. Branded merchandise with an old logo is better kept for internal use or recycled than given out.",
+        ],
+        image: {
+          src: "/images/blog/sort-junk-recycling-dubai-hero.webp",
+          alt: "Worker stacking flattened cardboard in a villa garage while a woman folds blankets into a clear box, beside crates of metal kitchenware and small electronics, an armchair and a floor lamp",
+        },
+      },
+      {
+        heading: "Printed material, banners and stands",
+        content: [
+          "Letterheads, compliment slips, envelopes, brochures and business cards with old addresses, phone numbers or names should be shredded rather than recycled whole, so they cannot be reused; our guide to [old documents and paperwork](/blog/how-to-dispose-of-old-documents-and-paperwork-dubai) covers shredding.",
+          "Roll-up banners have an aluminium cassette and a printed vinyl or fabric sheet; the metal can go with scrap metal and the print with general waste. Exhibition stands, lightboxes and branded displays are covered in our guide to [shop fittings and display stands](/blog/how-to-dispose-of-old-shop-fittings-and-display-stands-dubai). Branded signage from an office reception is covered in our [reception desk guide](/blog/how-to-dispose-of-an-old-office-reception-desk-dubai).",
+        ],
+      },
+      {
+        heading: "Plan it with the office clearance",
+        content: [
+          "Branded items usually sit in the storeroom with everything else; our guide to [clearing an office storeroom](/blog/how-to-clear-an-office-storeroom-dubai) explains how to sort it by owner and route. In office towers in areas such as [Jumeirah Lake Towers](/areas/jumeirah-lake-towers) and [Business Bay](/areas/business-bay), book the service lift and loading bay as for any office clearance.",
+          "Our [office clearance team](/services/office-cleanout-dubai) can collect de-branded textiles, banners, stands and boxes of old printed stock with the rest of the office clearance, and our [rubbish removal service](/services/rubbish-removal-dubai) can take bagged items on their own. [Send us photos of what needs to go](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["office-cleanout-dubai", "rubbish-removal-dubai"],
+    relatedAreas: ["jumeirah-lake-towers", "business-bay"],
+  },
+  {
+    slug: "how-to-dispose-of-an-old-hoverboard-dubai",
+    title: "How to Dispose of an Old Hoverboard in Dubai",
+    seoTitle: "Old Hoverboard in Dubai? How to Dispose of It Safely",
+    metaDescription:
+      "How to dispose of an old hoverboard in Dubai: check the battery for damage, stop charging a faulty one, sell only safe working boards, and recycle the rest.",
+    excerpt:
+      "Check the battery for swelling, heat or smell, stop charging a damaged board, sell only safe working ones with their charger, and keep the rest out of the bins.",
+    category: "Guides",
+    tags: ["Hoverboard", "Lithium Batteries", "E-Waste", "Children's Toys", "Dubai"],
+    coverImage: "/images/blog/free-vs-paid-bulky-waste-dubai-hero.webp",
+    coverImageAlt:
+      "Worn beige sofa with a cardboard sign reading bulky collection villa 14B Tuesday in an open villa garage, beside stacked wooden chairs, a bicycle, a washing machine on a pallet and boxes on shelves",
+    publishedAt: "2026-12-28",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "A hoverboard runs on a lithium-ion battery. Swelling, heat, hissing or a chemical smell mean it is damaged; stop using and charging it.",
+      "Never put a hoverboard in a household bin, a rubbish chute or a bin room: damaged batteries can catch fire.",
+      "Only pass on a board that works, charges normally and comes with its original charger.",
+      "Store old boards indoors, out of the sun and away from anything flammable, until they are collected.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of an old hoverboard in Dubai",
+        content: [
+          "To dispose of an old hoverboard in Dubai, first check the battery: if the board is swollen, hot, smells of chemicals or has been dropped hard, stop charging it and keep it apart. A working board with its original charger can be sold or given away. A broken or damaged one goes to e-waste or battery recycling as a whole unit, never into a household bin or a building's rubbish chute.",
+          "Hoverboards, the two-wheeled self-balancing boards, are a common gift and a common thing to outgrow. After a year or two they end up in the garage or under a bed, often with a dead battery or a lost charger. Because the battery is built in and lithium-based, they need more care than an ordinary toy when they leave the home.",
+        ],
+        callout: {
+          title: "Signs the battery is damaged",
+          text: "A bulging or cracked casing, heat when it is not in use, hissing, a sweet or chemical smell, or a board that will not hold a charge after a fall are warning signs. Do not charge it again. Keep it outside the house on a non-flammable surface, in shade, and arrange for it to go.",
+        },
+      },
+      {
+        heading: "Check it before deciding",
+        content: [
+          "Look the board over in good light. Check the casing for cracks, the wheels for damage and the charging port for scorch marks. Charge it only with its original charger, on a hard surface, while you are at home and awake, and stop if it gets hot or the charger behaves oddly.",
+          "If the brand and model have been recalled, follow the recall instructions rather than passing the board on. Our guide to [batteries and small electronics](/blog/how-to-dispose-of-batteries-and-small-electronics-dubai) explains what to do with damaged lithium batteries.",
+        ],
+      },
+      {
+        heading: "Pass it on only if it is safe",
+        content: [
+          "A board that works, charges normally, has no damage and comes with its original charger can be sold or given to another family. Be honest about its age and any faults; a buyer cannot see battery wear. Include the manual and any helmet or pads if they are in good condition.",
+          "If it does not meet those conditions, do not pass it on, even for spares. Other children's battery toys follow the same rule; our [kids' ride-on car guide](/blog/how-to-dispose-of-an-old-kids-ride-on-car-dubai) covers larger ones.",
+        ],
+        image: {
+          src: "/images/blog/gaming-console-electronics-sorting-dubai.webp",
+          alt: "Worker in safety glasses and gloves examining an open electronics casing at a workbench, with a power supply, fan, heat sink, drive, two controllers, a small battery pack, cables and discs laid out separately",
+        },
+      },
+      {
+        heading: "How a broken hoverboard leaves",
+        content: [
+          "Do not try to open the board to take the battery out; the battery is built in and can be damaged by tools. Keep the board whole, with its charger, and send it to e-waste or battery recycling. If you are also clearing electric scooters or e-bikes, our [electric scooter and e-bike guide](/blog/how-to-dispose-of-old-electric-scooters-and-e-bikes-in-dubai) covers them.",
+          "Tell the collector it is a hoverboard with a lithium battery, and whether it is damaged, so it travels upright and apart from other items.",
+        ],
+      },
+      {
+        heading: "Book the collection",
+        content: [
+          "In family communities such as [Arabian Ranches 2](/areas/arabian-ranches-2) and [Jumeirah Village Triangle](/areas/jumeirah-village-triangle), hoverboards often leave with other outgrown toys and garage items. Our [household junk collection team](/services/junk-removal-dubai) can take undamaged boards with the rest of the clear-out, and our [appliance and electronics collection team](/services/appliance-removal-dubai) can take electronics and battery items. [Send us a photo and tell us whether the battery shows any damage](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "appliance-removal-dubai"],
+    relatedAreas: ["arabian-ranches-2", "jumeirah-village-triangle"],
+  },
+  {
     slug: "how-to-dispose-of-old-laminate-and-wooden-flooring-dubai",
     title: "How to Dispose of Old Laminate and Wooden Flooring in Dubai",
     seoTitle: "Old Laminate and Wooden Flooring in Dubai: How to Remove It",
@@ -9564,7 +9777,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Map the roof before moving anything",
         content: [
           "Walk the roof with the owner, property manager or maintenance representative. Mark active water tanks, pumps, AC condensers, solar equipment, antenna and satellite systems, drainage outlets, access hatches and fragile roof finishes. Record which objects belong to the property and which were left by a tenant or contractor.",
-          "Create four labels: keep in place, technician to inspect, approved for removal and unresolved. Loose patio chairs and empty plastic pots may be obvious; capped pipes, brackets, cable trays and spare-looking equipment are not. Keep the unresolved group untouched until the person responsible for the building answers.",
+          "Create four labels: keep in place, technician to inspect, approved for removal and unresolved. Loose patio chairs and empty plastic pots may be obvious; capped pipes, brackets, cable trays and spare-looking equipment are not. Keep the unresolved group untouched until the person responsible for the building answers. An unused satellite dish is a common roof item; our [satellite dish removal guide](/blog/how-to-remove-an-old-satellite-dish-dubai) covers taking it down and sealing the cable hole.",
           "DEWA advises regular inspection and preventive maintenance of internal water connections and tanks. That is a good boundary for a clearance job: a crew can remove declared loose contents, but leaks, isolation and service changes belong with qualified maintenance personnel. See DEWA's current [home water and electricity guidance](https://dewa.gov.ae/en/about-us/media-publications/latest-news/2026/7/dewa-promotes-responsible-electricity-and-water-use-to-conserve-resources-and-protect-homes).",
         ],
       },
@@ -21009,7 +21222,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "Underwear and socks are generally not accepted for reuse, though some textile recycling routes will take them as material. Single socks, single shoes and single gloves have no reuse value at all and should go straight to recycling rather than being hopefully bagged.",
           "Anything mouldy, pest-affected or contaminated with chemicals, oil or paint is out of scope for both donation and ordinary textile recycling, and mixing it in risks the rest of the bag. Fabric that has been stored in a damp villa store or a garage for years needs checking before it is bagged, not after. Upholstered beds and scratching towers used by animals need the stricter hygiene check in our [pet furniture and cat tree disposal guide](/blog/how-to-dispose-of-old-pet-furniture-and-cat-trees-in-dubai).",
-          "Branded work uniforms, security clothing and anything carrying an employer's identification are usually returned to the employer rather than donated. Passing on identifiable uniform is not a waste question, and it is worth a message to the company instead.",
+          "Branded work uniforms, security clothing and anything carrying an employer's identification are usually returned to the employer rather than donated. Passing on identifiable uniform is not a waste question, and it is worth a message to the company instead. For businesses clearing their own stock of uniforms and merchandise, our guide to [old company uniforms and branded items](/blog/how-to-dispose-of-old-company-uniforms-and-branded-items-dubai) covers de-branding and ID cards.",
         ],
       },
       {
@@ -24850,7 +25063,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Removable or built-in battery",
         content: [
           "Many e-bikes and some scooters have a removable pack that slides or unlocks from the frame. If the pack is sound, remove it, protect its terminals with the cover or tape, and keep it with the vehicle so the recipient or recycler receives a complete set. Do not open the casing or separate cells yourself.",
-          "Most budget and mid-range scooters have the battery sealed inside the deck. Leave it there. Unscrewing the deck to remove the pack risks damaging wiring or puncturing a cell. Tell the collector that the battery is integrated so the scooter is routed as a whole battery-powered item.",
+          "Most budget and mid-range scooters have the battery sealed inside the deck. Leave it there. Unscrewing the deck to remove the pack risks damaging wiring or puncturing a cell. Tell the collector that the battery is integrated so the scooter is routed as a whole battery-powered item. Hoverboards are built the same way; our [hoverboard disposal guide](/blog/how-to-dispose-of-an-old-hoverboard-dubai) covers them.",
           "Spare packs and chargers bought separately should be labelled with the model they fit. A battery with no identifiable vehicle is much harder for anyone to reuse.",
         ],
         image: {
