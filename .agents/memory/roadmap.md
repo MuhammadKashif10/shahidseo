@@ -270,6 +270,9 @@ _Objective: Support the homepage and every service page with long-tail informati
 | 173 | `how-to-remove-an-old-satellite-dish-dubai`                           | `how to remove an old satellite dish in dubai`                      | `/services/villa-clearance-dubai`       | 28/12/2026 |
 | 174 | `how-to-dispose-of-old-company-uniforms-and-branded-items-dubai`      | `how to dispose of old company uniforms and branded items in dubai` | `/services/office-cleanout-dubai`       | 28/12/2026 |
 | 175 | `how-to-dispose-of-an-old-hoverboard-dubai`                           | `how to dispose of an old hoverboard in dubai`                      | `/services/junk-removal-dubai`          | 28/12/2026 |
+| 176 | `how-to-dispose-of-old-car-parts-and-accessories-dubai`               | `how to dispose of old car parts and accessories in dubai`          | `/services/junk-removal-dubai`          | 29/12/2026 |
+| 177 | `how-to-remove-old-insect-screens-and-mosquito-nets-dubai`            | `how to remove old insect screens and mosquito nets in dubai`       | `/services/villa-clearance-dubai`       | 29/12/2026 |
+| 178 | `how-to-dispose-of-old-smart-home-devices-dubai`                      | `how to dispose of old smart home devices in dubai`                 | `/services/appliance-removal-dubai`     | 29/12/2026 |
 
 ---
 
@@ -285,12 +288,13 @@ _Objective: Support the homepage and every service page with long-tail informati
 
 ---
 
-## 4. Publication Progress (Updated 2026-12-28)
+## 4. Publication Progress (Updated 2026-12-29)
 
 - Published roadmap articles: **30 / 30 (complete)**
-- Published supplemental approved articles: **213**
-- Total published blog articles: **300**
-- Phase 7 service-support queue: **90 / 90 written**, plus 2 Day 31, 3 Day 32, 3 Day 33, 3 Day 34, 3 Day 35, 3 Day 36, 3 Day 37, 3 Day 38, 3 Day 39, 3 Day 40, 3 Day 41, 2 Day 42, 3 Day 43, 3 Day 44, 3 Day 45, 3 Day 46, 3 Day 47, 3 Day 48 and 3 Day 49 extensions
+- Published supplemental approved articles: **216**
+- Total published blog articles: **303**
+- Phase 7 service-support queue: **90 / 90 written**, plus 2 Day 31, 3 Day 32, 3 Day 33, 3 Day 34, 3 Day 35, 3 Day 36, 3 Day 37, 3 Day 38, 3 Day 39, 3 Day 40, 3 Day 41, 2 Day 42, 3 Day 43, 3 Day 44, 3 Day 45, 3 Day 46, 3 Day 47, 3 Day 48, 3 Day 49 and 3 Day 50 extensions
+- Published on 2026-12-29: **3**
 - Published on 2026-12-28: **3**
 - Published on 2026-12-26: **3**
 - Published on 2026-12-25: **3**

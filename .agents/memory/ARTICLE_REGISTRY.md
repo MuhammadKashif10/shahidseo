@@ -1116,3 +1116,17 @@ Canonical implementation: `data/blog.ts`
 - The hoverboard guide owns self-balancing boards: battery damage signs, safe charging, recalls, the reuse rule, keeping the board whole for e-waste, and storage. `/blog/how-to-dispose-of-old-electric-scooters-and-e-bikes-in-dubai` retains scooters and e-bikes; `/blog/how-to-dispose-of-an-old-kids-ride-on-car-dubai` retains ride-on cars.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the villa roof, clothes and textiles, and e-scooter guides.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-28.md`.
+
+## Cannibalization notes for 2026-12-29 batch (Day 50)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 301 | `how to dispose of old car parts and accessories in dubai` | Informational | `/blog/how-to-dispose-of-old-car-parts-and-accessories-dubai` | 2026-12-29 | Published |
+| 302 | `how to remove old insect screens and mosquito nets in dubai` | Informational | `/blog/how-to-remove-old-insect-screens-and-mosquito-nets-dubai` | 2026-12-29 | Published |
+| 303 | `how to dispose of old smart home devices in dubai` | Informational | `/blog/how-to-dispose-of-old-smart-home-devices-dubai` | 2026-12-29 | Published |
+
+- The car parts guide owns car leftovers kept at home: car battery exchange, wheels, roof boxes and racks, child car seats, mats, covers and in-car electronics, oils and fluids. `/blog/how-to-dispose-of-old-tyres-in-dubai` retains tyres; `/blog/how-to-clear-out-a-villa-garage-dubai` retains the wider garage clear-out.
+- The insect screens guide owns window and door screens and bed nets: ownership, fixed, sliding, roller, pleated and magnetic types, spring release, removal and making good, reuse and materials. `/blog/how-to-dispose-of-old-doors-in-dubai` retains doors; `/blog/how-to-remove-an-old-awning-from-a-villa-dubai` retains awnings.
+- The smart home guide owns connected household devices: removing from accounts, factory resets, subscriptions, restoring rental locks, doorbells and thermostats, wired devices via technicians, batteries and e-waste. `/blog/how-to-dispose-of-old-routers-and-modems-in-dubai` retains networking equipment; `/blog/how-to-dispose-of-old-cctv-and-security-cameras-in-dubai` retains camera systems.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the tyres, doors and routers guides.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-29.md`.

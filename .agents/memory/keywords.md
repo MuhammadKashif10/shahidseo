@@ -155,6 +155,9 @@ Ninety informational keywords planned in the `KEYWORD_ROADMAP.md` 30-day queue (
 | `how to remove an old satellite dish in dubai`                      | Informational | `/blog/how-to-remove-an-old-satellite-dish-dubai`                           | Blog Guide | `/services/villa-clearance-dubai`       | 28/12/2026 (Day 49) | Written |
 | `how to dispose of old company uniforms and branded items in dubai` | Informational | `/blog/how-to-dispose-of-old-company-uniforms-and-branded-items-dubai`      | Blog Guide | `/services/office-cleanout-dubai`       | 28/12/2026 (Day 49) | Written |
 | `how to dispose of an old hoverboard in dubai`                      | Informational | `/blog/how-to-dispose-of-an-old-hoverboard-dubai`                           | Blog Guide | `/services/junk-removal-dubai`          | 28/12/2026 (Day 49) | Written |
+| `how to dispose of old car parts and accessories in dubai`          | Informational | `/blog/how-to-dispose-of-old-car-parts-and-accessories-dubai`               | Blog Guide | `/services/junk-removal-dubai`          | 29/12/2026 (Day 50) | Written |
+| `how to remove old insect screens and mosquito nets in dubai`       | Informational | `/blog/how-to-remove-old-insect-screens-and-mosquito-nets-dubai`            | Blog Guide | `/services/villa-clearance-dubai`       | 29/12/2026 (Day 50) | Written |
+| `how to dispose of old smart home devices in dubai`                 | Informational | `/blog/how-to-dispose-of-old-smart-home-devices-dubai`                      | Blog Guide | `/services/appliance-removal-dubai`     | 29/12/2026 (Day 50) | Written |
 
 Overlap rule: run the `content-rules.md` §16 check before each day's batch. If a planned keyword conflicts with an existing page, change the angle or URL here and in the `KEYWORD_ROADMAP.md` queue before writing.
 

@@ -1,6 +1,6 @@
 # Keyword Roadmap Status
 
-Last synchronized: **2026-12-28**
+Last synchronized: **2026-12-29**
 
 The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `keywords.md`; publication ownership is logged in `ARTICLE_REGISTRY.md`.
 
@@ -161,15 +161,18 @@ The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `
 |      144 |  49 | 28/12/2026   | `how to remove an old satellite dish in dubai`                      | `/blog/how-to-remove-an-old-satellite-dish-dubai`                           | `/services/villa-clearance-dubai`       | Ownership and building rules, provider receivers, work at height, sealing, parts       | Written |
 |      145 |  49 | 28/12/2026   | `how to dispose of old company uniforms and branded items in dubai` | `/blog/how-to-dispose-of-old-company-uniforms-and-branded-items-dubai`      | `/services/office-cleanout-dubai`       | Misuse risk, collecting uniforms and ID, de-branding, printed stock, banners           | Written |
 |      146 |  49 | 28/12/2026   | `how to dispose of an old hoverboard in dubai`                      | `/blog/how-to-dispose-of-an-old-hoverboard-dubai`                           | `/services/junk-removal-dubai`          | Battery damage signs, safe charging, reuse rule, whole-unit e-waste, storage           | Written |
+|      147 |  50 | 29/12/2026   | `how to dispose of old car parts and accessories in dubai`          | `/blog/how-to-dispose-of-old-car-parts-and-accessories-dubai`               | `/services/junk-removal-dubai`          | Car battery exchange, wheels and roof boxes, child seats, fluids, garage clear-out     | Written |
+|      148 |  50 | 29/12/2026   | `how to remove old insect screens and mosquito nets in dubai`       | `/blog/how-to-remove-old-insect-screens-and-mosquito-nets-dubai`            | `/services/villa-clearance-dubai`       | Ownership, screen types, roller springs, removal and holes, frames vs mesh             | Written |
+|      149 |  50 | 29/12/2026   | `how to dispose of old smart home devices in dubai`                 | `/blog/how-to-dispose-of-old-smart-home-devices-dubai`                      | `/services/appliance-removal-dubai`     | Account removal and reset, subscriptions, rental fittings, wired devices, batteries    | Written |
 
 ## Progress
 
 - Roadmap total: **30 articles**
 - Roadmap published: **30 (100%)**
 - Roadmap remaining: **0 (0%)**
-- Supplemental approved articles published: **213**
-- Total published articles: **300**
-- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions rows 94–96 added 2026-12-08 as Day 32 extensions rows 97–99 added 2026-12-09 as Day 33 extensions rows 100–102 added 2026-12-10 as Day 34 extensions rows 103–105 added 2026-12-11 as Day 35 extensions rows 106–108 added 2026-12-12 as Day 36 extensions rows 109–111 added 2026-12-14 as Day 37 extensions rows 112–114 added 2026-12-15 as Day 38 extensions rows 115–117 added 2026-12-16 as Day 39 extensions, rows 118–120 added 2026-12-17 as Day 40 extensions, rows 121–123 added 2026-12-18 as Day 41 extensions and rows 124–125 added 2026-12-19 as Day 42 extensions, each after the §16 overlap check rows 126–128 added 2026-12-21 as Day 43 extensions rows 129–131 added 2026-12-22 as Day 44 extensions rows 132–134 added 2026-12-23 as Day 45 extensions rows 135–137 added 2026-12-24 as Day 46 extensions rows 138–140 added 2026-12-25 as Day 47 extensions rows 141–143 added 2026-12-26 as Day 48 extensions rows 144–146 added 2026-12-28 as Day 49 extensions)
+- Supplemental approved articles published: **216**
+- Total published articles: **303**
+- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions rows 94–96 added 2026-12-08 as Day 32 extensions rows 97–99 added 2026-12-09 as Day 33 extensions rows 100–102 added 2026-12-10 as Day 34 extensions rows 103–105 added 2026-12-11 as Day 35 extensions rows 106–108 added 2026-12-12 as Day 36 extensions rows 109–111 added 2026-12-14 as Day 37 extensions rows 112–114 added 2026-12-15 as Day 38 extensions rows 115–117 added 2026-12-16 as Day 39 extensions, rows 118–120 added 2026-12-17 as Day 40 extensions, rows 121–123 added 2026-12-18 as Day 41 extensions and rows 124–125 added 2026-12-19 as Day 42 extensions, each after the §16 overlap check rows 126–128 added 2026-12-21 as Day 43 extensions rows 129–131 added 2026-12-22 as Day 44 extensions rows 132–134 added 2026-12-23 as Day 45 extensions rows 135–137 added 2026-12-24 as Day 46 extensions rows 138–140 added 2026-12-25 as Day 47 extensions rows 141–143 added 2026-12-26 as Day 48 extensions rows 144–146 added 2026-12-28 as Day 49 extensions rows 147–149 added 2026-12-29 as Day 50 extensions)
 - Phase 3: **100% (6/6)**
 - Phase 4: **100% (9/9)**
 - Phase 5: **100% (8/8)**

@@ -50,6 +50,231 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-dispose-of-old-car-parts-and-accessories-dubai",
+    title: "How to Dispose of Old Car Parts and Accessories in Dubai",
+    seoTitle: "Old Car Parts and Accessories at Home in Dubai: What to Do",
+    metaDescription:
+      "How to dispose of old car parts and accessories in Dubai: exchange car batteries, sell wheels and roof boxes, keep oil out of drains, and clear the garage.",
+    excerpt:
+      "Exchange the old car battery, sell wheels, roof boxes and racks, check child seats before passing them on, keep oil and fluids apart, and clear the rest.",
+    category: "Guides",
+    tags: ["Car Parts", "Car Batteries", "Garage", "Scrap Metal", "Dubai"],
+    coverImage: "/images/blog/spring-cleaning-decluttering-garage-dubai.webp",
+    coverImageAlt:
+      "A woman and a man sorting items in a villa garage with an SUV parked inside, beside boxes labelled donation, clear tubs labelled home decor, tools and storage, a pile of camping gear and a stack of panels marked removal and disposal",
+    publishedAt: "2026-12-29",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Car batteries contain lead and acid. Exchange them where you buy a new one, or take them to a battery shop or garage; never bin them.",
+      "Alloy wheels, roof boxes, roof racks and bike racks have a resale market; sell them with the car model they fit.",
+      "Child car seats are only passed on if you know their history and they are within the manufacturer's use-by date.",
+      "Engine oil, coolant and oily parts are kept sealed and apart, and never poured into drains or the garden.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of old car parts and accessories in Dubai",
+        content: [
+          "To dispose of old car parts and accessories in Dubai, start with anything hazardous: exchange old car batteries at a battery shop or garage, and keep engine oil, coolant and oily parts sealed for a garage or specialist route. Then sell or pass on wheels, roof boxes, racks and sound accessories that fit popular models, and send the rest to scrap metal or a collection with other garage items.",
+          "Villa garages collect car leftovers over the years: a spare battery, a set of winter-sized or upgraded wheels, a roof box from a road trip, a bike rack, an old child seat, floor mats, a car cover and a shelf of half-used fluids. When the car is sold or the family moves, the parts stay behind. Most are worth something to someone, and a few need careful handling.",
+        ],
+        callout: {
+          title: "Keep batteries and fluids apart",
+          text: "A car battery can leak acid if it is cracked or stored on its side, and engine oil and coolant are harmful if spilled. Stand batteries upright on a hard surface, keep fluids in sealed, labelled containers, and keep both away from children and pets.",
+        },
+      },
+      {
+        heading: "Car batteries",
+        content: [
+          "Lead-acid car batteries are recyclable but hazardous, so they never go in household bins or building bin rooms. The easiest route is to hand the old battery over when you buy a new one; many battery shops and garages accept old batteries, and some offer a small exchange value. Ask before you go.",
+          "Keep the battery upright and do not stack anything on it. If it is cracked, leaking or swollen, put it in a plastic tub or tray and handle it with gloves. Small household and tool batteries follow a different route, explained in our guide to [batteries and small electronics](/blog/how-to-dispose-of-batteries-and-small-electronics-dubai).",
+        ],
+      },
+      {
+        heading: "Wheels, roof boxes and racks",
+        content: [
+          "Alloy wheels, roof boxes, roof bars and bike racks are easy to sell if you list the make, model and years of car they fit, the size and the condition. Keep the fitting kits, keys and bolts with them; a roof box without its keys is hard to sell. Wheels with tyres still on them can be sold as a set; worn tyres follow the route in our [tyre disposal guide](/blog/how-to-dispose-of-old-tyres-in-dubai).",
+          "Bent or corroded wheels, broken racks and damaged metal parts can go with scrap metal, as described in our [scrap metal guide](/blog/how-to-dispose-of-scrap-metal-in-dubai). Plastic roof boxes that are cracked go with bulky waste.",
+        ],
+        image: {
+          src: "/images/blog/prohibited-junk-items-dubai-20260923-hero.webp",
+          alt: "Worker in a green uniform pointing at paint tins, a car battery, a gas cylinder and a yellow container set apart on a villa driveway, while a woman stands beside a sofa, flattened cardboard and a rolled rug",
+        },
+      },
+      {
+        heading: "Child seats, mats and covers",
+        content: [
+          "Child car seats have a use-by date from the manufacturer and should not be reused after a crash. Only pass one on if you know its full history, it is within its date and it has all its parts and instructions; otherwise cut the straps and dispose of it. Our guide to [baby and children's items](/blog/how-to-dispose-of-baby-and-childrens-items-in-dubai) covers the rest of the outgrown kit.",
+          "Floor mats, seat covers and car covers in good condition can be given away; worn ones go with general waste. Dash cameras, radios and speakers are electronics; wipe any stored footage or phone pairings first.",
+        ],
+      },
+      {
+        heading: "Oil, fluids and oily parts",
+        content: [
+          "Used engine oil, gearbox oil, coolant and brake fluid must not go into drains, the garden or household bins. Keep them in sealed, labelled containers and ask a garage or service centre whether they accept used fluids. Oily filters, rags and parts are kept bagged and apart. Our guide to [paint and hazardous liquids](/blog/how-to-safely-dispose-of-paint-and-hazardous-liquids-dubai) explains the general approach.",
+        ],
+      },
+      {
+        heading: "Clear the rest with the garage",
+        content: [
+          "In villa communities such as [Arabian Ranches](/areas/arabian-ranches) and [Dubai Motor City](/areas/dubai-motor-city), car leftovers usually leave in a wider garage clear-out; our guide to [clearing out a villa garage](/blog/how-to-clear-out-a-villa-garage-dubai) covers it zone by zone.",
+          "Our [household junk collection team](/services/junk-removal-dubai) can take roof boxes, racks, wheels, mats and covers with the rest of the garage, once batteries and fluids have been dealt with separately, and our [bulky item collection](/services/bulky-item-removal-dubai) can take large items on their own. [Send us photos of what needs to go](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["arabian-ranches", "dubai-motor-city"],
+  },
+  {
+    slug: "how-to-remove-old-insect-screens-and-mosquito-nets-dubai",
+    title: "How to Remove Old Insect Screens and Mosquito Nets in Dubai",
+    seoTitle: "Removing Old Insect Screens and Mosquito Nets in Dubai",
+    metaDescription:
+      "How to remove old insect screens and mosquito nets in Dubai: check who owns them, release roller screens slowly, unscrew frames, fill holes and recycle metal.",
+    excerpt:
+      "Check whether the screens belong to the landlord, let roller screens retract slowly, lift out sliding screens, unscrew fixed frames and fill the holes.",
+    category: "Moving & Clearance",
+    tags: ["Insect Screens", "Mosquito Nets", "Windows and Doors", "Villa Clearance", "Dubai"],
+    coverImage: "/images/blog/old-door-hinge-removal-dubai-hero.webp",
+    coverImageAlt:
+      "Two workers in green uniforms removing a timber door from its frame in a villa hallway, one holding the door upright while the other unscrews the hinges, with floor protection and moving blankets below",
+    publishedAt: "2026-12-29",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Screens fitted to a rented villa or apartment usually belong to the landlord; ask before removing them.",
+      "Retractable roller screens are spring-loaded. Let them roll up slowly under control before unscrewing the cassette.",
+      "Sliding screens lift out of their track; fixed frames unscrew. Keep fixings if the screens might be reused.",
+      "Aluminium frames go with scrap metal; torn mesh and old nets go with general waste.",
+    ],
+    sections: [
+      {
+        heading: "How to remove old insect screens and mosquito nets in Dubai",
+        content: [
+          "To remove old insect screens and mosquito nets in Dubai, first check whether they belong to you or the landlord. Let retractable screens roll up slowly, lift sliding screens out of their tracks, and unscrew fixed frames, keeping the fixings together. Take down bed nets and hooks, fill and touch up the holes, and send aluminium frames to scrap metal and torn mesh to general waste.",
+          "Insect screens are common on villa windows, kitchen doors and terraces, especially near gardens and pools, and mosquito nets hang over many children's beds. Sun and sand wear them out: mesh tears and sags, roller springs fail, and frames bend in sliding tracks. When a home is renovated or handed back, the screens come down and the question is what to do with them.",
+        ],
+        callout: {
+          title: "Watch the springs",
+          text: "Retractable roller screens and pleated door screens use springs or cords under tension. Release them slowly, hold the bar as the screen retracts, and never let the mesh snap back into the cassette.",
+        },
+      },
+      {
+        heading: "Check who owns them",
+        content: [
+          "Screens fitted when you moved in are normally part of the property and stay at handover, even if they are torn; report damaged ones to the landlord. Screens you added yourself are yours to take or remove, but the window and door frames should be left as you found them, with holes filled. Our guide to [what to remove before a rental handover](/blog/what-to-remove-before-rental-handover-dubai) explains the difference between fixtures and belongings.",
+        ],
+      },
+      {
+        heading: "Know which type you have",
+        content: ["Each type comes down differently."],
+        listItems: [
+          "Fixed framed screens: an aluminium frame with mesh, screwed or clipped into the window reveal.",
+          "Sliding screens: frames that run in a track alongside sliding windows or doors.",
+          "Retractable roller screens: mesh that rolls into a cassette at the top or side, on springs.",
+          "Pleated or folding door screens: concertina mesh on a frame, often with cords.",
+          "Magnetic or hook-and-loop screens: light mesh panels stuck or clipped to the frame.",
+          "Mosquito bed nets: fabric nets hanging from a ceiling hook or a frame.",
+        ],
+      },
+      {
+        heading: "Take them down safely",
+        content: [
+          "Lift sliding screens up into the top track and swing the bottom out; they usually come free without tools. For fixed frames, remove the screws or clips and lift the frame out from inside. For roller screens, open the screen fully, then let it retract slowly under control before unscrewing the cassette and the side channels. Work from a stable ladder for high windows, with someone holding it.",
+          "Take down bed nets and their hooks. Fill the screw and hook holes and touch up the paint, especially in a rental before the inspection. Keep window frames and seals undamaged; prising a stuck frame out can crack the glass or bend the window track.",
+        ],
+        image: {
+          src: "/images/blog/garden-shed-material-sorting-dubai.webp",
+          alt: "Worker in a green cap strapping stacked grey panels onto a trolley on a villa driveway, beside long strapped metal profiles leaning on a wall, a deck storage box and bags of fixings, with a truck behind",
+        },
+      },
+      {
+        heading: "Reuse or recycle",
+        content: [
+          "Screens in good condition are worth keeping if you might need them again, labelled with the window they fit. Mesh can be replaced in a sound frame by a window or screen supplier. Screens rarely fit other windows, so they are seldom worth selling.",
+          "Aluminium and steel frames go with scrap metal, as explained in our [scrap metal guide](/blog/how-to-dispose-of-scrap-metal-in-dubai); fibreglass or polyester mesh and old nets go with general waste. If a retractable awning or a door is also coming out, see our [awning removal guide](/blog/how-to-remove-an-old-awning-from-a-villa-dubai) and [old doors guide](/blog/how-to-dispose-of-old-doors-in-dubai).",
+        ],
+      },
+      {
+        heading: "Book the collection",
+        content: [
+          "In villa communities such as [Al Furjan](/areas/al-furjan) and [Discovery Gardens](/areas/discovery-gardens), old screens usually leave with other renovation or move-out items. Our [villa clearance team](/services/villa-clearance-dubai) can take the frames, mesh and other fittings in one visit, and our [household junk collection team](/services/junk-removal-dubai) can take them with the rest of a clear-out. [Send us a photo of the screens](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["villa-clearance-dubai", "junk-removal-dubai"],
+    relatedAreas: ["al-furjan", "discovery-gardens"],
+  },
+  {
+    slug: "how-to-dispose-of-old-smart-home-devices-dubai",
+    title: "How to Dispose of Old Smart Home Devices in Dubai",
+    seoTitle: "Old Smart Home Devices in Dubai: How to Reset and Recycle",
+    metaDescription:
+      "How to dispose of old smart home devices in Dubai: remove them from your account, factory reset, restore rental fittings, take out batteries, then recycle.",
+    excerpt:
+      "Remove each device from your account, factory reset it, put the landlord's original fittings back, take out the batteries, and send the rest to e-waste.",
+    category: "Guides",
+    tags: ["Smart Home", "Smart Speakers", "Smart Locks", "E-Waste", "Dubai"],
+    coverImage: "/images/blog/router-modem-electronics-sorting-dubai.webp",
+    coverImageAlt:
+      "Worker in safety glasses scanning a white router at a workbench, with trays of routers, circuit boards, network ports, cooling fans, power adapters, antennas and blue and grey network cables sorted separately",
+    publishedAt: "2026-12-29",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Remove every device from its app and your account before it leaves your home, then factory reset it.",
+      "Smart locks, video doorbells and thermostats fitted in a rental are usually swapped back to the original fittings at handover.",
+      "Wired doorbells, thermostats and switches are disconnected by an electrician or the AC technician, not pulled off the wall.",
+      "Take batteries out of locks, sensors and doorbells, and send the devices to e-waste.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of old smart home devices in Dubai",
+        content: [
+          "To dispose of old smart home devices in Dubai, remove each one from its app and your account, cancel any linked subscription, and factory reset it. In a rental, put the original lock, doorbell or thermostat back before handover. Have wired devices disconnected by the right technician, take out the batteries, then sell working devices or send the rest to e-waste.",
+          "Smart speakers, displays, video doorbells, smart locks, cameras, thermostats, plugs, bulbs and hubs are easy to add and easy to forget. When you move, upgrade or switch brands, they hold more than you might think: your account, your Wi-Fi password, recordings, routines and sometimes the codes to your front door.",
+        ],
+        callout: {
+          title: "Account first, reset second",
+          text: "Remove the device from the manufacturer's app before you reset it. A device reset while still linked to your account may be locked to you, and the next owner cannot set it up.",
+        },
+      },
+      {
+        heading: "Clear accounts, data and subscriptions",
+        content: [
+          "Open each device's app and remove it from your home, then sign out of any linked services. Delete stored video clips and voice recordings from the cloud if the service keeps them. Cancel or transfer any subscription, such as cloud video storage for cameras or doorbells, so you are not charged after the device has gone.",
+          "Then factory reset each device using the manufacturer's documented method, usually a long press on a reset button or a menu option. Our guide to [old routers and modems](/blog/how-to-dispose-of-old-routers-and-modems-in-dubai) covers the network side, and the [CCTV and security camera guide](/blog/how-to-dispose-of-old-cctv-and-security-cameras-in-dubai) covers wired camera systems.",
+        ],
+      },
+      {
+        heading: "Rentals and wired devices",
+        content: [
+          "If you fitted a smart lock, video doorbell or thermostat in a rented home, keep the original fittings and put them back before handover. Change or delete all access codes and remove every user from the lock's app, then reset it.",
+          "Hard-wired doorbells, light switches and thermostats connected to the AC system should be disconnected by an electrician or AC technician, who can refit the original and make the wiring safe. Our guide to [what to remove before a rental handover](/blog/what-to-remove-before-rental-handover-dubai) explains what landlords usually expect.",
+        ],
+        image: {
+          src: "/images/site/apartment-living-room-city-view.webp",
+          alt: "Apartment living room with a light grey sofa, two navy armchairs, a round marble table and a wall-mounted screen, with a small thermostat panel and light switch on the wall and a ceiling-mounted camera dome near a tall window overlooking towers",
+        },
+      },
+      {
+        heading: "Batteries, reuse and recycling",
+        content: [
+          "Smart locks, sensors, remotes and some doorbells run on batteries, which come out before the device goes anywhere. Follow our guide to [batteries and small electronics](/blog/how-to-dispose-of-batteries-and-small-electronics-dubai) for the batteries. Smart bulbs are electronics as well as lamps; see our [light bulb guide](/blog/how-to-dispose-of-light-bulbs-and-fluorescent-tubes-dubai).",
+          "Working, reset devices with their power adapters can be sold or given away. Broken devices, adapters and cables go to e-waste rather than general waste.",
+        ],
+      },
+      {
+        heading: "Book the collection",
+        content: [
+          "Smart devices are usually a small part of a move or clear-out in homes in areas such as [Dubai Creek Harbour](/areas/dubai-creek-harbour) and [Town Square](/areas/town-square). Our [appliance and electronics collection team](/services/appliance-removal-dubai) can take reset devices, adapters and other e-waste, and our [household junk collection team](/services/junk-removal-dubai) can take them with the rest of the home. [Send us a photo of what needs to go](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["appliance-removal-dubai", "junk-removal-dubai"],
+    relatedAreas: ["dubai-creek-harbour", "town-square"],
+  },
+  {
     slug: "how-to-remove-an-old-satellite-dish-dubai",
     title: "How to Remove an Old Satellite Dish in Dubai",
     seoTitle: "Old Satellite Dish in Dubai? How to Remove and Dispose of It",
@@ -11916,7 +12141,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "While the router still works, sign in through the manufacturer's local interface or app and record any settings needed for the replacement, such as device names or parental-control schedules. Then remove USB storage, microSD cards and cellular SIMs. A Wi-Fi password is not the only retained setting; logs, device names, VPN details and account links may also remain.",
           "Use the manufacturer's documented factory-reset process and wait for it to complete before unplugging. A brief press of the reset button often only restarts a device, while a longer press erases settings. If the unit is dead, remove any removable cards and route the intact device to a responsible electronics processor rather than dismantling its board at home.",
-          "Delete the old router, mesh system or smart-home hub from its associated app account where applicable. If it used a cloud subscription, cancel or transfer that subscription separately; a physical reset does not necessarily close an online account.",
+          "Delete the old router, mesh system or smart-home hub from its associated app account where applicable. If it used a cloud subscription, cancel or transfer that subscription separately; a physical reset does not necessarily close an online account. Speakers, locks, doorbells and thermostats are covered in our guide to [old smart home devices](/blog/how-to-dispose-of-old-smart-home-devices-dubai).",
         ],
       },
       {
@@ -21098,7 +21323,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Tyres already sitting in your garage, garden or store",
         content: [
           "Start by counting them and checking what is inside. Tyres stored outdoors in a villa garden fill with rainwater, blown sand and leaf litter, and standing water in a tyre is a textbook mosquito breeding site. Empty and drain them before they are moved, because a water-filled tyre is far heavier than it looks and will soak whatever it is loaded next to.",
-          "Check whether they are still on rims. A tyre on a rim is a different item to a loose tyre: it is heavier, it takes up more space, and some routes price or accept the two differently. Say which you have when you ask anyone to take them.",
+          "Check whether they are still on rims. A tyre on a rim is a different item to a loose tyre: it is heavier, it takes up more space, and some routes price or accept the two differently. Say which you have when you ask anyone to take them. For batteries, roof boxes, racks and other car leftovers in the same garage, see our guide to [old car parts and accessories](/blog/how-to-dispose-of-old-car-parts-and-accessories-dubai).",
           "Stack them flat rather than standing them on edge, keep them out of direct sun where the rubber degrades and marks the floor, and keep them clear of the electrical distribution board, water heater and anything else in a garage you would rather not have a rubber pile against.",
         ],
       },
@@ -24367,7 +24592,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Confirm ownership, rating and replacement requirements",
         content: [
-          "In a rented home, internal doors, frames and ironmongery are normally part of the property unless the tenancy record says otherwise. Photograph the existing condition and obtain written approval before replacement. The [rental handover guide](/blog/what-to-remove-before-rental-handover-dubai) covers the broader distinction between personal belongings and fixtures.",
+          "In a rented home, internal doors, frames and ironmongery are normally part of the property unless the tenancy record says otherwise. Photograph the existing condition and obtain written approval before replacement. The [rental handover guide](/blog/what-to-remove-before-rental-handover-dubai) covers the broader distinction between personal belongings and fixtures. Insect screens on doors and windows follow the same rule; our guide to [removing old insect screens and mosquito nets](/blog/how-to-remove-old-insect-screens-and-mosquito-nets-dubai) covers them.",
           "Look for a rating label or plug on the door edge and check building records if the leaf opens into a shared corridor, escape route, plant room or service area. A replacement must preserve the required assembly, including compatible frame, closer, seals and latch. Keep the old leaf until management has accepted the replacement where that is part of the approval process.",
         ],
       },
