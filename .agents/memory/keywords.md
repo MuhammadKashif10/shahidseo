@@ -158,6 +158,9 @@ Ninety informational keywords planned in the `KEYWORD_ROADMAP.md` 30-day queue (
 | `how to dispose of old car parts and accessories in dubai`          | Informational | `/blog/how-to-dispose-of-old-car-parts-and-accessories-dubai`               | Blog Guide | `/services/junk-removal-dubai`          | 29/12/2026 (Day 50) | Written |
 | `how to remove old insect screens and mosquito nets in dubai`       | Informational | `/blog/how-to-remove-old-insect-screens-and-mosquito-nets-dubai`            | Blog Guide | `/services/villa-clearance-dubai`       | 29/12/2026 (Day 50) | Written |
 | `how to dispose of old smart home devices in dubai`                 | Informational | `/blog/how-to-dispose-of-old-smart-home-devices-dubai`                      | Blog Guide | `/services/appliance-removal-dubai`     | 29/12/2026 (Day 50) | Written |
+| `how to dispose of old meeting room av equipment in dubai`          | Informational | `/blog/how-to-dispose-of-old-meeting-room-av-equipment-dubai`               | Blog Guide | `/services/office-cleanout-dubai`       | 30/12/2026 (Day 51) | Written |
+| `how to remove an old villa water tank in dubai`                    | Informational | `/blog/how-to-remove-an-old-villa-water-tank-dubai`                         | Blog Guide | `/services/villa-clearance-dubai`       | 30/12/2026 (Day 51) | Written |
+| `how to dispose of old baby gates and child safety fittings in dubai` | Informational | `/blog/how-to-dispose-of-old-baby-gates-and-child-safety-fittings-dubai`  | Blog Guide | `/services/junk-removal-dubai`          | 30/12/2026 (Day 51) | Written |
 
 Overlap rule: run the `content-rules.md` §16 check before each day's batch. If a planned keyword conflicts with an existing page, change the angle or URL here and in the `KEYWORD_ROADMAP.md` queue before writing.
 

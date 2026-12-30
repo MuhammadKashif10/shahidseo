@@ -1130,3 +1130,17 @@ Canonical implementation: `data/blog.ts`
 - The smart home guide owns connected household devices: removing from accounts, factory resets, subscriptions, restoring rental locks, doorbells and thermostats, wired devices via technicians, batteries and e-waste. `/blog/how-to-dispose-of-old-routers-and-modems-in-dubai` retains networking equipment; `/blog/how-to-dispose-of-old-cctv-and-security-cameras-in-dubai` retains camera systems.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the tyres, doors and routers guides.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-29.md`.
+
+## Cannibalization notes for 2026-12-30 batch (Day 51)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 304 | `how to dispose of old meeting room av equipment in dubai` | Informational | `/blog/how-to-dispose-of-old-meeting-room-av-equipment-dubai` | 2026-12-30 | Published |
+| 305 | `how to remove an old villa water tank in dubai` | Informational | `/blog/how-to-remove-an-old-villa-water-tank-dubai` | 2026-12-30 | Published |
+| 306 | `how to dispose of old baby gates and child safety fittings in dubai` | Informational | `/blog/how-to-dispose-of-old-baby-gates-and-child-safety-fittings-dubai` | 2026-12-30 | Published |
+
+- The meeting room AV guide owns conference-room technology: leased and managed AV, removing devices from management and conferencing accounts, wiping room PCs and panels, taking displays off mounts, resale, mounts and reinstatement. `/blog/how-to-dispose-of-an-old-projector-and-screen-in-dubai` retains projectors; `/blog/how-to-clear-out-an-office-server-room-dubai` retains server rooms.
+- The water tank guide owns villa storage tanks: ownership, plumber isolation and draining, keeping the supply running, pumps, polyethylene, fibreglass and steel tanks, lowering from roofs, and collection. `/blog/how-to-clear-a-villa-roof-dubai` retains roof clear-outs in general; `/blog/how-to-dispose-of-an-old-water-softener-dubai` retains softeners.
+- The baby gates guide owns child-proofing equipment: pressure, screw-fitted and retractable gates, playpens, locks, guards, straps and restrictors, the reuse check, clean removal and making good, and landlord fittings. `/blog/how-to-dispose-of-baby-and-childrens-items-in-dubai` retains cots, car seats, strollers and toys.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the projector, baby items and villa roof guides.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-30.md`.

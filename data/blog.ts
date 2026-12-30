@@ -50,6 +50,220 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-dispose-of-old-meeting-room-av-equipment-dubai",
+    title: "How to Dispose of Old Meeting Room AV and Video Conferencing Equipment in Dubai",
+    seoTitle: "Old Meeting Room AV Equipment in Dubai: How to Dispose of It",
+    metaDescription:
+      "How to dispose of old meeting room AV equipment in Dubai: return leased kit, wipe room PCs and panels, take screens down safely, and resell or recycle.",
+    excerpt:
+      "Return leased or managed kit, sign the devices out and wipe them, take displays down safely with two people, and resell or recycle the screens, cameras and cables.",
+    category: "Commercial & Office",
+    tags: ["AV Equipment", "Video Conferencing", "Meeting Rooms", "E-Waste", "Dubai"],
+    coverImage: "/images/blog/old-projector-disposal-dubai-hero.webp",
+    coverImageAlt:
+      "Worker kneeling beside a projector on a padded table and checking his phone while a colleague holds a rolled projection screen, with a tray of mounting brackets and a remote nearby and a large wall-mounted television behind",
+    publishedAt: "2026-12-30",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Check whether the AV is leased or under a managed service contract before anything is sold or scrapped.",
+      "Room PCs, booking panels and conferencing devices are signed out of company accounts and wiped first.",
+      "Large wall displays are two-person lifts and travel upright; never lay a big screen flat.",
+      "Wall mounts and cable routes leave holes; include them in the reinstatement plan.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of old meeting room AV equipment in Dubai",
+        content: [
+          "To dispose of old meeting room AV equipment in Dubai, first check which items are leased or covered by a managed service, and return those. Then have IT sign every room PC, booking panel and conferencing device out of company accounts and wipe it. Take displays down from their mounts with two people, keep them upright, and resell working equipment before sending the rest to e-waste.",
+          "Meeting rooms collect technology quickly: large displays or projectors, video bars and cameras, ceiling microphones, speakerphones, a room PC under the table, a booking panel by the door and boxes of cables and adapters. When an office moves, refits or switches conferencing platforms, all of it comes out at once, and much of it is still worth something.",
+        ],
+        callout: {
+          title: "Meeting room devices hold data",
+          text: "Room PCs, conferencing systems and booking panels are signed in to company accounts and calendars, and some cameras and recorders store recordings. Have IT remove them from device management and wipe them before they leave the office.",
+        },
+      },
+      {
+        heading: "Check contracts and accounts",
+        content: [
+          "Find the AV contracts. Displays, conferencing kits and room systems are often leased, financed or supplied under a managed service, and the supplier collects them at the end. Book each collection before the clearance date.",
+          "For everything the business owns, IT should remove each device from its management console and conferencing platform, sign out of calendars, and factory reset or wipe it. Room PCs follow the same steps as any computer, set out in our [computer and laptop disposal guide](/blog/how-to-dispose-of-old-computers-and-laptops-in-dubai).",
+        ],
+        image: {
+          src: "/images/blog/secure-electronics-recycling-dubai.webp",
+          alt: "Gloved hands removing a hard drive from an open desktop computer tower beside a green bin and a grey recycling bin, in an office with city towers outside the window",
+        },
+      },
+      {
+        heading: "Take the screens and mounts down safely",
+        content: [
+          "Power down and unplug everything, label the cables if any equipment is moving to another room, and remove cameras and video bars from the top or bottom of the display first. Large displays are lifted off their wall mounts by two people, following the mount's release method, then carried upright in their original box or with padding on the screen. Never lay a large screen flat or carry it by the edges of the glass.",
+          "Ceiling projectors and microphones come down from a stable platform; our [projector disposal guide](/blog/how-to-dispose-of-an-old-projector-and-screen-in-dubai) covers projectors and screens. Whiteboards in the same rooms are covered in our [whiteboards and noticeboards guide](/blog/how-to-dispose-of-old-office-whiteboards-and-noticeboards-dubai).",
+        ],
+      },
+      {
+        heading: "Resell, reuse or recycle",
+        content: [
+          "Working displays, conferencing cameras, speakerphones and mounts have a resale market with used IT dealers and other businesses. Sell matching sets for each room together. Older or broken equipment, power supplies and cables go to e-waste rather than general waste.",
+          "Remove the wall mounts and cable trunking only if the lease requires it, and fill the holes as part of the reinstatement; our guide to [office reinstatement and make good](/blog/office-reinstatement-and-make-good-dubai) explains what landlords usually expect. If the comms room is being cleared at the same time, see our [server room guide](/blog/how-to-clear-out-an-office-server-room-dubai).",
+        ],
+      },
+      {
+        heading: "Plan the access and book the collection",
+        content: [
+          "In office towers in areas such as [Al Sufouh](/areas/al-sufouh) and [Jumeirah Lake Towers](/areas/jumeirah-lake-towers), large screens travel in the service lift with other furniture, so measure the biggest display against the lift and book the loading bay.",
+          "Our [office clearance team](/services/office-cleanout-dubai) can collect wiped AV equipment, mounts and cables with the rest of the meeting room furniture, and our [appliance and electronics collection team](/services/appliance-removal-dubai) can take screens and electronics on their own. [Send us photos of each room's equipment](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["office-cleanout-dubai", "appliance-removal-dubai"],
+    relatedAreas: ["al-sufouh", "jumeirah-lake-towers"],
+  },
+  {
+    slug: "how-to-remove-an-old-villa-water-tank-dubai",
+    title: "How to Remove an Old Villa Water Tank in Dubai",
+    seoTitle: "Old Villa Water Tank in Dubai? How to Remove It Safely",
+    metaDescription:
+      "How to remove an old villa water tank in Dubai: have a plumber isolate and drain it, keep the villa supplied, lower it safely, and dispose of the tank.",
+    excerpt:
+      "Have a plumber isolate and drain the tank, fit the replacement the same day so the villa keeps water, lower the old tank safely, and route the parts.",
+    category: "Moving & Clearance",
+    tags: ["Water Tank", "Villa Roof", "Plumbing", "Villa Clearance", "Dubai"],
+    coverImage: "/images/blog/old-hot-tub-disposal-dubai-hero.webp",
+    coverImageAlt:
+      "Worker kneeling to inspect the pipework and pump behind an open side panel of a hot tub on a villa terrace while a colleague measures the route to a side gate with a tape",
+    publishedAt: "2026-12-30",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "A villa water tank is part of the property. In a rental the landlord arranges any replacement.",
+      "A plumber isolates the supply, drains the tank and disconnects the pump and pipes; the villa should not be left without water.",
+      "Drained tanks are bulky rather than heavy, but full ones are extremely heavy. Never move a tank with water in it.",
+      "Roof tanks are lowered under control by a contractor, never thrown or dragged across the roof.",
+    ],
+    sections: [
+      {
+        heading: "How to remove an old villa water tank in Dubai",
+        content: [
+          "To remove an old villa water tank in Dubai, have a plumber isolate the supply, drain the tank and disconnect the float valve, pump and pipework, ideally fitting the replacement tank the same day so the villa keeps its water. Lower the old tank from the roof under control, or carry it from its base if it is on the ground, then send it as bulky waste, with metal fittings and the pump routed separately.",
+          "Many Dubai villas store water in a tank on the roof or beside the villa, fed from the mains and pushed through the house by a booster pump. Over the years tanks discolour, grow algae, crack in the sun or start to leak, and owners replace them. The new tank arrives with the plumber; the old one is often left on the roof or driveway, which is where the clearance question starts.",
+        ],
+        callout: {
+          title: "Never move a full tank",
+          text: "Water is heavy, and even a small domestic tank holds far more weight than people can safely lift or a roof should bear in one spot. Make sure the tank is completely drained before anyone tries to move it.",
+        },
+      },
+      {
+        heading: "Ownership and approvals",
+        content: [
+          "Water tanks, pumps and pipework are part of the villa, so in a rental the landlord decides and arranges any replacement. Owners should check whether their community needs notice or approval for roof works and contractor access before the plumber arrives.",
+          "If you are clearing the rest of the roof at the same time, our guide to [clearing a villa roof](/blog/how-to-clear-a-villa-roof-dubai) explains what to leave for specialists and how to plan the carry down.",
+        ],
+      },
+      {
+        heading: "Isolate, drain and disconnect",
+        content: [
+          "The plumber closes the supply valve, switches off and isolates the booster pump, and drains the tank through its outlet or a drain valve. Clean tank water can usually go onto planted beds or a garden drain point the plumber identifies; sludge from the bottom is bagged. Then the float valve, overflow and outlet pipes are disconnected and capped, or connected to the new tank.",
+          "Ask the plumber to check the new installation for leaks and to confirm the water supply is restored before they leave. A replaced pump is electrical equipment and goes to e-waste; our guides to [old water heaters](/blog/how-to-dispose-of-an-old-water-heater-in-dubai) and [water softeners](/blog/how-to-dispose-of-an-old-water-softener-dubai) cover the other water equipment villas often replace at the same time.",
+        ],
+        image: {
+          src: "/images/blog/hot-tub-material-sorting-dubai.webp",
+          alt: "Worker in green overalls kneeling to check a water pump beside a control box, coiled wiring, flexible white pipework and trays of metal fittings laid out in a workshop",
+        },
+      },
+      {
+        heading: "Getting the old tank down and out",
+        content: [
+          "Round polyethylene tanks are light once drained but awkward, and may not fit through a roof door or hatch; a contractor can cut them into pieces on the roof. Sectional fibreglass tanks unbolt into panels. Steel tanks are heavier and may need cutting. Whatever the type, lower it under control with ropes or through the access route, protecting the roof waterproofing, and never throw it from the roof.",
+          "On the ground, keep the route through the garden and side gate clear, and measure the gate against the tank or its pieces before the collection day.",
+        ],
+      },
+      {
+        heading: "Book the collection",
+        content: [
+          "Old tanks, pieces, pipes and fittings are bulky rather than heavy once drained. In villa communities such as [Al Barsha](/areas/al-barsha) and [The Meadows](/areas/the-meadows), they usually leave with other roof or garage items. Metal fittings can go with scrap metal, as explained in our [scrap metal guide](/blog/how-to-dispose-of-scrap-metal-in-dubai).",
+          "Our [villa clearance team](/services/villa-clearance-dubai) can collect a drained, disconnected tank and its fittings, and our [bulky item collection](/services/bulky-item-removal-dubai) can take it on its own. [Send us a photo of the tank, its size and where it is now](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["villa-clearance-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["al-barsha", "the-meadows"],
+  },
+  {
+    slug: "how-to-dispose-of-old-baby-gates-and-child-safety-fittings-dubai",
+    title: "How to Dispose of Old Baby Gates and Child Safety Fittings in Dubai",
+    seoTitle: "Old Baby Gates and Child Safety Fittings in Dubai",
+    metaDescription:
+      "How to dispose of old baby gates and child safety fittings in Dubai: check before passing on, remove fixings cleanly, fill holes, leave landlord fittings.",
+    excerpt:
+      "Check gates and playpens before passing them on, take out screws and adhesive locks cleanly, fill the holes, and leave any landlord-fitted window restrictors in place.",
+    category: "Guides",
+    tags: ["Baby Gates", "Child Safety", "Children's Items", "Rental Handover", "Dubai"],
+    coverImage: "/images/blog/declutter-before-moving-dubai-hero.webp",
+    coverImageAlt:
+      "Crew member in a green uniform carrying a dining chair through a bright apartment past a shelf marked decluttered and a green recycling bin, with boxes labelled bedroom, books and living room stacked by the wall",
+    publishedAt: "2026-12-30",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Only pass on a gate or playpen that is complete, undamaged and comes with its fittings and instructions.",
+      "Screw-fitted gates leave holes in walls and banisters; fill them before a rental inspection.",
+      "Peel adhesive cupboard locks slowly and clean off the residue so paint and finishes are not damaged.",
+      "Window restrictors and safety fittings installed by the landlord or building stay in place.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of old baby gates and child safety fittings in Dubai",
+        content: [
+          "To dispose of old baby gates and child safety fittings in Dubai, first decide what can be passed on: a gate or playpen that is complete, undamaged and still within the manufacturer's guidance can go to another family. Remove screw-fitted gates and adhesive locks carefully, fill and touch up the holes, leave any landlord-fitted window restrictors in place, and send broken items out with the household waste.",
+          "Child-proofing goes up quickly when a baby starts to crawl: gates at the stairs and kitchen, a playpen in the living room, cupboard and drawer locks, corner guards, socket covers and anti-tip straps on furniture. A few years later it all comes down at once, usually when the youngest child outgrows it or the family moves out of a rental and needs the walls back in their original state.",
+        ],
+        callout: {
+          title: "Check before passing it on",
+          text: "Safety equipment is only safe if it is complete and working. A gate missing a fitting, with a cracked latch or a frame that no longer locks, should be disposed of, not given away.",
+        },
+      },
+      {
+        heading: "What you are likely to have",
+        content: ["Each item comes down a little differently."],
+        listItems: [
+          "Pressure-fitted gates: held between two walls by tension, with no screws. Easy to remove; may leave marks on paint.",
+          "Screw-fitted gates: fixed to walls or banisters with brackets, often at the top of stairs. Leave screw holes to fill.",
+          "Retractable gates: a mesh blind in a cassette, screwed to the wall on both sides.",
+          "Playpens and play yards: freestanding panels or folding frames, often with a mat.",
+          "Cupboard and drawer locks, corner guards and socket covers: usually adhesive or clip-on.",
+          "Furniture anti-tip straps and window restrictors: fixed to walls or window frames.",
+        ],
+      },
+      {
+        heading: "Take fittings down cleanly",
+        content: [
+          "Release pressure gates by loosening the tension adjusters and lift them out. Unscrew screw-fitted and retractable gates and remove the brackets and wall plugs. Peel adhesive locks and corner guards slowly, warming stubborn adhesive gently with a hairdryer, and clean off residue with a suitable remover that will not damage the finish.",
+          "Anti-tip straps fitted to your own furniture can come off when the furniture moves; keep using them if the furniture stays in a home with children. Window restrictors and safety fittings installed by the landlord or the building are part of the property and stay. Fill screw holes and touch up the paint before a rental inspection; our guide to [what to remove before a rental handover](/blog/what-to-remove-before-rental-handover-dubai) covers the rest.",
+        ],
+        image: {
+          src: "/images/blog/measure-items-before-junk-pickup-dubai.webp",
+          alt: "Woman photographing a sectional sofa in a tower lobby on her phone, beside taped boxes, a wrapped washing machine, coiled cables and a large glass-fronted panel wrapped in bubble wrap with a green tape cross, while a worker measures the lift door",
+        },
+      },
+      {
+        heading: "Pass on, recycle or dispose",
+        content: [
+          "Gates and playpens in good condition, with all their fittings, extension pieces and instructions, are often wanted by other families; community groups are the quickest route. Clean them first and say how old they are. Broken gates, worn mats, used adhesive locks and corner guards go with general waste; metal gates and frames can go with scrap metal.",
+          "Other outgrown baby and children's equipment, such as cots, high chairs and car seats, is covered in our guide to [baby and children's items](/blog/how-to-dispose-of-baby-and-childrens-items-in-dubai), and our guide to [clearing out children's rooms](/blog/how-to-clear-out-childrens-rooms-after-they-leave-home-dubai) covers the bigger clear-out later on.",
+        ],
+      },
+      {
+        heading: "Book the collection",
+        content: [
+          "In family homes in areas such as [Dubai Hills Estate](/areas/dubai-hills-estate) and [Jumeirah Village Circle](/areas/jumeirah-village-circle), child-safety items usually leave with other outgrown furniture and toys. Our [household junk collection team](/services/junk-removal-dubai) can take gates, playpens and the rest of the clear-out in one visit, and our [house clearance service](/services/house-clearance-dubai) can clear several rooms together. [Send us a photo of what needs to go](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "house-clearance-dubai"],
+    relatedAreas: ["dubai-hills-estate", "jumeirah-village-circle"],
+  },
+  {
     slug: "how-to-dispose-of-old-car-parts-and-accessories-dubai",
     title: "How to Dispose of Old Car Parts and Accessories in Dubai",
     seoTitle: "Old Car Parts and Accessories at Home in Dubai: What to Do",
@@ -10003,7 +10217,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "Walk the roof with the owner, property manager or maintenance representative. Mark active water tanks, pumps, AC condensers, solar equipment, antenna and satellite systems, drainage outlets, access hatches and fragile roof finishes. Record which objects belong to the property and which were left by a tenant or contractor.",
           "Create four labels: keep in place, technician to inspect, approved for removal and unresolved. Loose patio chairs and empty plastic pots may be obvious; capped pipes, brackets, cable trays and spare-looking equipment are not. Keep the unresolved group untouched until the person responsible for the building answers. An unused satellite dish is a common roof item; our [satellite dish removal guide](/blog/how-to-remove-an-old-satellite-dish-dubai) covers taking it down and sealing the cable hole.",
-          "DEWA advises regular inspection and preventive maintenance of internal water connections and tanks. That is a good boundary for a clearance job: a crew can remove declared loose contents, but leaks, isolation and service changes belong with qualified maintenance personnel. See DEWA's current [home water and electricity guidance](https://dewa.gov.ae/en/about-us/media-publications/latest-news/2026/7/dewa-promotes-responsible-electricity-and-water-use-to-conserve-resources-and-protect-homes).",
+          "DEWA advises regular inspection and preventive maintenance of internal water connections and tanks. That is a good boundary for a clearance job: a crew can remove declared loose contents, but leaks, isolation and service changes belong with qualified maintenance personnel. See DEWA's current [home water and electricity guidance](https://dewa.gov.ae/en/about-us/media-publications/latest-news/2026/7/dewa-promotes-responsible-electricity-and-water-use-to-conserve-resources-and-protect-homes). When a tank is being replaced, our guide to [removing an old villa water tank](/blog/how-to-remove-an-old-villa-water-tank-dubai) covers draining, disconnecting and getting it down safely.",
         ],
       },
       {
@@ -11982,7 +12196,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Detach the screen and mount safely",
         content: [
           "A tabletop screen can be retracted and locked. A wall cassette should be supported at both ends while its approved brackets are released; long aluminium housings bend easily. Roll a loose fabric screen around a wide tube without a sharp crease, and keep fixing hardware in a labelled bag.",
-          "Motorised screens and ceiling projectors may have fixed electrical feeds. Switchgear, hard-wired supplies and high mounts are not collection-day DIY. Have a competent technician isolate and detach them first, and obtain landlord or building approval before removing fixtures. Do not leave open wiring, anchors or ceiling holes.",
+          "Motorised screens and ceiling projectors may have fixed electrical feeds. Switchgear, hard-wired supplies and high mounts are not collection-day DIY. Have a competent technician isolate and detach them first, and obtain landlord or building approval before removing fixtures. Do not leave open wiring, anchors or ceiling holes. For the rest of a meeting room's displays, cameras and conferencing kit, see our guide to [old meeting room AV equipment](/blog/how-to-dispose-of-old-meeting-room-av-equipment-dubai).",
           "A sound screen is often reusable even when the projector has failed. Photograph its viewing width, aspect ratio, cassette length and mounting brackets. Reject it for reuse if mould, deep creases, torn edges or a faulty motor prevent safe operation.",
         ],
       },
@@ -22270,7 +22484,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "To dispose of baby items in Dubai, sort them by safety first: equipment with a known, undamaged history can be sold or donated, while car seats of unknown history, recalled products and damaged gear should be taken apart and recycled or disposed of. Toys, clothes and batteries each go to their own route. Checked on 28/09/2026.",
           "Children outgrow things faster than anything else in a household. A family can move through a bassinet, a cot, a toddler bed, three strollers and several car seats in a few years, often in apartments with little storage. The instinct is to give everything away, which is usually right—but not for every item.",
-          "The difference between baby gear and ordinary furniture is that someone else's child will rely on it. That makes history and condition more important than appearance.",
+          "The difference between baby gear and ordinary furniture is that someone else's child will rely on it. That makes history and condition more important than appearance. Stair gates, playpens and cupboard locks are covered in our guide to [baby gates and child safety fittings](/blog/how-to-dispose-of-old-baby-gates-and-child-safety-fittings-dubai).",
         ],
         callout: {
           title: "If you would not use it, do not pass it on",
