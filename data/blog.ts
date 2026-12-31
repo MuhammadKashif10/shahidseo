@@ -50,6 +50,221 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "what-to-clear-out-when-leaving-a-serviced-office-dubai",
+    title: "What to Clear Out When Leaving a Serviced Office or Co-Working Space in Dubai",
+    seoTitle: "Leaving a Serviced Office or Co-Working Space in Dubai",
+    metaDescription:
+      "What to clear out when leaving a serviced office or co-working space in Dubai: know what the operator owns, remove your own items, wipe data, hand back keys.",
+    excerpt:
+      "Check what belongs to the operator, list and remove what is yours, shred papers and wipe devices, empty lockers and storage, and hand back cards before check-out.",
+    category: "Commercial & Office",
+    tags: ["Serviced Office", "Co-Working", "Office Move", "Office Clearance", "Dubai"],
+    coverImage: "/images/site/empty-office-corridor.webp",
+    coverImageAlt:
+      "Empty office floor with a long open timber shelving unit and teal bench seating on the left, glass-walled rooms along a central corridor and dark kitchen cabinets with a large fridge on the right",
+    publishedAt: "2026-12-31",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "In a serviced office, the desks, chairs, network, phones and kitchen usually belong to the operator. Leave them.",
+      "Make a list of everything your company brought in, and remove it before the check-out inspection.",
+      "Shred paper records and wipe your own devices; do not leave files in drawers or lockers.",
+      "Book any collection through the operator's building rules and loading times, and hand back every access card.",
+    ],
+    sections: [
+      {
+        heading: "What to clear out when leaving a serviced office in Dubai",
+        content: [
+          "When leaving a serviced office or co-working space in Dubai, start by confirming what the operator provides and what your company brought in. Remove your own furniture, equipment, files, stock and plants, shred paper records and wipe your devices, empty any lockers or storage, and hand back keys and access cards. Book collections within the operator's building rules so the check-out goes smoothly.",
+          "Serviced offices and co-working spaces are popular with small teams and companies setting up in Dubai, and their appeal is that most of the office comes ready-made. That also makes leaving different from a normal office move: the furniture usually stays, but everything the team added over the months, from extra monitors to a filing cabinet in the corner, has to go, and quickly.",
+        ],
+        callout: {
+          title: "Read the agreement first",
+          text: "Check the notice period, the check-out date, what condition the space must be returned in and whether any deposit depends on it. Ask the operator for a check-out list if they have one.",
+        },
+      },
+      {
+        heading: "Know what belongs to the operator",
+        content: [
+          "In most serviced offices, the desks, chairs, storage pedestals, meeting room furniture, network equipment, phones, printers and kitchen appliances belong to the operator. Some operators also supply plants and artwork. Leave these in place, even if your team has used them every day, and report anything broken.",
+          "Anything your company bought or brought in is yours to remove: extra monitors, docking stations, personal chairs, standing desk converters, filing cabinets, whiteboards, plants, signage, stock and samples. Make a list and check it off as items leave.",
+        ],
+      },
+      {
+        heading: "Records, devices and storage",
+        content: [
+          "Clear every drawer, pedestal and locker. Paper records you need to keep go with the business; the rest is shredded rather than left in a recycling bin; our guide to [old documents and paperwork](/blog/how-to-dispose-of-old-documents-and-paperwork-dubai) covers secure shredding. Wipe laptops, monitors with built-in storage and any small printers you brought, as explained in our [computer and laptop disposal guide](/blog/how-to-dispose-of-old-computers-and-laptops-in-dubai).",
+          "If the operator gave you a storage cage or locker room space, empty it too; these are easy to forget. Our guides to [office storerooms](/blog/how-to-clear-an-office-storeroom-dubai) and [office plants](/blog/what-to-do-with-office-plants-when-moving-out-dubai) cover the leftovers that tend to collect there.",
+        ],
+        image: {
+          src: "/images/blog/office-zone-release-dubai-20260919-body.webp",
+          alt: "Worker in a green polo shirt coiling cables at an office desk while a woman records items on a tablet, beside a metal trolley holding a desktop computer, monitor and cables",
+        },
+      },
+      {
+        heading: "Hand back and check out",
+        content: [
+          "Return all access cards, keys and parking passes, and ask the operator to remove your company's name from the directory and reception list. Arrange mail redirection if the address was used for post. Walk the space with the operator's team, photograph it, and get written confirmation that the check-out is complete.",
+          "If the company is closing rather than moving, our guide to [clearing out an office when a company closes](/blog/how-to-clear-out-an-office-when-a-company-closes-dubai) covers the wider steps.",
+        ],
+      },
+      {
+        heading: "Book the collection",
+        content: [
+          "Serviced office buildings in areas such as [DIFC](/areas/difc) and [Dubai Silicon Oasis](/areas/dubai-silicon-oasis) usually control loading bays and service lifts tightly, so ask the operator to book the slot and register the crew. Our [office clearance team](/services/office-cleanout-dubai) can collect your own furniture, equipment and boxes in one visit, and our [bulky item collection](/services/bulky-item-removal-dubai) can take a few large items on their own. [Send us your list and the check-out date](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["office-cleanout-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["difc", "dubai-silicon-oasis"],
+  },
+  {
+    slug: "how-to-dispose-of-an-old-punch-bag-dubai",
+    title: "How to Dispose of an Old Punch Bag in Dubai",
+    seoTitle: "Old Punch Bag or Boxing Bag in Dubai? How to Dispose of It",
+    metaDescription:
+      "How to dispose of an old punch bag in Dubai: take it down from its mount, empty water or sand bases, pass on sound bags, and fill the holes in a rental.",
+    excerpt:
+      "Take the bag down with two people, empty water or sand bases before moving them, pass on bags that are still sound, and fill ceiling and wall holes in a rental.",
+    category: "Guides",
+    tags: ["Punch Bag", "Boxing Equipment", "Home Gym", "Bulky Items", "Dubai"],
+    coverImage: "/images/blog/piano-heavy-duty-trolley-ramp-transport-dubai.webp",
+    coverImageAlt:
+      "Four workers moving a large blanket-wrapped and strapped item on a heavy-duty trolley up an aluminium ramp from a villa driveway towards a truck",
+    publishedAt: "2026-12-31",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Hanging bags are heavy and swing. Take them down with two people, lowering the bag before unhooking the chains.",
+      "Freestanding bags have bases filled with water or sand; empty them before anyone tries to move one.",
+      "Ceiling hooks and wall brackets leave holes. In a rental, fill them before the inspection.",
+      "Sound bags, stands and gloves are easy to sell; split or leaking bags go for disposal.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of an old punch bag in Dubai",
+        content: [
+          "To dispose of an old punch bag in Dubai, take a hanging bag down with two people, supporting its weight before unhooking it, and empty the water or sand from a freestanding bag's base before moving it. Sell or pass on bags, stands and gloves that are still sound, remove ceiling hooks and wall brackets and fill the holes, and have split or worn bags collected as bulky waste.",
+          "Punch bags are a popular addition to home gyms, garages and villa terraces, and they are among the heaviest things in them. A hanging bag can weigh as much as an adult, and a freestanding bag's base is designed to be very heavy once filled. When the home gym is cleared or the family moves, they are awkward to take down and even more awkward to carry.",
+        ],
+        callout: {
+          title: "Support the weight first",
+          text: "A hanging bag drops and swings as soon as it is unhooked. One person takes the weight from below while the other releases the chain or hook, and the bag is lowered, not dropped.",
+        },
+      },
+      {
+        heading: "Know which type you have",
+        content: ["Each type comes down differently."],
+        listItems: [
+          "Hanging heavy bag: leather or synthetic cover filled with textile scraps, sand or a mix, hung from a ceiling hook, beam or wall bracket.",
+          "Freestanding bag: a padded column on a plastic base filled with water or sand.",
+          "Speed bag and platform: a small bag on a wall-mounted platform.",
+          "Bag stand: a steel frame that holds a hanging bag without a ceiling fixing.",
+          "Water bag: a bag filled entirely with water, which must be drained.",
+        ],
+      },
+      {
+        heading: "Take it down and empty it",
+        content: [
+          "For a hanging bag, have one person lift the bag slightly to take the weight off the chain while the other unhooks it, then lower it to the floor together. Remove the ceiling hook or wall bracket only after the bag is down. For a freestanding bag, unscrew the base cap and drain the water onto the garden or into a drain, or scoop the sand into strong bags; the column then lifts off the empty base.",
+          "If a filled bag has split, wrap it in a large bag or tarp before moving it so the filling does not spill through the house.",
+        ],
+        image: {
+          src: "/images/blog/bean-bag-filling-containment-dubai.webp",
+          alt: "Two workers pouring loose white filling from a large clear bag through a funnel into a bag inside a plastic storage box at a building loading area, beside a folded green fabric cover",
+        },
+      },
+      {
+        heading: "Walls, ceilings and reuse",
+        content: [
+          "Ceiling hooks and wall brackets for heavy bags are fixed into concrete or beams with large anchors. In a rental, remove them, fill the holes and touch up the paint before the inspection; our guide to [what to remove before a rental handover](/blog/what-to-remove-before-rental-handover-dubai) covers the rest.",
+          "A bag with an intact cover, sound straps and no leaks, a bag stand and clean gloves are easy to sell or give away. Split, cracked or mouldy bags are not worth passing on. If the rest of the home gym is going too, our [home gym equipment guide](/blog/how-to-dispose-of-home-gym-equipment-dubai) covers it, and businesses can use our [gym and fitness studio clear-out guide](/blog/how-to-clear-out-a-gym-or-fitness-studio-dubai).",
+        ],
+      },
+      {
+        heading: "Book the collection",
+        content: [
+          "Steel stands and chains can go with scrap metal; empty bases and covers go with bulky waste. In homes in areas such as [The Greens](/areas/the-greens) and [Dubai Sports City](/areas/dubai-sports-city), punch bags usually leave with other gym equipment. Our [bulky item collection](/services/bulky-item-removal-dubai) can take emptied bags, bases and stands, and our [household junk collection team](/services/junk-removal-dubai) can take them with the rest of the room. [Send us a photo and tell us whether the base has been emptied](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["bulky-item-removal-dubai", "junk-removal-dubai"],
+    relatedAreas: ["the-greens", "dubai-sports-city"],
+  },
+  {
+    slug: "how-to-dispose-of-old-room-dividers-and-folding-screens-dubai",
+    title: "How to Dispose of Old Room Dividers and Folding Screens in Dubai",
+    seoTitle: "Old Room Dividers and Folding Screens in Dubai: What to Do",
+    metaDescription:
+      "How to dispose of old room dividers and folding screens in Dubai: fold and tie screens, empty shelving dividers, remove ceiling tracks and route the parts.",
+    excerpt:
+      "Fold and tie folding screens, empty and unstrap shelving dividers, take down ceiling tracks and fill the holes, then pass on or route the timber, rattan and glass.",
+    category: "Guides",
+    tags: ["Room Dividers", "Folding Screens", "Furniture Disposal", "Apartments", "Dubai"],
+    coverImage: "/images/blog/old-tv-stand-disposal-dubai-hero.webp",
+    coverImageAlt:
+      "Two workers in green polo shirts preparing to lift a long timber media unit in a bright apartment overlooking city towers, with two drawers removed and set on the floor beside them",
+    publishedAt: "2026-12-31",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Folding screens tip easily. Fold them and tie the panels together before carrying.",
+      "Shelving dividers are emptied completely and unstrapped from the wall before they move.",
+      "Ceiling-track dividers and fixed panels may belong to the landlord; ask before removing them.",
+      "Solid timber and good rattan screens resell; broken panels go by material.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of old room dividers and folding screens in Dubai",
+        content: [
+          "To dispose of old room dividers and folding screens in Dubai, fold screens flat and tie the panels together before lifting, empty and unstrap shelving dividers from the wall, and take down any ceiling tracks with the holes filled afterwards. Pass on screens and dividers that are sound, and send broken ones out by material: timber, rattan, fabric, metal or glass.",
+          "Room dividers are common in Dubai studios, open-plan apartments and shared flats, where they carve out a bedroom corner, a home office or some privacy. They come out when someone moves, changes the layout or no longer needs the separation. Light as some look, they are awkward: tall, top-heavy and prone to swinging open or tipping over while being carried.",
+        ],
+        callout: {
+          title: "Tie it before you lift it",
+          text: "A folding screen's hinged panels swing open as soon as it is lifted. Fold it flat and tie or tape the panels together at the top and bottom first.",
+        },
+      },
+      {
+        heading: "Know which type you have",
+        content: ["The type decides how it comes apart and who owns it."],
+        listItems: [
+          "Folding screens: hinged panels of timber, rattan, fabric or metal. Freestanding and usually yours.",
+          "Shelving dividers: open cube or bookcase units used as a wall. Freestanding but often strapped to a wall.",
+          "Ceiling-track dividers: curtains or panels hanging from a track screwed to the ceiling.",
+          "Sliding panel systems: tall panels on floor and ceiling tracks, sometimes installed by a landlord.",
+          "Acoustic panels and office screens: covered in our [office partitions guide](/blog/how-to-dispose-of-old-office-partitions-in-dubai).",
+        ],
+      },
+      {
+        heading: "Take it down safely",
+        content: [
+          "Fold folding screens flat and tie them, then carry them upright by the frame with two people for tall ones. Empty shelving dividers completely, remove any anti-tip straps from the wall, and take off shelves and doors before moving them; our guide to [old bookshelves](/blog/how-to-dispose-of-old-bookshelves-in-dubai) covers tall shelving. Take down ceiling-track curtains or panels from a stable ladder, then unscrew the track.",
+          "In a rental, check whether ceiling tracks or sliding panels were installed by the landlord before removing them; our guide to [what to remove before a rental handover](/blog/what-to-remove-before-rental-handover-dubai) explains fixtures and belongings. Fill screw holes and touch up the paint.",
+        ],
+        image: {
+          src: "/images/blog/chest-of-drawers-material-sorting-dubai.webp",
+          alt: "Worker in a high-visibility vest stacking timber drawer boxes on a pallet beside racks of board panels and trays of handles, screws, dowels and metal drawer runners in a warehouse",
+        },
+      },
+      {
+        heading: "Reuse or route the materials",
+        content: [
+          "Solid timber screens, good rattan screens and sturdy shelving units are easy to sell or give away, especially to people in studios and shared flats. Clean them and photograph them open. Our [rattan and wicker guide](/blog/how-to-dispose-of-old-rattan-and-wicker-furniture-dubai) covers rattan screens that are past their best.",
+          "Broken timber goes with wood waste, metal frames with scrap metal, torn fabric panels with general waste, and glass or acrylic panels wrapped and labelled. If you are clearing a studio in one go, our guide to [clearing a studio apartment in one trip](/blog/how-to-clear-a-studio-apartment-in-one-trip-dubai) covers it.",
+        ],
+      },
+      {
+        heading: "Book the collection",
+        content: [
+          "In apartments in areas such as [Dubai Marina](/areas/dubai-marina) and [Meydan](/areas/meydan), dividers usually leave with other furniture on the same service-lift booking. Our [furniture collection team](/services/furniture-removal-dubai) can take screens, shelving dividers and tracks in one visit, and our [household junk collection team](/services/junk-removal-dubai) can take them with the rest of a clear-out. [Send us a photo of the divider](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["furniture-removal-dubai", "junk-removal-dubai"],
+    relatedAreas: ["dubai-marina", "meydan"],
+  },
+  {
     slug: "how-to-dispose-of-old-meeting-room-av-equipment-dubai",
     title: "How to Dispose of Old Meeting Room AV and Video Conferencing Equipment in Dubai",
     seoTitle: "Old Meeting Room AV Equipment in Dubai: How to Dispose of It",
@@ -17641,7 +17856,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Start with the lease, not the furniture",
         content: [
           "Read the reinstatement or make-good clause before anything is priced. It decides whether you are handing the space back as-is, stripped to shell and core, or restored to the condition recorded in the original handover photographs. Each of those is a completely different scope of work, and only the last two involve removing partitions, cabling, signage and fitted joinery as well as loose furniture.",
-          "In free zones and managed towers there is a second layer: the building’s own fit-out and de-fit rules. Landlord and facilities teams in developments across [DIFC](/areas/difc) and [Business Bay](/areas/business-bay) typically require the removal contractor’s trade licence and insurance on file, an approved work permit, protection of lift interiors and common corridors, and a defined out-of-hours window. Approvals take days, not hours — start them the week you sign the new lease.",
+          "In free zones and managed towers there is a second layer: the building’s own fit-out and de-fit rules. Landlord and facilities teams in developments across [DIFC](/areas/difc) and [Business Bay](/areas/business-bay) typically require the removal contractor’s trade licence and insurance on file, an approved work permit, protection of lift interiors and common corridors, and a defined out-of-hours window. Approvals take days, not hours — start them the week you sign the new lease. Leaving a serviced office or co-working space is simpler but has its own rules; our guide to [what to clear out when leaving a serviced office](/blog/what-to-clear-out-when-leaving-a-serviced-office-dubai) covers it.",
           "Then set the sequence. Furniture that is leaving with you moves first, resale and donation collections happen next, and general clearance comes last so the crew is not working around items someone else is coming to collect.",
         ],
       },
@@ -21359,7 +21574,7 @@ export const BLOG_POSTS: BlogPost[] = [
         content: [
           "Most one-item prices assume a two-person carry of something a crew can lift between them. A loaded stack, a full plate set or a long rack breaks that assumption, and the honest version of the quote reflects the extra people and the extra time rather than being corrected on the doorstep.",
           "Give the count and weight of the plates, the make and rough size of any powered machine, the floor level, the lift situation and the carrying distance to the vehicle. The variables that move a price are explained in the [price factors guide](/blog/what-factors-affect-junk-removal-prices-in-dubai), and per-item planning bands are covered in the [item-by-item pricing guide](/blog/item-by-item-junk-removal-pricing-dubai).",
-          "Bundling helps here more than in most categories. If the gym is leaving alongside other furniture, one combined collection is generally more efficient than a separate heavy-item trip, because the larger crew that heavy equipment requires is already on site. Other stored sports gear like golf sets, carts and travel bags often clear out in the same trip, as outlined in our [golf clubs and bags disposal guide](/blog/how-to-dispose-of-old-golf-clubs-and-bags-in-dubai). For a commercial gym or studio leaving a leased unit, our [gym and fitness studio clear-out guide](/blog/how-to-clear-out-a-gym-or-fitness-studio-dubai) covers leased machines, flooring and the handover.",
+          "Bundling helps here more than in most categories. If the gym is leaving alongside other furniture, one combined collection is generally more efficient than a separate heavy-item trip, because the larger crew that heavy equipment requires is already on site. Other stored sports gear like golf sets, carts and travel bags often clear out in the same trip, as outlined in our [golf clubs and bags disposal guide](/blog/how-to-dispose-of-old-golf-clubs-and-bags-in-dubai). For a commercial gym or studio leaving a leased unit, our [gym and fitness studio clear-out guide](/blog/how-to-clear-out-a-gym-or-fitness-studio-dubai) covers leased machines, flooring and the handover. A punch bag or boxing stand has its own steps for emptying the base and taking it down; our [punch bag disposal guide](/blog/how-to-dispose-of-an-old-punch-bag-dubai) covers them.",
         ],
       },
       {
@@ -25353,7 +25568,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Separate reusable systems from damaged materials",
         content: [
-          "Keep complete panels, rails and connector sets together and label their layout. If reuse is not feasible, separate visible aluminium or steel framing from fabric-covered composite panels and glazing where the receiving route accepts it. Acoustic panels may combine fabric, foam and bonded board; do not promise they are wholly recyclable.",
+          "Keep complete panels, rails and connector sets together and label their layout. If reuse is not feasible, separate visible aluminium or steel framing from fabric-covered composite panels and glazing where the receiving route accepts it. Acoustic panels may combine fabric, foam and bonded board; do not promise they are wholly recyclable. Folding screens and shelving dividers at home are covered in our guide to [old room dividers and folding screens](/blog/how-to-dispose-of-old-room-dividers-and-folding-screens-dubai).",
           "The [furniture material-routing guide](/blog/where-to-dispose-and-donate-old-furniture-dubai) explains why condition and construction determine the next route. A recipient should approve dimensions and completeness before an office dismantles a usable system for collection.",
         ],
       },

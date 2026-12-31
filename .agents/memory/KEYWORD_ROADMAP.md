@@ -1,6 +1,6 @@
 # Keyword Roadmap Status
 
-Last synchronized: **2026-12-30**
+Last synchronized: **2026-12-31**
 
 The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `keywords.md`; publication ownership is logged in `ARTICLE_REGISTRY.md`.
 
@@ -167,15 +167,18 @@ The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `
 |      150 |  51 | 30/12/2026   | `how to dispose of old meeting room av equipment in dubai`          | `/blog/how-to-dispose-of-old-meeting-room-av-equipment-dubai`               | `/services/office-cleanout-dubai`       | Leased and managed AV, wiping room devices, taking screens down, resale, mounts        | Written |
 |      151 |  51 | 30/12/2026   | `how to remove an old villa water tank in dubai`                    | `/blog/how-to-remove-an-old-villa-water-tank-dubai`                         | `/services/villa-clearance-dubai`       | Ownership, plumber isolation and draining, supply continuity, lowering, collection     | Written |
 |      152 |  51 | 30/12/2026   | `how to dispose of old baby gates and child safety fittings in dubai` | `/blog/how-to-dispose-of-old-baby-gates-and-child-safety-fittings-dubai`  | `/services/junk-removal-dubai`          | Reuse check, gate types, clean removal and holes, landlord fittings, routes            | Written |
+|      153 |  52 | 31/12/2026   | `what to clear out when leaving a serviced office in dubai`         | `/blog/what-to-clear-out-when-leaving-a-serviced-office-dubai`              | `/services/office-cleanout-dubai`       | Operator vs company items, records and devices, lockers, keys, check-out               | Written |
+|      154 |  52 | 31/12/2026   | `how to dispose of an old punch bag in dubai`                       | `/blog/how-to-dispose-of-an-old-punch-bag-dubai`                            | `/services/bulky-item-removal-dubai`    | Taking hanging bags down, emptying bases, wall and ceiling fixings, reuse              | Written |
+|      155 |  52 | 31/12/2026   | `how to dispose of old room dividers and folding screens in dubai`  | `/blog/how-to-dispose-of-old-room-dividers-and-folding-screens-dubai`       | `/services/furniture-removal-dubai`     | Divider types, folding and tying, shelving and ceiling tracks, rentals, materials      | Written |
 
 ## Progress
 
 - Roadmap total: **30 articles**
 - Roadmap published: **30 (100%)**
 - Roadmap remaining: **0 (0%)**
-- Supplemental approved articles published: **219**
-- Total published articles: **306**
-- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions rows 94–96 added 2026-12-08 as Day 32 extensions rows 97–99 added 2026-12-09 as Day 33 extensions rows 100–102 added 2026-12-10 as Day 34 extensions rows 103–105 added 2026-12-11 as Day 35 extensions rows 106–108 added 2026-12-12 as Day 36 extensions rows 109–111 added 2026-12-14 as Day 37 extensions rows 112–114 added 2026-12-15 as Day 38 extensions rows 115–117 added 2026-12-16 as Day 39 extensions, rows 118–120 added 2026-12-17 as Day 40 extensions, rows 121–123 added 2026-12-18 as Day 41 extensions and rows 124–125 added 2026-12-19 as Day 42 extensions, each after the §16 overlap check rows 126–128 added 2026-12-21 as Day 43 extensions rows 129–131 added 2026-12-22 as Day 44 extensions rows 132–134 added 2026-12-23 as Day 45 extensions rows 135–137 added 2026-12-24 as Day 46 extensions rows 138–140 added 2026-12-25 as Day 47 extensions rows 141–143 added 2026-12-26 as Day 48 extensions rows 144–146 added 2026-12-28 as Day 49 extensions rows 147–149 added 2026-12-29 as Day 50 extensions rows 150–152 added 2026-12-30 as Day 51 extensions)
+- Supplemental approved articles published: **222**
+- Total published articles: **309**
+- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions rows 94–96 added 2026-12-08 as Day 32 extensions rows 97–99 added 2026-12-09 as Day 33 extensions rows 100–102 added 2026-12-10 as Day 34 extensions rows 103–105 added 2026-12-11 as Day 35 extensions rows 106–108 added 2026-12-12 as Day 36 extensions rows 109–111 added 2026-12-14 as Day 37 extensions rows 112–114 added 2026-12-15 as Day 38 extensions rows 115–117 added 2026-12-16 as Day 39 extensions, rows 118–120 added 2026-12-17 as Day 40 extensions, rows 121–123 added 2026-12-18 as Day 41 extensions and rows 124–125 added 2026-12-19 as Day 42 extensions, each after the §16 overlap check rows 126–128 added 2026-12-21 as Day 43 extensions rows 129–131 added 2026-12-22 as Day 44 extensions rows 132–134 added 2026-12-23 as Day 45 extensions rows 135–137 added 2026-12-24 as Day 46 extensions rows 138–140 added 2026-12-25 as Day 47 extensions rows 141–143 added 2026-12-26 as Day 48 extensions rows 144–146 added 2026-12-28 as Day 49 extensions rows 147–149 added 2026-12-29 as Day 50 extensions rows 150–152 added 2026-12-30 as Day 51 extensions rows 153–155 added 2026-12-31 as Day 52 extensions)
 - Phase 3: **100% (6/6)**
 - Phase 4: **100% (9/9)**
 - Phase 5: **100% (8/8)**

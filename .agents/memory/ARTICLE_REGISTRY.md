@@ -1144,3 +1144,17 @@ Canonical implementation: `data/blog.ts`
 - The baby gates guide owns child-proofing equipment: pressure, screw-fitted and retractable gates, playpens, locks, guards, straps and restrictors, the reuse check, clean removal and making good, and landlord fittings. `/blog/how-to-dispose-of-baby-and-childrens-items-in-dubai` retains cots, car seats, strollers and toys.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the projector, baby items and villa roof guides.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-30.md`.
+
+## Cannibalization notes for 2026-12-31 batch (Day 52)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 307 | `what to clear out when leaving a serviced office in dubai` | Informational | `/blog/what-to-clear-out-when-leaving-a-serviced-office-dubai` | 2026-12-31 | Published |
+| 308 | `how to dispose of an old punch bag in dubai` | Informational | `/blog/how-to-dispose-of-an-old-punch-bag-dubai` | 2026-12-31 | Published |
+| 309 | `how to dispose of old room dividers and folding screens in dubai` | Informational | `/blog/how-to-dispose-of-old-room-dividers-and-folding-screens-dubai` | 2026-12-31 | Published |
+
+- The serviced office guide owns leaving serviced offices and co-working spaces: the agreement and check-out, operator-owned versus company items, records and devices, lockers and storage, keys, cards and mail, and collections under operator rules. `/blog/what-to-do-with-old-office-furniture-during-relocation` retains leased-office relocations; `/blog/how-to-clear-out-an-office-when-a-company-closes-dubai` retains closures.
+- The punch bag guide owns boxing equipment: hanging, freestanding, speed and water bags, taking them down safely, emptying bases, ceiling and wall fixings, reuse. `/blog/how-to-dispose-of-home-gym-equipment-dubai` retains home gym machines and weights.
+- The room dividers guide owns household dividers: folding screens, shelving dividers, ceiling tracks and sliding panels, tying and carrying, rental fixtures, reuse and materials. `/blog/how-to-dispose-of-old-office-partitions-in-dubai` retains office partitions; `/blog/how-to-dispose-of-old-bookshelves-in-dubai` retains bookshelves.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the office relocation, office partitions and home gym guides.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-31.md`.

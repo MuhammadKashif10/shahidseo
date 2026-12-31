@@ -276,6 +276,9 @@ _Objective: Support the homepage and every service page with long-tail informati
 | 179 | `how-to-dispose-of-old-meeting-room-av-equipment-dubai`               | `how to dispose of old meeting room av equipment in dubai`          | `/services/office-cleanout-dubai`       | 30/12/2026 |
 | 180 | `how-to-remove-an-old-villa-water-tank-dubai`                         | `how to remove an old villa water tank in dubai`                    | `/services/villa-clearance-dubai`       | 30/12/2026 |
 | 181 | `how-to-dispose-of-old-baby-gates-and-child-safety-fittings-dubai`    | `how to dispose of old baby gates and child safety fittings in dubai` | `/services/junk-removal-dubai`        | 30/12/2026 |
+| 182 | `what-to-clear-out-when-leaving-a-serviced-office-dubai`              | `what to clear out when leaving a serviced office in dubai`         | `/services/office-cleanout-dubai`       | 31/12/2026 |
+| 183 | `how-to-dispose-of-an-old-punch-bag-dubai`                            | `how to dispose of an old punch bag in dubai`                       | `/services/bulky-item-removal-dubai`    | 31/12/2026 |
+| 184 | `how-to-dispose-of-old-room-dividers-and-folding-screens-dubai`       | `how to dispose of old room dividers and folding screens in dubai`  | `/services/furniture-removal-dubai`     | 31/12/2026 |
 
 ---
 
@@ -291,12 +294,13 @@ _Objective: Support the homepage and every service page with long-tail informati
 
 ---
 
-## 4. Publication Progress (Updated 2026-12-30)
+## 4. Publication Progress (Updated 2026-12-31)
 
 - Published roadmap articles: **30 / 30 (complete)**
-- Published supplemental approved articles: **219**
-- Total published blog articles: **306**
-- Phase 7 service-support queue: **90 / 90 written**, plus 2 Day 31, 3 Day 32, 3 Day 33, 3 Day 34, 3 Day 35, 3 Day 36, 3 Day 37, 3 Day 38, 3 Day 39, 3 Day 40, 3 Day 41, 2 Day 42, 3 Day 43, 3 Day 44, 3 Day 45, 3 Day 46, 3 Day 47, 3 Day 48, 3 Day 49, 3 Day 50 and 3 Day 51 extensions
+- Published supplemental approved articles: **222**
+- Total published blog articles: **309**
+- Phase 7 service-support queue: **90 / 90 written**, plus 2 Day 31, 3 Day 32, 3 Day 33, 3 Day 34, 3 Day 35, 3 Day 36, 3 Day 37, 3 Day 38, 3 Day 39, 3 Day 40, 3 Day 41, 2 Day 42, 3 Day 43, 3 Day 44, 3 Day 45, 3 Day 46, 3 Day 47, 3 Day 48, 3 Day 49, 3 Day 50, 3 Day 51 and 3 Day 52 extensions
+- Published on 2026-12-31: **3**
 - Published on 2026-12-30: **3**
 - Published on 2026-12-29: **3**
 - Published on 2026-12-28: **3**
