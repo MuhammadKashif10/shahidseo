@@ -98,6 +98,10 @@ export const BLOG_CLUSTERS: BlogCluster[] = [
       },
       { slug: "how-to-dispose-of-an-old-chest-freezer-dubai", angle: "Chest freezers" },
       { slug: "how-to-dispose-of-an-old-window-ac-unit-dubai", angle: "Window AC units" },
+      {
+        slug: "how-to-dispose-of-an-old-portable-air-conditioner-dubai",
+        angle: "Portable AC units",
+      },
     ],
     consolidationCandidates: [
       ["how-to-dispose-of-an-old-fridge-in-dubai", "fridge-removal-dubai-preparation-guide"],

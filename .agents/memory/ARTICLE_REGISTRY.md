@@ -1158,3 +1158,17 @@ Canonical implementation: `data/blog.ts`
 - The room dividers guide owns household dividers: folding screens, shelving dividers, ceiling tracks and sliding panels, tying and carrying, rental fixtures, reuse and materials. `/blog/how-to-dispose-of-old-office-partitions-in-dubai` retains office partitions; `/blog/how-to-dispose-of-old-bookshelves-in-dubai` retains bookshelves.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the office relocation, office partitions and home gym guides.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2026-12-31.md`.
+
+## Cannibalization notes for 2027-01-01 batch (Day 53)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 310 | `what to do with unwanted gifts and replaced items in dubai` | Informational | `/blog/what-to-do-with-unwanted-gifts-and-replaced-items-dubai` | 2027-01-01 | Published |
+| 311 | `how to clear out the cupboard under the stairs in dubai` | Informational | `/blog/how-to-clear-out-the-cupboard-under-the-stairs-dubai` | 2027-01-01 | Published |
+| 312 | `how to dispose of an old portable air conditioner in dubai` | Informational | `/blog/how-to-dispose-of-an-old-portable-air-conditioner-dubai` | 2027-01-01 | Published |
+
+- The unwanted gifts guide owns the post-holiday clear-out: returns and exchanges, regifting, donating new items, selling, the items gifts replaced, and packaging. Item guides keep their own items; `/blog/how-to-dispose-of-an-old-artificial-christmas-tree-and-decorations-dubai` retains decorations.
+- The under-stairs guide owns under-stairs cupboards in villas, townhouses and duplexes: keeping boards, meters and pumps clear, emptying, damp and pests, specialist items, and storage set-up. `/blog/how-to-declutter-your-home-room-by-room-dubai` retains whole-home decluttering.
+- The portable AC guide owns freestanding hose-exhaust units: sealed and sometimes flammable refrigerant, draining, reuse with hose and window kit, and refrigerant-recovery recycling. Added to the fridge/AC cluster. `/blog/how-to-dispose-of-an-old-window-ac-unit-dubai`, `/blog/what-to-do-with-split-ac-units-when-moving-out-dubai` and `/blog/how-to-dispose-of-an-old-standing-fan-and-air-cooler-in-dubai` retain their types.
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the window AC, luggage and moving boxes guides.
+- Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2027-01-01.md`.

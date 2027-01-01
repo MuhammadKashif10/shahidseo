@@ -164,6 +164,9 @@ Ninety informational keywords planned in the `KEYWORD_ROADMAP.md` 30-day queue (
 | `what to clear out when leaving a serviced office in dubai`         | Informational | `/blog/what-to-clear-out-when-leaving-a-serviced-office-dubai`              | Blog Guide | `/services/office-cleanout-dubai`       | 31/12/2026 (Day 52) | Written |
 | `how to dispose of an old punch bag in dubai`                       | Informational | `/blog/how-to-dispose-of-an-old-punch-bag-dubai`                            | Blog Guide | `/services/bulky-item-removal-dubai`    | 31/12/2026 (Day 52) | Written |
 | `how to dispose of old room dividers and folding screens in dubai`  | Informational | `/blog/how-to-dispose-of-old-room-dividers-and-folding-screens-dubai`       | Blog Guide | `/services/furniture-removal-dubai`     | 31/12/2026 (Day 52) | Written |
+| `what to do with unwanted gifts and replaced items in dubai`        | Informational | `/blog/what-to-do-with-unwanted-gifts-and-replaced-items-dubai`             | Blog Guide | `/services/junk-removal-dubai`          | 01/01/2027 (Day 53) | Written |
+| `how to clear out the cupboard under the stairs in dubai`           | Informational | `/blog/how-to-clear-out-the-cupboard-under-the-stairs-dubai`                | Blog Guide | `/services/junk-removal-dubai`          | 01/01/2027 (Day 53) | Written |
+| `how to dispose of an old portable air conditioner in dubai`        | Informational | `/blog/how-to-dispose-of-an-old-portable-air-conditioner-dubai`             | Blog Guide | `/services/appliance-removal-dubai`     | 01/01/2027 (Day 53) | Written |
 
 Overlap rule: run the `content-rules.md` §16 check before each day's batch. If a planned keyword conflicts with an existing page, change the angle or URL here and in the `KEYWORD_ROADMAP.md` queue before writing.
 

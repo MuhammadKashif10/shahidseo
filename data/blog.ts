@@ -50,6 +50,215 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "what-to-do-with-unwanted-gifts-and-replaced-items-dubai",
+    title: "What to Do With Unwanted Gifts and Replaced Items After the Holidays in Dubai",
+    seoTitle: "Unwanted Gifts and Replaced Items in Dubai: What to Do",
+    metaDescription:
+      "What to do with unwanted gifts and replaced items in Dubai: return or exchange in time, regift or donate, and clear out what the new gifts replaced.",
+    excerpt:
+      "Return or exchange within the store's policy, regift or donate what you will not use, and deal with the old phone, toys and appliances the new gifts replaced.",
+    category: "Guides",
+    tags: ["Unwanted Gifts", "Decluttering", "Donation", "New Year", "Dubai"],
+    coverImage: "/images/blog/donate-old-appliances-dubai-hero.webp",
+    coverImageAlt:
+      "Man in a white shirt resting his hand on a microwave while a worker in a green cap and polo shirt takes notes on a clipboard, beside a stand mixer, a vacuum cleaner and a washing machine in a bright apartment",
+    publishedAt: "2027-01-01",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Check return and exchange deadlines now; most store policies need the receipt or gift receipt and the original packaging.",
+      "New, unused gifts are welcome at many charities and are easy to regift or sell.",
+      "The bigger job is often what the gifts replaced: the old phone, toys, small appliances and clothes.",
+      "Flatten and recycle the packaging as it comes in, rather than letting boxes pile up.",
+    ],
+    sections: [
+      {
+        heading: "What to do with unwanted gifts and replaced items in Dubai",
+        content: [
+          "After the holidays in Dubai, deal with unwanted gifts first: return or exchange them within the store's policy, then regift, donate or sell what is left while it is new. Next, clear the things the new gifts replaced, such as old phones, toys, small appliances and clothes, using the right route for each. Recycle the packaging as you go so the boxes do not take over a room.",
+          "The weeks after the festive season and New Year are when a lot of homes quietly gain and lose things. A new air fryer arrives and the old one goes in a cupboard; a new phone replaces one that still works; children receive toys that push older ones out of the toy box. Dealing with it in early January, in the cooler weather, stops it becoming next year's clutter.",
+        ],
+        callout: {
+          title: "Returns have deadlines",
+          text: "Store return and exchange windows are often short, and many require the receipt or a gift receipt, unused condition and original packaging. Check the policy for each item before the packaging goes out.",
+        },
+      },
+      {
+        heading: "Unwanted gifts: return, regift, donate or sell",
+        content: ["Work through each gift in this order."],
+        listItems: [
+          "Return or exchange: if you have a gift receipt and the store allows it, this is usually the best value.",
+          "Regift: keep it sealed and in its box, and note who gave it to you so it does not go back to the same circle.",
+          "Donate: new, unused items such as toiletries, toys, kitchenware and clothing are welcome at many charities; ask first.",
+          "Sell: electronics, appliances and branded items in their boxes sell quickly in community marketplaces.",
+        ],
+      },
+      {
+        heading: "Deal with what the gifts replaced",
+        content: [
+          "Old phones, tablets and laptops should be backed up, signed out and wiped before they are passed on or recycled; our [computer and laptop disposal guide](/blog/how-to-dispose-of-old-computers-and-laptops-in-dubai) covers the steps. Old small appliances follow our guide to [air fryers and kitchen appliances](/blog/how-to-dispose-of-an-old-air-fryer-and-kitchen-appliances-in-dubai), and larger ones can often go back through [retailer trade-in options](/blog/appliance-trade-in-options-dubai).",
+          "Outgrown or replaced toys, games and children's equipment are covered in our guide to [baby and children's items](/blog/how-to-dispose-of-baby-and-childrens-items-in-dubai). Clothes and shoes pushed out by new ones follow the [clothes and textiles guide](/blog/how-to-dispose-of-old-clothes-and-textiles-dubai).",
+        ],
+        image: {
+          src: "/images/blog/source-separated-recyclables-dubai-apartment.webp",
+          alt: "A man sorting flattened cardboard and a woman placing a plastic bottle into separate bins for cans, bottles, electronics and textiles in a tower corridor with city views behind them",
+        },
+      },
+      {
+        heading: "Packaging and decorations",
+        content: [
+          "Gift boxes, tissue and plastic packaging arrive in bulk. Keep a few sturdy boxes for storage or returns, flatten the rest for recycling, and put film and polystyrene in their own bags; our guide to [moving boxes and packing waste](/blog/what-to-do-with-moving-boxes-and-packing-waste-dubai) explains what goes where. Decorations and trees are covered in our guide to [artificial Christmas trees and decorations](/blog/how-to-dispose-of-an-old-artificial-christmas-tree-and-decorations-dubai).",
+        ],
+      },
+      {
+        heading: "Clear the rest in one collection",
+        content: [
+          "In homes in areas such as [Jumeirah Village Circle](/areas/jumeirah-village-circle) and [The Springs](/areas/the-springs), the January clear-out often adds up to a small load of replaced furniture, appliances and boxes. Our [household junk collection team](/services/junk-removal-dubai) can take it all in one visit, with usable items set aside for donation, and our [rubbish removal service](/services/rubbish-removal-dubai) can take bagged packaging on its own. [Send us a photo of what needs to go](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "rubbish-removal-dubai"],
+    relatedAreas: ["jumeirah-village-circle", "the-springs"],
+  },
+  {
+    slug: "how-to-clear-out-the-cupboard-under-the-stairs-dubai",
+    title: "How to Clear Out the Cupboard Under the Stairs in Dubai",
+    seoTitle: "Clearing Out the Cupboard Under the Stairs in a Dubai Home",
+    metaDescription:
+      "How to clear out the cupboard under the stairs in a Dubai villa or townhouse: keep meters and boards clear, separate paint and batteries, and reorganise it.",
+    excerpt:
+      "Keep the electrical board, meters and any pump clear, separate paint, batteries and chemicals, pass on what still works, and set the cupboard up so it stays clear.",
+    category: "Guides",
+    tags: ["Under-Stairs Storage", "Villa", "Townhouse", "Decluttering", "Dubai"],
+    coverImage: "/images/blog/apartment-vertical-storage-organization-dubai.webp",
+    coverImageAlt:
+      "Organised utility cupboard with labelled clear boxes on wall shelves, a cordless vacuum, mops and brooms on hooks, folded towels, cleaning bottles, a washing machine and an ironing board on the wall",
+    publishedAt: "2027-01-01",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Many under-stairs cupboards house the electrical board, meters or a pump. Keep them clear and accessible.",
+      "Paint, chemicals, batteries and gas canisters come out first and go to their own routes.",
+      "Empty it completely once, then decide item by item; do not just push things further back.",
+      "Shelves, hooks and labelled boxes stop the cupboard filling up again.",
+    ],
+    sections: [
+      {
+        heading: "How to clear out the cupboard under the stairs in Dubai",
+        content: [
+          "To clear out the cupboard under the stairs in a Dubai villa, townhouse or duplex, empty it completely, taking care not to knock the electrical board, meters or pump if they are inside. Separate paint, chemicals and batteries for their own routes, pass on what still works, and send the rest out in one collection. Then set the space up with shelves, hooks and labelled boxes so it stays usable.",
+          "The cupboard under the stairs is the place things go when there is nowhere else: the vacuum cleaner and mops, suitcases, holiday decorations, spare paint, a toolbox, old shoes and the boxes from the last move. Because it is dark and awkward, it fills up from the front and nobody sees the back for years, until a move, a renovation or a search for one missing item forces the issue.",
+        ],
+        callout: {
+          title: "Keep the essentials reachable",
+          text: "If the distribution board, water or electricity meter, or a booster pump is in the cupboard, nothing should block it. Maintenance teams and emergency shut-offs need clear access at all times.",
+        },
+      },
+      {
+        heading: "Empty it completely first",
+        content: [
+          "Take everything out onto a clear floor or the driveway, working from the front. Use a torch to check the back corners, and look for signs of damp or pests, especially if the cupboard backs onto a bathroom or an outside wall. Wipe the floor and shelves before anything goes back.",
+          "Sort what comes out into four groups: keep, pass on, specialist items and junk. Be strict about the keep pile; if something has not been used since it went in, it probably does not need to go back.",
+        ],
+      },
+      {
+        heading: "Specialist items first",
+        content: [
+          "Paint tins, solvents and cleaning chemicals are kept upright and sealed, and follow our guide to [paint and hazardous liquids](/blog/how-to-safely-dispose-of-paint-and-hazardous-liquids-dubai). Loose batteries and chargers go to a battery collection point, as explained in our guide to [batteries and small electronics](/blog/how-to-dispose-of-batteries-and-small-electronics-dubai). Camping gas canisters and aerosols are pressurised and should never go in a general junk load.",
+          "Old vacuum cleaners and small appliances are covered in our [vacuum cleaner guide](/blog/how-to-dispose-of-an-old-vacuum-cleaner-in-dubai), suitcases in our guide to [old luggage](/blog/how-to-dispose-of-old-luggage-and-suitcases-in-dubai), and festive decorations in our [Christmas tree and decorations guide](/blog/how-to-dispose-of-an-old-artificial-christmas-tree-and-decorations-dubai).",
+        ],
+        image: {
+          src: "/images/blog/move-out-junk-sorting-dubai.webp",
+          alt: "Labelled boxes for master bedroom, living room, kitchen and electronics stacked in a villa room, beside a dismantled bed frame with bagged fixings, crates marked plastic recycling, two monitors, a printer and a box of cables",
+        },
+      },
+      {
+        heading: "Set it up so it stays clear",
+        content: [
+          "Put back only what you use, with the most-used items at the front. Slim shelves on the tall side, hooks for the vacuum and mops, and clear labelled boxes on the low side make the awkward shape usable. Keep a clear path to any board, meter or pump, and do not store anything flammable beside electrical equipment.",
+          "If the rest of the house needs the same treatment, our [room-by-room decluttering guide](/blog/how-to-declutter-your-home-room-by-room-dubai) covers it.",
+        ],
+      },
+      {
+        heading: "Book the collection",
+        content: [
+          "In villa and townhouse communities such as [Remraam](/areas/remraam) and [Damac Hills](/areas/damac-hills), under-stairs junk usually leaves with items from the garage and storeroom. Our [household junk collection team](/services/junk-removal-dubai) can take broken appliances, boxes and old belongings in one visit, and our [house clearance service](/services/house-clearance-dubai) can clear several storage spaces together. [Send us a photo of what came out](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "house-clearance-dubai"],
+    relatedAreas: ["remraam", "damac-hills"],
+  },
+  {
+    slug: "how-to-dispose-of-an-old-portable-air-conditioner-dubai",
+    title: "How to Dispose of an Old Portable Air Conditioner in Dubai",
+    seoTitle: "Old Portable Air Conditioner in Dubai? How to Dispose of It",
+    metaDescription:
+      "How to dispose of an old portable air conditioner in Dubai: drain it, keep it upright, never puncture the sealed circuit, and recycle it where gas is recovered.",
+    excerpt:
+      "Drain the condensate, keep it upright, never puncture the sealed refrigerant circuit, pass on working units with their hose and window kit, and recycle the rest.",
+    category: "Guides",
+    tags: ["Portable AC", "Air Conditioner", "Appliance Disposal", "Refrigerant", "Dubai"],
+    coverImage: "/images/blog/separated-appliance-recycling-load-dubai.webp",
+    coverImageAlt:
+      "Worker steadying a strapped fridge upright on a hand truck at a building loading bay while colleagues move a washing machine and crates of screens and small appliances towards a truck",
+    publishedAt: "2027-01-01",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "A portable AC contains a sealed refrigerant circuit. Some newer units use a flammable refrigerant, so never cut, puncture or crush it.",
+      "Drain the condensate tank and tray before moving it, and keep the unit upright.",
+      "A working unit is easy to pass on if it has its exhaust hose, window kit and remote.",
+      "Broken units go to an appliance recycler where the refrigerant is recovered, not to the bin room.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of an old portable air conditioner in Dubai",
+        content: [
+          "To dispose of an old portable air conditioner in Dubai, unplug it, drain the condensate water, and pack the exhaust hose, window kit and remote with it. Keep it upright and never cut or puncture the sealed refrigerant circuit. Sell or give away a working unit; send a broken one to an appliance recycler where the refrigerant can be recovered, rather than leaving it in a bin room.",
+          "Portable air conditioners are a common stopgap in Dubai: for a room the central AC does not reach, a home office, a garage workshop or a rental with a weak system. They tend to be replaced when they get noisy, stop cooling or become redundant after an AC upgrade, and then they sit in a storeroom with the hose coiled on top.",
+        ],
+        callout: {
+          title: "Treat the gas circuit with care",
+          text: "Portable ACs hold refrigerant in a sealed system, and some newer models use a refrigerant that is flammable. Do not drill, cut, crush or try to empty it. Keep the unit away from heat and sparks while it waits for collection.",
+        },
+      },
+      {
+        heading: "Drain it and pack it",
+        content: [
+          "Switch the unit off, unplug it and let it sit for a while. Then drain the internal tank or tray through the drain plug into a shallow container, tilting the unit only slightly; many units hold more water than expected. Dry the outside, coil the power cable and tape it to the body.",
+          "Detach the exhaust hose and window kit and keep them with the unit; without them a portable AC is hard to pass on. Take the batteries out of the remote.",
+        ],
+      },
+      {
+        heading: "Can someone else use it?",
+        content: [
+          "A unit that cools properly, runs without unusual noise and comes with its hose, window kit and remote can be sold or given away; demand rises before summer. Keep it upright when moving it, and tell the buyer to leave it standing for a while before switching it on, as most manufacturers advise.",
+          "If you are buying a replacement, ask whether the retailer will take the old unit; our guide to [appliance trade-in options](/blog/appliance-trade-in-options-dubai) explains what to ask.",
+        ],
+        image: {
+          src: "/images/blog/ceiling-fan-material-sorting-dubai.webp",
+          alt: "Worker in gloves examining a fan motor with coloured wires at a workbench, with dark timber fan blades, a metal canopy, a mounting bracket, a receiver box, a remote control and a tray of fixings laid out, and bins of metal parts behind",
+        },
+      },
+      {
+        heading: "Where a broken unit goes",
+        content: [
+          "A broken portable AC is a refrigerant appliance, so it goes to an appliance recycler that can recover the gas before the metals and plastics are separated. Our [guide to fridge and AC disposal](/blog/how-to-safely-dispose-of-refrigerators-ac-units-dubai) explains why these appliances are handled differently.",
+          "Other cooling equipment follows related routes: see our guides to [window AC units](/blog/how-to-dispose-of-an-old-window-ac-unit-dubai), [split AC units when moving out](/blog/what-to-do-with-split-ac-units-when-moving-out-dubai) and [standing fans and air coolers](/blog/how-to-dispose-of-an-old-standing-fan-and-air-cooler-in-dubai).",
+        ],
+      },
+      {
+        heading: "Book the collection",
+        content: [
+          "In apartments in areas such as [Business Bay](/areas/business-bay) and [International City](/areas/international-city), a portable AC usually leaves with other appliances on the same service-lift booking. Our [appliance collection team](/services/appliance-removal-dubai) can take drained units and route them to recycling, and our [household junk collection team](/services/junk-removal-dubai) can take them with the rest of a clear-out. [Send us a photo of the unit](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["appliance-removal-dubai", "junk-removal-dubai"],
+    relatedAreas: ["business-bay", "international-city"],
+  },
+  {
     slug: "what-to-clear-out-when-leaving-a-serviced-office-dubai",
     title: "What to Clear Out When Leaving a Serviced Office or Co-Working Space in Dubai",
     seoTitle: "Leaving a Serviced Office or Co-Working Space in Dubai",
@@ -4352,7 +4561,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Reuse, trade-in or recycling",
         content: [
-          "A working window unit can sometimes be sold or given away, but demand is limited because most buyers now want split units, and an old unit uses more electricity than a modern one. A short listing is worth a try if it cools well and is less than a few years old. Some retailers offer collection of the old appliance when you buy a new one; our guide to [appliance trade-in options](/blog/appliance-trade-in-options-dubai) explains what to ask.",
+          "A working window unit can sometimes be sold or given away, but demand is limited because most buyers now want split units, and an old unit uses more electricity than a modern one. A short listing is worth a try if it cools well and is less than a few years old. Some retailers offer collection of the old appliance when you buy a new one; our guide to [appliance trade-in options](/blog/appliance-trade-in-options-dubai) explains what to ask. Freestanding units with an exhaust hose are covered in our [portable air conditioner guide](/blog/how-to-dispose-of-an-old-portable-air-conditioner-dubai).",
           "A broken or very old unit should go to an appliance recycler, where the refrigerant is recovered and the copper, aluminium and steel are separated. Do not leave it beside the building's bins or on the street. For an overview of where different appliances go, see our guide on [where to recycle and dispose of appliances](/blog/where-to-recycle-and-dispose-appliances-in-dubai).",
         ],
       },
@@ -21637,7 +21846,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Reuse and return before you recycle",
         content: [
           "Ask your movers before the truck leaves. Many Dubai moving companies will take back their own cartons and wardrobe boxes, and some build it into the contract, but it usually has to be arranged rather than assumed. A collection two or three days after delivery is a common arrangement and removes the bulk of the problem in one visit.",
-          "Good cartons are genuinely wanted by other people. Someone in your building or community is moving within the next month, and intact double-walled boxes, wardrobe cartons and the paper padding are worth offering. Say plainly how many you have, whether they are flat or assembled, and when they need to be gone. If the packaging comes from a home business that is winding down, our guide to [clearing leftover stock from a home business](/blog/how-to-clear-out-leftover-stock-from-a-home-business-dubai) covers the stock and records too.",
+          "Good cartons are genuinely wanted by other people. Someone in your building or community is moving within the next month, and intact double-walled boxes, wardrobe cartons and the paper padding are worth offering. Say plainly how many you have, whether they are flat or assembled, and when they need to be gone. If the packaging comes from a home business that is winding down, our guide to [clearing leftover stock from a home business](/blog/how-to-clear-out-leftover-stock-from-a-home-business-dubai) covers the stock and records too. After the holidays, our guide to [unwanted gifts and replaced items](/blog/what-to-do-with-unwanted-gifts-and-replaced-items-dubai) covers the gifts and what they replaced.",
           "Keep a few for yourself. Five or six sturdy boxes are useful for seasonal storage, for the next move, and for holding the things you have not decided about yet. Keeping forty is not storage, it is postponement, and it turns into a clearance job of its own.",
           "If you are still mid-move and items are going out as well as coming in, the [pre-move decluttering guide](/blog/how-to-declutter-before-moving-in-dubai) covers deciding what actually travels with you. If you are moving into a newly handed-over unit, the [new-build handover leftovers guide](/blog/what-to-do-with-leftovers-at-a-new-build-handover-dubai) covers the developer's packaging, spare tiles and snag debris.",
         ],
@@ -26025,7 +26234,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Book a fast luggage and home clearance pickup",
         content: [
-          "Clearing out luggage is usually part of a wider decluttering project—such as discarding old clothing, broken furniture, or unwanted homeware before a lease renewal or international relocation.",
+          "Clearing out luggage is usually part of a wider decluttering project—such as discarding old clothing, broken furniture, or unwanted homeware before a lease renewal or international relocation. Suitcases often live under the stairs; our guide to [clearing out the cupboard under the stairs](/blog/how-to-clear-out-the-cupboard-under-the-stairs-dubai) covers that space.",
           "EcoHaul offers comprehensive [house clearance services](/services/house-clearance-dubai) and specialized [bulky item removal](/services/bulky-item-removal-dubai). Our uniformed teams handle building gate passes, loading bay bookings, and heavy lifting, ensuring that all reusable bags are directed to charity and damaged items are disposed of lawfully.",
           "[Reach out via WhatsApp or submit a quick quote request](/contact) with photos of your unwanted luggage and household items for an immediate, fixed-price confirmation.",
         ],
