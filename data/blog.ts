@@ -50,6 +50,253 @@ export const BLOG_CATEGORIES: BlogPost["category"][] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "what-to-do-with-an-exhibition-stand-after-a-trade-show-dubai",
+    title: "What to Do With an Exhibition Stand After a Trade Show in Dubai",
+    seoTitle: "What to Do With an Exhibition Stand After a Dubai Trade Show",
+    metaDescription:
+      "What to do with an exhibition stand after a trade show in Dubai: split hired from owned parts, plan around the breakdown window, and decide what to store.",
+    excerpt:
+      "Settle who owns each part before the show opens, plan around the organiser's breakdown window, and store only the pieces you will genuinely use again.",
+    category: "Commercial & Office",
+    tags: ["Exhibition Stand", "Trade Show", "Event Clearance", "Commercial Clearance", "Dubai"],
+    coverImage: "/images/blog/urgent-junk-collection-sorting-dubai.webp",
+    coverImageAlt:
+      "Worker with a tablet beside a truck at a covered loading area, next to strapped stacks of flattened cardboard, a rack of metal frames, bags of textiles on pallets and assorted furniture",
+    publishedAt: "2027-01-02",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Most stands mix hired, contractor-owned and company-owned parts. List which is which before the show opens, not during breakdown.",
+      "The organiser's exhibitor manual sets the breakdown window, vehicle passes and what happens to anything left behind.",
+      "Modular frames, lights and counters are worth storing. Custom joinery built for one floor plan rarely is.",
+      "Remove graphics with your branding before panels are passed on.",
+    ],
+    sections: [
+      {
+        heading: "What to do with an exhibition stand after a trade show in Dubai",
+        content: [
+          "After a trade show in Dubai, sort the stand by ownership first: hired items go back to their suppliers, the stand contractor takes what the contract says is theirs, and your company decides whether to store, reuse, pass on or dispose of the rest. Book the collection for the organiser's breakdown window, because anything still on the floor when it closes can be removed at the exhibitor's cost.",
+          "Companies spend months planning how a stand goes up and very little time on how it comes down. Then the show closes in the early evening, every exhibitor wants a loading bay at once, and a tired sales team is left standing beside a counter, six wall panels and a pallet of brochures that nobody has a plan for.",
+        ],
+        callout: {
+          title: "Decide before the doors open",
+          text: "Write one line next to every item on the stand: return, store, give away or dispose. Settling it on build day takes minutes. Settling it at breakdown, with trucks queuing, usually means good parts are thrown away.",
+        },
+      },
+      {
+        heading: "Work out who owns what",
+        content: [
+          "Start with the contractor's agreement. Some custom stands are sold to the exhibitor; many are built for hire, with the contractor taking the structure back. If disposal is included in the price, ask for that in writing, along with what it covers.",
+        ],
+        listItems: [
+          "Shell scheme walls, carpet and basic lighting normally belong to the organiser's contractor. Leave them in place.",
+          "Hired furniture, screens, fridges and coffee machines go back to the hire company, which will charge for anything missing.",
+          "Modular frames, pop-up walls, counters and roll-up banners you bought are yours to reuse.",
+          "Products, samples and demonstration units go back to the office or warehouse, on the same list they arrived with.",
+          "Printed literature and giveaways are yours too, and are the items most often abandoned.",
+        ],
+      },
+      {
+        heading: "Plan around the breakdown window",
+        content: [
+          "The exhibitor manual is the document that matters. It sets when breakdown may start, when the hall must be clear, which vehicles need passes, whether crew need badges and safety gear, and how waste is charged. Halls do not usually allow dismantling before the show officially closes, however quiet the last afternoon is.",
+          "Take the small, valuable things out first: laptops, tablets, badge scanners and samples disappear easily in an open hall. Have an electrician or the venue's approved contractor disconnect stand power before anyone touches lighting or screens. Panels come down after that, and flooring last.",
+        ],
+      },
+      {
+        heading: "Store it or let it go?",
+        content: [
+          "Storage looks cheaper than rebuilding until the stand sits untouched for two years. Keep it only if three things are true: there is a booked show to use it at, the parts can fit a different floor size, and the branding will still be current.",
+          "Aluminium frame systems, plug-in spotlights, lockable counters and fabric graphics frames pass that test well. Painted MDF walls, curved joinery and laminated flooring cut to one plan mostly fail it: they chip on every move and rarely suit the next space. If parts are going into your own store, label each bundle by wall and keep the fixings with it, or the next build will start with a guessing game.",
+        ],
+        image: {
+          src: "/images/blog/kitchen-cabinet-material-sorting-dubai.webp",
+          alt: "Worker stacking white panels on pallets beside bundled timber, crates of metal fittings and a wrapped stone slab on an A-frame trolley next to an open truck",
+        },
+      },
+      {
+        heading: "Pass on, recycle or dispose of the rest",
+        content: [
+          "Plain counters, shelving and furniture can suit a smaller business, a school or a community group, as long as someone has agreed to collect before breakdown day. Peel off or paint over logos first; our guide to [company uniforms and branded items](/blog/how-to-dispose-of-old-company-uniforms-and-branded-items-dubai) explains why branding should not travel with donated things.",
+          "For what is left, keep materials apart while the stand is being taken down, because it is almost impossible afterwards. Aluminium and steel frames are [scrap metal](/blog/how-to-dispose-of-scrap-metal-in-dubai). Clean brochures and cartons are paper and card. Painted board follows the [wood waste route](/blog/how-to-dispose-of-wood-waste-in-dubai), and printed vinyl is general waste. Visitor forms and business cards hold personal details, so take them back to the office and shred what you do not need.",
+        ],
+      },
+      {
+        heading: "Arrange the collection",
+        content: [
+          "Halls control vehicle access tightly, so ask the organiser whether an outside collector can be registered. If not, the simpler plan is to move the stand to your office or store and clear it from there the next day. That works well for companies in [Business Bay](/areas/business-bay) with a booked loading bay, or with a unit in [Dubai Investments Park](/areas/dubai-investment-park).",
+          "Our [commercial clearance team](/services/office-cleanout-dubai) can collect dismantled stands, counters and leftover print, and our [bulky item collection](/services/bulky-item-removal-dubai) suits a single counter or a few panels. [Send us photos of the stand, its floor size and the breakdown times](/contact) and we will confirm a price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["office-cleanout-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["business-bay", "dubai-investment-park"],
+  },
+  {
+    slug: "how-to-dispose-of-old-scuba-and-fishing-gear-dubai",
+    title: "How to Dispose of Old Scuba and Fishing Gear in Dubai",
+    seoTitle: "How to Dispose of Old Scuba and Fishing Gear in Dubai",
+    metaDescription:
+      "How to dispose of old scuba and fishing gear in Dubai: take cylinders to a dive centre, keep lead weights out of the bin, and make hooks and line safe.",
+    excerpt:
+      "Take cylinders to a dive centre, keep lead weights out of the bin, cover hooks and cut up line, and sell only the gear you would trust yourself.",
+    category: "Guides",
+    tags: ["Scuba Gear", "Fishing Gear", "Dive Cylinders", "Sports Equipment", "Dubai"],
+    coverImage: "/images/blog/sort-junk-recycling-dubai-hero.webp",
+    coverImageAlt:
+      "Worker stacking flattened cardboard in an open villa garage while a woman folds blankets into a clear box, with crates of metal items and electronics, a bicycle, a ladder and shelving behind them",
+    publishedAt: "2027-01-02",
+    readingTime: "6 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "A dive cylinder is a pressure vessel even when the gauge reads zero. Take it to a dive centre; never cut, drill or crush it.",
+      "Dive weights and many fishing sinkers are lead. Pass them on or recycle them as metal, and wash your hands after handling them.",
+      "Regulators and buoyancy jackets are life-support equipment. Sell them as needing a service unless you can prove otherwise.",
+      "Loose hooks injure people who handle waste, and discarded line traps wildlife. Make both safe before they leave home.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of old scuba and fishing gear in Dubai",
+        content: [
+          "To dispose of old scuba and fishing gear in Dubai, separate the hazardous pieces before anything else: dive cylinders go to a dive centre, lead weights are passed on or recycled as metal, and hooks are covered or cut. Then sell or give away sound masks, fins, rods and reels, take batteries out of dive computers and torches, and send worn neoprene, perished rubber and cracked boxes out as general waste.",
+          "This is the gear that outlives the hobby. Someone qualifies, dives every weekend for two winters, and then the bag moves to the garage with salt still in the zips. The fishing box goes beside it. Years later, in the middle of a move, they turn out to hold a pressurised cylinder, several kilos of lead and a tangle of hooks, none of which belongs in a household bin.",
+        ],
+        callout: {
+          title: "Treat every cylinder as full",
+          text: "Do not remove the valve, and do not leave a cylinder in a parked car or a hot garage while you decide. Stand it in the shade, secured so that it cannot fall, and tell anyone collecting your belongings that it is there.",
+        },
+      },
+      {
+        heading: "Cylinders go to a dive centre",
+        content: [
+          "Call a dive centre or a cylinder testing station and describe what you have: steel or aluminium, its size, and the last test date stamped near the neck. A cylinder that is out of test may still pass inspection and be worth something. One that fails has to be made permanently unusable by people with the right equipment, after which it is simply metal.",
+          "Scrap yards and clearance crews will generally refuse a cylinder with its valve still fitted, and they are right to. Household cooking gas bottles are a different case with their own return system, covered in our [gas cylinder guide](/blog/how-to-dispose-of-gas-cylinders-in-dubai).",
+        ],
+        image: {
+          src: "/images/blog/lpg-cylinder-storage-dubai-20260923-body.webp",
+          alt: "Green household gas cylinder standing upright between metal guard rails on a shaded villa patio, with slatted screens behind it",
+        },
+      },
+      {
+        heading: "Lead weights and sinkers",
+        content: [
+          "Dive weights hold their value because they do not wear out. Dive centres, clubs and newly qualified divers will often take a set. If nobody wants them, lead is recyclable metal; keep it separate from ordinary steel and tell the recycler what it is.",
+          "Handle bare lead with gloves, keep it away from children, and do not melt it down at home to make sinkers. The fumes are harmful. A handful of fishing sinkers can go in a sealed tub with the dive weights.",
+        ],
+      },
+      {
+        heading: "What is worth selling, and what is not",
+        content: [
+          "Masks, fins, snorkels, dry bags, rods and reels sell easily when they are clean. Rinse everything in fresh water, dry it out of the sun and photograph any corrosion instead of hiding it.",
+          "Regulators and buoyancy jackets need more care, because somebody's breathing depends on them. Hoses perish and seals dry out in storage, even on gear that was barely used. List them as needing a full service and say when the last one was. If a hose is cracked or a jacket will not stay inflated, cut it so nobody can use it, and throw it away. Wetsuits are only worth offering while the neoprene still stretches.",
+          "Dive computers, torches and fish finders are small electronics. Take out the batteries where you can and follow our [battery and small electronics guide](/blog/how-to-dispose-of-batteries-and-small-electronics-dubai).",
+        ],
+      },
+      {
+        heading: "Hooks, line and the tackle box",
+        content: [
+          "Hooks are what hurt people. Push the points into a cork or a block of foam, or drop them into a screw-top jar, then tape it shut and write 'hooks' on it. Lures with treble hooks can go in the same jar if nobody wants them.",
+          "Cut old monofilament into short lengths and bag it, so it cannot tangle around a bird or a turtle if the bag splits. Most line is not accepted in household recycling. Look in the corners of the tackle box for forgotten bait before it spends another week indoors.",
+          "Broken rods are usually carbon fibre or fibreglass, which splinter. Tape over the snapped end before carrying them.",
+        ],
+      },
+      {
+        heading: "Clear the rest of the kit",
+        content: [
+          "Boards, hulls and paddles are often stored on the same wall, and our [kayak and paddleboard guide](/blog/how-to-dispose-of-an-old-kayak-and-paddleboard-in-dubai) covers getting those out. Tents, stoves and cool boxes belong with the [camping gear guide](/blog/how-to-dispose-of-old-camping-gear-in-dubai).",
+          "Gear like this tends to collect in balcony cupboards in [Dubai Marina](/areas/dubai-marina) and villa garages in [Umm Suqeim](/areas/umm-suqeim). Once the cylinders, lead and hooks are dealt with, our [household junk collection team](/services/junk-removal-dubai) can take the bags, boxes and worn-out kit with anything else from the garage, and our [bulky item collection](/services/bulky-item-removal-dubai) can take racks and long items. [Send us a photo of the pile](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["junk-removal-dubai", "bulky-item-removal-dubai"],
+    relatedAreas: ["dubai-marina", "umm-suqeim"],
+  },
+  {
+    slug: "how-to-dispose-of-an-old-3d-printer-dubai",
+    title: "How to Dispose of an Old 3D Printer in Dubai",
+    seoTitle: "How to Dispose of an Old 3D Printer in Dubai Safely",
+    metaDescription:
+      "How to dispose of an old 3D printer in Dubai: deal with leftover resin first, wipe saved files and Wi-Fi details, sell working machines and recycle the rest.",
+    excerpt:
+      "A filament printer is ordinary e-waste. A resin printer is not, until the liquid resin is out of it. How to tell them apart, empty them and pass them on.",
+    category: "Eco & Recycling",
+    tags: ["3D Printer", "Resin", "Filament", "E-Waste", "Dubai"],
+    coverImage: "/images/blog/projector-screen-electronics-sorting-dubai.webp",
+    coverImageAlt:
+      "Worker in safety glasses writing on a clipboard at a workbench where a projector, its lamp unit, a circuit board, a fan, a power cable and a mounting bracket are laid out separately",
+    publishedAt: "2027-01-02",
+    readingTime: "5 min read",
+    author: { name: "EcoHaul Dubai Team", role: "Dubai Clearance Specialists" },
+    takeaways: [
+      "Find out whether it prints with filament or liquid resin. That one answer changes the whole job.",
+      "Liquid resin and the alcohol used to wash prints never go down a sink or into a bin.",
+      "Printers store files, Wi-Fi details and account logins. Clear them before the machine changes hands.",
+      "Failed prints and empty spools look recyclable, but most household recycling will not take them.",
+    ],
+    sections: [
+      {
+        heading: "How to dispose of an old 3D printer in Dubai",
+        content: [
+          "To dispose of an old 3D printer in Dubai, check whether it uses filament or liquid resin. A filament printer can be cooled, unloaded, wiped of saved files and then sold, donated or recycled as e-waste. A resin printer has to be emptied and cleaned first, with leftover resin and washing alcohol kept sealed for a chemical waste route. Only then is the machine itself ordinary electronics.",
+          "These machines have a short life at the front of the desk. Newer models are faster and need less tinkering, so a printer bought three years ago is often replaced while it still works. It is awkward to post, heavier than it looks, and frequently surrounded by half-used spools, bottles and a box of failed prints that need their own decisions.",
+        ],
+      },
+      {
+        heading: "Filament or resin: check first",
+        content: [
+          "A filament printer feeds a plastic thread from a spool into a heated nozzle that moves over a flat bed. A resin printer has a shallow tank of liquid under a tinted cover, usually orange or red, and a screen or laser beneath it. If there are bottles of liquid and a box of gloves nearby, you have a resin printer.",
+          "Do not be casual about this. Plastic filament is harmless to handle. Uncured resin irritates skin, can cause lasting allergies with repeated contact, and harms aquatic life.",
+        ],
+        callout: {
+          title: "Gloves on for resin",
+          text: "Wear nitrile gloves and eye protection, open a window, and keep children and pets out of the room. Wipe up drips with paper towel and treat the towel as resin waste until it has fully hardened.",
+        },
+      },
+      {
+        heading: "Empty a resin printer properly",
+        content: [
+          "Pour usable resin back into its bottle through a paper filter and seal it. Someone else with the same type of printer may want it if it is in date. Wipe the tank and build plate with paper towel, then clean them as the manufacturer describes.",
+          "Small residues and soaked towels can be hardened under sunlight or a curing lamp, following the product's safety sheet; fully cured resin is a solid plastic and goes out as general waste. Larger amounts of liquid should stay in the original bottle for a chemical waste handler, along with the alcohol used for washing prints. That alcohol is flammable as well as contaminated, so keep it capped and away from heat. Our guide to [paint and hazardous liquids](/blog/how-to-safely-dispose-of-paint-and-hazardous-liquids-dubai) explains how to store liquids like these until they can be handed over.",
+        ],
+        image: {
+          src: "/images/blog/licensed-paint-waste-containment-dubai.webp",
+          alt: "Worker in a hard hat, safety glasses and gloves placing paint tins and a metal solvent can upright in a lidded container at a covered loading area, beside absorbent pads and a spill kit",
+        },
+      },
+      {
+        heading: "Cool, unload and wipe the machine",
+        content: [
+          "For a filament printer, heat the nozzle just long enough to withdraw the filament, then switch off and wait. Nozzles run hot enough to burn badly, and the bed stays warm for a while. Lock or tape the moving parts so the print head cannot slide about in transit.",
+          "Take out the memory card and any USB stick, run a factory reset, and remove the printer from its phone app or cloud account. Saved print files can include client designs or parts with a family name on them, and the Wi-Fi password is usually in there too. Old slicing laptops need the same attention, as our [computer and laptop guide](/blog/how-to-dispose-of-old-computers-and-laptops-in-dubai) sets out.",
+        ],
+      },
+      {
+        heading: "Sell it, donate it or recycle it",
+        content: [
+          "A working printer sells best with proof: a photo of a recent print, the model name, the hours used if the menu shows them, and a list of upgrades. Include the spare nozzles and tools. Be open about faults, because plenty of hobbyists buy broken machines for parts.",
+          "Schools, robotics clubs and community workshops may accept a filament printer that works without coaxing. Ask before offering a resin one; many will decline because of the chemicals.",
+          "A machine that is beyond repair is e-waste. It holds motors, a power supply, circuit boards and an aluminium or steel frame, so it should go to an electronics recycler in one piece and not be left beside the bins.",
+        ],
+      },
+      {
+        heading: "Spools, filament and failed prints",
+        content: [
+          "Sealed or dry filament is always wanted by someone. Filament that has absorbed moisture prints badly but can be dried, so offer it free with an honest note. Empty spools vary in plastic type, and most household collections will not accept them; makers' groups sometimes reuse them.",
+          "Failed prints are rarely marked with a recycling code. Even the plant-based plastic many printers use needs industrial composting conditions, so it will not break down in a garden heap. Unless you find a specialist who takes it, it is general waste.",
+        ],
+      },
+      {
+        heading: "Hand over the rest",
+        content: [
+          "3D printers turn up in spare bedrooms in [Dubai Silicon Oasis](/areas/dubai-silicon-oasis) and in studios around [Dubai Design District](/areas/dubai-design-district), usually with a desk, shelving and a good deal of cable. If the whole workspace is going, our guide to [clearing a craft and hobby room](/blog/how-to-clear-out-a-craft-and-hobby-room-dubai) covers the order to work in.",
+          "Our [appliance and electronics collection team](/services/appliance-removal-dubai) can take emptied printers and other e-waste, and our [household junk collection](/services/junk-removal-dubai) can take the furniture and boxes around them. Please tell us if there is any liquid resin on site, as it cannot travel with a general load. [Send us a photo of the setup](/contact) and we will confirm the price before anything is loaded.",
+        ],
+      },
+    ],
+    relatedServices: ["appliance-removal-dubai", "junk-removal-dubai"],
+    relatedAreas: ["dubai-silicon-oasis", "dubai-design-district"],
+  },
+  {
     slug: "what-to-do-with-unwanted-gifts-and-replaced-items-dubai",
     title: "What to Do With Unwanted Gifts and Replaced Items After the Holidays in Dubai",
     seoTitle: "Unwanted Gifts and Replaced Items in Dubai: What to Do",
@@ -1042,7 +1289,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Printed material, banners and stands",
         content: [
           "Letterheads, compliment slips, envelopes, brochures and business cards with old addresses, phone numbers or names should be shredded rather than recycled whole, so they cannot be reused; our guide to [old documents and paperwork](/blog/how-to-dispose-of-old-documents-and-paperwork-dubai) covers shredding.",
-          "Roll-up banners have an aluminium cassette and a printed vinyl or fabric sheet; the metal can go with scrap metal and the print with general waste. Exhibition stands, lightboxes and branded displays are covered in our guide to [shop fittings and display stands](/blog/how-to-dispose-of-old-shop-fittings-and-display-stands-dubai). Branded signage from an office reception is covered in our [reception desk guide](/blog/how-to-dispose-of-an-old-office-reception-desk-dubai).",
+          "Roll-up banners have an aluminium cassette and a printed vinyl or fabric sheet; the metal can go with scrap metal and the print with general waste. Exhibition stands have their own timetable, covered in our guide to [what to do with a stand after a trade show](/blog/what-to-do-with-an-exhibition-stand-after-a-trade-show-dubai). Lightboxes and retail displays are covered in our guide to [shop fittings and display stands](/blog/how-to-dispose-of-old-shop-fittings-and-display-stands-dubai). Branded signage from an office reception is covered in our [reception desk guide](/blog/how-to-dispose-of-an-old-office-reception-desk-dubai).",
         ],
       },
       {
@@ -15833,7 +16080,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Separating the paddles, pumps and safety gear",
         content: [
-          "Paddles, seats, fins, leashes, pumps, dry bags and roof-rack straps are worth more sold separately than thrown in with a damaged hull. Group them by item and photograph them together; a complete paddle and pump set sells quickly.",
+          "Paddles, seats, fins, leashes, pumps, dry bags and roof-rack straps are worth more sold separately than thrown in with a damaged hull. Group them by item and photograph them together; a complete paddle and pump set sells quickly. Dive cylinders, weights and tackle stored alongside need separate handling; see our guide to [old scuba and fishing gear](/blog/how-to-dispose-of-old-scuba-and-fishing-gear-dubai).",
           "Life jackets and buoyancy aids should only be passed on if the foam is intact, the straps and buckles work and any label is still readable. Faded, torn or compressed buoyancy aids should not be reused for safety reasons and go with textile or residual waste.",
           "Roof racks, kayak trolleys and wall brackets are mostly aluminium and steel. The [scrap metal guide](/blog/how-to-dispose-of-scrap-metal-in-dubai) explains where metal fittings go, and the [camping gear guide](/blog/how-to-dispose-of-old-camping-gear-in-dubai) covers tents, coolers and other outdoor kit that often leaves the garage at the same time.",
         ],
@@ -25857,7 +26104,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Decide between reuse and recycling",
         content: [
           "A working printer with a known page count, available consumables and a clean service history can often be reused by another office, a school or a charity. Record the page counter and any error codes so the recipient knows what they are taking. Older models whose cartridges are no longer sold have little reuse value even if they still power on.",
-          "Devices with a failed fuser, cracked scanner glass, a persistent paper-path fault or no data-wipe confirmation should go to a licensed e-waste recycler. Printers contain plastics, steel frames, motors, circuit boards and glass, so they belong with electrical waste, not general office rubbish.",
+          "Devices with a failed fuser, cracked scanner glass, a persistent paper-path fault or no data-wipe confirmation should go to a licensed e-waste recycler. Printers contain plastics, steel frames, motors, circuit boards and glass, so they belong with electrical waste, not general office rubbish. A 3D printer raises different questions, mainly about leftover resin, and our [3D printer guide](/blog/how-to-dispose-of-an-old-3d-printer-dubai) answers them.",
           "Do not leave old desktop printers in a basement storeroom or beside a building’s waste area. Building management may charge for removal, and the devices may still hold data.",
         ],
       },

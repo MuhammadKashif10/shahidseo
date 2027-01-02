@@ -282,6 +282,9 @@ _Objective: Support the homepage and every service page with long-tail informati
 | 185 | `what-to-do-with-unwanted-gifts-and-replaced-items-dubai`             | `what to do with unwanted gifts and replaced items in dubai`        | `/services/junk-removal-dubai`          | 01/01/2027 |
 | 186 | `how-to-clear-out-the-cupboard-under-the-stairs-dubai`                | `how to clear out the cupboard under the stairs in dubai`           | `/services/junk-removal-dubai`          | 01/01/2027 |
 | 187 | `how-to-dispose-of-an-old-portable-air-conditioner-dubai`             | `how to dispose of an old portable air conditioner in dubai`        | `/services/appliance-removal-dubai`     | 01/01/2027 |
+| 188 | `what-to-do-with-an-exhibition-stand-after-a-trade-show-dubai` | `what to do with an exhibition stand after a trade show in dubai` | `/services/office-cleanout-dubai` | 02/01/2027 |
+| 189 | `how-to-dispose-of-old-scuba-and-fishing-gear-dubai` | `how to dispose of old scuba and fishing gear in dubai` | `/services/junk-removal-dubai` | 02/01/2027 |
+| 190 | `how-to-dispose-of-an-old-3d-printer-dubai` | `how to dispose of an old 3d printer in dubai` | `/services/appliance-removal-dubai` | 02/01/2027 |
 
 ---
 
@@ -297,12 +300,13 @@ _Objective: Support the homepage and every service page with long-tail informati
 
 ---
 
-## 4. Publication Progress (Updated 2027-01-01)
+## 4. Publication Progress (Updated 2027-01-02)
 
 - Published roadmap articles: **30 / 30 (complete)**
-- Published supplemental approved articles: **225**
-- Total published blog articles: **312**
-- Phase 7 service-support queue: **90 / 90 written**, plus 2 Day 31, 3 Day 32, 3 Day 33, 3 Day 34, 3 Day 35, 3 Day 36, 3 Day 37, 3 Day 38, 3 Day 39, 3 Day 40, 3 Day 41, 2 Day 42, 3 Day 43, 3 Day 44, 3 Day 45, 3 Day 46, 3 Day 47, 3 Day 48, 3 Day 49, 3 Day 50, 3 Day 51, 3 Day 52 and 3 Day 53 extensions
+- Published supplemental approved articles: **228**
+- Total published blog articles: **315**
+- Phase 7 service-support queue: **90 / 90 written**, plus 2 Day 31, 3 Day 32, 3 Day 33, 3 Day 34, 3 Day 35, 3 Day 36, 3 Day 37, 3 Day 38, 3 Day 39, 3 Day 40, 3 Day 41, 2 Day 42, 3 Day 43, 3 Day 44, 3 Day 45, 3 Day 46, 3 Day 47, 3 Day 48, 3 Day 49, 3 Day 50, 3 Day 51, 3 Day 52, 3 Day 53 and 3 Day 54 extensions
+- Published on 2027-01-02: **3**
 - Published on 2027-01-01: **3**
 - Published on 2026-12-31: **3**
 - Published on 2026-12-30: **3**

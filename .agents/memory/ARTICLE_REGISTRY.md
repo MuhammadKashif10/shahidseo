@@ -1172,3 +1172,18 @@ Canonical implementation: `data/blog.ts`
 - The portable AC guide owns freestanding hose-exhaust units: sealed and sometimes flammable refrigerant, draining, reuse with hose and window kit, and refrigerant-recovery recycling. Added to the fridge/AC cluster. `/blog/how-to-dispose-of-an-old-window-ac-unit-dubai`, `/blog/what-to-do-with-split-ac-units-when-moving-out-dubai` and `/blog/how-to-dispose-of-an-old-standing-fan-and-air-cooler-in-dubai` retain their types.
 - Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the window AC, luggage and moving boxes guides.
 - Six existing 1200 × 800 WebP assets were visually reviewed and reused; no image was generated or downloaded. See `docs/article-images-2027-01-01.md`.
+
+## Cannibalization notes for 2027-01-02 batch (Day 54)
+
+| # | Primary keyword | Intent | URL | Published | Status |
+| --: | --- | --- | --- | --- | --- |
+| 313 | `what to do with an exhibition stand after a trade show in dubai` | Informational | `/blog/what-to-do-with-an-exhibition-stand-after-a-trade-show-dubai` | 2027-01-02 | Published |
+| 314 | `how to dispose of old scuba and fishing gear in dubai` | Informational | `/blog/how-to-dispose-of-old-scuba-and-fishing-gear-dubai` | 2027-01-02 | Published |
+| 315 | `how to dispose of an old 3d printer in dubai` | Informational | `/blog/how-to-dispose-of-an-old-3d-printer-dubai` | 2027-01-02 | Published |
+
+- The exhibition stand guide owns trade-show breakdown: hired, contractor-owned and company-owned parts, the organiser's breakdown window, store-or-dispose tests and stand materials. `/blog/how-to-dispose-of-old-shop-fittings-and-display-stands-dubai` retains retail fixtures; `/blog/how-to-dispose-of-old-company-uniforms-and-branded-items-dubai` retains uniforms, ID and merchandise, and now links here for stands.
+- The scuba and fishing guide owns dive cylinders, lead weights, regulators and buoyancy jackets, wetsuits, rods, hooks and line. `/blog/how-to-dispose-of-an-old-kayak-and-paddleboard-in-dubai` retains hulls and boards; `/blog/how-to-dispose-of-gas-cylinders-in-dubai` retains LPG cylinders.
+- The 3D printer guide owns filament and resin printers: liquid resin and washing alcohol, saved files and accounts, resale, spools and failed prints. `/blog/how-to-dispose-of-old-office-printers-and-photocopiers-in-dubai` retains paper printers; `/blog/how-to-clear-out-a-craft-and-hobby-room-dubai` retains whole-room clear-outs.
+- Dropped in recent overlap checks (Days 51 and 53), so do not re-propose: electric standing desks (covered by the office desks guide) and sofa beds (covered by the sofa guide).
+- Each article links to two service pages, two area pages, sibling guides and `/contact`. Contextual inbound links were added from the company uniforms, kayak and office printer guides.
+- Six existing library images were reused; none was generated or downloaded. See `docs/article-images-2027-01-02.md`.

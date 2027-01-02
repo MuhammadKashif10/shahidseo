@@ -1,6 +1,6 @@
 # Keyword Roadmap Status
 
-Last synchronized: **2027-01-01**
+Last synchronized: **2027-01-02**
 
 The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `keywords.md`; publication ownership is logged in `ARTICLE_REGISTRY.md`.
 
@@ -173,15 +173,18 @@ The detailed canonical roadmap is `roadmap.md`; the keyword source of truth is `
 |      156 |  53 | 01/01/2027   | `what to do with unwanted gifts and replaced items in dubai`        | `/blog/what-to-do-with-unwanted-gifts-and-replaced-items-dubai`             | `/services/junk-removal-dubai`          | Returns, regifting, donating, items the gifts replaced, packaging                      | Written |
 |      157 |  53 | 01/01/2027   | `how to clear out the cupboard under the stairs in dubai`           | `/blog/how-to-clear-out-the-cupboard-under-the-stairs-dubai`                | `/services/junk-removal-dubai`          | Boards and meters kept clear, emptying, specialist items, storage set-up               | Written |
 |      158 |  53 | 01/01/2027   | `how to dispose of an old portable air conditioner in dubai`        | `/blog/how-to-dispose-of-an-old-portable-air-conditioner-dubai`             | `/services/appliance-removal-dubai`     | Sealed and flammable refrigerant, draining, reuse with hose and kit, recycling         | Written |
+|      159 |  54 | 02/01/2027   | `what to do with an exhibition stand after a trade show in dubai` | `/blog/what-to-do-with-an-exhibition-stand-after-a-trade-show-dubai` | `/services/office-cleanout-dubai` | Hired vs owned parts, breakdown window, store or let go, graphics and materials | Written |
+|      160 |  54 | 02/01/2027   | `how to dispose of old scuba and fishing gear in dubai` | `/blog/how-to-dispose-of-old-scuba-and-fishing-gear-dubai` | `/services/junk-removal-dubai` | Cylinders to dive centres, lead weights, life-support resale, hooks and line | Written |
+|      161 |  54 | 02/01/2027   | `how to dispose of an old 3d printer in dubai` | `/blog/how-to-dispose-of-an-old-3d-printer-dubai` | `/services/appliance-removal-dubai` | Filament vs resin, liquid resin and alcohol, data wipe, resale, spools and prints | Written |
 
 ## Progress
 
 - Roadmap total: **30 articles**
 - Roadmap published: **30 (100%)**
 - Roadmap remaining: **0 (0%)**
-- Supplemental approved articles published: **225**
-- Total published articles: **312**
-- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions rows 94–96 added 2026-12-08 as Day 32 extensions rows 97–99 added 2026-12-09 as Day 33 extensions rows 100–102 added 2026-12-10 as Day 34 extensions rows 103–105 added 2026-12-11 as Day 35 extensions rows 106–108 added 2026-12-12 as Day 36 extensions rows 109–111 added 2026-12-14 as Day 37 extensions rows 112–114 added 2026-12-15 as Day 38 extensions rows 115–117 added 2026-12-16 as Day 39 extensions, rows 118–120 added 2026-12-17 as Day 40 extensions, rows 121–123 added 2026-12-18 as Day 41 extensions and rows 124–125 added 2026-12-19 as Day 42 extensions, each after the §16 overlap check rows 126–128 added 2026-12-21 as Day 43 extensions rows 129–131 added 2026-12-22 as Day 44 extensions rows 132–134 added 2026-12-23 as Day 45 extensions rows 135–137 added 2026-12-24 as Day 46 extensions rows 138–140 added 2026-12-25 as Day 47 extensions rows 141–143 added 2026-12-26 as Day 48 extensions rows 144–146 added 2026-12-28 as Day 49 extensions rows 147–149 added 2026-12-29 as Day 50 extensions rows 150–152 added 2026-12-30 as Day 51 extensions rows 153–155 added 2026-12-31 as Day 52 extensions rows 156–158 added 2027-01-01 as Day 53 extensions)
+- Supplemental approved articles published: **228**
+- Total published articles: **315**
+- Service-support queue written: **90 / 90** (complete; rows 92–93 added 2026-12-07 as Day 31 extensions rows 94–96 added 2026-12-08 as Day 32 extensions rows 97–99 added 2026-12-09 as Day 33 extensions rows 100–102 added 2026-12-10 as Day 34 extensions rows 103–105 added 2026-12-11 as Day 35 extensions rows 106–108 added 2026-12-12 as Day 36 extensions rows 109–111 added 2026-12-14 as Day 37 extensions rows 112–114 added 2026-12-15 as Day 38 extensions rows 115–117 added 2026-12-16 as Day 39 extensions, rows 118–120 added 2026-12-17 as Day 40 extensions, rows 121–123 added 2026-12-18 as Day 41 extensions and rows 124–125 added 2026-12-19 as Day 42 extensions, each after the §16 overlap check rows 126–128 added 2026-12-21 as Day 43 extensions rows 129–131 added 2026-12-22 as Day 44 extensions rows 132–134 added 2026-12-23 as Day 45 extensions rows 135–137 added 2026-12-24 as Day 46 extensions rows 138–140 added 2026-12-25 as Day 47 extensions rows 141–143 added 2026-12-26 as Day 48 extensions rows 144–146 added 2026-12-28 as Day 49 extensions rows 147–149 added 2026-12-29 as Day 50 extensions rows 150–152 added 2026-12-30 as Day 51 extensions rows 153–155 added 2026-12-31 as Day 52 extensions rows 156–158 added 2027-01-01 as Day 53 extensions rows 159–161 added 2027-01-02 as Day 54 extensions)
 - Phase 3: **100% (6/6)**
 - Phase 4: **100% (9/9)**
 - Phase 5: **100% (8/8)**
